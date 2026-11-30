@@ -65,14 +65,14 @@ weight: 2
 
 - **Vertebral body（椎體）** 位於前方，是骨骼主要的承重部分。其大小從 **vertebra CII** 增至 **vertebra LV**。相鄰椎體之間由 **fibrocartilaginous intervertebral discs**（纖維軟骨性椎間盤）分隔。
 
-- **Vertebral arch（椎弓）** 通過兩側的 **pedicles**（椎根）牢固地錨定於椎體後表面，形成椎弓的側柱。椎弓的屋頂由左右 **laminae**（椎板）形成，於中線融合。
+- **Vertebral arch（椎弓）** 通過兩側的 **pedicles**（椎弓根）牢固地錨定於椎體後表面，形成椎弓的側柱。椎弓的屋頂由左右 **laminae**（椎板）形成，於中線融合。
 
 - 各椎骨的 **vertebral arches**（椎弓）對齊形成 **vertebral canal**（椎管）的側壁和後壁，此管道從第一頸椎（CI）延伸至最後骶椎（SV），容納 **spinal cord**（脊髓）及其保護膜、血管、結締組織、脂肪以及脊神經的近端部分。
 
-- **椎弓的典型突觸**：
+- **椎弓的典型突起**：
  - **Spinous process（棘突）**——從椎弓屋頂向後且通常向下突出。
- - **Transverse process（橫突）**——從椎板與椎根交界處向兩側延伸。
- - **Superior articular process（上關節突）** 和 **Inferior articular process（下關節突）**——與相鄰椎骨的相應突觸形成關節。
+ - **Transverse process（橫突）**——從椎板與椎弓根交界處向兩側延伸。
+ - **Superior articular process（上關節突）** 和 **Inferior articular process（下關節突）**——與相鄰椎骨的相應突起形成關節。
  - **Costal elements（肋骨要素）**——在胸椎區域形成 ribs（肋骨），與椎體和橫突形成關節；在其他區域則較小，融入橫突。
 
 > **臨床重點**：任何減少 **intervertebral foramen**（椎間孔）大小的病變，如骨質流失、**椎間盤突出**（intervertebral disc herniation）或 **zygapophysial joint**（關節突關節）脫位，都可能影響相應脊神經的功能。
@@ -106,7 +106,7 @@ weight: 2
 
 ### Spinal nerves（脊神經）
 
-共有 **31 對脊神經**呈節段性分布，從椎管兩側相鄰椎根之間發出（圖 2.9）：
+共有 **31 對脊神經**呈節段性分布，從椎管兩側相鄰椎弓根之間發出（圖 2.9）：
 
 - 8 對 **cervical nerves**（頸神經）（C1 至 C8）
 - 12 對 **thoracic nerves**（胸神經）（T1 至 T12）
@@ -155,7 +155,7 @@ weight: 2
 
 每條脊神經通過 **intervertebral foramen**（椎間孔）從椎管側方離開（圖 2.12）。椎間孔由相鄰椎弓形成，與椎間關節密切相關：
 
-- **上、下界**：由相鄰椎根上的切跡形成。
+- **上、下界**：由相鄰椎弓根上的切跡形成。
 - **後界**：由椎弓的關節突及相關關節形成。
 - **前界**：由相鄰椎體椎間盤形成。
 
@@ -187,26 +187,26 @@ weight: 2
 
 - **Coccygeal vertebrae（尾椎）**——通常 4 塊，融合為單一小的三角形骨骼 **coccyx**（尾骨）。
 
-> **臨床重點**：在胚胎時期，椎骨由稱為 **sclerotomes**（生骨節）的細胞節段性形成，來源於相鄰的 **somites**（體節）。每塊椎骨由其下方兩個體節的顱側部和其上方兩個體節的尾側部發育而來。脊神經節段性發育，穿過正在形成的椎骨之間。
+> **臨床重點**：在胚胎時期，椎骨由稱為 **sclerotomes**（生骨節）的細胞節段性形成，來源於相鄰的 **somites**（體節）。每塊椎骨由**上方生骨節的尾側半**加上**下方生骨節的顱側半**重新組合而成（resegmentation），所以椎骨和體節是錯開半節的。脊神經節段性發育，穿過正在形成的椎骨之間。
 
 ### Typical vertebra（典型椎骨）
 
-典型椎骨由 **vertebral body**（椎體）和後方的 **vertebral arch**（椎弓）組成（圖 2.19）。從椎弓延伸出多個突觸，用於肌肉附著和與相鄰骨骼的關節連接。
+典型椎骨由 **vertebral body**（椎體）和後方的 **vertebral arch**（椎弓）組成（圖 2.19）。從椎弓延伸出多個突起，用於肌肉附著和與相鄰骨骼的關節連接。
 
 - **椎體** 是椎骨的承重部分，通過 **intervertebral discs**（椎間盤）和韌帶與相鄰椎體相連。椎體大小由上向下逐漸增大。
 
 - **椎弓** 形成椎孔的側壁和後壁。所有椎骨的 **vertebral foramina**（椎孔）共同形成 **vertebral canal**（椎管），容納並保護 **spinal cord**（脊髓）。上方，椎管通過顱骨的 **foramen magnum**（枕骨大孔）與顱腔相延續。
 
 - **椎弓的組成**：
- - 兩個 **pedicles**（椎根）是骨性支柱，將椎弓附著於椎體。
- - 兩個 **laminae**（椎板）是扁平骨片，從每個椎根延伸至中線會合，形成椎弓的屋頂。
+ - 兩個 **pedicles**（椎弓根）是骨性支柱，將椎弓附著於椎體。
+ - 兩個 **laminae**（椎板）是扁平骨片，從每個椎弓根延伸至中線會合，形成椎弓的屋頂。
 
-- **突觸**：
+- **突起**：
  - **Spinous process（棘突）**——從兩塊椎板交界處向後下突出，是肌肉和韌帶附著處。
- - **Transverse process（橫突）**——從每側椎根與椎板交界處向後外側延伸，在胸椎區域與肋骨形成關節。
- - **Superior articular process（上關節突）** 和 **Inferior articular process（下關節突）**——從椎根與椎板交界處突出，分別與相鄰椎骨的下關節突和上關節突形成關節。
+ - **Transverse process（橫突）**——從每側椎弓根與椎板交界處向後外側延伸，在胸椎區域與肋骨形成關節。
+ - **Superior articular process（上關節突）** 和 **Inferior articular process（下關節突）**——從椎弓根與椎板交界處突出，分別與相鄰椎骨的下關節突和上關節突形成關節。
 
-- **椎根切跡**：在椎體與關節突起點之間，每個椎根的上下表面都有切跡。這些 **superior** 和 **inferior vertebral notches**（上下椎根切跡）參與形成 **intervertebral foramina**（椎間孔）。
+- **椎弓根切跡**：在椎體與關節突起點之間，每個椎弓根的上下表面都有切跡。這些 **superior** 和 **inferior vertebral notches**（上下椎弓根切跡）參與形成 **intervertebral foramina**（椎間孔）。
 
 ### Cervical vertebrae（頸椎）
 
@@ -247,7 +247,7 @@ Atlas（C I 脊椎）最大的特徵是**缺乏椎體（vertebral body）**。�
 
 ### Dens（齒突）與 transverse ligament
 
-前弓的後表面有一個**關節面**，用於與 Dens 形成關節。Dens 上方有個凹窩，用於容納強韌的 **transverse ligament of atlas**，此韌帶橫跨兩側側塊內側面的橢圓形附著區，將 Dens 固定在後方。
+前弓的後表面有一個**關節面**，用於與 Dens 形成關節。Dens 的**後面**有一道淺溝，容納強韌的 **transverse ligament of atlas**，此韌帶橫跨兩側側塊內側面的橢圓形附著區，將 Dens 固定在後方。
 
 > **臨床重點**：Dens 作為支點，允許 Atlas 及頭部在 Axis 上做左右旋轉運動。
 
@@ -395,7 +395,7 @@ Sacrum 上方與 **LV** 形成關節，下方與 **coccyx** 形成關節。兩�
 
 典型併發症包括「擠壓」椎體骨折、橈骨遠端骨折和髖部骨折。
 
-> **臨床重點**：可能發展為骨質疏鬆症的患者可通過<strong>雙光子 X 光吸收測定法（DXA scanning）</strong>識別。低劑量 X 光通過骨頭，計算吸收的光子數量可與骨質量直接相關，用於預測患者是否有骨質疏鬆性骨折風險。
+> **臨床重點**：可能發展為骨質疏鬆症的患者可通過<strong>雙能量 X 光吸收儀（dual-energy X-ray absorptiometry，DXA）</strong>識別。低劑量 X 光通過骨頭，計算吸收的光子數量可與骨質量直接相關，用於預測患者是否有骨質疏鬆性骨折風險。
 
 ---
 
@@ -509,8 +509,8 @@ Sacrum 上方與 **LV** 形成關節，下方與 **coccyx** 形成關節。兩�
 
 | 柱 | 組成 |
 |---|---|
-| **前柱（Anterior column）** | 椎體和前縱韌帶 |
-| **中柱（Middle column）** | 椎體和後縱韌帶 |
+| **前柱（Anterior column）** | 前縱韌帶、椎體和椎間盤的前 2/3 |
+| **中柱（Middle column）** | 椎體和椎間盤的後 1/3、後縱韌帶 |
 | **後柱（Posterior column）** | 黃韌帶、棘間韌帶、棘上韌帶，以及頸椎的項韌帶 |
 
 > **臨床重點**：
@@ -536,7 +536,7 @@ Sacrum 上方與 **LV** 形成關節，下方與 **coccyx** 形成關節。兩�
 
 > **臨床重點**：臨床上常使用非嚴格解剖學的簡稱，例如 facet joint 或 apophyseal joint（即 zygapophysial joint），spinal column（即 vertebral column）。
 
-如果椎體可在無 **pars interarticularis 骨折**的情況下向前滑脫至其下方的椎骨，通常與 **facet joint** 結構異常或 **facet joint 退化性改變** 有關。此疾病稱為 **spondylolisthesis（脊椎滑脫症）**。
+椎體相對下方椎骨往前滑脫稱為 **spondylolisthesis（脊椎滑脫症）**：合併 pars 骨折（spondylolysis）者為 isthmic type；**沒有** pars 骨折、由 **facet joint** 結構異常或退化性改變造成者為 degenerative type。
 
 ### 脊椎手術
 
@@ -616,7 +616,7 @@ Sacrum 上方與 **LV** 形成關節，下方與 **coccyx** 形成關節。兩�
 | **Trapezius** | 上項線、枕外隆凸、項韌帶、CVII 至 TXII 的棘突 | 鎖骨外側 1/3、肩峰、肩胛棘 | 運動：副神經 [XI]；本體感覺：C3、C4 | 協助肱骨外展時肩胛骨旋轉；上纖維抬起、中間纖維內收、下纖維下壓肩胛骨 |
 | **Latissimus dorsi** | TVII 至 LV 和骶骨的棘突、髂嵴、第 X 至 XII 肋骨 | 肱骨結節間溝底 | 胸背神經（C6 至 C8） | 伸展、內收並內旋肱骨 |
 | **Levator scapulae** | C1 至 C4 的橫突 | 肩胛骨內側緣上部 | C3、C4 和背肩胛神經（C4、C5） | 抬起肩胛骨 |
-| **Rhomboid major** | TI 至 TV 的棘突 | 肩胛骨內側緣（介於肩胛棘與下角之間） | 背肩胛神經（C4、C5） | 收回（內收）並抬起肩胛骨 |
+| **Rhomboid major** | TII 至 TV 的棘突 | 肩胛骨內側緣（介於肩胛棘與下角之間） | 背肩胛神經（C4、C5） | 收回（內收）並抬起肩胛骨 |
 | **Rhomboid minor** | 項韌帶下部、CVII 和 TI 的棘突 | 肩胛骨內側緣（肩胛棘處） | 背肩胛神經（C4、C5） | 收回（內收）並抬起肩胛骨 |
 
 ---
@@ -644,7 +644,7 @@ Sacrum 上方與 **LV** 形成關節，下方與 **coccyx** 形成關節。兩�
 
 背部深層或內在肌肉從<strong>骨盆（pelvis）</strong>延伸至**顱骨（skull）**，由**脊神經後支的節段性分支**支配。它們包括：
 
-- **頭和頸的伸展和旋轉肌**：**Splenius capitis（頭棘肌）** 和 **Splenius cervicis（頸棘肌）**（spinotransversales 肌肉）
+- **頭和頸的伸展和旋轉肌**：**Splenius capitis（頭夾肌）** 和 **Splenius cervicis（頸夾肌）**（spinotransversales 肌肉）
 - **脊柱的伸展和旋轉肌**：**Erector spinae（豎脊肌）** 和 **Transversospinales（橫突棘肌）**
 - **短節段肌肉**：**Interspinales（棘間肌）** 和 **Intertransversarii（橫突間肌）**
 
@@ -663,7 +663,7 @@ Sacrum 上方與 **LV** 形成關節，下方與 **coccyx** 形成關節。兩�
 **Latissimus dorsi** 和 **Serratus posterior inferior** 肌肉的內側附著部與胸腰筋膜交織。在**腰椎區域**，胸腰筋膜由三層組成：
 
 - **後層（Posterior layer）**：厚實，附著於腰椎和骶椎棘突以及棘上韌帶——從這些附著部向外延伸覆蓋 **Erector spinae**
-- **中層（Middle layer）**：內側附著於腰椎橫突尖和肋間韌帶；下方附著於**髂嵴（iliac crest）**；上方附著於<strong>第十二肋骨（rib XII）</strong>下緣
+- **中層（Middle layer）**：內側附著於腰椎橫突尖和橫突間韌帶（intertransverse ligaments）；下方附著於**髂嵴（iliac crest）**；上方附著於<strong>第十二肋骨（rib XII）</strong>下緣
 - **前層（Anterior layer）**：覆蓋<strong>腰方肌（Quadratus lumborum）</strong>前面（後腹壁的肌肉），內側附著於腰椎橫突；下方附著於髂嵴；上方形成<strong>外側弓狀韌帶（lateral arcuate ligament）</strong>供橫膈附著
 
 胸腰筋膜的**後層和中層在 Erector spinae 外側緣會合**（圖 2.42）。在 **Quadratus lumborum** 外側緣，前層與它們會合，形成<strong>腹壁橫肌（Transversus abdominis）</strong>的腱膜起點。
@@ -674,8 +674,8 @@ Sacrum 上方與 **LV** 形成關節，下方與 **coccyx** 形成關節。兩�
 
 兩塊 **Spinotransversales 肌肉**從棘突和項韌帶向上外側走行（圖 2.43 和表 2.3）：
 
-- **Splenius capitis（頭棘肌）** 是一塊寬肌肉，附著於**枕骨**和**顳骨乳突（mastoid process）**
-- **Splenius cervicis（頸棘肌）** 是一塊窄肌肉，附著於**上位頸椎的橫突**
+- **Splenius capitis（頭夾肌）** 是一塊寬肌肉，附著於**枕骨**和**顳骨乳突（mastoid process）**
+- **Splenius cervicis（頸夾肌）** 是一塊窄肌肉，附著於**上位頸椎的橫突**
 
 Spinotransversales 肌肉共同可使頭部向後拉，伸展頸部。單獨作用時，每塊肌肉可使頭部向**收縮側**旋轉。
 
@@ -714,7 +714,7 @@ Erector spinae 肌肉的三個柱子：
 | **Longissimus thoracis** | 與 Iliocostalis 在腰椎區域交織，並附著於腰椎橫突 | 所有胸椎橫突和下九或十根肋骨結節外側 |
 | **Longissimus cervicis** | 上四或五個胸椎橫突 | C2 至 C6 的橫突 |
 | **Longissimus capitis** | 上四或五個胸椎橫突和下三或四個頸椎關節突 | 乳突後緣 |
-| **Spinalis thoracis** | TX 或 TXI 至 LII 的棘突 | TX 或 TXI 至 LII 的棘突（變異） |
+| **Spinalis thoracis** | TX 或 TXI 至 LII 的棘突 | TI 至 TVIII 的棘突（變異大） |
 | **Spinalis cervicis** | 項韌帶下部和 CVII（ 有時 TI 至 TIII）的棘突 | C2（樞椎）的棘突 |
 | **Spinalis capitis** | 通常與 Semispinalis capitis 交織 | 通常與 Semispinalis capitis 交織 |
 
@@ -783,7 +783,7 @@ Cord 的遠端（**conus medullaris**）呈錐狀。細小的結締組織絲（*
 **Spinal cord** 在長度上直徑並不均匀。它有兩個主要的膨大或擴張區，與支配上肢和下肢的 **spinal nerves** 起源相關：
 
 - **Cervical enlargement**：發生在與 **spinal nerves C5 至 T1** 起源相關的區域，支配上肢。
-- **Lumbosacral enlargement**：發生在與 **spinal nerves L2 至 S3** 起源相關的區域，支配下肢。
+- **Lumbosacral enlargement**：發生在與 **spinal nerves L1 至 S3** 起源相關的區域，支配下肢。
 
 ### 外部特徵
 
@@ -905,7 +905,7 @@ Cord 內部有一個小的 **central canal**，周圍被 **gray matter** 和 **w
 縱向血管包括：
 
 - **單一 Anterior spinal artery**：起源於顱內，由起源於 **vertebral arteries** 的兩個血管會合形成——結果形成的單一 **anterior spinal artery** 沿 **spinal cord** 表面向下行進，約與 **anterior median fissure** 平行。
-- **兩條 Posterior spinal arteries**：也起源於顱內，通常直接起源於每條 **vertebral artery** 的末端分支（**posterior inferior cerebellar artery**）——右側和左側 **posterior spinal arteries** 沿 **spinal cord** 下行，每條以兩個分支行進，夾持 **posterolateral sulcus** 和 **posterior roots** 與 **spinal cord** 的連接處。
+- **兩條 Posterior spinal arteries**：也起源於顱內，起源於每條 **vertebral artery**，或其分支 **posterior inferior cerebellar artery（PICA）**——右側和左側 **posterior spinal arteries** 沿 **spinal cord** 下行，每條以兩個分支行進，夾持 **posterolateral sulcus** 和 **posterior roots** 與 **spinal cord** 的連接處。
 
 **Anterior** 和 **posterior spinal arteries** 在其走行過程中由 **8 至 10 條 segmental medullary arteries** 加強（圖 2.49）。其中最大的是 **arteria radicularis magna** 或 **artery of Adamkiewicz**（圖 2.49）。這條血管起源於下胸部或上腰部區域，通常在左側，加強 **spinal cord** 下部（包括 **lumbar enlargement**）的血液供應。
 
@@ -937,9 +937,9 @@ Cord 內部有一個小的 **central canal**，周圍被 **gray matter** 和 **w
 
 腰椎區域是進入 **subarachnoid space** 的理想部位，因為成人的 **spinal cord** 終於約 **vertebra L1-L2** 之間的椎間盤。**Subarachnoid space** 延伸至 **SII** 椎骨下緣區域。因此有一個大的 CSF-filled space 包含腰骶神經根但無 **spinal cord**。
 
-根據臨床醫師的偏好，患者可置於側臥或俯臥位。針在中線穿過相鄰 **spinous processes** 進入 **extradural space**。繼續進針穿過 **dura mater** 和 **arachnoid mater** 進入 **subarachnoid space**。大多數針會將神經根從尖端推開而不會引起患者任何症狀。一旦針在 **subarachnoid space** 內，可以抽取液體。在某些情況下，測量 **CSF pressure** 是重要的。
+根據臨床醫師的偏好，患者可採**側臥（膝胸捲曲）**或**坐姿前彎**，讓腰椎棘突間隙張開。針在中線穿過相鄰 **spinous processes** 進入 **extradural space**。繼續進針穿過 **dura mater** 和 **arachnoid mater** 進入 **subarachnoid space**。大多數針會將神經根從尖端推開而不會引起患者任何症狀。一旦針在 **subarachnoid space** 內，可以抽取液體。在某些情況下，測量 **CSF pressure** 是重要的。
 
-局部麻醉劑可以注射到 **extradural space** 或 **subarachnoid space** 以麻醉骶骨和腰神經根。此種麻醉對於骨盆和下肢的手術很有用，使患者無需全身麻醉即可進行手術。進行操作時，患者必須處於直立位置，而非側臥或頭低位。若患者側臥，麻醉可能是單側的。若患者處於頭低位，麻醉劑可能向上擴散，可能抑制呼吸。
+局部麻醉劑可以注射到 **extradural space** 或 **subarachnoid space** 以麻醉骶骨和腰神經根。此種麻醉對於骨盆和下肢的手術很有用，使患者無需全身麻醉即可進行手術。注射後的**姿勢**會影響麻醉範圍：坐姿時（重比重藥物）往下集中在薦、腰神經根；側臥時麻醉可能偏向單側；頭低位時麻醉劑可能往上擴散，甚至抑制呼吸。
 
 在某些情況下，麻醉科醫師選擇進行硬膜外麻醉（**extradural anesthesia**）。針穿過皮膚、**supraspinous ligament**、**interspinous ligament** 和 **ligamenta flava** 進入圍繞 **dura mater** 的 areolar tissue 和脂肪。麻醉劑被引入後，擴散至 **vertebral canal** 內麻醉出口的神經根並擴散進入 **subarachnoid space**。
 
@@ -949,11 +949,11 @@ Cord 內部有一個小的 **central canal**，周圍被 **gray matter** 和 **w
 
 ### Basic Organization of a Spinal Nerve（脊神經的基本結構）
 
-**Posterior root（後根）** - carries sensory fibers from spinal ganglion
-**Spinal ganglion（脊神經節）** - contains neuron cell bodies of sensory neurons
-**Spinal nerve（脊神經）** - mixed nerve formed by union of anterior and posterior roots
-**Posterior ramus（後支）** - supplies intrinsic back muscles
-**Anterior ramus（前支）** - supplies all muscles except intrinsic back muscles
+- **Posterior root（後根）**：帶感覺纖維進入脊髓
+- **Spinal ganglion（脊神經節）**：感覺神經元的細胞體所在
+- **Spinal nerve（脊神經）**：前根＋後根合成的混合神經
+- **Posterior ramus（後支）**：支配背部內在肌和背部皮膚
+- **Anterior ramus（前支）**：支配內在背肌以外的其他骨骼肌
 
 > **臨床重點**：脊神經在分成前、後支附近，會分出 2–4 條 **recurrent meningeal nerves（sinuvertebral nerves，返腦膜支）**，回頭穿過椎間孔，支配 **dura、韌帶、椎間盤和血管**。這些結構的疼痛（如椎間盤源性背痛）就是靠它們傳導。
 
@@ -967,12 +967,12 @@ Cord 內部有一個小的 **central canal**，周圍被 **gray matter** 和 **w
 
 ### Nomenclature of Spinal Nerves（脊神經命名）
 
-There are approximately **31 pairs** of spinal nerves:
+脊神經約有 **31 對**：
 
-- **八對頸神經** - C1 to C8
-- **十二對胸神經** - T1 to T12
-- **五對腰神經** - L1 to L5
-- **五對薦神經** - S1 to S5
+- **八對頸神經** - C1–C8
+- **十二對胸神經** - T1–T12
+- **五對腰神經** - L1–L5
+- **五對薦神經** - S1–S5
 - **一對尾神經** - Co
 
 > **臨床重點**：**C1** 從顱骨和 CI 之間出來，所以 **C1–C7 都從同號椎骨的上方**穿出；頸椎只有 7 節，**C8 從 CVII 和 TI 之間**出來；因此 **T1 以下的脊神經都從同號椎骨的下方**穿出。
