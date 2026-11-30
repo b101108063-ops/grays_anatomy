@@ -981,199 +981,99 @@ There are approximately **31 pairs** of spinal nerves:
 
 > **臨床重點**：Herpes zoster is the virus that produces chickenpox in children. In some patients the virus remains **dormant in the cells of the spinal ganglia**. Under certain circumstances, the virus becomes activated and travels along the neuronal bundles to the areas supplied by that nerve (the **dermatome**). A rash ensues, which is characteristically exquisitely painful. Importantly, this typical **dermatomal distribution** is characteristic of this disorder.
 
-#### Back Pain - Alternative Explanations（背痛—其他可能的解釋）
+#### 背痛：別漏掉脊椎以外的原因
 
-> **臨床重點**：Back pain is an extremely common condition affecting almost all individuals at some stage during their life. It is of key clinical importance to identify whether the back pain relates to the vertebral column and its attachments or relates to other structures.
+> **臨床重點**：背痛非常常見，但不一定來自脊椎。**後腹腔器官**的疼痛常常轉移到背部，漏診可能致命：
+> - **胰臟**：胰臟炎、胰臟癌
+> - **腎臟**：結石、腫瘤（通常單側）
+> - **主動脈旁淋巴結腫大**：實體腫瘤轉移、感染、Hodgkin lymphoma
+> - **腹主動脈瘤**：還沒破裂、正在變大時就可能背痛；**破裂**時則是急性背痛 → 一定要想到，因為治療可以救命
 >
-> The failure to consider other potential structures that may produce back pain can lead to significant mortality and morbidity. Pain may refer to the back from a number of organs situated in the **retroperitoneum**:
->
-> - **Pancreatic pain** - particularly refers to the back and may be associated with pancreatic cancer and pancreatitis
-> - **Renal pain** - produced by stones in the renal collecting system or renal tumors, also typically refers to the back; usually unilateral but can produce central posterior back pain
-> - **Enlarged lymph nodes** in the pre- and para-aortic region may produce central posterior back pain and may be a sign of solid tumor malignancy, infection, or Hodgkin's lymphoma
-> - **Enlarging abdominal aorta (abdominal aortic aneurysm)** may cause back pain as it enlarges without rupture; it is critical to think of this structure as a potential cause of back pain because treatment will be lifesaving
-> - **Ruptured abdominal aortic aneurysm** may also cause acute back pain in the first instance
->
-> In all patients, back pain requires careful assessment not only of the vertebral column but also of the chest and abdomen in order not to miss other important anatomical structures that may produce signs and symptoms radiating to the back.
+> 所以評估背痛時，除了脊椎，也要檢查胸部和腹部。
 
 ---
 
-## Surface Anatomy（表面解剖）
+## 背部表面解剖（重點筆記）
 
-### Back Surface Features（背部表面特徵）
+- 用途：定位肌群做周邊神經檢查、判斷脊椎區段、推估脊髓下端位置、定位胸腹腔後方的器官
+- 正常脊椎**從後面看沒有側彎**，中線的皮膚溝是直的
+- 側面看：**primary curvatures**（胸椎、薦尾椎，前凹）；**secondary curvatures**（頸椎、腰椎，後凹）
 
-Surface features of the back are used to:
-- Locate **muscle groups** for testing peripheral nerves
-- Determine **regions of the vertebral column**
-- Estimate the approximate position of the **inferior end of the spinal cord**
-- Locate **organs** that occur posteriorly in the thorax and abdomen
+### 骨性標誌與對應的脊椎高度
 
-### Absence of Lateral Curvatures（無側向彎曲）
+| 標誌 | 對應高度 |
+|------|---------|
+| 頭骨下方第一個摸得到的中線突起 | **C2** 棘突（要深壓） |
+| 頸根部明顯的突起（低頭時更明顯） | **C7**（vertebra prominens）；**T1** 常常更突出 |
+| Ligamentum nuchae | C7 到 external occipital protuberance，低頭時呈縱向稜線 |
+| 肩胛棘根部 | **T3** |
+| 肩胛骨下角 | **T7** |
+| 肩胛下角和髂嵴連線的中點 | **T12** |
+| **兩側髂嵴最高點連線（Tuffier's line）** | **L4** 棘突 |
+| Sacral dimples（PSIS） | **S2** |
+| 兩側臀部之間 | 尾骨尖 |
 
-When viewed from behind, the normal vertebral column has **no lateral curvatures**. The vertical skin furrow between muscle masses on either side of the midline is straight.
+- 其他摸得到的標誌：external occipital protuberance、肩胛棘／內緣／下角、整條髂嵴（ASIS 到 PSIS）
 
-### Primary and Secondary Curvatures in the Sagittal Plane（矢狀面上的原發性與繼發性彎曲）
+> **臨床重點**：**胸椎**棘突長而且往下斜，尖端落在**下一節椎體**的高度；腰椎、薦椎棘突較短較平，摸到的位置大致就是同一節椎體。
 
-When viewed from the side, the normal vertebral column has:
-- **Primary curvatures（原發性彎曲）** - in the **thoracic** and **sacral/coccygeal regions**; concave anteriorly
-- **Secondary curvatures（繼發性彎曲）** - in the **cervical** and **lumbar regions**; concave posteriorly
+### 脊髓下端與腰椎穿刺
 
-### Useful Nonvertebral Skeletal Landmarks（有用的非脊椎骨性標誌）
+| 構造 | 成人終止高度 |
+|------|-------------|
+| **脊髓（conus medullaris）** | 通常在 **L1/L2 椎間盤**（範圍 T12 到 L2/L3） |
+| **蜘蛛膜下腔（硬膜囊）** | **S2**（和 sacral dimples 同高） |
 
-A number of readily palpable bony features provide useful landmarks for defining muscles and for locating structures associated with the vertebral column:
+> **臨床重點（腰椎穿刺）**：用 Tuffier's line 找到 **L4** 棘突，在 **L3/L4** 或 **L4/L5** 進針，可以進入蜘蛛膜下腔而不傷到脊髓。
 
-- **External occipital protuberance（枕外隆突）** - palpable in the midline at the back of the head just superior to the hairline
-- **Spine, medial border, and inferior angle of the scapula（肩胛骨的棘、內側緣和下角）** - often visible and easily palpable
-- **Iliac crest（髂嵴）** - palpable along its entire length, from the anterior superior iliac spine to the posterior superior iliac spine near the base of the back
-- **Posterior superior iliac spine（髂後上棘）** - often visible as a "**sacral dimple（骶骨窩）**" just lateral to the midline
+### 摸得到的主要背肌
 
-### How to Identify Specific Vertebral Spinous Processes（如何識別特定的椎骨棘突）
-
-Identification of **vertebral spinous processes** can be used to:
-- Differentiate between regions of the vertebral column
-- Facilitate visualizing the position of deeper structures, such as the inferior ends of the spinal cord and subarachnoid space
-
-Key landmarks:
-- The spinous process of **vertebra CII** can be identified through deep palpation as the most superior bony protuberance in the midline inferior to the skull
-- The spinous process of **CVII** is usually visible as a prominent eminence in the midline at the base of the neck, particularly when the neck is flexed
-- **Ligamentum nuchae（項韌帶）** extends between CVII and the external occipital protuberance of the skull; readily apparent as a longitudinal ridge when the neck is flexed
-- The spinous process of **TI** is also usually visible as a midline protuberance; often more prominent than CVII
-- The **root of the spine of the scapula** is at the same level as the spinous process of **vertebra TIII**
-- The **inferior angle of the scapula** is level with the spinous process of **vertebra TVII**
-- The spinous process of **vertebra TXII** is level with the midpoint of a vertical line between the inferior angle of the scapula and the iliac crest
-- A horizontal line between the **highest point of the iliac crest** on each side crosses through the spinous process of **vertebra LIV**; LIII and LV vertebral spinous processes can be palpated above and below LIV, respectively
-- The **sacral dimples** that mark the position of the posterior superior iliac spine are level with the **SII vertebral spinous process**
-- The **tip of the coccyx** is palpable at the base of the vertebral column between the gluteal masses
-
-> **臨床重點**：The tips of the vertebral spinous processes do not always lie in the same horizontal plane as their corresponding vertebral bodies. In thoracic regions, the spinous processes are long and sharply sloped downward so that their tips lie at the level of the vertebral body **below**. In lumbar and sacral regions, the spinous processes are generally shorter and less sloped, and their palpable tips more closely reflect the position of their corresponding vertebral bodies.
-
-### Visualizing the Inferior Ends of the Spinal Cord and Subarachnoid Space（可視化脊髓和蛛網膜下隙的下端）
-
-> **臨床重點**：The **spinal cord** does not occupy the entire length of the vertebral canal. Normally in adults, it terminates at the level of the disc between vertebrae **LI and LII**; however, it may end as high as **TXII** or as low as the disc between vertebrae **LII and LIII**. The **subarachnoid space** ends at approximately the level of vertebra **SII**.
-
-> **臨床重點**：Because the subarachnoid space can be accessed in the lower lumbar region **without endangering the spinal cord**, it is important to be able to identify the position of the lumbar vertebral spinous processes:
->
-> - The **LIV vertebral spinous process** is level with a horizontal line between the highest points on the iliac crests
-> - In the lumbar region, the palpable ends of the vertebral spinous processes lie opposite their corresponding vertebral bodies
-> - The subarachnoid space can be accessed between vertebral levels **LIII and LIV** and between **LIV and LV** without endangering the spinal cord
-> - The subarachnoid space ends at vertebral level **SII**, which is level with the sacral dimples marking the posterior superior iliac spines
-
-### Identifying Major Muscles（識別主要肌肉）
-
-A number of intrinsic and extrinsic muscles of the back can readily be observed and palpated. The largest of these are:
-
-- **Trapezius（斜方肌）**
-- **Latissimus dorsi（背闊肌）**
-- **Rhomboid muscles（菱形肌）** - lie deep to the trapezius muscle; accentuated by retracting the scapulae toward the midline
-- **Erector spinae muscles（豎脊肌）** - visible as two longitudinal columns separated by a furrow in the midline
+- **Trapezius**、**latissimus dorsi**
+- **Rhomboids**：在 trapezius 深層，肩胛骨往中線夾時比較明顯
+- **Erector spinae**：中線兩側的兩條縱向肌肉柱
 
 ---
 
-## Clinical Cases（臨床案例）
+## 臨床案例（重點筆記）
 
-### Case 1: Sciatica versus Lumbago（坐骨神經痛與腰痛）
+### Case 1：Sciatica vs Lumbago
 
-**Patient**: A 50-year-old woman with severe lower back pain radiating into her right buttock.
+- 情境：中年女性，下背痛放射到右臀
+- 下背痛的常見原因：annular tear、**椎間盤突出壓迫神經根**、spinal stenosis、facet（zygapophysial）joint 疼痛 → 可以歸成三大類：**機械性、退化性關節病變、神經壓迫**
+- **Lumbago**：泛指下背痛
+- **Sciatica**：沿 **sciatic n.（L4–S3）** 分布的疼痛，從臀部延伸到大腿和小腿後外側
 
-> **臨床重點**：Low back pain is a common problem in family practice. Of the many common causes of low back pain, some need to be identified early to commence appropriate treatment. Common causes include:
->
-> - **Anular disc tear（環狀軟骨撕裂）**
-> - **Disc prolapse（椎間盤脫出）** that impinges directly on a nerve root
-> - **Spinal stenosis（椎管狹窄）**
-> - **Mechanical zygapophysial joint pain（機械性椎骨關節痛）**
->
-> Overall, the main causes can be distilled into three central groups: **mechanical back pain, degenerative joint disease, and neuronal compression**.
->
-> **Sciatica and lumbago are not the same:**
-> - **Lumbago（腰痛）** is a generic term referring to low back pain
-> - **Sciatica（坐骨神經痛）** is pain in the area of distribution of the **sciatic nerve (L4 to S3)**, commonly felt in the buttock and over the posterolateral aspects of the leg
+### Case 2：頸髓損傷
 
-### Case 2: Cervical Spinal Cord Injury（頸椎脊髓損傷）
+- 情境：車禍造成頸髓損傷 → 四肢癱瘓、呼吸停止
+- **Phrenic n.（C3、4、5）** 支配橫膈 → 損傷在 **C4 以上**會呼吸停止
+- 損傷剛好在 C4 下方時，一開始可能還能呼吸，但脊髓水腫往上擴散後也會停止
+- 輔助呼吸肌：頸部肌肉、SCM 和 trapezius（**XI** 支配，不受脊髓損傷影響）
+- 損傷平面以下的脊髓仍完整 → **反射還在**，只是和腦部的聯繫斷了
 
-**Patient**: A 45-year-old man involved in a serious car accident with severe injury to the cervical region of his vertebral column with damage to the spinal cord. Breathing became erratic and stopped. The patient was unable to sense or move his upper and lower limbs (quadriplegic).
+### Case 3：Psoas abscess（結核性）
 
-> **臨床重點**：
->
-> - If the cervical spinal cord injury is **above the level of C4**, breathing is likely to stop. The **phrenic nerve** takes origin from **C3, (4), and C5** and supplies the **diaphragm**
-> - Breathing may not cease immediately if the lesion is just below C4, but does so as the cord becomes edematous and damage progresses superiorly
-> - Some respiratory and ventilatory exchange may occur by using neck muscles plus the **sternocleidomastoid** and **trapezius** muscles, which are innervated by the **accessory nerve (XI)**
-> - If breathing is unaffected, the lesion is **below the level of C4 or at the level of C4**; the nerve supply to the upper limbs is via the **brachial plexus**, which begins at the C4 level
-> - Although the cord has been transected in the cervical region, the cord below this level is intact; **reflex activity may occur below the injury**, but communication with the brain is lost
+- 情境：年輕女性，腰痛、右鼠蹊部腫塊，加上咳嗽、咳血、微燒；胸部 X 光有**肺尖空洞**
+- 機轉：**肺結核**經血行感染 **L1** 椎體 → 從靠近椎間盤的海綿骨開始破壞，侵犯椎間盤（**Pott's disease**）→ 膿液往前流進 **psoas 肌鞘** → 沿肌鞘往下，穿過 inguinal ligament 下方 → 在鼠蹊部形成腫塊
+- 處置：影像導引引流，加上長期抗結核藥物
 
-### Case 3: Psoas Abscess（腰大肌膿腫）
+> **記憶點**：鼠蹊部腫塊＋腰痛 → 想到 psoas abscess；psoas 肌鞘是膿液從腰椎流到大腿前方的通道。
 
-**Patient**: A 25-year-old woman with increasing lumbar back pain and an enlarging lump in the right groin, mildly tender to touch. She also had a productive cough with sputum containing mucus and blood, and a mild temperature.
+### Case 4：胸主動脈剝離造成下肢癱瘓
 
-> **臨床重點**：
->
-> - The chest radiograph revealed a **cavitating apical lung mass**; given the patient's age, a primary lung cancer is unlikely
-> - The **hemoptysis** and history suggest a lung infection; given the chest radiographic findings of a cavity in the apex of the lung, a diagnosis of **tuberculosis (TB)** was made
-> - During the patient's pulmonary infection, the tuberculous bacillus had spread via the blood to **vertebra L1**
-> - The bone destruction began in the **cancellous bone of the vertebral body** close to the intervertebral discs, progressed to erode into the intervertebral disc, which became infected and was destroyed
-> - The infected disc material extruded around the disc **anteriorly and passed into the psoas muscle sheath**; this is not an uncommon finding for a tuberculous infection of the lumbar portion of the vertebral column
-> - As the infection progressed, the pus spread within the **psoas muscle sheath** beneath the inguinal ligament to produce a hard mass in the groin - a typical finding for a **psoas abscess**
-> - Fortunately, there was no evidence of any damage within the vertebral canal
-> - The patient underwent radiologically guided drainage of the psoas abscess and was treated for over 6 months with a long-term antibiotic regimen; she made an excellent recovery with no further symptoms, although the cavities within the lungs remain
+- 情境：老年男性，突發從肩胛之間延伸到腰部的劇烈背痛，之後雙腿無力
+- **兩手血壓不同**（右手正常、左手很低）→ 剝離的起點在 **left subclavian a. 近端附近**，內膜皮瓣影響左鎖骨下動脈的血流；brachiocephalic trunk 沒受影響，所以右手正常
+- 主動脈剝離：intima（加上部分 media）和外層分開 → 形成 **false lumen**
+- 下肢癱瘓的原因是**脊髓缺血**：脊髓由 1 條 anterior spinal a. 和 2 條 posterior spinal aa. 供應，靠各節 segmental arteries 補強，其中最大的是 **artery of Adamkiewicz**（通常起源於下胸椎到上腰椎）→ 剝離把它的起點撕斷
 
-### Case 4: Dissecting Thoracic Aneurysm（胸主動脈夾層瘤）
+> **臨床重點**：背痛＋雙臂血壓差＋神經學症狀 → 一定要排除 **aortic dissection**。
 
-**Patient**: A 72-year-old man with severe back pain beginning at the level of the shoulder blades and extending to the midlumbar region. The pain was of relatively acute onset and continuous. He was able to walk on arrival but later complained of inability to use both legs.
+### Case 5：薦骨腫瘤
 
-> **臨床重點**：
->
-> **Initial findings:**
-> - Reduced sensation in both legs
-> - Virtually no power in extensor or flexor groups
-> - Tachycardic (believed due to pain)
-> - Blood pressure discrepancy: right arm **120/80 mm Hg** vs left arm **80/40 mm Hg**
->
-> **Diagnosis:**
-> - The **blood pressure measurements were true**; the difference between the two arms indicates the level at which the dissection has begun
-> - The "**point of entry**" is proximal to the **left subclavian artery**
-> - At this level, a small flap has been created, which limits blood flow to the left upper limb, giving the low blood pressure recording
-> - The **brachiocephalic trunk** has not been affected, so blood flow remains appropriate to the right upper limb
->
-> **CT scan findings:**
-> - Demonstrated a **dissecting thoracic aortic aneurysm**
-> - **Aortic dissection** occurs when the **tunica intima** and part of the **tunica media** become separated from the remainder of the tunica media and the **tunica adventitia**
-> - This produces a **false lumen**; blood passes not only in the true aortic lumen but also through a small hole into the wall of the aorta and into the false lumen; it often reenters the true aortic lumen inferiorly
->
-> **Cause of paraplegia:**
-> - The paraplegia was caused by **ischemia to the spinal cord**
-> - The blood supply to the spinal cord is from a single **anterior spinal artery** and two **posterior spinal arteries**
-> - These arteries are fed via **segmental spinal arteries** at every vertebral level
-> - There are a number of reinforcing arteries (**segmental medullary arteries**) along the length of the spinal cord - the **largest of which is the artery of Adamkiewicz**
-> - The artery of Adamkiewicz typically arises from the lower thoracic or upper lumbar region; during this patient's aortic dissection, the origin of this vessel was disrupted
-> - This produces **acute spinal cord ischemia** and the resulting paraplegia
->
-> Unfortunately, the dissection extended, the aorta ruptured, and the patient succumbed.
-
-### Case 5: Sacral Tumor（薦骨腫瘤）
-
-**Patient**: A 55-year-old woman with sensory alteration in the right gluteal region and in the intergluteal cleft. Examination demonstrated low-grade weakness of the muscles of the foot and subtle weakness of the **extensor hallucis longus, extensor digitorum longus, and fibularis tertius** on the right. She also complained of mild pain symptoms posteriorly in the right gluteal region.
-
-> **臨床重點**：
->
-> **Anatomical localization:**
-> - Pain in the right sacro-iliac region could easily be attributed to the **sacro-iliac joint**, which is often very sensitive to pain
-> - The weakness of the intrinsic muscles of the foot and the **extensor hallucis longus, extensor digitorum longus, and fibularis tertius** muscles raises the possibility of an abnormality affecting the **nerves exiting the sacrum** and possibly the **lumbosacral junction**
-> - The altered sensation around the gluteal region toward the anus would also support these anatomical localizing features
-> - A lesion was postulated in the **left sacrum**
->
-> **Imaging findings:**
-> - X-ray of the pelvis appeared unremarkable on first inspection
-> - Further investigation with **CT and MRI** demonstrated a large destructive lesion involving the whole of the **left sacrum extending into the anterior sacral foramina at the S1, S2, and S3 levels**
-> - The lesion was **expansile and lytic**
-> - **Plain radiographs of the sacrum may often appear normal** on first inspection, and further imaging should always be sought in patients with a suspected sacral abnormality
->
-> **Nature of the tumor:**
-> - Most bony metastases are typically **nonexpansile**
-> - They may erode the bone, producing **lytic lesions**, or may become very **sclerotic** (prostate metastases and breast metastases)
-> - There are a number of uncommon instances in which certain metastases are **expansile and lytic** - these typically occur in **renal metastases** and may be seen in **multiple myeloma**
-> - The anatomical importance of these specific tumors is that they often expand and impinge upon other structures
-> - The **expansile nature** of this patient's tumor within the sacrum was the cause for **compression of the sacral nerve roots**, producing her symptoms
->
-> **Treatment:**
-> - The patient underwent a course of **radiotherapy**
-> - Had the **renal tumor excised**
-> - Currently undergoing a course of **chemoimmunotherapy**
-
+- 情境：中年女性，單側臀部和臀溝感覺異常、足部內在肌和 EHL／EDL／fibularis tertius 輕微無力
+- 定位：症狀分布指向**從薦骨出來的神經根**（以及 lumbosacral junction），而不是 SI joint
+- 影像：**X 光常常看起來正常** → 懷疑薦骨病變時一定要做 CT／MRI；這個病人是單側薦骨的大型破壞性病灶，侵犯 S1–S3 前孔（原文病灶側別和症狀側別前後不一致）
+- 骨轉移的型態：
+  - 多數**不會膨脹**：溶骨性，或硬化性（**prostate、breast**）
+  - **膨脹性＋溶骨性**：典型是 **renal cell carcinoma** 轉移，也見於 multiple myeloma → 會膨脹壓迫鄰近的神經根
+- 處置：放射治療、切除原發腎臟腫瘤、化學免疫治療
