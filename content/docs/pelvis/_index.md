@@ -37,291 +37,134 @@ Each of the vertebral levels in the abdomen is related to the origin of major bl
 
 ---
 
-## Surface Anatomy（表面解剖）
-### Using Abdominal Quadrants to Locate Major Viscera
+## 腹部表面解剖（重點筆記）
 
-The abdomen can be divided into quadrants by a vertical median plane and a horizontal **transumbilical plane**, which passes through the **umbilicus** (Fig. 4.168):
+### 四象限（正中矢狀面＋經肚臍的水平面）
 
-- The **liver** and **gallbladder** are in the **right upper quadrant**.
-- The **stomach** and **spleen** are in the **left upper quadrant**.
-- The **cecum** and **appendix** are in the **right lower quadrant**.
-- The end of the **descending colon** and **sigmoid colon** are in the **left lower quadrant**.
+| 象限 | 主要器官 |
+|------|---------|
+| 右上（RUQ） | 肝、膽囊 |
+| 左上（LUQ） | 胃、脾 |
+| 右下（RLQ） | 盲腸、闌尾 |
+| 左下（LLQ） | 降結腸末端、乙狀結腸 |
 
-> **臨床重點**：
-> - 大部分 **liver** 位於 right dome of the diaphragm 下方，深藏在 lower thoracic wall 之後。囑患者深吸氣時，liver 的下緣可沿 right costal margin 觸及，臨床上稱為 **liver edge slipping sign**。
-> - **McBurney's point** 是臨床上闌尾的常見體表投影點，位於 right anterior superior iliac spine 至 umbilicus 連線的上三分之一處。
+> **臨床重點**
+> - 肝大部分藏在右側橫膈頂和下胸壁後方；請病人**深吸氣**時，肝下緣會往下滑過放在右肋緣下的手指
+> - **McBurney's point**：右 ASIS 到肚臍連線的**外 1/3** 處（從 ASIS 往肚臍量 1/3）→ 闌尾的體表投影
 
-Most of the liver is under the right dome of the diaphragm and is deep to the lower thoracic wall. The inferior margin of the liver can be palpated descending below the right costal margin when a patient is asked to inhale deeply.
+### 九分區與轉移痛
 
-On deep inspiration, the edge of the liver can be felt "slipping" under the palpating fingers placed under the costal margin.
+- 兩條 midclavicular 矢狀面＋**subcostal plane**、**intertubercular plane** → 九區：中間三區是 epigastric、umbilical、pubic；兩側各三區是 hypochondrium、flank、groin
 
-A common surface projection of the appendix is **McBurney's point**, which is one-third of the way up along a line from the right **anterior superior iliac spine** to the **umbilicus**.
+| 區域 | 疼痛來源 |
+|------|---------|
+| **Epigastric** | 前腸（胃、十二指腸、肝、胰） |
+| **Umbilical** | 中腸（小腸、盲腸、闌尾） |
+| **Pubic** | 後腸（降結腸、乙狀結腸、直腸） |
 
----
+### 腎臟與脾臟的體表位置
 
-### Defining Surface Regions to Which Pain from the Gut is Referred
+- **腎臟**：在背部中線兩側，和下肋骨相鄰
+  - 左腎較高，上極到**第 11 肋**；右腎上極只到**第 12 肋**
+  - 下極約在 **L3/L4 椎間盤**；腎門和輸尿管起點約在 **L1**
+  - 輸尿管沿著下腰椎**橫突尖端前方**垂直往下進入骨盆
+- **脾臟**：在左側背部的**第 9–11 肋**之間，沿著**第 10 肋**的走向，從左腎上極延伸到腋中線稍後方
 
-The abdomen can be divided into nine regions by a midclavicular sagittal plane on each side and by the **subcostal** and **intertubercular planes**, which pass through the body transversely (Fig. 4.169). These planes separate the abdomen into:
-
-- **Three central regions**: epigastric region, umbilical region, pubic region
-- **Three regions on each side**: hypochondrium, flank, groin
-
-| Region | Referred Pain Origin |
-|---|---|
-| **Epigastric region** | Foregut (abdominal part) |
-| **Umbilical region** | Midgut |
-| **Pubic region** | Hindgut |
-
-> **臨床重點**：內臟痛（visceral pain）會依據相同的脊髓節段而被投射（referred）到特定的體表區域。Foregut 結構（如 stomach、duodenum、liver、pancreas）的疼痛投射至 epigastric region；Midgut（如 small intestine、cecum、appendix）的疼痛投射至 umbilical region；Hindgut（如 descending colon、sigmoid colon、rectum）的疼痛則投射至 pubic region。
-
-Pain from the abdominal part of the foregut is referred to the epigastric region, pain from the midgut is referred to the umbilical region, and pain from the hindgut is referred to the pubic region.
+> **臨床重點**：**左下肋骨骨折**要高度懷疑**脾臟**（以及左腎）損傷 → 安排超音波或 CT。
 
 ---
 
-### Where to Find the Kidneys
+## 臨床案例（重點筆記）
 
-The kidneys project onto the back on either side of the midline and are related to the lower ribs (Fig. 4.170):
+### Case 1：外傷性橫膈破裂
 
-- The **left kidney** is a little higher than the right and reaches as high as **rib XI**.
-- The **superior pole** of the right kidney reaches only as high as **rib XII**.
-- The **lower poles** of the kidneys occur around the level of the disc between the **LIII and LIV** vertebrae.
-- The **hila** of the kidneys and the beginnings of the **ureters** are at approximately the **LI** vertebra.
-- The **ureters** descend vertically anterior to the tips of the transverse processes of the lower lumbar vertebrae and enter the pelvis.
+- 情境：上腹痛被當成胃食道逆流治療，CXR 意外發現**左側橫膈有隆起**和陳舊肋骨骨折；追問病史，多年前機車事故後做過剖腹手術
+- 當年是**脾臟破裂**做了脾臟切除，但沒發現**左側橫膈**的小破口 → 腸子慢慢經破口進入胸腔
+- 重點：嚴重鈍傷合併**左下肋骨骨折** → 想到脾臟和左側橫膈損傷；陳舊的小破口若沒有症狀，預後通常不錯
 
-> **臨床重點**：臨床上以肋骨定位 kidney 位置時，應注意左右側高度差異（左側略高於右側）。Kidney 位置與 lower ribs 的關係在胸部或腹部外傷評估中非常重要，特別是 lower left rib fractures 可能暗示左側 kidney 或 spleen 受損。
+### Case 2：腹壁靜脈曲張的兩種方向
 
-The ureters descend vertically anterior to the tips of the transverse processes of the lower lumbar vertebrae and enter the pelvis.
+| | 病人 1 | 病人 2 |
+|---|---|---|
+| 表現 | 靜脈**從肚臍往外放射** | 靜脈從**鼠蹊部往上**流到胸部（caudocranial） |
+| 診斷 | **Caput medusae** → **門脈高壓**（肝硬化） | **IVC 慢性血栓** |
+| 機轉 | 已經閉鎖的 umbilical vein 周圍小靜脈擴張 → 經肚臍形成 **portosystemic anastomosis** | 下肢和骨盆的血回不了 IVC → 走 **superficial inferior epigastric v.** → 和 superior／deep epigastric 系統吻合 → **internal thoracic v.** → brachiocephalic v. → **SVC** |
 
----
+> **臨床重點**：觀察腹壁靜脈的**血流方向**可以分辨門脈高壓和 IVC 阻塞。
 
-### Where to Find the Spleen
+### Case 3：肝硬化合併腹水的肝臟切片
 
-The spleen projects onto the left side and back in the area of **ribs IX to XI** (Fig. 4.171). The spleen follows the contour of **rib X** and extends from the **superior pole of the left kidney** to just posterior to the **midaxillary line**.
+- 經皮肝切片在這類病人有兩大風險：
+  1. **凝血功能差**（肝臟製造的凝血因子不足）→ 容易出血
+  2. **腹水**：平常切片後讓病人壓著切片處躺，肝臟被壓在腹壁上可以止血；有腹水時肝臟浮在腹水中壓不住，血會流進腹水
+- 解法：**Transjugular liver biopsy**
+  - 路徑：右 IJV → 右 brachiocephalic v. → SVC → 沿著右心房後壁 → IVC 上端 → **right hepatic v.** → 經肝靜脈壁取肝組織
+  - 只要針沒有穿出肝包膜，出血會流進肝靜脈、回到循環，不會積在腹腔
 
-> **臨床重點**：**Spleen** 的表面投影範圍從 left kidney 的 superior pole 延伸至 midaxillary line 後方。臨床上，left lower rib fractures 是脾臟受傷的重要指標，任何左側下肋骨骨折都應高度懷疑脾臟損傷的可能性，並進一步以超聲或 CT 評估。
+### Case 4：Hodgkin lymphoma（和睪丸腫瘤的鑑別）
 
-The spleen follows the contour of rib X and extends from the superior pole of the left kidney to just posterior to the midaxillary line.
+- 情境：年輕男性，上腹部腫塊＋單側陰囊腫大
+- 首先想到**睪丸癌**合併主動脈旁淋巴結轉移：睪丸癌是 **25–34 歲男性最常見的腫瘤**；危險因子是家族史和**隱睪**
+- 胚胎學關鍵：睪丸原本在上腹部**腎血管附近**發育，出生前經 inguinal canal 下降到陰囊，並把血管、神經、**淋巴**一起帶下來 → 睪丸的淋巴引流到 **lateral aortic（para-aortic）nodes**，而不是鼠蹊部淋巴結
+- CT 看到主動脈旁淋巴結腫大，**但 iliac 淋巴結也腫大** → 睪丸癌很少這樣
+- 陰囊：**透光試驗陽性**，超音波兩側睪丸正常、右側睪丸周圍積液 → **hydrocele**，不是腫瘤
 
----
+> **臨床重點**：陰囊腫塊的第一步是確定**解剖來源**：來自睪丸本身 → 一定要排除睪丸癌；來自副睪（epididymal cyst）、積液（hydrocele）、疝氣 → 都不是惡性。
 
-## Clinical Cases（臨床案例）
-### Case 1: TRAUMATIC RUPTURE OF THE DIAPHRAGM
+- 懷疑淋巴瘤 → **CT 導引後方切片**：病人趴著，從**左側**進針（IVC 在右側，從右邊要穿過 IVC 和主動脈之間很困難）；在 **quadratus lumborum 外緣**局部麻醉，約 45° 進入後腹腔到左側主動脈旁淋巴結
+- 診斷 Hodgkin lymphoma，化療後完全緩解
 
-A 45-year-old man had mild epigastric pain, and a diagnosis of esophageal reflux was made. He was given appropriate medication, which worked well. However, at the time of the initial consultation, the family practitioner requested a chest radiograph, which demonstrated a prominent hump on the left side of the diaphragm and old rib fractures.
+### Case 5：Indirect inguinal hernia
 
-The patient was recalled for further questioning. He was extremely pleased with the treatment he had been given for his gastroesophageal reflux, but was concerned about being recalled for further history and examination. During the interview, he revealed that he had previously been involved in a motorcycle accident and had undergone a laparotomy for a "rupture." The patient did not recall what operation was performed, but was assured at the time that the operation was a great success.
+- 情境：右側陰囊約 3 cm 的軟塊
+- 理學檢查重點：
+  - 摸不到腫塊上緣（**"can't get above it"**）→ 從腹腔延伸下來
+  - 睪丸和腫塊可以分開摸
+  - **透光試驗陰性**（不是積液）
+  - 站立咳嗽時有 **cough impulse**
+  - 可以推回 inguinal canal，放手後又掉回陰囊
 
-> **臨床重點**：
-> - 任何因機車事故導致的嚴重鈍性腹部創傷（blunt abdominal trauma），**lower left-sided rib fractures** 是極為重要的創傷指標，強烈暗示 **spleen** 受傷可能。
-> - 回顧患者舊病歷發現，創傷當時已進行 **splenectomy（脾臟切除術）**，但當時未發現 **left hemidiaphragm dome** 有輕微破裂。隨著時間推移，腸道逐漸通過裂孔進入胸腔，形成臨床上所見的「hump」影像。
-> - 此類陳舊性創傷，患者若長期無症狀，預後通常良好，但仍需長期追蹤。
+| | Indirect | Direct |
+|---|---|---|
+| 路徑 | **Deep ring** → 整條 inguinal canal → superficial ring → 沿精索進入陰囊 | 直接頂穿 **inguinal canal 後壁**，不走整條 canal；夠大時也可能經 superficial ring 到陰囊 |
+| 和 inferior epigastric vessels 的關係 | 外側 | 內側（Hesselbach's triangle） |
 
----
+- 疝氣囊在 **pubic tubercle 的上內側**（femoral hernia 則在外下方）
 
-### Case 2: CHRONIC THROMBOSIS OF THE INFERIOR VENA CAVA
+### Case 6：輸尿管結石
 
-A medical student was asked to inspect the abdomen of two patients. On the first patient he noted irregular veins radiating from the umbilicus. On the second patient he noted irregular veins, coursing in a caudal to cranial direction, over the anterior abdominal wall from the groin to the chest. He was asked to explain his findings and determine the significance of these features.
+- 情境：年輕男性，左下腹到鼠蹊部的劇痛，往後放射到左腰；尿液潛血陽性
+- **痛的來源是輸尿管被撐大**；結石阻塞讓輸尿管擴張，蠕動波疊加上去 → **一陣一陣加劇又緩解**（renal colic）
+- **轉移痛**：輸尿管的內臟感覺纖維進入 **L1–L2** → 痛轉移到 L1–L2 的皮節（鼠蹊部、腰部）
+- 影像：
+  - 傳統用 X 光（約 **90% 腎結石不透光**）
+  - 超音波看腎盂腎盞擴張，以及 UPJ／UVJ 的結石，也可以看膀胱輸尿管開口附近的腫瘤
+  - IVU 評估上泌尿道、精確定位
+  - CT 同時看腎臟、輸尿管、膀胱和其他病變
+- 如果痛在右側 → 一定要排除**闌尾炎**（CT 可以區分）
 
-**Patient 1 — Radiating veins from umbilicus (Caput medusae):**
+### Case 7：術後腹腔膿瘍
 
-In the first patient the veins were draining radially away from the periumbilical region. In normal individuals, enlarged veins do not radiate from the umbilicus. In patients with **portal hypertension** the portal venous pressure is increased as a result of hepatic disease. Small collateral veins develop at and around the obliterated **umbilical vein**. These veins pass through the umbilicus and drain onto the anterior abdominal wall, forming a **portosystemic anastomosis**. The eventual diagnosis for this patient was **cirrhosis of the liver**.
+- 情境：闌尾穿孔手術後第 7 天，**右肩痛**＋**swinging fever**
+- 腸道手術都可能讓糞便菌叢污染腹腔 → 術後形成膿瘍
+- 平躺時腹腔最低的位置 → 膿瘍最常出現的地方：
+  - **Hepatorenal recess（Morison's pouch）**
+  - 骨盆（女性是 **recto-uterine pouch／pouch of Douglas**）
+- **右肩痛**：橫膈下面的壁層腹膜由 **phrenic n.（C3–C5）** 傳導 → 痛轉移到同節支配的**肩膀**皮膚
+- CXR：**右側橫膈升高**（膿從 hepatorenal recess 沿肝臟外前方繞到肝上方，形成 **subphrenic abscess**）
+- 超音波：探頭放在**第 11–12 肋間**（腋中線）→ 這裡低於肺下緣（腋中線第 10 肋）但仍在胸膜反折內，音波穿過胸膜和橫膈看到下方的膿瘍
+- 引流：**不要經肋間**（會穿過胸膜腔，把腹腔的膿帶進胸腔 → **empyema**）；改在 CT 導引下從**肋下**放引流管
 
-> **臨床重點**：此種從臍部向四周輻射的靜脈曲張，臨床上稱為 **Caput medusae**（蛇髮女妖頭），是 **portal hypertension** 導致 **portosystemic anastomosis** 開放的特徵性表現，常見於 **liver cirrhosis** 患者。
+### Case 8：腹會陰切除術後的造口出血
 
-**Patient 2 — Caudocranial draining veins (IVC obstruction):**
-
-The finding of veins draining in a caudocranial direction on the anterior abdominal wall in the second patient is not typical for veins on the anterior abdominal wall. When veins are so prominent, it usually implies that there is an obstruction to the normal route of venous drainage and an alternative route has been taken.
-
-Typically, blood from the lower limbs and the retroperitoneal organs drains into the **inferior vena cava** and from here to the right atrium of the heart. This patient had a **chronic thrombosis of the inferior vena cava**, preventing blood from returning to the heart by the "usual" route.
-
-Blood from the lower limbs and the pelvis may drain via a series of collateral vessels, some of which include the **superficial inferior epigastric veins**, which run in the superficial fascia. These anastomose with the superior, superficial, and deep **epigastric venous systems** to drain into the **internal thoracic veins**, which in turn drain into the **brachiocephalic veins** and the **superior vena cava**.
-
-> **臨床重點**：當 **Inferior vena cava (IVC)** 慢性血栓形成時，下肢及骨盆的靜脈血液無法經正常途徑回流心臟，必須繞道而行。**Superficial inferior epigastric veins** 與 **epigastric venous systems** 之間的吻合支（anastomoses）擴張形成替代途徑，最終經 **internal thoracic veins** 進入 **superior vena cava** 返回心臟。臨床上觀察到腹部靜脈血流方向由下而上（caudocranial）時，應高度懷疑 **IVC obstruction**。
-
-After the initial inferior vena cava thrombosis, the veins of the anterior abdominal wall and other collateral pathways hypertrophy to accommodate the increase in blood flow.
-
----
-
-### Case 3: LIVER BIOPSY IN PATIENTS WITH SUSPECTED LIVER CIRRHOSIS
-
-A 55-year-old man developed severe jaundice and a massively distended abdomen. A diagnosis of cirrhosis of the liver was made, and further confirmatory tests demonstrated that the patient had significant **ascites** (free fluid within the peritoneal cavity). A liver biopsy was necessary to confirm the cirrhosis, but there was some debate about how this biopsy should be obtained (Fig. 4.172).
-
-**Issue 1 — Impaired liver function:**
-
-The liver function of patients with suspected liver disease is poor, as demonstrated by the patient's jaundice—an inability to conjugate bilirubin. Importantly, because some liver products are **blood-clotting factors** involved in the clotting cascade, the blood-clotting ability of patients with severe liver disease is significantly impaired. These patients therefore have a **high risk of bleeding**.
-
-**Issue 2 — Presence of ascites:**
-
-Normally the liver rests against the lateral and anterior abdominal walls. This direct contact can be useful for care after a liver biopsy has been obtained. After the procedure, the patient lies over the region where the biopsy has been obtained and the weight of the liver stems any localized bleeding. When patients have significant ascites, the liver cannot be compressed against the walls of the abdomen and blood may pour freely into the ascitic fluid.
-
-> **臨床重點**：在 **cirrhosis** 合併 **ascites** 的患者身上進行 liver biopsy，傳統經皮穿刺方式面臨兩大風險：
-> 1. **凝血功能障礙**：肝臟無法製造足夠的 clotting factors，導致術後出血風險極高。
-> 2. **Ascites 的存在**：正常肝臟可被腹壁直接壓迫止血，但 ascites 患者肝臟漂浮於腹水中，無法有效壓迫止血，血液會自由流入 ascitic fluid 中。
-
-**Transjugular approach — The solution:**
-
-The patient was referred to the radiology department for a **transjugular liver biopsy**.
-
-The skin around the **jugular vein** in the neck was anesthetized. Access was obtained through insertion of a needle and a guidewire. The guidewire was advanced through the **right internal jugular vein** and into the **right brachiocephalic vein**. It entered the **superior vena cava**, was passed along the posterior wall of the atrium, and entered the **superior aspect of the inferior vena cava**. A catheter was inserted over the wire and directed into the **right hepatic vein**. Using a series of dilators, the hole was enlarged and a biopsy needle was placed over the wire and into the right hepatic vein. The liver was biopsied through the right hepatic vein and the biopsy sample was removed. A simple suture was used to close the internal jugular vein in the neck, and minor compression stemmed any blood flow.
-
-> **臨床重點**：**Transjugular liver biopsy** 的優點在於：穿刺針經由 **right hepatic vein** 進入肝臟組織，若不慎穿透 liver capsule，血液會直接進入 hepatic vein 並立即回流至心臟，不會在腹腔內堆積。相較於傳統經皮穿刺，此法在凝血功能障礙及 ascites 患者中安全性顯著更高。
-
-Assuming that the biopsy needle does not penetrate the liver capsule, it is not important how much the patient bleeds from the liver, because this bleeding will enter the hepatic vein and is immediately returned to the circulation.
-
----
-
-### Case 4: HODGKIN'S LYMPHOMA
-
-A 30-year-old man had a diffuse and poorly defined epigastric mass. Further examination revealed asymmetrical scrotal enlargement.
-
-As part of her differential diagnosis, the resident considered the possibility that the man had **testicular cancer** with regional abdominal **para-aortic nodal involvement** (the lateral aortic, or lumbar, nodes).
-
-A **primary testicular neoplasm** is the most common tumor in men between the ages of 25 and 34 and accounts for between 1% and 2% of all malignancies in men. A family history of testicular cancer and **maldescent of the testis** are strong predisposing factors.
-
-Spread of the tumor is typically to the lymph node chains that drain the testes.
-
-The **testes** develop from structures adjacent to the renal vessels in the upper abdomen, between the **transversalis fascia** and the **peritoneum**. They normally migrate through the **inguinal canals** into the scrotum just before birth. The testes take with them their arterial supply, their venous drainage, their nerve supply, and their lymphatics.
-
-> **臨床重點**：**Testes** 從腎血管附近的結構發育而來，伴隨著它們的 **arterial supply**（testicular artery）、**venous drainage**（testicular vein）、**nerve supply** 和 **lymphatics**。淋巴引流最終進入 **lateral aortic (lumbar) lymph nodes**，因此睪丸腫瘤的淋巴轉移主要發生在腹主動脈旁淋巴結。
-
-A computed tomography scan revealed a **para-aortic lymph node mass** in the upper abdomen and enlarged lymph nodes throughout the internal and common iliac lymph node chains.
-
-Assuming the scrotal mass was a carcinoma of the testes, which would normally drain into the lateral aortic (lumbar) nodes in the upper abdomen, it would be very unusual for **iliac lymphadenopathy** to be present.
-
-**Further examination of the scrotal mass:**
-
-A **transillumination test** of the scrotum on the affected side was positive. An ultrasound scan revealed normal right and left testes and a large fluid collection around the right testis. A diagnosis of a **right-sided hydrocele** was made.
-
-Scrotal masses are common in young males, and determining the exact anatomical site of the scrotal mass is of utmost clinical importance. Any mass that arises from the testis should be investigated to exclude testicular cancer. Masses that arise from the **epididymis** and scrotal lesions, such as fluid (hydrocele) or hernias, are also clinically important but are not malignant.
-
-> **臨床重點**：**Hydrocele**（陰囊積液）在超聲檢查下可見睪丸周圍有 fluid collection，透光試驗（transillumination）呈陽性。**Epididymal cysts**（副睪囊腫）也可在超聲下輕易辨識。臨床上區分睪丸腫瘤與 non-malignant scrotal lesions（如 hydrocele、hernia）非常重要，因為兩者的治療策略截然不同。
-
-A diagnosis of **lymphoma** was suspected.
-
-Lymphoma is a malignant disease of lymph nodes. Most lymphomas are divided into two specific types, namely **Hodgkin's lymphoma** and **non-Hodgkin's lymphoma**. If caught early the prognosis following radical chemotherapy is excellent.
-
-**Biopsy approach:**
-
-The patient underwent a biopsy, which was performed from the **posterior approach**. He was placed in the prone position in the computed tomography (CT) scanner. A fine needle with a special cutting device was used to obtain a lymph node sample. A **left-sided approach** was used because the **inferior vena cava** is on the right side and the nodes were in the para-aortic regions (i.e., the biopsy needle would have to pass between the **inferior vena cava** and the **aorta** from a posterior approach, which is difficult). The skin was anesthetized using local anesthetic at the lateral border of the **quadratus lumborum muscle**. The needle was angled at approximately 45° within the quadratus lumborum muscle and entered the **retroperitoneum** to lie beside the left-sided **para-aortic lymph nodes**.
-
-> **臨床重點**：在 CT 導引下執行 **para-aortic lymph node biopsy** 時，左側進針路徑優於右側，因為 **IVC** 位於右側，若從右側進針，穿刺針必須穿越 **IVC 與 aorta 之間的間隙**，技術難度極高且風險大。以 **quadratus lumborum muscle** 的外側緣為定位點，針身以約 45 度角進入 **retroperitoneum**，可安全到達 left para-aortic lymph nodes。
-
-Because this procedure is performed using CT guidance, the operator can advance the needle slowly, taking care not to "hit" other retroperitoneal structures.
-
-A good biopsy was obtained and the diagnosis was **Hodgkin's lymphoma**. The patient underwent chemotherapy and 2 years later is in full remission and leads an active life.
+- 情境：低位直腸癌做 **abdominoperineal resection（APR）**＋左下腹永久性**結腸造口**；多年後酗酒造成肝硬化，造口周圍靜脈曲張大出血
+- **為什麼要做造口**：腫瘤太靠近肛緣 → 必須切除**肛門括約肌**才能確保切緣乾淨 → 沒有括約肌就不能接回肛門（會失禁）→ 把**乙狀結腸**斷端拉出前腹壁縫合，接集便袋
+- 大腸直腸癌：多從良性**息肉**惡性變化而來；沿腸壁上下延伸幾公分 → 轉移到局部和區域淋巴結 → **pre-aortic nodes** → 最後到 thoracic duct
+- **造口周圍靜脈曲張**：門脈高壓時，造口處的腸黏膜（門脈系統）和腹壁（體循環）之間形成 **portosystemic collaterals**
+- 處置：緊急 **TIPS**（經頸靜脈在肝內建立 **portal v. → hepatic v.** 的分流）→ 降低門脈壓、止血
+- 多數病人在癌症治癒後都能適應造口生活
 
 ---
-
-### Case 5: INGUINAL HERNIA
-
-A 35-year-old man had a soft mass approximately 3 cm in diameter in the right scrotum. The diagnosis was a **right indirect inguinal hernia**.
-
-**What were the examination findings?**
-
-The mass was not tender and the physician was not able to "get above it." The testes were felt separate from the mass, and a **transillumination test** (in which a bright light is placed behind the scrotum and the scrotal sac is viewed from the front) was **negative**. (A positive test occurs when the light penetrates through the scrotum.) When the patient stood up, a positive **cough "impulse"** was felt within the mass.
-
-After careful and delicate maneuvering, the mass could be massaged into the inguinal canal, so emptying from the scrotum. When the massaging hand was removed, the mass recurred in the scrotum.
-
-> **臨床重點**：
-> - **Indirect inguinal hernia**：經 **deep inguinal ring** 進入 **inguinal canal**，再從 **superficial inguinal ring**（位於 external oblique aponeurosis）穿出，沿 **spermatic cord** 進入陰囊。Hernia sac 位於 **pubic tubercle** 的上內側。
-> - **Direct inguinal hernia**：直接穿過 **inguinal canal** 的後壁，不會沿 inguinal canal 全程走行。若夠大，也可能通過 superficial inguinal ring 進入陰囊。
-> - 兩者皆可觸及 **cough impulse**，但 indirect hernia 通常可被「推回」至 inguinal canal，而 direct hernia 的還納通常較困難。
-
-An **indirect inguinal hernia** enters the inguinal canal through the **deep inguinal ring**. It passes through the inguinal canal to exit through the **superficial inguinal ring** in the aponeurosis of the **external oblique muscle**. The hernia sac lies superior and medial to the **pubic tubercle** and enters into the scrotum within the **spermatic cord**.
-
-A **direct inguinal hernia** passes directly through the **posterior wall of the inguinal canal**. It does not pass down the inguinal canal. If large enough, it may pass through the superficial inguinal ring and into the scrotum.
-
----
-
-### Case 6: URETERIC STONE
-
-A 25-year-old man developed severe pain in the left lower quadrant of his abdomen. The pain was diffuse and relatively constant but did ease for short periods of time. On direct questioning the patient indicated that the pain was in the **inguinal region** and radiated posteriorly into his left **infrascapular region** (loin). A urine dipstick was positive for blood (**hematuria**). A diagnosis of a **ureteric stone (calculus)** was made.
-
-**The patient's initial infrascapular pain, which later radiated to the left groin, relates to passage of the ureteric stone along the ureter.**
-
-**The origin of the pain relates to ureteral distention.**
-
-A series of peristaltic waves along the ureter transport urine along the length of the ureter from the kidney to the bladder. As the ureteric stone obstructs the kidney, the ureter becomes distended, resulting in an exacerbation of the pain. The peristaltic waves are superimposed upon the distention, resulting in periods of exacerbation and periods of relief.
-
-> **臨床重點**：Ureteric stone 引起的 **renal colic** 具特徵性的「陣發性加劇」模式（waxing and waning），是因為 **peristaltic waves** 疊加在 ureteral distention 上，造成規律的疼痛週期。疼痛起源於 **ureteral distention**，而非 stone 直接刺激。
-
-**The pain is referred.**
-
-The **visceral afferent (sensory) nerve fibers** from the ureter pass into the spinal cord, entering the **first and second lumbar segments** of the spinal cord. Pain is thus referred to cutaneous regions innervated by somatic sensory nerves from the same spinal cord levels.
-
-> **臨床重點**：Ureter 的內臟感覺神經纖維（visceral afferent fibers）進入 **L1-L2** 脊髓節段，因此 ureteric stone 的疼痛會被投射（referred）到由 **L1-L2** 皮節神經支配的體表區域——即 **inguinal region** 和 **loin（infrascapular region）**。
-
-The patient was investigated by a CT scan.
-
-Traditionally patients are investigated with a **plain radiograph** to look for the radiopaque stone (90% of renal stones are radiopaque).
-
-An **ultrasound scan** may be useful to assess for **pelvicaliceal dilatation** and may reveal stones at the **pelviureteral junction** or the **vesicoureteric junction**. Ultrasound is also valuable for assessing other causes of obstruction (e.g., tumors at and around the ureteric orifices in the bladder).
-
-Usually an **intravenous urogram** would be carried out to enable assessment of the upper urinary tracts and precise location of the stone.
-
-Not infrequently, **CT scans** of the abdomen are also obtained. These scans not only give information about the kidneys, ureters, and bladder but also show the position of the stone and other associated pathology.
-
-If this patient's infrascapular pain was on the right and predominantly within the right lower abdomen, **appendicitis** would also have to be excluded. A CT scan would enable differentiation of appendicitis and urinary colic.
-
----
-
-### Case 7: INTRAABDOMINAL ABSCESS
-
-A 27-year-old woman was admitted to the surgical ward with appendicitis. She underwent an **appendectomy**. It was noted at operation that the **appendix had perforated** and there was pus within the abdominal cavity. The appendix was removed and the stump tied. The abdomen was washed out with warm saline solution. The patient initially made an uneventful recovery, but by day 7 she had become unwell, with pain over her **right shoulder** and spiking temperatures.
-
-This patient had developed an **intraabdominal abscess**.
-
-Any operation on the bowel may involve peritoneal contamination with fecal contents and fecal flora. This may not be appreciated at the time of the operation. Over the postoperative period an inflammatory reaction ensued and an abscess cavity developed, filling with pus. Typically, the observation chart revealed a **"swinging" pyrexia** (fever).
-
-The most common sites for abscess to develop are the **pelvis** and the **hepatorenal recess**.
-
-> **臨床重點**：腸道手術後形成的 **腹腔膿腫**（intraabdominal abscess），最常見的位置是 **骨盆腔** 和 **hepatorenal recess**（又稱 Morison's pouch）。臨床上的 **"swinging pyrexia"**（間歇性高燒）是膿腫形成的特徵性表現。
-
-When a patient is in the supine position, the lowest points in the abdominal and pelvic cavities are the **posterior superior aspect of the peritoneal cavity** (the **hepatorenal recess**) and, in women, the **recto-uterine pouch** (pouch of Douglas).
-
-The shoulder pain suggested that the abscess was in the **hepatorenal recess** and that the pain was referred from the diaphragm.
-
-The motor and sensory innervation of the diaphragm is from **nerves C3 to C5**. The somatic pain sensation from the **parietal peritoneum** covering the undersurface of the diaphragm is carried into the spinal cord by the **phrenic nerve** (C3 to C5) and is interpreted by the brain as coming from skin over the shoulder—a region supplied by other somatic sensory nerves entering the same levels of the spinal cord as those from the diaphragm.
-
-> **臨床重點**：**Phrenic nerve**（C3-C5）同時支配 **diaphragm** 的運動與感覺。**Diaphragm** 下面的 **parietal peritoneum** 受到刺激時，疼痛會被 referred 到由相同脊髓節段（C3-C5）支配的體表區域——即 **shoulder**（由 supraclavicular nerves 支配）。因此，right shoulder pain 可能是 right subphrenic abscess 或 **hepatorenal recess abscess** 的間接證據。
-
-A chest radiograph demonstrated elevation of the right **hemidiaphragm**.
-
-This elevation of the right hemidiaphragm was due to the pus tracking from the **hepatorenal space** around the lateral and anterior aspect of the liver to sit on top of the liver in a **subphrenic position**. An ultrasound scan demonstrated this collection of fluid. The abscess cavity could be clearly seen by placing the ultrasound probe **between ribs XI and XII**. The inferior border of the right lower lobe lies at rib X in the midaxillary line. When the probe is placed between ribs XI and XII the ultrasound waves pass between the intercostal muscles and the parietal pleura laterally on the chest wall, and continue through the parietal pleura overlying the diaphragm into the cavity of the abscess, which lies below the diaphragm.
-
-> **臨床重點**：超聲檢查時，將探頭放置於 **第 XI 和 XII 肋骨之間**（midaxillary line），超聲波穿過肋間肌肉和 **parietal pleura**，再穿透覆蓋在 diaphragm 上的 parietal pleuria，即可清晰顯示存在於 diaphragm 下的膿腫腔。此位置的超聲路徑可避開 lung tissue（right lower lobe 的下緣在 midaxillary line 為第 X 肋骨），是最理想的下胸部/上腹部超聲視窗。
-
-Drainage was not by an intercostal route. Instead, using **CT guidance** and local anesthesia, a **subcostal drain** was established and 1 liter of pus was removed (Fig. 4.173). It is important to bear in mind that placing a drain through the **pleural cavity** into the abdominal cavity effectively allows intraabdominal pus to pass into the thoracic cavity, and that this may produce an **empyema** (pus in the pleural space).
-
-> **臨床重點**：**Subphrenic abscess** 的引流應避免經肋間路徑（intercostal route），因為穿刺針必須穿越 **pleural cavity**，可能將腹腔內的膿汁帶入胸腔，引發 **empyema**（膿胸）。**Subcostal approach**（沿肋骨下緣）可有效避開胸膜腔，是更安全的引流途徑。
-
-The patient made a slow and uneventful recovery.
-
----
-
-### Case 8: COMPLICATIONS OF AN ABDOMINOPERINEAL RESECTION
-
-A 45-year-old man developed a low-grade **rectal carcinoma** just above the **anorectal margin**. He underwent an **abdominoperineal resection** of the tumor and was left with a **left lower abdominal colostomy**. Unfortunately, the man's wife left him for a number of reasons, including lack of sexual desire. He "turned to drink" and over the ensuing years developed **cirrhosis**. He was brought into the emergency room with severe bleeding from enlarged veins around his colostomy. An emergency **transjugular intrahepatic portosystemic shunt (TIPS)** was created, which stopped all bleeding (Figs. 4.174 and 4.175). He is now doing well in a rehabilitation program.
-
-**A colostomy was necessary because of the low site of the tumor.**
-
-**Carcinoma of the colon and rectum** usually develops in older patients, but some people do get tumors early in life. Most tumors develop from benign **polyps**, which undergo malignant change. As the malignancy develops it invades through the wall of the bowel and then metastasizes to local lymphatics. The tumor extends within the wall for a few centimeters above and below its origin. Lymphatic spread is to local and regional lymph nodes and then to the **pre-aortic lymph node chain**. These drain eventually into the **thoracic duct**.
-
-When this man was assessed for surgery, the tumor was so close to the **anal margin** that resection of the **sphincters** was necessary to be certain that the tumor margins were clear. The bowel cannot be joined to the anus without sphincters because the patient would be **fecally incontinent**. At surgery the tumor was excised, including the locoregional lymph node chains and the peritumoral fat around the rectum.
-
-The free end of the **sigmoid colon** was brought through a hole in the anterior abdominal wall. The bowel was then carefully sutured to the anterior abdominal wall to allow placement of a bag to collect the feces. This is a **colostomy**.
-
-> **臨床重點**：當 **rectal carcinoma** 位置極低（close to the anal margin）時，手術必須切除 **anal sphincters**，術後將 **sigmoid colon** 的遊離端經 **anterior abdominal wall** 拉出並縫合固定於腹壁，即形成 **colostomy**（人工肛門）。這類患者術後需終身使用糞袋收集糞便，多數患者經康復訓練後可適應正常生活。
-
-Contrary to their usual immediate negative reaction to having a bag on the anterior abdominal wall, most patients cope extremely well, especially if they have been cured of cancer.
-
-**Bleeding from colostomy — The complication:**
-
-Years after his surgery, the patient developed **cirrhosis of the liver** and **portal hypertension**. **Enlarged veins** (varices) developed around his colostomy stoma as a result of **portosystemic venous collaterals** formation. These varices were prone to bleeding, which in this case was severe.
-
-An emergency **transjugular intrahepatic portosystemic shunt (TIPS)** was created. This procedure involves placing a shunt between the **portal vein** and the **hepatic vein** within the liver substance, thereby reducing portal pressure and decompressing the varices.
-
-> **臨床重點**：**TIPS (Transjugular Intrahepatic Portosystemic Shunt)** 是治療 **portal hypertension** 併發 **variceal bleeding** 的微創介入手術。經 **jugular vein** 穿刺置管，將支架置於 **portal vein** 與 **hepatic vein**之間，建立 liver 內的人工分流通道，直接降低 portal venous pressure，進而減輕 **peristomal varices**（結腸造口周圍靜脈曲張）的壓力並止血。
 
 ## Chapter 5: Clinical Cases & Conceptual Overview
 
