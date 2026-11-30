@@ -1190,14 +1190,14 @@ Enteric system 調節與協調多項胃腸道活動，包括：
 
 ### Embryology of the Diaphragm
 
-The diaphragm is formed from four structures:
+橫膈由四個部分融合而成：
 
-- **Septum transversum** — forms the central tendon; develops from mesoderm in front of the embryo's head, then moves to its adult position during head fold formation
-- **Posterior esophageal mesentery**
-- **Pleuroperitoneal membrane**
-- **Peripheral rim**
+- **Septum transversum（橫中隔）**：形成中心腱；最初在胚胎頭端前方的中胚層形成，隨著頭部折疊移到頸、胸交界的位置（所以由頸神經 C3–C5 的 phrenic nerve 支配）
+- **Posterior esophageal mesentery（食道背系膜）**：形成右、左膈腳（crura）
+- **Pleuroperitoneal membrane（胸腹膜）**：後外側部分
+- **Peripheral rim（體壁周邊）**：周邊肌肉部分
 
-These structures fuse together, separating the **abdominal cavity** from the **thoracic cavity**. Fusion may fail at certain points, allowing hernias to occur.
+這些部分融合後把**腹腔**和**胸腔**分開。若某處融合失敗（最常見是後外側的 pleuroperitoneal 部分 → **Bochdalek hernia**），腹腔臟器就可能疝入胸腔。
 
 ### 橫膈疝氣（重點筆記）
 

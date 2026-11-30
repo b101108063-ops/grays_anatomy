@@ -819,35 +819,22 @@ CT掃描顯示病灶位於**肝臟第V和第VI段**（圖4.178）。
 
 ## Pelvic Outlet（骨盆腔出口）
 
-The pelvic outlet is diamond-shaped, with the anterior part of the diamond defined predominantly by bone and the posterior part mainly by ligaments（圖 5.32）。
+- 形狀像**菱形**：前半部主要由骨頭圍成，後半部主要由韌帶圍成（圖 5.32）
+- 前方中線：**pubic symphysis**（恥骨聯合）
+- 兩側往後外：**恥骨體下緣 → inferior pubic ramus → ischial ramus → ischial tuberosity**；兩側合起來就是 **pubic arch**（恥骨弓）
+- 再從 ischial tuberosity 沿 **sacrotuberous ligament** 往後內到 **coccyx**
+- 穿過出口的結構：泌尿道和消化道的末端、**vagina**
+- 出口邊界以內、骨盆底以下的區域 = **perineum**（會陰）
 
-In the midline anteriorly, the boundary of the pelvic outlet is the **pubic symphysis**（恥骨聯合）。
-
-Extending laterally and posteriorly, the boundary on each side is:
-
-- **inferior border of the body of the pubis**
-- **inferior ramus of the pubis**
-- **ramus of the ischium**
-- **ischial tuberosity**
-
-Together, the elements on both sides form the **pubic arch**（恥骨弓）。
-
-From the ischial tuberosities, the boundaries continue posteriorly and medially along the **sacrotuberous ligament** on both sides to the **coccyx**。
-
-Terminal parts of the urinary and gastrointestinal tracts and the **vagina** pass through the pelvic outlet.
-
-The area enclosed by the boundaries of the pelvic outlet and below the pelvic floor is the **perineum**（會陰）。
-
-> **Clinical Point（臨床重點）：**
-> **Pelvic measurements in obstetrics（產科學骨盆測量）**
-> Transverse and sagittal measurements of a woman's pelvic inlet and outlet can help in predicting the likelihood of a successful vaginal delivery. These measurements include:
+> **臨床重點：產科骨盆測量**
+> 測量骨盆入口與出口的橫徑、前後徑，可幫助預估自然產（vaginal delivery）是否可行，常用的有：
 >
-> - the **sagittal inlet**（前後徑入口）
-> - the **maximum transverse diameter of the inlet**
-> - the **bispinous outlet**（坐骨棘間徑）
-> - the **sagittal outlet**（前後徑出口）
+> - **sagittal inlet**（入口前後徑）
+> - **入口最大橫徑**（maximum transverse diameter of the inlet）
+> - **bispinous outlet**（坐骨棘間徑）
+> - **sagittal outlet**（出口前後徑）
 >
-> These measurements can be obtained using **magnetic resonance imaging (MRI)**（磁振造影），which carries no radiation risk for the fetus or mother.
+> 可以用 **MRI** 測量，對母親和胎兒都沒有輻射暴露。
 
 ---
 
