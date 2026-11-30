@@ -21,7 +21,7 @@ weight: 2
 
 背部的 **skeletal**（骨骼）和 **muscular**（肌肉）元素支撐身體重量、通過 **pelvis**（骨盆）將力量傳遞至下肢、承載並定位頭部，以及支撐和操控上肢。
 
-** vertebral column**（脊柱）位於身體後方中線位置。從側面觀察時，它具有多個彎曲（圖 2.2）：
+**vertebral column**（脊柱）位於身體後方中線位置。從側面觀察時，它具有多個彎曲（圖 2.2）：
 
 - **Primary curvature（原發性彎曲）** 為前凹，反映了胚胎時期的原始形狀，在成人中保留於 **thoracic**（胸椎）和 **sacral**（骶椎）區域。
 - **Secondary curvatures（繼發性彎曲）** 為後凹，形成於 **cervical**（頸椎）和 **lumbar**（腰椎）區域，使重心落在垂直線上，使身體重量能以最少肌肉能量消耗的方式平衡於脊柱上，維持直立雙足姿態。
@@ -30,7 +30,7 @@ weight: 2
 
 ### Movement（運動）
 
-背部的肌肉可分為**外在肌（extrinsic muscles）**和**內在肌（intrinsic muscles）**兩群：
+背部的肌肉可分為<strong>外在肌（extrinsic muscles）</strong>和<strong>內在肌（intrinsic muscles）</strong>兩群：
 
 - **外在肌**負責移動上肢和肋骨。
 - **內在肌**維持姿勢並使 **vertebral column**（脊柱）產生運動，包括 **flexion**（前屈）、**extension**（後伸）、**lateral flexion**（側屈）和 **rotation**（旋轉）（圖 2.3）。
@@ -41,7 +41,7 @@ weight: 2
 
 ### Protection of the nervous system（神經系統的保護）
 
-** vertebral column**（脊柱）和相關軟組織容納 **spinal cord**（脊髓）及 **spinal nerves**（脊神經）的近端部分（圖 2.4）。脊神經的較遠端部分則分布至身體其他各區，包括某些頭部區域。
+**vertebral column**（脊柱）和相關軟組織容納 **spinal cord**（脊髓）及 **spinal nerves**（脊神經）的近端部分（圖 2.4）。脊神經的較遠端部分則分布至身體其他各區，包括某些頭部區域。
 
 ---
 
@@ -63,9 +63,9 @@ weight: 2
 
 典型椎骨由 **vertebral body**（椎體）和 **vertebral arch**（椎弓）組成（圖 2.6）：
 
-- ** Vertebral body（椎體）** 位於前方，是骨骼主要的承重部分。其大小從 **vertebra CII** 增至 **vertebra LV**。相鄰椎體之間由 **fibrocartilaginous intervertebral discs**（纖維軟骨性椎間盤）分隔。
+- **Vertebral body（椎體）** 位於前方，是骨骼主要的承重部分。其大小從 **vertebra CII** 增至 **vertebra LV**。相鄰椎體之間由 **fibrocartilaginous intervertebral discs**（纖維軟骨性椎間盤）分隔。
 
-- ** Vertebral arch（椎弓）** 通過兩側的 **pedicles**（椎根）牢固地錨定於椎體後表面，形成椎弓的側柱。椎弓的屋頂由左右 **laminae**（椎板）形成，於中線融合。
+- **Vertebral arch（椎弓）** 通過兩側的 **pedicles**（椎根）牢固地錨定於椎體後表面，形成椎弓的側柱。椎弓的屋頂由左右 **laminae**（椎板）形成，於中線融合。
 
 - 各椎骨的 **vertebral arches**（椎弓）對齊形成 **vertebral canal**（椎管）的側壁和後壁，此管道從第一頸椎（CI）延伸至最後骶椎（SV），容納 **spinal cord**（脊髓）及其保護膜、血管、結締組織、脂肪以及脊神經的近端部分。
 
@@ -79,26 +79,26 @@ weight: 2
 
 ### Muscles（肌肉）
 
-背部的肌肉可根據其胚胎來源和神經支配類型分為**外在肌（extrinsic）**和**內在肌（intrinsic）**（圖 2.7）：
+背部的肌肉可根據其胚胎來源和神經支配類型分為<strong>外在肌（extrinsic）</strong>和**內在肌（intrinsic）**（圖 2.7）：
 
-- ** Extrinsic muscles（外在肌）** 與上肢和胸壁的運動有關，通常由脊神經的 **anterior rami**（前支）支配。
+- **Extrinsic muscles（外在肌）** 與上肢和胸壁的運動有關，通常由脊神經的 **anterior rami**（前支）支配。
  - **淺層組**：與上肢相關
  - **中層組**：與胸壁相關
 
-- ** Intrinsic muscles（內在肌）** 位於深層，由脊神經的 **posterior rami**（後支）支配，支撐和運動脊柱，並參與頭部運動。其中一群內在肌還能使肋骨相對於脊柱移動。
+- **Intrinsic muscles（內在肌）** 位於深層，由脊神經的 **posterior rami**（後支）支配，支撐和運動脊柱，並參與頭部運動。其中一群內在肌還能使肋骨相對於脊柱移動。
 
 ### Vertebral canal（椎管）
 
-** Spinal cord**（脊髓）位於由相鄰椎骨和軟組織形成的骨性管道（椎管）內（圖 2.8）：
+**Spinal cord**（脊髓）位於由相鄰椎骨和軟組織形成的骨性管道（椎管）內（圖 2.8）：
 
 - **前壁** 由椎體、**intervertebral discs**（椎間盤）和相關韌帶形成。
 - **側壁和屋頂** 由椎弓和韌帶形成。
 
 椎管內，**spinal cord**（脊髓）被三層結締組織膜（**meninges**（腦膜））包圍：
 
-- ** Pia mater（軟膜）**——最內層膜，緊密附著於脊髓表面。
-- ** Arachnoid mater（蛛網膜）**——與軟膜之間由含有 **cerebrospinal fluid**（腦脊髓液）的 **subarachnoid space**（蛛網膜下腔）分開。
-- ** Dura mater（硬膜）**——最厚、最外層的膜，直接緊鄰但未附著於蛛網膜。
+- **Pia mater（軟膜）**——最內層膜，緊密附著於脊髓表面。
+- **Arachnoid mater（蛛網膜）**——與軟膜之間由含有 **cerebrospinal fluid**（腦脊髓液）的 **subarachnoid space**（蛛網膜下腔）分開。
+- **Dura mater（硬膜）**——最厚、最外層的膜，直接緊鄰但未附著於蛛網膜。
 
 在椎管內，**dura mater**（硬膜）與周圍骨之間由 **extradural space**（硬膜外腔）分隔，內含疏鬆結締組織、脂肪和靜脈叢。
 
@@ -229,17 +229,17 @@ weight: 2
 
 ## Atlas（CI 脊椎）與 Axis（CII 脊椎）
 
-**Atlas（CI vertebra）**與**Axis（CII vertebra）**的結構對於理解頸椎與顱骨之間的連結至關重要。
+<strong>Atlas（CI vertebra）</strong>與<strong>Axis（CII vertebra）</strong>的結構對於理解頸椎與顱骨之間的連結至關重要。
 
 ### Atlas（C I 脊椎）的特徵
 
 Atlas（C I 脊椎）最大的特徵是**缺乏椎體（vertebral body）**。事實上，Atlas 的椎體在發育過程中會與 Axis 的椎體融合，形成 **Dens（齒突）**。因此，Atlas 與 Axis 之間沒有椎間盤（intervertebral disc）。
 
-從上方觀察時，Atlas 呈環狀，由兩個**側塊（lateral masses）**組成，側塊之間由**前弓（anterior arch）**和**後弓（posterior arch）**連接。
+從上方觀察時，Atlas 呈環狀，由兩個<strong>側塊（lateral masses）</strong>組成，側塊之間由<strong>前弓（anterior arch）</strong>和<strong>後弓（posterior arch）</strong>連接。
 
 每個側塊：
-- **上方**與顱骨的**枕骨髁（occipital condyle）**形成關節
-- **下方**與 Axis 的**上關節突（superior articular process）**形成關節
+- **上方**與顱骨的<strong>枕骨髁（occipital condyle）</strong>形成關節
+- **下方**與 Axis 的<strong>上關節突（superior articular process）</strong>形成關節
 
 上關節面呈腎形且凹陷，下關節面則接近圓形且平坦。
 
@@ -265,13 +265,13 @@ Atlas 的**橫突**特別大，向外側突出得比其它頸椎更遠，作為�
 
 ## Thoracic Vertebrae（胸椎）
 
-十二個**胸椎（thoracic vertebrae）**的共同特徵是與肋骨形成關節。
+十二個<strong>胸椎（thoracic vertebrae）</strong>的共同特徵是與肋骨形成關節。
 
 典型的胸椎在椎體兩側各有兩個**半關節面（demifacets）**：
 - **Superior costal facet**（上肋凹）：較大，用於與同節肋骨頭形成關節
 - **Inferior costal facet**（下肋凹）：較小，用於與下方肋骨頭形成關節
 
-每個**橫突（transverse process）**也有一個**transverse costal facet**，用於與同節肋骨的結節（tubercle）形成關節。
+每個<strong>橫突（transverse process）</strong>也有一個**transverse costal facet**，用於與同節肋骨的結節（tubercle）形成關節。
 
 從上方觀察，椎體呈心形；**vertebral foramen**呈圓形。
 
@@ -279,11 +279,11 @@ Atlas 的**橫突**特別大，向外側突出得比其它頸椎更遠，作為�
 
 ## Lumbar Vertebrae（腰椎）
 
-五個**腰椎（lumbar vertebrae）**以其較大的尺寸與其他區域的脊椎區別。此外，它們**沒有與肋骨形成關節的關節面**。
+五個<strong>腰椎（lumbar vertebrae）</strong>以其較大的尺寸與其他區域的脊椎區別。此外，它們**沒有與肋骨形成關節的關節面**。
 
-**橫突（transverse processes）**通常細長，但**LV 脊椎的橫突**特別粗大，呈錐形，用於**iliolumbar ligaments**附著，連接橫突與骨盆骨。
+<strong>橫突（transverse processes）</strong>通常細長，但**LV 脊椎的橫突**特別粗大，呈錐形，用於**iliolumbar ligaments**附著，連接橫突與骨盆骨。
 
-典型腰椎的**椎體（vertebral body）**呈圓柱形；**vertebral foramen**呈三角形，比胸椎的更大。
+典型腰椎的<strong>椎體（vertebral body）</strong>呈圓柱形；**vertebral foramen**呈三角形，比胸椎的更大。
 
 ---
 
@@ -307,15 +307,15 @@ Sacrum 上方與 **LV** 形成關節，下方與 **coccyx** 形成關節。兩�
 
 ## Intervertebral Foramina（椎間孔）
 
-**Intervertebral foramina**由相鄰脊椎的相應部分及相關**椎間盤（intervertebral discs）**共同構成（圖 2.22）。這些孔洞允許結構（如脊神經和血管）進出脊椎管。
+**Intervertebral foramina**由相鄰脊椎的相應部分及相關<strong>椎間盤（intervertebral discs）</strong>共同構成（圖 2.22）。這些孔洞允許結構（如脊神經和血管）進出脊椎管。
 
 椎間孔的構成：
-- **上**由上位脊椎**椎弓根（pedicle）的下椎弓切跡（inferior vertebral notch）**形成
-- **下**由下位脊椎**椎弓根的上椎弓切跡（superior vertebral notch）**形成
+- **上**由上位脊椎<strong>椎弓根（pedicle）的下椎弓切跡（inferior vertebral notch）</strong>形成
+- **下**由下位脊椎<strong>椎弓根的上椎弓切跡（superior vertebral notch）</strong>形成
 
 孔洞的邊界：
-- **後方**：兩個脊椎**關節突（articular processes）**之間的 **zygapophysial joint**
-- **前方**：**椎間盤（intervertebral disc）**及相鄰的**椎體（vertebral bodies）**
+- **後方**：兩個脊椎<strong>關節突（articular processes）</strong>之間的 **zygapophysial joint**
+- **前方**：<strong>椎間盤（intervertebral disc）</strong>及相鄰的**椎體（vertebral bodies）**
 
 > **臨床重點**：每個椎間孔是一個受限的空間，由骨頭、韌帶和關節圍繞。任何這些結構的病變，以及周圍肌肉的病變，都可能影響孔洞內的結構。
 
@@ -323,7 +323,7 @@ Sacrum 上方與 **LV** 形成關節，下方與 **coccyx** 形成關節。兩�
 
 ## Posterior Spaces between Vertebral Arches（椎弓之間的後方空間）
 
-在大多數脊椎區域，相鄰脊椎的**椎板（laminae）**和**棘突（spinous processes）**相互重疊，形成一個相當完整的骨性背壁。然而，在**腰椎區域**，相鄰脊椎弓後部之間存在較大的間隙（圖 2.23）。
+在大多數脊椎區域，相鄰脊椎的<strong>椎板（laminae）</strong>和<strong>棘突（spinous processes）</strong>相互重疊，形成一個相當完整的骨性背壁。然而，在**腰椎區域**，相鄰脊椎弓後部之間存在較大的間隙（圖 2.23）。
 
 這些**椎板和棘突之間的間隙**從 LII 到 LV 逐漸變寬。脊椎柱屈曲時，這些間隙可以進一步擴大。
 
@@ -395,7 +395,7 @@ Sacrum 上方與 **LV** 形成關節，下方與 **coccyx** 形成關節。兩�
 
 典型併發症包括「擠壓」椎體骨折、橈骨遠端骨折和髖部骨折。
 
-> **臨床重點**：可能發展為骨質疏鬆症的患者可通過**雙光子 X 光吸收測定法（DXA scanning）**識別。低劑量 X 光通過骨頭，計算吸收的光子數量可與骨質量直接相關，用於預測患者是否有骨質疏鬆性骨折風險。
+> **臨床重點**：可能發展為骨質疏鬆症的患者可通過<strong>雙光子 X 光吸收測定法（DXA scanning）</strong>識別。低劑量 X 光通過骨頭，計算吸收的光子數量可與骨質量直接相關，用於預測患者是否有骨質疏鬆性骨折風險。
 
 ---
 
@@ -418,13 +418,13 @@ Sacrum 上方與 **LV** 形成關節，下方與 **coccyx** 形成關節。兩�
 
 ### Symphyses between Vertebral Bodies（椎體間的軟骨結合 / 椎間盤）
 
-椎體間的 symphysis 由每個椎體上的**透明軟骨層（hyaline cartilage）**和兩層之間的**椎間盤**構成。
+椎體間的 symphysis 由每個椎體上的<strong>透明軟骨層（hyaline cartilage）</strong>和兩層之間的**椎間盤**構成。
 
-**椎間盤（intervertebral disc）**包括：
+<strong>椎間盤（intervertebral disc）</strong>包括：
 - **Anulus fibrosus（纖維環）**：由膠原蛋白外環和纖維軟骨層（板層配置）組成，限制脊椎間的旋轉
 - **Nucleus pulposus（髓核）**：填充椎間盤中心，膠凍狀，吸收椎間的壓縮力
 
-> **臨床重點**：Anulus fibrosus 的退化性變化可能導致 nucleus pulposus 突出。**Posterolateral herniation（後外側突出）**可能壓迫椎間孔中的脊神經根。
+> **臨床重點**：Anulus fibrosus 的退化性變化可能導致 nucleus pulposus 突出。<strong>Posterolateral herniation（後外側突出）</strong>可能壓迫椎間孔中的脊神經根。
 
 ### Joints between Vertebral Arches — Zygapophysial Joints（椎弓間的關節 / 椎面關節）
 
@@ -444,7 +444,7 @@ Sacrum 上方與 **LV** 形成關節，下方與 **coccyx** 形成關節。兩�
 
 ### Herniation of Intervertebral Discs（椎間盤突出）
 
-椎間盤由中央的 **nucleus pulposus** 和圍繞的 **anulus fibrosus（纖維環）**組成。Anulus fibrosus 內可能發生撕裂，nucleus pulposus 的物質可能通過撕裂處追蹤。經過一段時間後，這些物質可能追蹤到脊椎管或椎間孔，壓迫神經結構。
+椎間盤由中央的 **nucleus pulposus** 和圍繞的 <strong>anulus fibrosus（纖維環）</strong>組成。Anulus fibrosus 內可能發生撕裂，nucleus pulposus 的物質可能通過撕裂處追蹤。經過一段時間後，這些物質可能追蹤到脊椎管或椎間孔，壓迫神經結構。
 
 > **臨床重點**：這是背痛的常見原因。椎間盤可能向後突出直接壓迫脊髓或腰神經根（取決於節段），或向後外側突出鄰近椎弓根，壓迫下行的神經根。
 >
@@ -468,22 +468,22 @@ Sacrum 上方與 **LV** 形成關節，下方與 **coccyx** 形成關節。兩�
 
 ### Anterior and Posterior Longitudinal Ligaments（前縱韌帶與後縱韌帶）
 
-**前縱韌帶（anterior longitudinal ligament）**附著於顱骨底部，向下延伸附著於骶骨前面。沿其長度附著於椎體和椎間盤。
+<strong>前縱韌帶（anterior longitudinal ligament）</strong>附著於顱骨底部，向下延伸附著於骶骨前面。沿其長度附著於椎體和椎間盤。
 
-**後縱韌帶（posterior longitudinal ligament）**位於椎體後面，在脊椎管前壁排列。同樣沿其長度附著於椎體和椎間盤。連接 CII 與顱內底的後縱韌帶上部稱為 **tectorial membrane**。
+<strong>後縱韌帶（posterior longitudinal ligament）</strong>位於椎體後面，在脊椎管前壁排列。同樣沿其長度附著於椎體和椎間盤。連接 CII 與顱內底的後縱韌帶上部稱為 **tectorial membrane**。
 
 ### Ligamenta Flava（黃韌帶）
 
 兩側的 **ligamenta flava** 在相鄰椎板的椎板之間穿行（圖 2.32）。這些薄而寬的韌帶主要由**彈性組織**組成，形成脊椎管後壁的一部分。每條 ligamentum flavum 從下位脊椎椎板的後表面延伸到上位脊椎椎板的前表面。
 
-> **臨床重點**：Ligamenta flava 在脊椎退化性疾病中可能**肥大（hypertrophy）**，常與椎面關節的肥大和關節炎變化相關。椎面關節肥大、黃韌帶肥大和輕度椎間盤突出共同作用，可能減少脊椎管尺寸，產生**脊椎狹窄（spinal stenosis）**症候群。
+> **臨床重點**：Ligamenta flava 在脊椎退化性疾病中可能**肥大（hypertrophy）**，常與椎面關節的肥大和關節炎變化相關。椎面關節肥大、黃韌帶肥大和輕度椎間盤突出共同作用，可能減少脊椎管尺寸，產生<strong>脊椎狹窄（spinal stenosis）</strong>症候群。
 
 ### Supraspinous Ligament and Ligamentum Nuchae（棘上韌帶與項韌帶）
 
 **Supraspinous ligament**連接並沿著脊椎棘突尖端從 **CVII** 到骶骨延伸。從 CVII 到顱骨，這條韌帶與更尾側部分結構不同，稱為 **ligamentum nuchae**。
 
 **Ligamentum nuchae** 是正中矢狀面上的三角形片狀結構：
-- 三角形的底附著於顱骨，從**枕外隆突（external occipital protuberance）**到**枕骨大孔（foramen magnum）**
+- 三角形的底附著於顱骨，從<strong>枕外隆突（external occipital protuberance）</strong>到**枕骨大孔（foramen magnum）**
 - 尖部附著於 **CVII** 棘突尖端
 - 三角形的深面附著於 **CI 後結節**和其他頸椎棘突
 
@@ -528,7 +528,7 @@ Sacrum 上方與 **LV** 形成關節，下方與 **coccyx** 形成關節。兩�
 
 ### Pars Interarticularis（椎弓峽部）骨折
 
-**Pars interarticularis** 是位於上下 **facet joint（關節突關節，又稱 zygapophysial joint）**之間的區域（圖 2.35A）。此區域容易受到創傷，特別是運動員。
+**Pars interarticularis** 是位於上下 <strong>facet joint（關節突關節，又稱 zygapophysial joint）</strong>之間的區域（圖 2.35A）。此區域容易受到創傷，特別是運動員。
 
 如果 **pars interarticularis** 發生骨折，**椎體（vertebral body）** 可能向前滑脫，壓迫 **椎管（vertebral canal）**。
 
@@ -556,22 +556,22 @@ Sacrum 上方與 **LV** 形成關節，下方與 **coccyx** 形成關節。兩�
 
 ## Back Musculature（背部肌肉）
 
-背部肌肉可分為**淺層（superficial）**、**中層（intermediate）** 和**深層（deep）**三群。
+背部肌肉可分為**淺層（superficial）**、**中層（intermediate）** 和<strong>深層（deep）</strong>三群。
 
 ### 肌肉分群概述
 
-**淺層和中層肌肉**屬於**外在肌肉（extrinsic muscles）**，因為它們的胚胎起源位置不在背部。它們由**脊神經前支（anterior rami of spinal nerves）**支配：
+**淺層和中層肌肉**屬於**外在肌肉（extrinsic muscles）**，因為它們的胚胎起源位置不在背部。它們由<strong>脊神經前支（anterior rami of spinal nerves）</strong>支配：
 
 - **淺層群**：與上肢相關並參與上肢運動的肌肉
 - **中層群**：附著於肋骨並可能具有呼吸功能的肌肉
 
-**深層肌肉**屬於**內在肌肉（intrinsic muscles）**，因為它們在背部發育。它們由**脊神經後支（posterior rami of spinal nerves）**支配，直接與**脊柱（vertebral column）**和頭部的運動相關。
+**深層肌肉**屬於**內在肌肉（intrinsic muscles）**，因為它們在背部發育。它們由<strong>脊神經後支（posterior rami of spinal nerves）</strong>支配，直接與<strong>脊柱（vertebral column）</strong>和頭部的運動相關。
 
 ---
 
 ## Superficial Group of Back Muscles（背部肌肉淺層群）
 
-淺層群肌肉位於**皮膚（skin）**和**淺筋膜（superficial fascia）**的深層（圖 2.36 至 2.39）。它們將**附肢骨骼（appendicular skeleton）**（鎖骨、肩胛骨、肱骨）的上部附著於**軸向骨骼（axial skeleton）**（顱骨、肋骨、脊柱）。由於這些肌肉主要參與附肢骨骼這部分的運動，有時被稱為** appendicular group（附肢群）**。
+淺層群肌肉位於<strong>皮膚（skin）</strong>和<strong>淺筋膜（superficial fascia）</strong>的深層（圖 2.36 至 2.39）。它們將**附肢骨骼（appendicular skeleton）**（鎖骨、肩胛骨、肱骨）的上部附著於**軸向骨骼（axial skeleton）**（顱骨、肋骨、脊柱）。由於這些肌肉主要參與附肢骨骼這部分的運動，有時被稱為**appendicular group（附肢群）**。
 
 淺層群包括：**Trapezius（斜方肌）**、**Latissimus dorsi（闊背肌）**、**Rhomboid major（大菱形肌）**、**Rhomboid minor（小菱形肌）** 和 **Levator scapulae（提肩胛肌）**。Rhomboid major、Rhomboid minor 和 Levator scapulae 位於背部上區域的 Trapezius 深層。
 
@@ -579,27 +579,27 @@ Sacrum 上方與 **LV** 形成關節，下方與 **coccyx** 形成關節。兩�
 
 每塊 Trapezius 都是扁平的三角形肌肉，三角形的底邊沿脊柱（肌肉的起點），尖部指向肩部尖端（肌肉的終點）（圖 2.37 和表 2.1）。兩側肌肉一起形成梯形。
 
-**Trapezius 的上部纖維**起自**枕骨（skull）**和**脊柱上部**，向下附著於**鎖骨外側三分之一**和**肩胛骨的肩峰（acromion）**。這些纖維收縮可**抬起肩胛骨（elevates the scapula）**。此外，上部和下部纖維共同作用，使肩胛骨的外側面向**上旋轉**，這在將上肢抬高過頭時是必需的。
+**Trapezius 的上部纖維**起自<strong>枕骨（skull）</strong>和**脊柱上部**，向下附著於**鎖骨外側三分之一**和**肩胛骨的肩峰（acromion）**。這些纖維收縮可**抬起肩胛骨（elevates the scapula）**。此外，上部和下部纖維共同作用，使肩胛骨的外側面向**上旋轉**，這在將上肢抬高過頭時是必需的。
 
-**Trapezius 的運動神經支配**由**副神經 [XI]（accessory nerve [XI]）**執行，神經從頸部下降到肌肉深面（圖 2.38）。來自 Trapezius 的本體感覺纖維經由**頸神經叢（cervical plexus）**分支進入脊髓的 **C3 和 C4** 節段。
+**Trapezius 的運動神經支配**由<strong>副神經 [XI]（accessory nerve [XI]）</strong>執行，神經從頸部下降到肌肉深面（圖 2.38）。來自 Trapezius 的本體感覺纖維經由<strong>頸神經叢（cervical plexus）</strong>分支進入脊髓的 **C3 和 C4** 節段。
 
-**血液供應**來自：**Transverse cervical artery（橫頸動脈）** 的淺支、**Suprascapular artery（肩胛上動脈）** 的肩峰支，以及**後肋間動脈（posterior intercostal arteries）**的背支。
+**血液供應**來自：**Transverse cervical artery（橫頸動脈）** 的淺支、**Suprascapular artery（肩胛上動脈）** 的肩峰支，以及<strong>後肋間動脈（posterior intercostal arteries）</strong>的背支。
 
 ### Latissimus Dorsi（闊背肌）
 
 **Latissimus dorsi** 是一塊大而扁平的三角形肌肉，起於背部下方，向上逐漸變細，形成窄細的肌腱附著於肱骨前面（圖 2.36 至 2.39 和表 2.1）。因此，與該肌肉相關的運動包括**上肢的伸展（extension）**、**內收（adduction）** 和**內旋（medial rotation）**。Latissimus dorsi 也能**下壓肩部**，防止肩部向上移動。
 
-**Latissimus dorsi 由臂神經叢的胸背神經（thoracodorsal nerve）**支配。伴隨該神經的是**胸背動脈（thoracodorsal artery）**，是肌肉的主要血液供應。額外的小動脈來自後肋間動脈和腰動脈的背支。
+<strong>Latissimus dorsi 由臂神經叢的胸背神經（thoracodorsal nerve）</strong>支配。伴隨該神經的是**胸背動脈（thoracodorsal artery）**，是肌肉的主要血液供應。額外的小動脈來自後肋間動脈和腰動脈的背支。
 
 ### Levator Scapulae（提肩胛肌）
 
-**Levator scapulae** 是一塊細長的肌肉，從**上頸椎的橫突（transverse processes）**下降，附著於肩胛骨內側緣上部的**上角（superior angle）**（圖 2.37 和 2.39，以及表 2.1）。它**抬起肩胛骨**，並可協助其他肌肉使肩胛骨外側面向**下旋轉**。
+**Levator scapulae** 是一塊細長的肌肉，從<strong>上頸椎的橫突（transverse processes）</strong>下降，附著於肩胛骨內側緣上部的**上角（superior angle）**（圖 2.37 和 2.39，以及表 2.1）。它**抬起肩胛骨**，並可協助其他肌肉使肩胛骨外側面向**下旋轉**。
 
-**Levator scapulae 由 C3 和 C4 脊神經前支的分支**以及**背肩胛神經（dorsal scapular nerve）**支配，血液供應主要來自 **Transverse cervical artery（橫頸動脈）** 和 **Ascending cervical artery（升頸動脈）** 的分支。
+**Levator scapulae 由 C3 和 C4 脊神經前支的分支**以及<strong>背肩胛神經（dorsal scapular nerve）</strong>支配，血液供應主要來自 **Transverse cervical artery（橫頸動脈）** 和 **Ascending cervical artery（升頸動脈）** 的分支。
 
 ### Rhomboid Minor（小菱形肌）and Rhomboid Major（大菱形肌）
 
-兩塊 **Rhomboid 肌肉**位於 **Levator scapulae 的下方**（圖 2.39 和表 2.1）。**Rhomboid minor** 在 **Rhomboid major** 上方，是一小圓柱形肌肉，起自頸部的**項韌帶（ligamentum nuchae）**以及 **CVII 和 TI 椎骨的棘突**，附著於肩胛骨內側緣、**肩胛棘（spine of scapula）**根部對側。
+兩塊 **Rhomboid 肌肉**位於 **Levator scapulae 的下方**（圖 2.39 和表 2.1）。**Rhomboid minor** 在 **Rhomboid major** 上方，是一小圓柱形肌肉，起自頸部的<strong>項韌帶（ligamentum nuchae）</strong>以及 **CVII 和 TI 椎骨的棘突**，附著於肩胛骨內側緣、<strong>肩胛棘（spine of scapula）</strong>根部對側。
 
 較大的 **Rhomboid major** 起自**上位胸椎的棘突**，附著於 **Rhomboid minor 下方的肩胛骨內側緣**。
 
@@ -642,7 +642,7 @@ Sacrum 上方與 **LV** 形成關節，下方與 **coccyx** 形成關節。兩�
 
 ## Deep Group of Back Muscles（背部肌肉深層群）
 
-背部深層或內在肌肉從**骨盆（pelvis）**延伸至**顱骨（skull）**，由**脊神經後支的節段性分支**支配。它們包括：
+背部深層或內在肌肉從<strong>骨盆（pelvis）</strong>延伸至**顱骨（skull）**，由**脊神經後支的節段性分支**支配。它們包括：
 
 - **頭和頸的伸展和旋轉肌**：**Splenius capitis（頭棘肌）** 和 **Splenius cervicis（頸棘肌）**（spinotransversales 肌肉）
 - **脊柱的伸展和旋轉肌**：**Erector spinae（豎脊肌）** 和 **Transversospinales（橫突棘肌）**
@@ -663,10 +663,10 @@ Sacrum 上方與 **LV** 形成關節，下方與 **coccyx** 形成關節。兩�
 **Latissimus dorsi** 和 **Serratus posterior inferior** 肌肉的內側附著部與胸腰筋膜交織。在**腰椎區域**，胸腰筋膜由三層組成：
 
 - **後層（Posterior layer）**：厚實，附著於腰椎和骶椎棘突以及棘上韌帶——從這些附著部向外延伸覆蓋 **Erector spinae**
-- **中層（Middle layer）**：內側附著於腰椎橫突尖和肋間韌帶；下方附著於**髂嵴（iliac crest）**；上方附著於**第十二肋骨（rib XII）**下緣
-- **前層（Anterior layer）**：覆蓋**腰方肌（Quadratus lumborum）**前面（後腹壁的肌肉），內側附著於腰椎橫突；下方附著於髂嵴；上方形成**外側弓狀韌帶（lateral arcuate ligament）**供橫膈附著
+- **中層（Middle layer）**：內側附著於腰椎橫突尖和肋間韌帶；下方附著於**髂嵴（iliac crest）**；上方附著於<strong>第十二肋骨（rib XII）</strong>下緣
+- **前層（Anterior layer）**：覆蓋<strong>腰方肌（Quadratus lumborum）</strong>前面（後腹壁的肌肉），內側附著於腰椎橫突；下方附著於髂嵴；上方形成<strong>外側弓狀韌帶（lateral arcuate ligament）</strong>供橫膈附著
 
-胸腰筋膜的**後層和中層在 Erector spinae 外側緣會合**（圖 2.42）。在 **Quadratus lumborum** 外側緣，前層與它們會合，形成**腹壁橫肌（Transversus abdominis）**的腱膜起點。
+胸腰筋膜的**後層和中層在 Erector spinae 外側緣會合**（圖 2.42）。在 **Quadratus lumborum** 外側緣，前層與它們會合，形成<strong>腹壁橫肌（Transversus abdominis）</strong>的腱膜起點。
 
 ---
 
@@ -738,7 +738,7 @@ Erector spinae 肌肉的三個柱子：
 
 ### Levatores Costarum（肋提肌）
 
-**Levatores costarum** 分為**短肌（short）**和**長肌（long）**（圖 2.45）。它們起於**橫突**，向上外側附著於肋骨。
+**Levatores costarum** 分為<strong>短肌（short）</strong>和**長肌（long）**（圖 2.45）。它們起於**橫突**，向上外側附著於肋骨。
 
 ---
 

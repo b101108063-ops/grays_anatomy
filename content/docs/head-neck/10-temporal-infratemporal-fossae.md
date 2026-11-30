@@ -301,7 +301,7 @@ Maxilla 的 **posterior surface** 構成 infratemporal fossa 的前壁（圖 8.1
 >
 > **Inferior alveolar nerve** 麻醉是牙科最廣泛執行的局部麻醉之一。此神經是 **mandibular nerve [V3]** 最大的分支之一，攜帶牙齒及下頜骨的感覺分支，並接收大部分下頜骨皮膚的感覺資訊。
 >
-> 麻醉操作：針頭置於口腔內，**fauces 前弓（palatoglossal arch）**外側，沿下頜支內側面向下頜支下三分之一的前緣前進，使麻醉劑沉積於此區域。也可根據需要麻醉**infra-orbital nerve** 及 **buccal nerve**。
+> 麻醉操作：針頭置於口腔內，<strong>fauces 前弓（palatoglossal arch）</strong>外側，沿下頜支內側面向下頜支下三分之一的前緣前進，使麻醉劑沉積於此區域。也可根據需要麻醉**infra-orbital nerve** 及 **buccal nerve**。
 
 ---
 
@@ -415,7 +415,7 @@ Tympanic nerve 重新進入顳骨，通過位於 jugular foramen 與 carotid can
 - **內壁**：腭骨外側面
 - **後壁及頂壁**：蝶骨部分
 
-構成 **pterygopalatine fossa** 的蝶骨部分是**翼突（pterygoid process）**的前上表面（圖 8.150）。此表面有兩個大孔：
+構成 **pterygopalatine fossa** 的蝶骨部分是<strong>翼突（pterygoid process）</strong>的前上表面（圖 8.150）。此表面有兩個大孔：
 - **Foramen rotundum**（圓孔）— **maxillary nerve [V2]** 由此通過
 - **Pterygoid canal**（翼管）— 含有來自 **greater petrosal nerve** 及 **deep petrosal nerve** 的交感纖維
 

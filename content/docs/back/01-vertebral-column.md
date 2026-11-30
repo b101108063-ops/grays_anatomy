@@ -47,7 +47,7 @@ weight: 1
 
 ### 椎弓（Vertebral Arch）
 
-- 由一對**椎弓根（Pedicle）**和一對**椎板（Lamella）**組成
+- 由一對<strong>椎弓根（Pedicle）</strong>和一對<strong>椎板（Lamella）</strong>組成
 - 椎弓根連接椎體與椎板
 
 ### 椎孔（Vertebral Foramen）
@@ -113,7 +113,7 @@ weight: 1
 - 由 5 節骶椎**融合**而成的三角形骨
 - 上方與 L5 相關節（腰骶關節）
 - 下方與尾骨相關節
-- 兩側有**耳狀面（Auricular Surface）**與髂骨形成骶髂關節
+- 兩側有<strong>耳狀面（Auricular Surface）</strong>與髂骨形成骶髂關節
 - 前面（骨盆面）有 4 對**骶前孔**
 - 後面有**骶正中嵴**、**骶管裂孔**
 

@@ -5,11 +5,11 @@ weight: 3
 
 ## 本章重點
 
-- **子宮（Uterus）**位於骨盆腔中央，呈前傾前屈位，主要韌帶為**主韌帶（cardinal ligament）**與**圓韌帶（broad ligament）**
-- **卵巢（Ovary）**血液供應來自**卵巢動脈（ovarian artery）**（主動脈）和**子宮動脈**卵巢支
-- **輸卵管（Uterine Tube）**分為間質部、峽部、壺腹部、漏斗部，**壺腹部**是宮外孕最常見部位
-- **陰道（Vagina）**前壁約 6–8 cm、後壁約 7–10 cm，子宮頸周圍形成**陰道穹（fornix）**
-- 子宮動脈是**髂內動脈（internal iliac artery）**的分支，從輸尿管**上方（前方）**跨過（water under the bridge）
+- <strong>子宮（Uterus）</strong>位於骨盆腔中央，呈前傾前屈位，主要韌帶為<strong>主韌帶（cardinal ligament）</strong>與**圓韌帶（broad ligament）**
+- <strong>卵巢（Ovary）</strong>血液供應來自**卵巢動脈（ovarian artery）**（主動脈）和**子宮動脈**卵巢支
+- <strong>輸卵管（Uterine Tube）</strong>分為間質部、峽部、壺腹部、漏斗部，**壺腹部**是宮外孕最常見部位
+- <strong>陰道（Vagina）</strong>前壁約 6–8 cm、後壁約 7–10 cm，子宮頸周圍形成**陰道穹（fornix）**
+- 子宮動脈是<strong>髂內動脈（internal iliac artery）</strong>的分支，從輸尿管<strong>上方（前方）</strong>跨過（water under the bridge）
 
 ---
 
@@ -44,13 +44,13 @@ weight: 3
 | **主韌帶**（Mackenrodt's ligament） | Cardinal Ligament / Transverse Cervical Ligament | 子宮頸 / 陰道上部外側 | 盆腔側壁（肛門提肌腱弓） | **最重要的支撐韌帶**，防止子宮脫垂 |
 | **骶子宮韌帶** | Uterosacral Ligament | 子宮頸後外側 | 骶骨前面 | 把子宮頸往後拉，協助維持子宮前傾前屈 |
 
-> **臨床重點**：**主韌帶（Cardinal Ligament）**是防止子宮脫垂的最重要結構，包含子宮動脈、靜脈與神經。
+> **臨床重點**：<strong>主韌帶（Cardinal Ligament）</strong>是防止子宮脫垂的最重要結構，包含子宮動脈、靜脈與神經。
 
 ### 子宮的血液供應
 
 | 血管 | 來源 | 說明 |
 |------|------|------|
-| **子宮動脈（Uterine Artery）** | 髂內動脈（Internal Iliac Artery） | 從**輸尿管（ureter）**上方橫向跨過（輸尿管在下方），交叉點約在子宮頸外側 2 cm，此處稱**輸尿管隧道（ureteric tunnel）** |
+| **子宮動脈（Uterine Artery）** | 髂內動脈（Internal Iliac Artery） | 從<strong>輸尿管（ureter）</strong>上方橫向跨過（輸尿管在下方），交叉點約在子宮頸外側 2 cm，此處稱**輸尿管隧道（ureteric tunnel）** |
 | **卵巢動脈（Ovarian Artery）** | 主動脈（Abdominal Aorta） | 經卵巢懸韌帶進入卵巢，與子宮動脈吻合 |
 
 > ⚠️ **解剖危險區**：子宮動脈與輸尿管在**子宮頸外側約 2 cm** 處交叉，子宮切除術時需小心避免損傷輸尿管。
@@ -87,7 +87,7 @@ weight: 3
 ### 功能
 
 - **排卵（Ovulation）**：每月釋放成熟卵子
-- **內分泌**：分泌**雌激素（estrogen）**與**黃體素（progesterone）**
+- **內分泌**：分泌<strong>雌激素（estrogen）</strong>與**黃體素（progesterone）**
 
 ---
 
@@ -130,7 +130,7 @@ weight: 3
 | **後穹** | Posterior Fornix | **最深**，可經此進行盆腔穿刺（culdocentesis） |
 | **左/右穹** | Lateral Fornices | 臨床上較少單獨提及 |
 
-> **後穹（Posterior Fornix）**是盆腔最低點之一，腹腔積液（如血液）首先積聚於此，是陰道檢查或穿刺的重要途徑。
+> <strong>後穹（Posterior Fornix）</strong>是盆腔最低點之一，腹腔積液（如血液）首先積聚於此，是陰道檢查或穿刺的重要途徑。
 
 ### 陰道的血液供應
 

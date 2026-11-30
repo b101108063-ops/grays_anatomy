@@ -736,12 +736,12 @@ Palatopharyngeus 除了上提咽部外，亦參與封閉口咽峽——下壓軟
 
 ### 聲門與前庭的調控
 
-**聲門裂（rima glottidis）**與**前庭裂（rima vestibuli）**可透過**杓狀軟骨（arytenoid cartilages）**及其相關**纖維彈性膜（fibro-elastic membranes）**的運動來開啟與關閉，主要作用包括：
+<strong>聲門裂（rima glottidis）</strong>與<strong>前庭裂（rima vestibuli）</strong>可透過<strong>杓狀軟骨（arytenoid cartilages）</strong>及其相關<strong>纖維彈性膜（fibro-elastic membranes）</strong>的運動來開啟與關閉，主要作用包括：
 
-- 作用於**環杓關節（crico-arytenoid joint）**與**環甲關節（cricothyroid joint）**
-- 調整**會厭（epiglottis）**與**杓狀軟骨**之間的距離
+- 作用於<strong>環杓關節（crico-arytenoid joint）</strong>與**環甲關節（cricothyroid joint）**
+- 調整<strong>會厭（epiglottis）</strong>與**杓狀軟骨**之間的距離
 - 直接牽拉**聲韌帶（vocal ligaments）**
-- 將與**方形膜（quadrangular membranes）**及**前庭韌帶（vestibular ligaments）**相關的軟組織推向中線
+- 將與<strong>方形膜（quadrangular membranes）</strong>及<strong>前庭韌帶（vestibular ligaments）</strong>相關的軟組織推向中線
 
 ---
 
@@ -750,17 +750,17 @@ Palatopharyngeus 除了上提咽部外，亦參與封閉口咽峽——下壓軟
 | **肌肉** | **起點** | **止點** | **神經支配** | **功能** |
 |---|---|---|---|---|
 | **環甲肌（Cricothyroid）** | 環狀軟骨弓（arch of cricoid cartilage）前外側面 | 斜部：甲狀軟骨下角（inferior horn of thyroid cartilage）；直部：甲狀軟骨板（lamina of thyroid cartilage）下緣 | **喉上神經外支（External branch of superior laryngeal nerve）**，來自迷走神經 [X] | 向前向下拉動甲狀軟骨；使甲狀軟骨在環甲關節處旋轉——拉長**聲帶（vocal folds）** |
-| **環杓後肌（Posterior crico-arytenoid）** | 環狀軟骨板（lamina of cricoid cartilage）後面橢圓形凹陷 | 杓狀軟骨肌突（muscular process of arytenoid cartilage）後面 | **迷走神經 [X] 喉返神經分支（Recurrent laryngeal branch）** | **外展（abduction）**並**外旋（external rotation）**杓狀軟骨。環杓後肌是**聲帶的主要外展肌**，也是**聲門裂的主要開啟肌** |
-| **環杓側肌（Lateral crico-arytenoid）** | 環狀軟骨弓（arch of cricoid cartilage）上面 | 杓狀軟骨肌突（muscular process of arytenoid cartilage）前面 | **迷走神經 [X] 喉返神經分支** | **內旋（internal rotation）**杓狀軟骨；使聲帶**內收（adduction）** |
+| **環杓後肌（Posterior crico-arytenoid）** | 環狀軟骨板（lamina of cricoid cartilage）後面橢圓形凹陷 | 杓狀軟骨肌突（muscular process of arytenoid cartilage）後面 | **迷走神經 [X] 喉返神經分支（Recurrent laryngeal branch）** | <strong>外展（abduction）</strong>並<strong>外旋（external rotation）</strong>杓狀軟骨。環杓後肌是**聲帶的主要外展肌**，也是**聲門裂的主要開啟肌** |
+| **環杓側肌（Lateral crico-arytenoid）** | 環狀軟骨弓（arch of cricoid cartilage）上面 | 杓狀軟骨肌突（muscular process of arytenoid cartilage）前面 | **迷走神經 [X] 喉返神經分支** | <strong>內旋（internal rotation）</strong>杓狀軟骨；使聲帶**內收（adduction）** |
 | **杓橫肌（Transverse arytenoid）** | 杓狀軟骨後面外側緣 | 對側杓狀軟骨後面外側緣 | **迷走神經 [X] 喉返神經分支** | 使兩側杓狀軟骨**內收（adduction）** |
-| **杓斜肌（Oblique arytenoid）** | 杓狀軟骨肌突（muscular process）後面 | 鄰近杓狀軟骨尖（apex of arytenoid cartilage）後面 | **迷走神經 [X] 喉返神經分支** | **喉入口（laryngeal inlet）**的括約肌；延伸至**杓會厭襞（ary-epiglottic fold）** |
+| **杓斜肌（Oblique arytenoid）** | 杓狀軟骨肌突（muscular process）後面 | 鄰近杓狀軟骨尖（apex of arytenoid cartilage）後面 | **迷走神經 [X] 喉返神經分支** | <strong>喉入口（laryngeal inlet）</strong>的括約肌；延伸至**杓會厭襞（ary-epiglottic fold）** |
 | **甲杓肌（Thyro-arytenoid）** | 甲狀軟骨角（thyroid angle）及其鄰近**環甲韌帶（cricothyroid ligament）** | 杓狀軟骨前外側面；部分纖維繼續沿杓會厭襞至會厭外側緣 | **迷走神經 [X] 喉返神經分支** | 前庭及喉入口的**括約肌** |
-| **聲帶肌（Vocalis）** | 杓狀軟骨聲突（vocal process of arytenoid cartilage）外側面 | 聲韌帶及甲狀軟骨角 | **迷走神經 [X] 喉返神經分支** | 調整**聲帶（vocal folds）**張力 |
+| **聲帶肌（Vocalis）** | 杓狀軟骨聲突（vocal process of arytenoid cartilage）外側面 | 聲韌帶及甲狀軟骨角 | **迷走神經 [X] 喉返神經分支** | 調整<strong>聲帶（vocal folds）</strong>張力 |
 
 ---
 
 ### Cricothyroid Muscles（環甲肌）
-扇形的**環甲肌**附著於**環狀軟骨（cricoid cartilage）**弓的前外側面，向上後方擴展附著於**甲狀軟骨（thyroid cartilage）**。
+扇形的**環甲肌**附著於<strong>環狀軟骨（cricoid cartilage）</strong>弓的前外側面，向上後方擴展附著於**甲狀軟骨（thyroid cartilage）**。
 
 每塊肌肉分為兩部分：
 
@@ -769,21 +769,21 @@ Palatopharyngeus 除了上提咽部外，亦參與封閉口咽峽——下壓軟
 
 環甲肌運動**環甲關節**，將**甲狀軟骨**向前拉，相對於**環狀軟骨**向下旋轉。這些動作會**拉長聲帶（vocal folds）**。
 
-> **臨床重點**：環甲肌是唯一由**喉上神經分支（superior laryngeal branches）**支配的喉內在肌。所有其他內在肌均由**喉返神經（recurrent laryngeal nerves）**支配。
+> **臨床重點**：環甲肌是唯一由<strong>喉上神經分支（superior laryngeal branches）</strong>支配的喉內在肌。所有其他內在肌均由<strong>喉返神經（recurrent laryngeal nerves）</strong>支配。
 
 ---
 
 ### Posterior Crico-arytenoid Muscles（環杓後肌）
 左、右各一。每塊肌肉的纖維起於**環狀軟骨板**後方的大淺凹陷，向上外側走行，匯聚於**杓狀軟骨**的肌突。
 
-環杓後肌**外展（abduct）**並**外旋（externally/laterally rotate）****杓狀軟骨**，從而打開**聲門裂（rima glottidis）**。這些肌肉是**聲帶的主要外展肌**。由**迷走神經 [X] 喉返神經分支**支配。
+環杓後肌<strong>外展（abduct）</strong>並**外旋（externally/laterally rotate）** **杓狀軟骨**，從而打開**聲門裂（rima glottidis）**。這些肌肉是**聲帶的主要外展肌**。由**迷走神經 [X] 喉返神經分支**支配。
 
 ---
 
 ### Lateral Crico-arytenoid Muscles（環杓側肌）
 兩側的**環杓側肌**起於**環狀軟骨弓**上面，向後上走行，附著於**杓狀軟骨**的肌突。
 
-環杓側肌**內旋（internally rotate）****杓狀軟骨**，使**聲帶內收（adducted/closed）**。由**迷走神經 [X] 喉返神經分支**支配。
+環杓側肌**內旋（internally rotate）** **杓狀軟骨**，使**聲帶內收（adducted/closed）**。由**迷走神經 [X] 喉返神經分支**支配。
 
 ---
 
@@ -807,7 +807,7 @@ Palatopharyngeus 除了上提咽部外，亦參與封閉口咽峽——下壓軟
 ---
 
 ### Thyro-arytenoid Muscles（甲杓肌）
-兩塊**甲杓肌**闊而扁平，位於喉部**纖維彈性膜**及**喉室（laryngeal ventricles）**與**喉囊（saccules）**外側。每塊肌肉起於甲狀軟骨角下半分，沿一垂直線至鄰近**環甲韌帶**外面，止於杓狀軟骨前外側面。部分纖維可繼續進入**杓會厭襞**並到達**會厭**外側緣——這些纖維構成肌肉的**甲狀會厭部**。
+兩塊**甲杓肌**闊而扁平，位於喉部**纖維彈性膜**及<strong>喉室（laryngeal ventricles）</strong>與<strong>喉囊（saccules）</strong>外側。每塊肌肉起於甲狀軟骨角下半分，沿一垂直線至鄰近**環甲韌帶**外面，止於杓狀軟骨前外側面。部分纖維可繼續進入**杓會厭襞**並到達**會厭**外側緣——這些纖維構成肌肉的**甲狀會厭部**。
 
 因為**甲杓肌**寬闊且位於**方形膜**外側，它們透過將軟組織（中線側）推向中線而起前庭的**括約肌**作用。這些肌肉也透過同時向前拉杓狀軟骨並向前拉會厭靠近杓狀軟骨來**收窄喉入口**。
 
@@ -839,7 +839,7 @@ Palatopharyngeus 除了上提咽部外，亦參與封閉口咽峽——下壓軟
 - **聲帶內收並振動**，空氣被迫通過封閉的聲門裂
 - **前庭**：開放
 
-發聲時，**杓狀軟骨**與**聲帶****內收**，空氣被迫通過封閉的**聲門裂**。這個動作使**聲帶**相互振動而產生聲音，然後可由氣道上部及口腔來調節。**聲帶**張力可由**聲帶肌**與**環甲肌**調整。
+發聲時，**杓狀軟骨**與**聲帶** **內收**，空氣被迫通過封閉的**聲門裂**。這個動作使**聲帶**相互振動而產生聲音，然後可由氣道上部及口腔來調節。**聲帶**張力可由**聲帶肌**與**環甲肌**調整。
 
 #### Effort Closure（用力閉氣）
 - **聲帶**與**前庭襞**：內收
@@ -853,7 +853,7 @@ Palatopharyngeus 除了上提咽部外，亦參與封閉口咽峽——下壓軟
 - **喉部**：向上向前移動
 - **會厭**：向下擺動至杓狀軟骨
 
-吞嚥時，**聲門裂、前庭裂、前庭**關閉，**喉入口**變窄。此外，**喉**向上向前移動。這個動作使**會厭**向下擺動靠近**杓狀軟骨**，有效縮小或關閉**喉入口**。喉向上向前的移動也打開了**食道**——食道附著於**環狀軟骨板**後面。所有這些動作共同防止固體和液體進入氣道，並促進它們通過**梨狀窩（piriform fossae）**進入**食道**。
+吞嚥時，**聲門裂、前庭裂、前庭**關閉，**喉入口**變窄。此外，**喉**向上向前移動。這個動作使**會厭**向下擺動靠近**杓狀軟骨**，有效縮小或關閉**喉入口**。喉向上向前的移動也打開了**食道**——食道附著於**環狀軟骨板**後面。所有這些動作共同防止固體和液體進入氣道，並促進它們通過<strong>梨狀窩（piriform fossae）</strong>進入**食道**。
 
 ---
 
@@ -866,7 +866,7 @@ Palatopharyngeus 除了上提咽部外，亦參與封閉口咽峽——下壓軟
 
 在緊急情況下，可通過簡單觸診辨識**環甲韌帶（cricothyroid ligament）**，並插入小針頭建立氣道——這個步驟稱為**環甲軟骨切開術（cricothyrotomy）**。
 
-典型氣管切開術在手術室進行。於頸部前下方三分之一處做小橫切口，將**帶狀肌（strap muscles）**向外側牽開，氣管即可輕易顯露。偶爾需要切斷甲狀腺峽部。於第二、三氣管環做一切口，插入小型氣管切開導管。
+典型氣管切開術在手術室進行。於頸部前下方三分之一處做小橫切口，將<strong>帶狀肌（strap muscles）</strong>向外側牽開，氣管即可輕易顯露。偶爾需要切斷甲狀腺峽部。於第二、三氣管環做一切口，插入小型氣管切開導管。
 
 長期氣管切開的患者因空氣不通過聲帶而無法發聲。
 
@@ -884,16 +884,16 @@ Palatopharyngeus 除了上提咽部外，亦參與封閉口咽峽——下壓軟
 
 ### Vessels（血管）
 #### Arteries（動脈）
-喉的主要血供來自**甲狀子上動脈（superior laryngeal artery）**與**甲狀舌下動脈（inferior laryngeal artery）**：
+喉的主要血供來自<strong>甲狀子上動脈（superior laryngeal artery）</strong>與**甲狀舌下動脈（inferior laryngeal artery）**：
 
-- **甲狀子上動脈**：起於甲狀軟骨上緣附近，來自**甲狀上動脈（superior thyroid artery）**（**頸外動脈 external carotid artery** 的分支），伴隨**喉上神經內支（internal branch of superior laryngeal nerve）**穿過**甲狀舌骨膜（thyrohyoid membrane）**到達喉部
-- **甲狀舌下動脈**：起於**鎖骨下 artery** 的**甲狀頸幹（thyrocervical trunk）**的**甲狀下動脈（inferior thyroid artery）**分支，在頸部低位，與**喉返神經（recurrent laryngeal nerve）**一起上行於**食道**與**氣管**之間的溝中——穿過**下咽縮肌（inferior constrictor muscle of pharynx）**邊緣進入喉部
+- **甲狀子上動脈**：起於甲狀軟骨上緣附近，來自**甲狀上動脈（superior thyroid artery）**（**頸外動脈 external carotid artery** 的分支），伴隨<strong>喉上神經內支（internal branch of superior laryngeal nerve）</strong>穿過<strong>甲狀舌骨膜（thyrohyoid membrane）</strong>到達喉部
+- **甲狀舌下動脈**：起於**鎖骨下 artery** 的<strong>甲狀頸幹（thyrocervical trunk）</strong>的<strong>甲狀下動脈（inferior thyroid artery）</strong>分支，在頸部低位，與<strong>喉返神經（recurrent laryngeal nerve）</strong>一起上行於**食道**與**氣管**之間的溝中——穿過<strong>下咽縮肌（inferior constrictor muscle of pharynx）</strong>邊緣進入喉部
 
 #### Veins（靜脈）
 引流喉部的靜脈與動脈伴行：
 
-- **甲狀子上靜脈（Superior laryngeal veins）**注入**甲狀上靜脈（superior thyroid veins）**，再流入**內頸靜脈（internal jugular veins）**
-- **甲狀舌下靜脈（Inferior laryngeal veins）**注入**甲狀下靜脈（inferior thyroid veins）**，再流入**左頭臂靜脈（left brachiocephalic vein）**
+- <strong>甲狀子上靜脈（Superior laryngeal veins）</strong>注入**甲狀上靜脈（superior thyroid veins）**，再流入**內頸靜脈（internal jugular veins）**
+- <strong>甲狀舌下靜脈（Inferior laryngeal veins）</strong>注入**甲狀下靜脈（inferior thyroid veins）**，再流入**左頭臂靜脈（left brachiocephalic vein）**
 
 #### Lymphatics（淋巴）
 淋巴引流分為聲帶上下兩個區域：
@@ -904,7 +904,7 @@ Palatopharyngeus 除了上提咽部外，亦參與封閉口咽峽——下壓軟
 ---
 
 ### Nerves（神經）
-喉的感覺與運動神經支配來自迷走神經 [X] 的兩個分支——**喉上神經（superior laryngeal nerves）**與**喉返神經（recurrent laryngeal nerves）**。
+喉的感覺與運動神經支配來自迷走神經 [X] 的兩個分支——<strong>喉上神經（superior laryngeal nerves）</strong>與**喉返神經（recurrent laryngeal nerves）**。
 
 #### Superior Laryngeal Nerves（喉上神經）
 **喉上神經**起源於頸部高位的**下迷走神經節（inferior vagal ganglion）**。每側，神經沿**內頸動脈**內側下降，在**舌骨大角**上方水平分為內支與外支：
@@ -918,4 +918,4 @@ Palatopharyngeus 除了上提咽部外，亦參與封閉口咽峽——下壓軟
 - 支配**聲帶水平以下**喉腔的感覺
 - 支配除**環甲肌**外所有**喉內在肌**的運動
 
-左側喉返神經起源於胸腔，右側起源於頸根部。兩側神經通常在頸部上行於**食道**與**氣管**之間的溝中，穿過**下咽縮肌**邊緣進入喉部。它們可能經甲狀腺**外側韌帶（lateral ligament）**的內側、外側或穿過該韌帶——此韌帶將甲狀腺附著於氣管及環狀軟骨下部。
+左側喉返神經起源於胸腔，右側起源於頸根部。兩側神經通常在頸部上行於**食道**與**氣管**之間的溝中，穿過**下咽縮肌**邊緣進入喉部。它們可能經甲狀腺<strong>外側韌帶（lateral ligament）</strong>的內側、外側或穿過該韌帶——此韌帶將甲狀腺附著於氣管及環狀軟骨下部。

@@ -10,7 +10,7 @@ weight: 0
 
 ## 關於這本書
 
-Gray's Anatomy for Students 是一本以**人體分區（Regional Approach）**為編排原則的解剖學教材，適合醫學生、牙醫學生及所有健康相關科系學生使用。
+Gray's Anatomy for Students 是一本以<strong>人體分區（Regional Approach）</strong>為編排原則的解剖學教材，適合醫學生、牙醫學生及所有健康相關科系學生使用。
 
 全書分為七大區塊：
 

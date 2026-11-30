@@ -13,7 +13,7 @@ weight: 5
 
 ## 概述
 
-**表面解剖學（Surface Anatomy）**是研究人體表面特徵與深層結構之間關係的學科。掌握表面解剖對於**病史採集（疼痛位置的描述）**、**身體檢查（觸診和叩診）**、**侵入性操作（穿刺、注射、放置引流管）**以及**醫學影像的解讀**都至關重要。本章將系統回顧全身重要的表面解剖標誌。
+<strong>表面解剖學（Surface Anatomy）</strong>是研究人體表面特徵與深層結構之間關係的學科。掌握表面解剖對於**病史採集（疼痛位置的描述）**、**身體檢查（觸診和叩診）**、<strong>侵入性操作（穿刺、注射、放置引流管）</strong>以及**醫學影像的解讀**都至關重要。本章將系統回顧全身重要的表面解剖標誌。
 
 ---
 
@@ -29,7 +29,7 @@ weight: 5
 | **眶下孔** | Infraorbital Foramen | 眶下緣下方 | 眶下神經（V2） |
 | **頦孔** | Mental Foramen | 下頜骨體部 | 頦神經（V3） |
 
-**臨床應用**：這些孔洞是進行**三叉神經阻斷（Trigeminal Nerve Block）**的常用部位，可用於面部疼痛治療或手術麻醉。
+**臨床應用**：這些孔洞是進行<strong>三叉神經阻斷（Trigeminal Nerve Block）</strong>的常用部位，可用於面部疼痛治療或手術麻醉。
 
 ### 1.2 下頜骨重要標誌
 
@@ -107,7 +107,7 @@ weight: 5
 > **臨床應用（Clinical Correlation）**
 >
 > **乳房自我檢查的表面標誌**：
-> - 乳房外上象限是**乳癌（Breast Cancer）**最常見的位置
+> - 乳房外上象限是<strong>乳癌（Breast Cancer）</strong>最常見的位置
 > - 乳頭和乳暈位於約第4肋間
 > - 乳房尾葉（Tail of Spence）延伸至腋窩
 >
@@ -143,7 +143,7 @@ weight: 5
 
 ### 3.2 麥氏點（McBurney's Point）
 
-**麥氏點（McBurney's Point）**是臨床上定位**闌尾（Appendix）**的重要表面標誌：
+<strong>麥氏點（McBurney's Point）</strong>是臨床上定位<strong>闌尾（Appendix）</strong>的重要表面標誌：
 
 | 特性 | 說明 |
 |------|------|
@@ -162,7 +162,7 @@ weight: 5
 - 位於腹股溝韌帶上方
 - 男性：包含精索
 - 女性：包含圓韌帶
-- **腹股溝疝氣（Inguinal Hernia）**的發生部位
+- <strong>腹股溝疝氣（Inguinal Hernia）</strong>的發生部位
 
 > **臨床應用（Clinical Correlation）**
 >
@@ -280,7 +280,7 @@ weight: 5
 > - 右側鎖骨下靜脈穿刺：氣管右側緣與鎖骨交界處
 > - 超聲波導引可提高成功率、降低併發症
 >
-> **脊椎麻醉（Spinal Anesthesia）**的應用：
+> <strong>脊椎麻醉（Spinal Anesthesia）</strong>的應用：
 > - 下腹部、下肢手術常用
 > - 藥物注入蛛網膜下腔（L2-L3以下）
 > - 需確認脊椎解剖位置

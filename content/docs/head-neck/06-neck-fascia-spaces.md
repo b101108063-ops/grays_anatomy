@@ -212,25 +212,25 @@ weight: 8
 
 ### Fascia of the Neck（頸部筋膜）
 #### Prevertebral Fascia（椎前筋膜）
-**椎前筋膜**在外側持續附著於**乳突process**；並向後沿**上項線（superior nuchal line）**延伸，終止於**枕外粗隆（external occipital protuberance）**，在此處與對側的同名結構相連。
+**椎前筋膜**在外側持續附著於**乳突process**；並向後沿<strong>上項線（superior nuchal line）</strong>延伸，終止於**枕外粗隆（external occipital protuberance）**，在此處與對側的同名結構相連。
 
 前方，**椎前筋膜**附著於**C I 至 C VII 椎骨**的橫突與椎體前方表面。
 
 > **臨床重點**：椎前筋膜在橫突附著點之間通過時具有獨特性。在此位置，它分裂為兩層，形成一個含疏鬆結締組織的縱向筋膜間隙，從顱底延伸至胸腔（圖 8.158 及 8.159）。
 
-**椎前筋膜**在頸部下區還有一個特殊變化：位於前外側的椎前筋膜從**前斜角肌（anterior scalene muscle）**與**中斜角肌（middle scalene muscle）**延伸，包繞**臂神經叢（brachial plexus）**與**鎖骨下動脈（subclavian artery）**，當這些結構進入腋窩時。此筋膜延伸即為**腋鞘（axillary sheath）**。
+**椎前筋膜**在頸部下區還有一個特殊變化：位於前外側的椎前筋膜從<strong>前斜角肌（anterior scalene muscle）</strong>與<strong>中斜角肌（middle scalene muscle）</strong>延伸，包繞<strong>臂神經叢（brachial plexus）</strong>與**鎖骨下動脈（subclavian artery）**，當這些結構進入腋窩時。此筋膜延伸即為**腋鞘（axillary sheath）**。
 
 #### Pretracheal Layer（氣管前層）
-**氣管前層**由包繞**氣管（trachea）**、**食道（esophagus）**及**甲狀腺（thyroid gland）**的筋膜集合組成（圖 8.158）。
+**氣管前層**由包繞**氣管（trachea）**、<strong>食道（esophagus）</strong>及<strong>甲狀腺（thyroid gland）</strong>的筋膜集合組成（圖 8.158）。
 
-前方為**氣管前筋膜（pretracheal fascia）**，位於**舌骨下肌（infrahyoid muscles）**後方，越過頸部並覆蓋氣管與甲狀腺。氣管前筋膜上方起於**舌骨（hyoid bone）**，下方終於上胸腔。側方，此筋膜包繞甲狀腺；更後方則與包繞食道的筋膜延續。
+前方為**氣管前筋膜（pretracheal fascia）**，位於<strong>舌骨下肌（infrahyoid muscles）</strong>後方，越過頸部並覆蓋氣管與甲狀腺。氣管前筋膜上方起於**舌骨（hyoid bone）**，下方終於上胸腔。側方，此筋膜包繞甲狀腺；更後方則與包繞食道的筋膜延續。
 
 > **臨床重點**：氣管前筋膜後方與咽相鄰的部分稱為**頰咽筋膜（buccopharyngeal fascia）**，將咽與椎前筋膜分開（圖 8.159）。頰咽筋膜上方起於顱底，與覆蓋食道的筋膜融合後繼續下行進入胸腔。
 
 #### Carotid Sheath（頸動脈鞘）
-每側**頸動脈鞘**為一柱狀筋膜，包繞**總頸動脈（common carotid artery）**、**內頸動脈（internal carotid artery）**、**內頸靜脈（internal jugular vein）**及**迷走神經（vagus nerve）**通過頸部（圖 8.158）。
+每側**頸動脈鞘**為一柱狀筋膜，包繞**總頸動脈（common carotid artery）**、**內頸動脈（internal carotid artery）**、<strong>內頸靜脈（internal jugular vein）</strong>及<strong>迷走神經（vagus nerve）</strong>通過頸部（圖 8.158）。
 
-頸動脈鞘由**封套層（investing layer）**、**椎前層（prevertebral layer）**及**氣管前層（pretracheal layer）**共同構成，但各層的貢獻程度不盡相同。
+頸動脈鞘由**封套層（investing layer）**、<strong>椎前層（prevertebral layer）</strong>及<strong>氣管前層（pretracheal layer）</strong>共同構成，但各層的貢獻程度不盡相同。
 
 ---
 
@@ -238,9 +238,9 @@ weight: 8
 頸部各層頸筋膜的排列將頸部分為四個縱向間室（圖 8.156）：
 
 - **第一間室**最大，包含其餘三個間室，為封套層所包繞的區域。
-- **第二間室**包含**脊椎（vertebral column）**及相關深層肌肉，位於椎前層內。
-- **第三間室（內臟間室，visceral compartment）**包含**咽（pharynx）**、**氣管**、**食道**及**甲狀腺**，由氣管前層包繞。
-- **第四間室（頸動脈鞘）**包含由顱底至胸腔的神經血管結構，鞘由其他頸筋膜共同構成。
+- **第二間室**包含<strong>脊椎（vertebral column）</strong>及相關深層肌肉，位於椎前層內。
+- <strong>第三間室（內臟間室，visceral compartment）</strong>包含**咽（pharynx）**、**氣管**、**食道**及**甲狀腺**，由氣管前層包繞。
+- <strong>第四間室（頸動脈鞘）</strong>包含由顱底至胸腔的神經血管結構，鞘由其他頸筋膜共同構成。
 
 ---
 
@@ -264,26 +264,26 @@ weight: 8
 ---
 
 ### Superficial Venous Drainage（淺層靜脈引流）
-頸部淺層靜脈引流主要依靠**頸外靜脈（external jugular vein）**與**頸前靜脈（anterior jugular vein）**（圖 8.160）。
+頸部淺層靜脈引流主要依靠<strong>頸外靜脈（external jugular vein）</strong>與**頸前靜脈（anterior jugular vein）**（圖 8.160）。
 
 #### External Jugular Veins（頸外靜脈）
-**頸外靜脈**於下頜角後方由**耳後靜脈（posterior auricular vein）**與**下頜後靜脈（retromandibular vein）**匯合而成：
+**頸外靜脈**於下頜角後方由<strong>耳後靜脈（posterior auricular vein）</strong>與<strong>下頜後靜脈（retromandibular vein）</strong>匯合而成：
 
 - **耳後靜脈**引流耳後及耳上的頭皮血液。
-- **下頜後靜脈**由**顳淺靜脈（superficial temporal vein）**與**上頜靜脈（maxillary vein）**在腮腺內匯合形成，下行至下頜角，分為前支與後支：後支與耳後靜脈匯合形成頸外靜脈，前支與面靜脈匯合形成**總面靜脈（common facial vein）**，深行成為內頸靜脈的支流。
+- **下頜後靜脈**由<strong>顳淺靜脈（superficial temporal vein）</strong>與<strong>上頜靜脈（maxillary vein）</strong>在腮腺內匯合形成，下行至下頜角，分為前支與後支：後支與耳後靜脈匯合形成頸外靜脈，前支與面靜脈匯合形成**總面靜脈（common facial vein）**，深行成為內頸靜脈的支流。
 
 頸外靜脈形成後，在淺筋膜中垂直下行於頸部，全程淺於**胸鎖乳突肌（sternocleidomastoid muscle）**，下行時斜行穿過此肌。
 
 到達頸下部、鎖骨上方、胸鎖乳突肌後方時，頸外靜脈穿破頸部筋膜封套層，經鎖骨深方進入**鎖骨下靜脈（subclavian vein）**。
 
-頸外靜脈沿線接收的支流包括**頸外後靜脈（posterior external jugular vein）**（引流頸後淺層）以及**橫頸靜脈（transverse cervical vein）**與**肩胛上靜脈（suprascapular vein）**（引流肩胛後區）。
+頸外靜脈沿線接收的支流包括**頸外後靜脈（posterior external jugular vein）**（引流頸後淺層）以及<strong>橫頸靜脈（transverse cervical vein）</strong>與**肩胛上靜脈（suprascapular vein）**（引流肩胛後區）。
 
 #### Anterior Jugular Veins（頸前靜脈）
 **頸前靜脈**變異較大且不一致，通常描述為引流頸部前面的血液（圖 8.160）。這對靜脈小靜脈起始，在舌骨上方或附近匯合。形成後，每側頸前靜脈沿頸部中線兩側下行。
 
 下方，在胸鎖乳突肌內側附著處附近，每側頸前靜脈穿破筋膜封套層進入鎖骨下靜脈。有時頸前靜脈可在頸外靜脈進入鎖骨下靜脈之前先注入頸外靜脈。
 
-左右頸前靜脈常互相交通，在胸骨上切跡區域由**頸靜脈弓（jugular venous arch）**連接。
+左右頸前靜脈常互相交通，在胸骨上切跡區域由<strong>頸靜脈弓（jugular venous arch）</strong>連接。
 
 ---
 
@@ -326,12 +326,12 @@ weight: 8
 
 ### Muscles（肌肉）
 #### Suprahyoid Muscles（舌骨上肌群）
-**舌骨上肌**位於舌骨上方，包括**莖突舌骨肌（stylohyoid）**、**二腹肌（digastric）**、**下頜舌骨肌（mylohyoid）**及**頦舌骨肌（geniohyoid）**。
+**舌骨上肌**位於舌骨上方，包括**莖突舌骨肌（stylohyoid）**、**二腹肌（digastric）**、<strong>下頜舌骨肌（mylohyoid）</strong>及**頦舌骨肌（geniohyoid）**。
 
 四對舌骨上肌與**頦下三角**及**下頜下三角**相關（圖 8.162）。它們從舌骨向上走行至顱骨或下頜骨，在吞嚥時上提舌骨。
 
 #### Infrahyoid Muscles（舌骨下肌群）
-**舌骨下肌**位於舌骨下方，包括**肩胛舌骨肌（omohyoid）**、**胸骨舌骨肌（sternohyoid）**、**甲狀舌骨肌（thyrohyoid）**及**胸骨甲狀肌（sternothyroid）**。它們附著於舌骨下方的結構，可下壓舌骨，並為舌骨上肌提供穩定的附著點。由於外觀似帶狀，故又稱「**strap muscles（帶狀肌）**」。
+**舌骨下肌**位於舌骨下方，包括**肩胛舌骨肌（omohyoid）**、**胸骨舌骨肌（sternohyoid）**、<strong>甲狀舌骨肌（thyrohyoid）</strong>及**胸骨甲狀肌（sternothyroid）**。它們附著於舌骨下方的結構，可下壓舌骨，並為舌骨上肌提供穩定的附著點。由於外觀似帶狀，故又稱「**strap muscles（帶狀肌）**」。
 
 ##### Stylohyoid（莖突舌骨肌）
 
@@ -349,13 +349,13 @@ weight: 8
 - 當下頜骨固定時，二腹肌上提舌骨。
 - 當舌骨固定時，二腹肌張口（下頜骨下降）。
 
-神經支配：後腹由**顏面神經 [VII]**支配；前腹由**三叉神經下頜分支 [V₃]**的**下頜舌骨神經**支配。
+神經支配：後腹由<strong>顏面神經 [VII]</strong>支配；前腹由<strong>三叉神經下頜分支 [V₃]</strong>的**下頜舌骨神經**支配。
 
 ##### Mylohyoid（下頜舌骨肌）
 
 位於二腹肌前腹上方，與對側伙伴共同構成**口腔底（floor of the mouth）**（圖 8.163）。起於**下頜骨內側面的下頜舌骨線**，止於**舌骨**，並與對側下頜舌骨肌的纖維融合。
 
-作用：支撐並上提口腔底；上提舌骨。神經支配：**三叉神經下頜分支 [V₃]**的下頜舌骨神經。
+作用：支撐並上提口腔底；上提舌骨。神經支配：<strong>三叉神經下頜分支 [V₃]</strong>的下頜舌骨神經。
 
 ##### Geniohyoid（頦舌骨肌）
 
@@ -367,7 +367,7 @@ weight: 8
 - 固定下頜骨 → 上提並前拉舌骨。
 - 固定舌骨 → 下拉並內收下頜骨。
 
-神經支配：由**C1前支**發出的分支，伴隨**舌下神經 [XII]**走行。
+神經支配：由**C1前支**發出的分支，伴隨<strong>舌下神經 [XII]</strong>走行。
 
 ##### Sternohyoid（胸骨舌骨肌）
 
@@ -398,9 +398,9 @@ weight: 8
 ---
 
 ### Vessels（血管）
-通過頸部前三角的血管包括**總頸動脈（common carotid arteries）**及其分支**頸外動脈（external carotid artery）**與**內頸動脈（internal carotid artery）**。這些血管供應頭頸部所有結構。
+通過頸部前三角的血管包括<strong>總頸動脈（common carotid arteries）</strong>及其分支<strong>頸外動脈（external carotid artery）</strong>與**內頸動脈（internal carotid artery）**。這些血管供應頭頸部所有結構。
 
-與此動脈系統相伴的是**內頸靜脈（internal jugular vein）**及其支流，接收頭頸部所有結構的血液。
+與此動脈系統相伴的是<strong>內頸靜脈（internal jugular vein）</strong>及其支流，接收頭頸部所有結構的血液。
 
 #### Carotid System（頸總動脈系統）
 ##### 總頸動脈（Common Carotid Arteries）
@@ -601,7 +601,7 @@ Ansa cervicalis 為源自 **cervical nerves C1 至 C3** 的神經纖維環，支
 
 #### 甲狀腺左葉與喉返神經
 
-甲狀腺左葉（left lobe of thyroid gland）的手術視野如圖 8.177 所示，甲狀腺腫大（goiter）被牽開以顯示其與**喉返神經（left recurrent laryngeal nerve）**的密切關係。
+甲狀腺左葉（left lobe of thyroid gland）的手術視野如圖 8.177 所示，甲狀腺腫大（goiter）被牽開以顯示其與<strong>喉返神經（left recurrent laryngeal nerve）</strong>的密切關係。
 
 > **臨床重點**：甲狀腺內的孤立結節可能是多結節性甲狀腺中的主結節，或可能是甲狀腺的孤立腫瘤。孤立腫瘤依其細胞形態可能分泌或不分泌甲狀腺素（thyroxine）。治療通常以手術切除為主。免疫性疾病可能影響甲狀腺，使其過度刺激而產生過量的甲狀腺素。這些疾病可能伴隨其他甲狀腺外的表現，包括眼球突出（exophthalmos）、脛前黏液水腫（pretibial myxedema）以及指甲變化。彌散性甲狀腺刺激的其他原因包括病毒性甲狀腺炎。某些疾病可能導致甲狀腺萎縮，使甲狀腺素分泌不足（黏液水腫，myxedema）。
 
@@ -639,11 +639,11 @@ Ansa cervicalis 為源自 **cervical nerves C1 至 C3** 的神經纖維環，支
 
 #### 後三角的頂
 
-後三角的頂由一層包繞胸鎖乳突肌和斜方肌的**頸筋膜封套層（investing layer of cervical fascia）**所構成。
+後三角的頂由一層包繞胸鎖乳突肌和斜方肌的<strong>頸筋膜封套層（investing layer of cervical fascia）</strong>所構成。
 
 #### 後三角的底
 
-後三角的底覆蓋著**椎前筋膜（prevertebral layer of cervical fascia）**；由上而下由**頭夾肌（splenius capitis）**、**提肩胛肌（levator scapulae）**以及後、中、前**斜角肌（scalene muscles）**組成。
+後三角的底覆蓋著**椎前筋膜（prevertebral layer of cervical fascia）**；由上而下由**頭夾肌（splenius capitis）**、<strong>提肩胛肌（levator scapulae）</strong>以及後、中、前<strong>斜角肌（scalene muscles）</strong>組成。
 
 #### 胸鎖乳突肌
 
@@ -653,12 +653,12 @@ Ansa cervicalis 為源自 **cervical nerves C1 至 C3** 的神經纖維環，支
 
 ### 後三角的肌肉
 
-許多肌肉參與形成頸部後三角的邊界與底部（表 8.15）。此外，**肩舌骨肌（omohyoid muscle）**在後三角的下部穿過，在消失於胸鎖乳突肌下方之前，先出現於前三角。它被包埋在頸筋膜封套層中，從外側向內側橫越後三角，繼續朝上方行走。它起於肩胛骨上緣、肩胛切跡（scapular notch）的內側，最終附著於舌骨體的下緣。它有兩個肌腹，由一個腱連接，腱由纖維帶固定於鎖骨：
+許多肌肉參與形成頸部後三角的邊界與底部（表 8.15）。此外，<strong>肩舌骨肌（omohyoid muscle）</strong>在後三角的下部穿過，在消失於胸鎖乳突肌下方之前，先出現於前三角。它被包埋在頸筋膜封套層中，從外側向內側橫越後三角，繼續朝上方行走。它起於肩胛骨上緣、肩胛切跡（scapular notch）的內側，最終附著於舌骨體的下緣。它有兩個肌腹，由一個腱連接，腱由纖維帶固定於鎖骨：
 
 - **上腹**位於前三角。
-- **下腹**橫越後三角，將其分為下方的小型**肩鎖三角（omoclavicular or subclavian triangle）**和上方較大的**枕三角（occipital triangle）**。
+- **下腹**橫越後三角，將其分為下方的小型<strong>肩鎖三角（omoclavicular or subclavian triangle）</strong>和上方較大的**枕三角（occipital triangle）**。
 
-肩舌骨肌由**頸袢（ansa cervicalis）**的分支支配（來自 C1 至 C3 的前分支），功能為下降舌骨。
+肩舌骨肌由<strong>頸袢（ansa cervicalis）</strong>的分支支配（來自 C1 至 C3 的前分支），功能為下降舌骨。
 
 ##### 表 8.15 — 與頸部後三角相關的肌肉
 
@@ -683,32 +683,32 @@ Ansa cervicalis 為源自 **cervical nerves C1 至 C3** 的神經纖維環，支
 
 在跨越胸鎖乳突肌後，頸外靜脈進入後三角並繼續垂直下行。在後三角的下部，頸外靜脈穿破頸筋膜封套層，注入**鎖骨下靜脈（subclavian vein）**。
 
-在穿越後三角期間，頸外靜脈的屬支包括**頸橫靜脈（transverse cervical veins）**、**肩胛上靜脈（suprascapular veins）**及**頸前靜脈（anterior jugular veins）**。
+在穿越後三角期間，頸外靜脈的屬支包括**頸橫靜脈（transverse cervical veins）**、<strong>肩胛上靜脈（suprascapular veins）</strong>及**頸前靜脈（anterior jugular veins）**。
 
 ---
 
 #### 鎖骨下動靜脈及其分支
 
-後三角境界內可見數條動靜脈。最大的是當其跨越後三角底部時的**鎖骨下動靜脈（subclavian artery）**的第三部分（圖 8.182）。
+後三角境界內可見數條動靜脈。最大的是當其跨越後三角底部時的<strong>鎖骨下動靜脈（subclavian artery）</strong>的第三部分（圖 8.182）。
 
 鎖骨下動靜脈的第一部分從前斜角肌的內側緣上升，右側來自**頭臂幹（brachiocephalic trunk）**，左側直接來自**主動脈弓（arch of the aorta）**。它有許多分支。
 
-鎖骨下動靜脈的第二部分在**前斜角肌（anterior scalene muscle）**與**中斜角肌（middle scalene muscle）**之間向外側行走，可能有一條分支從此發出。
+鎖骨下動靜脈的第二部分在<strong>前斜角肌（anterior scalene muscle）</strong>與<strong>中斜角肌（middle scalene muscle）</strong>之間向外側行走，可能有一條分支從此發出。
 
-鎖骨下動靜脈的第三部分從前斜角肌與中斜角肌之間穿出，跨越後三角的底部（圖 8.182）。它從前斜角肌的外側緣延伸至第一肋的外側緣，在該處成為**腋動靜脈（axillary artery）**並繼續進入上肢。
+鎖骨下動靜脈的第三部分從前斜角肌與中斜角肌之間穿出，跨越後三角的底部（圖 8.182）。它從前斜角肌的外側緣延伸至第一肋的外側緣，在該處成為<strong>腋動靜脈（axillary artery）</strong>並繼續進入上肢。
 
 可能有一條單一分支（**背側肩胛動靜脈（dorsal scapular artery）**）從鎖骨下動靜脈的第三部分發出。該分支向後外側行走，到達肩胛骨上角，沿肩胛骨內側緣在菱形肌後方下行。
 
 ##### 橫行頸動靜脈與肩胛上動靜脈
 
-另有兩條小動靜脈也跨越後三角底部，即**橫行頸動靜脈（transverse cervical artery）**和**肩胛上動靜脈（suprascapular artery）**（圖 8.182）。兩者皆為**甲狀骨幹（thyrocervical trunk）**的分支，而甲狀骨幹起源於鎖骨下動靜脈的第一部分。
+另有兩條小動靜脈也跨越後三角底部，即<strong>橫行頸動靜脈（transverse cervical artery）</strong>和**肩胛上動靜脈（suprascapular artery）**（圖 8.182）。兩者皆為<strong>甲狀骨幹（thyrocervical trunk）</strong>的分支，而甲狀骨幹起源於鎖骨下動靜脈的第一部分。
 
 橫行頸動靜脈從甲狀骨幹分出後，向外側並略向後穿過前斜角肌和臂神經叢前方，位於後三角底部的前方。到達斜方肌深面後，分為淺支和深支：
 
 - **淺支**沿斜方肌深面繼續行走。
 - **深支**沿肩胛骨內側緣的菱形肌深面繼續行走。
 
-肩胛上動靜脈也是甲狀骨幹的分支，略向下外側穿過後三角最下部，在鎖骨後方終止（圖 8.182）。接近肩胛骨時，它穿過**肩胛上橫韌帶（superior transverse scapular ligament）**上方，分布於肩胛骨後側的肌肉。
+肩胛上動靜脈也是甲狀骨幹的分支，略向下外側穿過後三角最下部，在鎖骨後方終止（圖 8.182）。接近肩胛骨時，它穿過<strong>肩胛上橫韌帶（superior transverse scapular ligament）</strong>上方，分布於肩胛骨後側的肌肉。
 
 ---
 
@@ -716,7 +716,7 @@ Ansa cervicalis 為源自 **cervical nerves C1 至 C3** 的神經纖維環，支
 
 所有前述動靜脈都有伴行靜脈。
 
-**鎖骨下靜脈（subclavian vein）**是腋靜脈的延續，始於第一肋的外側緣。當它跨越後三角時，**頸外靜脈**以及可能的**肩胛上靜脈**和**橫行頸靜脈**注入其中（圖 8.181）。它在胸鎖關節附近與頸內靜脈會合形成**頭臂靜脈（brachiocephalic vein）**。在後三角中，它位於鎖骨下動靜脈前方且略低，並通過前斜角肌前方。
+<strong>鎖骨下靜脈（subclavian vein）</strong>是腋靜脈的延續，始於第一肋的外側緣。當它跨越後三角時，**頸外靜脈**以及可能的**肩胛上靜脈**和**橫行頸靜脈**注入其中（圖 8.181）。它在胸鎖關節附近與頸內靜脈會合形成**頭臂靜脈（brachiocephalic vein）**。在後三角中，它位於鎖骨下動靜脈前方且略低，並通過前斜角肌前方。
 
 橫行頸靜脈和肩胛上靜脈與同名的動靜脈伴行。這些靜脈最終成為頸外靜脈或鎖骨下靜脈起始部的屬支。
 
@@ -724,11 +724,11 @@ Ansa cervicalis 為源自 **cervical nerves C1 至 C3** 的神經纖維環，支
 
 ### 後三角的神經
 
-有多種神經通過或位於後三角。包括**副神經 [XI]（accessory nerve [XI]）**、**頸神經叢（cervical plexus）**的分支、形成臂神經叢的成分以及臂神經叢的分支。
+有多種神經通過或位於後三角。包括**副神經 [XI]（accessory nerve [XI]）**、<strong>頸神經叢（cervical plexus）</strong>的分支、形成臂神經叢的成分以及臂神經叢的分支。
 
 #### 副神經
 
-副神經 [XI] 經由**頸靜脈孔（jugular foramen）**離開顱腔，向後下方下行至胸鎖乳突肌前緣。副神經 [XI] 穿過或穿過並支配胸鎖乳突肌後，繼續下行進入後三角（圖 8.183）。它以斜向下的方向穿越後三角，位於胸鎖乳突肌與斜方肌之間走行的頸筋膜封套層中。
+副神經 [XI] 經由<strong>頸靜脈孔（jugular foramen）</strong>離開顱腔，向後下方下行至胸鎖乳突肌前緣。副神經 [XI] 穿過或穿過並支配胸鎖乳突肌後，繼續下行進入後三角（圖 8.183）。它以斜向下的方向穿越後三角，位於胸鎖乳突肌與斜方肌之間走行的頸筋膜封套層中。
 
 當副神經 [XI] 到達斜方肌前緣時，繼續於斜方肌深面並支配該肌肉。副神經在穿越後三角時的淺層位置使其容易受傷。
 
@@ -749,9 +749,9 @@ Ansa cervicalis 為源自 **cervical nerves C1 至 C3** 的神經纖維環，支
 
 頸神經叢的肌支分布至多組肌肉。一個主要分支是**膈神經（phrenic nerve）**，支配橫膈的感覺和運動（圖 8.184）。它來自 C3 至 C5 的前支。繞過前斜角肌上外側緣後，神經繼續向下越過前斜角肌前面的椎前筋膜，進入胸廓（圖 8.185）。當神經在頸部下降時，被橫行頸動靜脈和肩胛上動靜脈「固定」在前斜角肌上。
 
-頸神經叢的數條肌支支配椎前和外側椎骨肌肉，包括**頭前直肌（rectus capitis anterior）**、**頭外側直肌（rectus capitis lateralis）**、**頸長肌（longus colli）**和**頭長肌（longus capitis）**（圖 8.185 和表 8.16）。
+頸神經叢的數條肌支支配椎前和外側椎骨肌肉，包括**頭前直肌（rectus capitis anterior）**、**頭外側直肌（rectus capitis lateralis）**、<strong>頸長肌（longus colli）</strong>和**頭長肌（longus capitis）**（圖 8.185 和表 8.16）。
 
-頸神經叢也參與構成**頸袢（ansa cervicalis）**的上、下根（圖 8.184）。這個神經環接受 C1 至 C3 前支的纖維，支配**舌骨下肌（infrahyoid muscles）**。
+頸神經叢也參與構成<strong>頸袢（ansa cervicalis）</strong>的上、下根（圖 8.184）。這個神經環接受 C1 至 C3 前支的纖維，支配**舌骨下肌（infrahyoid muscles）**。
 
 ##### 表 8.16 — 椎前與外側椎骨肌肉
 

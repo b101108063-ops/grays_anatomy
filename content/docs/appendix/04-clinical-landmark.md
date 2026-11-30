@@ -23,7 +23,7 @@ weight: 4
 | **甲狀軟骨（Thyroid Cartilage）** | 頸部前方、C4-C5水平；男性俗稱「Adam's apple」 | 甲狀腺手術定位；喉結識別 |
 | **環狀軟骨（Cricoid Cartilage）** | 甲狀軟骨下方、C6水平 | 兩者之間是環甲膜 → **環甲膜切開術**定位；氣管切開則在第 2–4 氣管環 |
 | **胸鎖乳突肌（Sternocleidomastoid, SCM）** | 兩側斜向走行的肌肉 | 頸部淋巴結分區標誌；SCM前緣為**頸總動脈搏動點** |
-| **鎖骨上窩（Supraclavicular Fossa）** | 鎖骨上方、三角形凹陷 | **Virchow's Node（左側）**位置；肺癌轉移信號 |
+| **鎖骨上窩（Supraclavicular Fossa）** | 鎖骨上方、三角形凹陷 | <strong>Virchow's Node（左側）</strong>位置；肺癌轉移信號 |
 | **氣管（Trachea）** | 頸部正中線、甲狀軟骨與胸骨之間 | 氣管偏移（張力性氣胸、血胸）；氣管切開術 |
 | **甲狀腺（Thyroid Gland）** | 氣管前方、環狀軟骨下方 | 甲狀腺腫大（Goiter）；甲狀旁腺位置（甲狀腺後方） |
 
@@ -45,7 +45,7 @@ weight: 4
 | **翼點（Pterion）** | 額骨、頂骨、顳骨、蝶骨交匯處 | 硬膜外血腫（**中腦膜動脈**破裂）；顱骨切開術 |
 | **星點（Asterion）** | 頂骨、顳骨、枕骨交匯處 | 乙狀竇定位 |
 | **乳突（ Mastoid Process）** | 耳後骨性突起 | 乳突炎壓痛；面神經離開莖乳孔位置 |
-| **莖乳孔（Stylomastoid Foramen）** | 乳突前方 | **面神經（CN VII）**出口 |
+| **莖乳孔（Stylomastoid Foramen）** | 乳突前方 | <strong>面神經（CN VII）</strong>出口 |
 | **枕外粗隆（External Occipital Protuberance）** | 枕骨後方中線、髮際上方 | 項韌帶與斜方肌上端附著處；後頸部中線定位 |
 
 ---
@@ -181,7 +181,7 @@ weight: 4
 > - 出血體質（血小板<50,000、凝血障礙）
 > - 脊髓佔位病變
 >
-> **腦積水（Hydrocephalus）**時腦室-腹腔（VP）分流術前需排除顱內感染
+> <strong>腦積水（Hydrocephalus）</strong>時腦室-腹腔（VP）分流術前需排除顱內感染
 
 ### 硬膜外麻醉（Epidural Anesthesia）
 

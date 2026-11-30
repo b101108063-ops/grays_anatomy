@@ -5,12 +5,12 @@ weight: 4
 
 ## 本章重點
 
-- **膀胱（Bladder）**位於骨盆腔前部，逼尿肌（detrusor muscle）收縮時可排尿
-- **輸尿管（Ureter）**骨盆段在膀胱後外側斜行進入，形成**輸尿管口（ureteric orifice）**
-- **攝護腺（Prostate）**位於膀胱下方，**正中葉**肥大可壓迫尿道導致尿路阻塞
-- **肛門指診（DRE）**可在距肛門約 **4 cm** 處觸及攝護腺
-- **儲精囊（Seminal Vesicles）**位於膀胱底與直腸之間，分泌精液
-- **睪丸（Testis）**血液供應來自**睪丸動脈（testicular artery）**，靜脈回流經**蔓狀靜脈叢（pampiniform plexus）**
+- <strong>膀胱（Bladder）</strong>位於骨盆腔前部，逼尿肌（detrusor muscle）收縮時可排尿
+- <strong>輸尿管（Ureter）</strong>骨盆段在膀胱後外側斜行進入，形成**輸尿管口（ureteric orifice）**
+- <strong>攝護腺（Prostate）</strong>位於膀胱下方，**正中葉**肥大可壓迫尿道導致尿路阻塞
+- <strong>肛門指診（DRE）</strong>可在距肛門約 **4 cm** 處觸及攝護腺
+- <strong>儲精囊（Seminal Vesicles）</strong>位於膀胱底與直腸之間，分泌精液
+- <strong>睪丸（Testis）</strong>血液供應來自**睪丸動脈（testicular artery）**，靜脈回流經**蔓狀靜脈叢（pampiniform plexus）**
 
 ---
 
@@ -67,13 +67,13 @@ weight: 4
 
 | 區段 | 說明 |
 |------|------|
-| **腰段** | 從腎盂向下，跨過**髂總動脈（common iliac artery）**分叉處 |
+| **腰段** | 從腎盂向下，跨過<strong>髂總動脈（common iliac artery）</strong>分叉處 |
 | **骨盆段** | 沿盆腔側壁向前內側走行，介於**卵巢窝**（女）與**閉孔內肌**（男）表面 |
 | **膀胱壁段** | 斜行穿過膀胱壁，形成**輸尿管口（ureteric orifice）** |
 
 ### 輸尿管口（Ureteric Orifice）
 
-- 两側輸尿管口與**膀胱頸（bladder neck）**呈**三角形**排列，構成**膀胱三角（trigone）**
+- 两側輸尿管口與<strong>膀胱頸（bladder neck）</strong>呈**三角形**排列，構成**膀胱三角（trigone）**
 - 輸尿管斜行穿過膀胱壁的機制：**防止尿液逆流（vesicoureteral reflux）**
 
 > ⚠️ **解剖關係**：男性輸尿管骨盆段在**攝護腺**外上方，與**儲精囊**相鄰；女性輸尿管在**卵巢懸韌帶**與**子宮動脈**下方走行，與子宮血管關係密切。
@@ -97,7 +97,7 @@ weight: 4
 | **位置** | 膀胱下方，恥骨聯合後方，直腸前方 |
 | **形狀** | 栗子狀，大小約 **4 × 3 × 2 cm** |
 | **重量** | 約 20-25 g（正常） |
-| **尿道穿行** | **尿道（urethra）**穿過攝護腺中央，稱為**前列腺部尿道（prostatic urethra）** |
+| **尿道穿行** | <strong>尿道（urethra）</strong>穿過攝護腺中央，稱為**前列腺部尿道（prostatic urethra）** |
 
 ### 攝護腺分葉（臨床實用分法）
 
@@ -150,7 +150,7 @@ weight: 4
 
 | 項目 | 說明 |
 |------|------|
-| **位置** | **陰囊（Scrotum）**內，左睪丸通常低於右側 |
+| **位置** | <strong>陰囊（Scrotum）</strong>內，左睪丸通常低於右側 |
 | **形狀** | 扁橢圓形 |
 | **大小** | 長約 4-5 cm，厚約 2-3 cm |
 | **被膜** | 由外向內：陰囊皮膚 → 肉膜（dartos fascia）→ 精索外筋膜 → 提睪肌（cremasteric muscle）與筋膜 → 精索內筋膜 → 睪丸鞘膜（tunica vaginalis）→ 白膜（tunica albuginea） |
@@ -199,7 +199,7 @@ weight: 4
 ### 🚨 攝護腺增生（Benign Prostatic Hyperplasia, BPH）
 
 - **發生率**：50 歲以上男性約 **50%**，80 歲以上達 **80%**
-- **影響**：**正中葉**與**過渡帶（transition zone）**增生
+- **影響**：**正中葉**與<strong>過渡帶（transition zone）</strong>增生
 - **症狀**：
   - **阻塞性症狀**：排尿踌躇、尿流細弱、排尿中斷、殘餘尿感
   - **刺激性症狀**：頻尿、急尿、夜尿

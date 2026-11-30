@@ -57,7 +57,7 @@ weight: 2
 
 ### 胸腔出口症候群（Thoracic Outlet Syndrome, TOS）
 
-胸腔出口症候群是指**臂叢（Brachial Plexus）**和**鎖骨下血管**在胸腔出口處受壓所引起的症候群。
+胸腔出口症候群是指<strong>臂叢（Brachial Plexus）</strong>和**鎖骨下血管**在胸腔出口處受壓所引起的症候群。
 
 #### 受壓結構
 
@@ -105,7 +105,7 @@ weight: 2
 
 ### 重要通道
 
-- **前斜角肌（Anterior Scalene）**與**中斜角肌（Middle Scalene）**之間的間隙是臂叢和鎖骨下動脈的通道
+- <strong>前斜角肌（Anterior Scalene）</strong>與<strong>中斜角肌（Middle Scalene）</strong>之間的間隙是臂叢和鎖骨下動脈的通道
 - **第一肋骨**是胸腔出口的底座
 
 ---

@@ -4,14 +4,14 @@ weight: 2
 summary: "臂叢組成、主要神經分支"
 ---
 
-> - **臂叢（Brachial Plexus）**由**C5-T1**神經根組成（主要），另可接收 **C4**（prefixed plexus）或 **T2**（postfixed plexus）的纖維
+> - <strong>臂叢（Brachial Plexus）</strong>由**C5-T1**神經根組成（主要），另可接收 **C4**（prefixed plexus）或 **T2**（postfixed plexus）的纖維
 > - 構造順序：**根（Roots）→ 幹部（Trunks）→ 股（Divisions）→ 束（Cords）→ 枝（Branches）**
 > - 主要分支包括**肌皮神經、腋神經、橈神經、正中神經、尺神經**
 > - **Erb's麻痹**涉及C5-C6根，**Klumpke's麻痹**涉及C8-T1根
 
 ## 1. 概述（Overview）
 
-**臂叢（Brachial Plexus）**是支配上肢及部分肩部、胸壁的重要神經網絡，由脊髓側角發出的神經根所組成，是臨床上重要的解剖結構。
+<strong>臂叢（Brachial Plexus）</strong>是支配上肢及部分肩部、胸壁的重要神經網絡，由脊髓側角發出的神經根所組成，是臨床上重要的解剖結構。
 
 ### 組成
 
@@ -83,7 +83,7 @@ summary: "臂叢組成、主要神經分支"
 
 ### 3.1 鎖骨上分支（Supraclavicular Branches）
 
-這些分支直接由**神經根（C5-C8）**或**幹部**發出，在鎖骨上方分支：
+這些分支直接由<strong>神經根（C5-C8）</strong>或**幹部**發出，在鎖骨上方分支：
 
 | 分支 | 英文 | 組成 | 支配肌肉 | 臨床意義 |
 |------|------|------|----------|----------|
@@ -92,11 +92,11 @@ summary: "臂叢組成、主要神經分支"
 | **鎖骨下神經** | Subclavian Nerve | C5, C6 | 鎖骨下肌 | 較小分支 |
 | **肩胛上神經** | Suprascapular Nerve | C5, C6 | 棘上肌、棘下肌 | 肩袖功能 |
 
-> **臨床應用**：**長胸神經（Long Thoracic Nerve）**沿胸壁外側走行，位置表淺，容易在手術中受損。前鋸肌麻痺導致**翼狀肩胛（winged scapula）**，尤其在患者用力推牆時更為明顯。
+> **臨床應用**：<strong>長胸神經（Long Thoracic Nerve）</strong>沿胸壁外側走行，位置表淺，容易在手術中受損。前鋸肌麻痺導致**翼狀肩胛（winged scapula）**，尤其在患者用力推牆時更為明顯。
 
 ### 3.2 鎖骨下分支（Infraclavicular Branches）
 
-這些分支由三條**束（Cords）**發出：
+這些分支由三條<strong>束（Cords）</strong>發出：
 
 #### 外側束分支（Lateral Cord Branches）
 

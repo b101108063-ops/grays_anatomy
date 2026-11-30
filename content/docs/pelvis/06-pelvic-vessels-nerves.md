@@ -5,11 +5,11 @@ weight: 6
 
 ## 本章重點
 
-- **髂總動脈（Common Iliac Artery）**分為**髂外動脈（External Iliac Artery）**（→下肢）與**髂內動脈（Internal Iliac Artery）**（→盆腔臟器）
-- **髂內動脈（Internal Iliac Artery）**分支分為**壁支**（臀上/臀下動脈、閉孔動脈等）與**臟支**（膀胱上/下動脈、子宮動脈、直腸中動脈、陰部內動脈）
+- <strong>髂總動脈（Common Iliac Artery）</strong>分為**髂外動脈（External Iliac Artery）**（→下肢）與**髂內動脈（Internal Iliac Artery）**（→盆腔臟器）
+- <strong>髂內動脈（Internal Iliac Artery）</strong>分支分為**壁支**（臀上/臀下動脈、閉孔動脈等）與**臟支**（膀胱上/下動脈、子宮動脈、直腸中動脈、陰部內動脈）
 - **骨盆靜脈**與同行動脈同名，回流至**髂內靜脈**
-- 骨盆相關神經：**腰叢（L1–L4）**的閉孔神經、股神經（股神經不進入真骨盆）；**薦叢（L4–S4）**的坐骨神經、臀上／臀下神經、陰部神經
-- **交感神經（T10-L2）**經**上腹下叢（hypogastric plexus）**支配盆腔；**副交感神經（S2-S4）**經**下腹下叢（inferior hypogastric plexus）**支配盆腔
+- 骨盆相關神經：<strong>腰叢（L1–L4）</strong>的閉孔神經、股神經（股神經不進入真骨盆）；<strong>薦叢（L4–S4）</strong>的坐骨神經、臀上／臀下神經、陰部神經
+- <strong>交感神經（T10-L2）</strong>經<strong>上腹下叢（hypogastric plexus）</strong>支配盆腔；<strong>副交感神經（S2-S4）</strong>經<strong>下腹下叢（inferior hypogastric plexus）</strong>支配盆腔
 
 ---
 
@@ -19,8 +19,8 @@ weight: 6
 
 | 項目 | 說明 |
 |------|------|
-| **起點** | **主動脈（Aorta）**在 **L4 椎體**水平分叉 |
-| **終點** | 在**骶髂關節（sacroiliac joint）**前方分為髂外動脈與髂內動脈 |
+| **起點** | <strong>主動脈（Aorta）</strong>在 **L4 椎體**水平分叉 |
+| **終點** | 在<strong>骶髂關節（sacroiliac joint）</strong>前方分為髂外動脈與髂內動脈 |
 | **長度** | 約 4-5 cm |
 | **分支** | 通常**沒有**主要分支（髂腰動脈來自髂內動脈後幹） |
 
@@ -36,10 +36,10 @@ weight: 6
 | 項目 | 說明 |
 |------|------|
 | **主要功能** | 為**下肢**供血 |
-| **終點** | 在**腹股溝韌帶（inguinal ligament）**下方穿出改稱為**股動脈（femoral artery）** |
+| **終點** | 在<strong>腹股溝韌帶（inguinal ligament）</strong>下方穿出改稱為**股動脈（femoral artery）** |
 | **重要分支** | **腹壁下動脈（inferior epigastric artery）**、**旋髂深動脈（deep circumflex iliac artery）** |
 
-> **腹壁下動脈（Inferior Epigastric Artery）**：分出提睪肌動脈（cremasteric a.），是**腹股溝直疝（direct inguinal hernia）**與**腹股溝斜疝（indirect inguinal hernia）**鑑別的重要參考標誌。
+> **腹壁下動脈（Inferior Epigastric Artery）**：分出提睪肌動脈（cremasteric a.），是<strong>腹股溝直疝（direct inguinal hernia）</strong>與<strong>腹股溝斜疝（indirect inguinal hernia）</strong>鑑別的重要參考標誌。
 
 ---
 
@@ -56,7 +56,7 @@ weight: 6
 
 ### 髂內動脈分支
 
-髂內動脈分為**壁支（parietal branches）**與**臟支（visceral branches）**：
+髂內動脈分為<strong>壁支（parietal branches）</strong>與**臟支（visceral branches）**：
 
 #### 壁支（Parietal Branches）
 
@@ -109,7 +109,7 @@ weight: 6
 
 ## 腰骶叢（Lumbosacral Plexus, L4-S3）
 
-腰骶叢是**腰叢（Lumbosacral Plexus）**的延續，由**L4、L5、S1、S2、S3** 脊神經前支組成。
+腰骶叢是<strong>腰叢（Lumbosacral Plexus）</strong>的延續，由**L4、L5、S1、S2、S3** 脊神經前支組成。
 
 ### 腰骶叢的主要分支
 
@@ -117,7 +117,7 @@ weight: 6
 |------|------|----------|------------|
 | **閉孔神經** | Obturator Nerve | L2-L4 | 內收肌群（大腿內側）；皮支→大腿內側皮膚 |
 | **股神經** | Femoral Nerve | L2-L4 | 髂腰肌、縫匠肌、股四頭肌；皮支→小腿內側（隱神經） |
-| **坐骨神經** | Sciatic Nerve | **L4-S3**（最粗大神經） | 分為**脛神經（Tibial N., L4-S3）**與**總腓神經（Common Peroneal N., L4-S2）**；支配大腿後側與全部小腿/足部肌肉 |
+| **坐骨神經** | Sciatic Nerve | **L4-S3**（最粗大神經） | 分為<strong>脛神經（Tibial N., L4-S3）</strong>與**總腓神經（Common Peroneal N., L4-S2）**；支配大腿後側與全部小腿/足部肌肉 |
 | **臀上神經** | Superior Gluteal Nerve | L4-S1 | 臀中肌、臀小肌、闊筋膜張肌 |
 | **臀下神經** | Inferior Gluteal Nerve | L5-S2 | 臀大肌 |
 
@@ -127,7 +127,7 @@ weight: 6
 |------|------|
 | **組成** | **L4-S3** 前支匯聚而成，是體內最粗大的神經 |
 | **走行** | 穿過**坐骨大孔（greater sciatic foramen）**→**梨狀肌下孔（infrapiriform foramen）**→大腿後側 |
-| **分叉** | 通常在**膕窩（popliteal fossa）**上方分為**脛神經**與**總腓神經**（約 30% 在盆腔內即分叉） |
+| **分叉** | 通常在<strong>膕窩（popliteal fossa）</strong>上方分為**脛神經**與**總腓神經**（約 30% 在盆腔內即分叉） |
 | **臨床意義** | 腰椎間盤突出（尤其是 **L4/L5**、**L5/S1**）可壓迫坐骨神經，導致**坐骨神經痛（sciatica）** |
 
 ### 閉孔神經（Obturator Nerve）
@@ -153,7 +153,7 @@ weight: 6
 | **節前神經元胞體** | **T10-L2**（脊髓側角） |
 | **投射途徑** | 交感神經節 → 內臟神經 → **上腹下叢（Superior Hypogastric Plexus）** |
 | **功能** | 抑制排尿（內尿道括約肌收縮）、促進射精、血管收縮 |
-| **路徑** | 節前纖維在**椎旁交感神經節（paravertebral ganglia）**或**椎前交感神經節（prevertebral ganglia）**更換神經元 |
+| **路徑** | 節前纖維在<strong>椎旁交感神經節（paravertebral ganglia）</strong>或<strong>椎前交感神經節（prevertebral ganglia）</strong>更換神經元 |
 
 ### 副交感神經（Parasympathetic Innervation）
 
@@ -171,7 +171,7 @@ weight: 6
 | **上腹下叢（Superior Hypogastric Plexus）** | **L5/S1** 椎體前方，的主動脈分叉下方 | 接收交感神經（T10-L2）；分配至左、右下腹下叢 |
 | **左/右下腹下叢** | 直腸/膀胱兩側，子宮闊韌帶內 | 混合交感、副交感與感覺神經；直接支配盆腔臟器 |
 
-> **臨床意義**：**上腹下叢阻斷（superior hypogastric plexus block）**可用於治療慢性盆腔疼痛或緩解重度痛經。
+> **臨床意義**：<strong>上腹下叢阻斷（superior hypogastric plexus block）</strong>可用於治療慢性盆腔疼痛或緩解重度痛經。
 
 ---
 
@@ -213,7 +213,7 @@ weight: 6
 
 ### 🚨 攝護腺癌的神經保留手術（Nerve-Sparing Radical Prostatectomy）
 
-- **解剖基礎**：**前列腺周圍神經血管叢（prostatic neurovascular bundle）**位於攝護腺後外側，包含**副交感神經（S2-S4）**（勃起功能）與**交感神經**（射精功能）
+- **解剖基礎**：<strong>前列腺周圍神經血管叢（prostatic neurovascular bundle）</strong>位於攝護腺後外側，包含**副交感神經（S2-S4）**（勃起功能）與**交感神經**（射精功能）
 - **目的**：在切除攝護腺的同時保留神經，維持術後勃起功能
 - **挑戰**：癌症切除完整性與功能保留之間的平衡
 

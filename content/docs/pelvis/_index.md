@@ -13,359 +13,6 @@ weight: 5
 
 ---
 
-## Visualizing the Position of Major Blood Vessels
-
-Each of the vertebral levels in the abdomen is related to the origin of major blood vessels (Fig. 4.167):
-
-- The **celiac trunk** originates from the aorta at the upper border of the **LI** vertebra.
-- The **superior mesenteric artery** originates at the lower border of the **LI** vertebra.
-- The **renal arteries** originate at approximately the **LII** vertebra.
-- The **inferior mesenteric artery** originates at the **LIII** vertebra.
-- The **aorta** bifurcates into the right and left **common iliac arteries** at the level of the **LIV** vertebra.
-- The left and right **common iliac veins** join to form the **inferior vena cava** at the **LV** vertebral level.
-
-| Vertebral Level | Structure |
-|---|---|
-| Upper border of LI | Aorta |
-| Lower border of LI | **Celiac trunk** |
-| LII | **Superior mesenteric artery** / Approximate origin of **renal artery** |
-| LIII | **Inferior mesenteric artery** |
-| LIV | Bifurcation of aorta |
-| LV | Joining of **common iliac veins** to form **inferior vena cava** |
-
-> **臨床重點**：了解主要血管與椎體平面的對應關係，對腹部大手術及血管介入手術的術前規劃至關重要。Aorta 在 LIV 處分叉為左右 common iliac arteries，是骨盆與下肢血管造影的重要標誌。
-
----
-
-## 腹部表面解剖（重點筆記）
-
-### 四象限（正中矢狀面＋經肚臍的水平面）
-
-| 象限 | 主要器官 |
-|------|---------|
-| 右上（RUQ） | 肝、膽囊 |
-| 左上（LUQ） | 胃、脾 |
-| 右下（RLQ） | 盲腸、闌尾 |
-| 左下（LLQ） | 降結腸末端、乙狀結腸 |
-
-> **臨床重點**
-> - 肝大部分藏在右側橫膈頂和下胸壁後方；請病人**深吸氣**時，肝下緣會往下滑過放在右肋緣下的手指
-> - **McBurney's point**：右 ASIS 到肚臍連線的**外 1/3** 處（從 ASIS 往肚臍量 1/3）→ 闌尾的體表投影
-
-### 九分區與轉移痛
-
-- 兩條 midclavicular 矢狀面＋**subcostal plane**、**intertubercular plane** → 九區：中間三區是 epigastric、umbilical、pubic；兩側各三區是 hypochondrium、flank、groin
-
-| 區域 | 疼痛來源 |
-|------|---------|
-| **Epigastric** | 前腸（胃、十二指腸、肝、胰） |
-| **Umbilical** | 中腸（小腸、盲腸、闌尾） |
-| **Pubic** | 後腸（降結腸、乙狀結腸、直腸） |
-
-### 腎臟與脾臟的體表位置
-
-- **腎臟**：在背部中線兩側，和下肋骨相鄰
-  - 左腎較高，上極到**第 11 肋**；右腎上極只到**第 12 肋**
-  - 下極約在 **L3/L4 椎間盤**；腎門和輸尿管起點約在 **L1**
-  - 輸尿管沿著下腰椎**橫突尖端前方**垂直往下進入骨盆
-- **脾臟**：在左側背部的**第 9–11 肋**之間，沿著**第 10 肋**的走向，從左腎上極延伸到腋中線稍後方
-
-> **臨床重點**：**左下肋骨骨折**要高度懷疑**脾臟**（以及左腎）損傷 → 安排超音波或 CT。
-
----
-
-## 臨床案例（重點筆記）
-
-### Case 1：外傷性橫膈破裂
-
-- 情境：上腹痛被當成胃食道逆流治療，CXR 意外發現**左側橫膈有隆起**和陳舊肋骨骨折；追問病史，多年前機車事故後做過剖腹手術
-- 當年是**脾臟破裂**做了脾臟切除，但沒發現**左側橫膈**的小破口 → 腸子慢慢經破口進入胸腔
-- 重點：嚴重鈍傷合併**左下肋骨骨折** → 想到脾臟和左側橫膈損傷；陳舊的小破口若沒有症狀，預後通常不錯
-
-### Case 2：腹壁靜脈曲張的兩種方向
-
-| | 病人 1 | 病人 2 |
-|---|---|---|
-| 表現 | 靜脈**從肚臍往外放射** | 靜脈從**鼠蹊部往上**流到胸部（caudocranial） |
-| 診斷 | **Caput medusae** → **門脈高壓**（肝硬化） | **IVC 慢性血栓** |
-| 機轉 | 已經閉鎖的 umbilical vein 周圍小靜脈擴張 → 經肚臍形成 **portosystemic anastomosis** | 下肢和骨盆的血回不了 IVC → 走 **superficial inferior epigastric v.** → 和 superior／deep epigastric 系統吻合 → **internal thoracic v.** → brachiocephalic v. → **SVC** |
-
-> **臨床重點**：觀察腹壁靜脈的**血流方向**可以分辨門脈高壓和 IVC 阻塞。
-
-### Case 3：肝硬化合併腹水的肝臟切片
-
-- 經皮肝切片在這類病人有兩大風險：
-  1. **凝血功能差**（肝臟製造的凝血因子不足）→ 容易出血
-  2. **腹水**：平常切片後讓病人壓著切片處躺，肝臟被壓在腹壁上可以止血；有腹水時肝臟浮在腹水中壓不住，血會流進腹水
-- 解法：**Transjugular liver biopsy**
-  - 路徑：右 IJV → 右 brachiocephalic v. → SVC → 沿著右心房後壁 → IVC 上端 → **right hepatic v.** → 經肝靜脈壁取肝組織
-  - 只要針沒有穿出肝包膜，出血會流進肝靜脈、回到循環，不會積在腹腔
-
-### Case 4：Hodgkin lymphoma（和睪丸腫瘤的鑑別）
-
-- 情境：年輕男性，上腹部腫塊＋單側陰囊腫大
-- 首先想到**睪丸癌**合併主動脈旁淋巴結轉移：睪丸癌是 **25–34 歲男性最常見的腫瘤**；危險因子是家族史和**隱睪**
-- 胚胎學關鍵：睪丸原本在上腹部**腎血管附近**發育，出生前經 inguinal canal 下降到陰囊，並把血管、神經、**淋巴**一起帶下來 → 睪丸的淋巴引流到 **lateral aortic（para-aortic）nodes**，而不是鼠蹊部淋巴結
-- CT 看到主動脈旁淋巴結腫大，**但 iliac 淋巴結也腫大** → 睪丸癌很少這樣
-- 陰囊：**透光試驗陽性**，超音波兩側睪丸正常、右側睪丸周圍積液 → **hydrocele**，不是腫瘤
-
-> **臨床重點**：陰囊腫塊的第一步是確定**解剖來源**：來自睪丸本身 → 一定要排除睪丸癌；來自副睪（epididymal cyst）、積液（hydrocele）、疝氣 → 都不是惡性。
-
-- 懷疑淋巴瘤 → **CT 導引後方切片**：病人趴著，從**左側**進針（IVC 在右側，從右邊要穿過 IVC 和主動脈之間很困難）；在 **quadratus lumborum 外緣**局部麻醉，約 45° 進入後腹腔到左側主動脈旁淋巴結
-- 診斷 Hodgkin lymphoma，化療後完全緩解
-
-### Case 5：Indirect inguinal hernia
-
-- 情境：右側陰囊約 3 cm 的軟塊
-- 理學檢查重點：
-  - 摸不到腫塊上緣（**"can't get above it"**）→ 從腹腔延伸下來
-  - 睪丸和腫塊可以分開摸
-  - **透光試驗陰性**（不是積液）
-  - 站立咳嗽時有 **cough impulse**
-  - 可以推回 inguinal canal，放手後又掉回陰囊
-
-| | Indirect | Direct |
-|---|---|---|
-| 路徑 | **Deep ring** → 整條 inguinal canal → superficial ring → 沿精索進入陰囊 | 直接頂穿 **inguinal canal 後壁**，不走整條 canal；夠大時也可能經 superficial ring 到陰囊 |
-| 和 inferior epigastric vessels 的關係 | 外側 | 內側（Hesselbach's triangle） |
-
-- 疝氣囊在 **pubic tubercle 的上內側**（femoral hernia 則在外下方）
-
-### Case 6：輸尿管結石
-
-- 情境：年輕男性，左下腹到鼠蹊部的劇痛，往後放射到左腰；尿液潛血陽性
-- **痛的來源是輸尿管被撐大**；結石阻塞讓輸尿管擴張，蠕動波疊加上去 → **一陣一陣加劇又緩解**（renal colic）
-- **轉移痛**：輸尿管的內臟感覺纖維進入 **L1–L2** → 痛轉移到 L1–L2 的皮節（鼠蹊部、腰部）
-- 影像：
-  - 傳統用 X 光（約 **90% 腎結石不透光**）
-  - 超音波看腎盂腎盞擴張，以及 UPJ／UVJ 的結石，也可以看膀胱輸尿管開口附近的腫瘤
-  - IVU 評估上泌尿道、精確定位
-  - CT 同時看腎臟、輸尿管、膀胱和其他病變
-- 如果痛在右側 → 一定要排除**闌尾炎**（CT 可以區分）
-
-### Case 7：術後腹腔膿瘍
-
-- 情境：闌尾穿孔手術後第 7 天，**右肩痛**＋**swinging fever**
-- 腸道手術都可能讓糞便菌叢污染腹腔 → 術後形成膿瘍
-- 平躺時腹腔最低的位置 → 膿瘍最常出現的地方：
-  - **Hepatorenal recess（Morison's pouch）**
-  - 骨盆（女性是 **recto-uterine pouch／pouch of Douglas**）
-- **右肩痛**：橫膈下面的壁層腹膜由 **phrenic n.（C3–C5）** 傳導 → 痛轉移到同節支配的**肩膀**皮膚
-- CXR：**右側橫膈升高**（膿從 hepatorenal recess 沿肝臟外前方繞到肝上方，形成 **subphrenic abscess**）
-- 超音波：探頭放在**第 11–12 肋間**（腋中線）→ 這裡低於肺下緣（腋中線第 10 肋）但仍在胸膜反折內，音波穿過胸膜和橫膈看到下方的膿瘍
-- 引流：**不要經肋間**（會穿過胸膜腔，把腹腔的膿帶進胸腔 → **empyema**）；改在 CT 導引下從**肋下**放引流管
-
-### Case 8：腹會陰切除術後的造口出血
-
-- 情境：低位直腸癌做 **abdominoperineal resection（APR）**＋左下腹永久性**結腸造口**；多年後酗酒造成肝硬化，造口周圍靜脈曲張大出血
-- **為什麼要做造口**：腫瘤太靠近肛緣 → 必須切除**肛門括約肌**才能確保切緣乾淨 → 沒有括約肌就不能接回肛門（會失禁）→ 把**乙狀結腸**斷端拉出前腹壁縫合，接集便袋
-- 大腸直腸癌：多從良性**息肉**惡性變化而來；沿腸壁上下延伸幾公分 → 轉移到局部和區域淋巴結 → **pre-aortic nodes** → 最後到 thoracic duct
-- **造口周圍靜脈曲張**：門脈高壓時，造口處的腸黏膜（門脈系統）和腹壁（體循環）之間形成 **portosystemic collaterals**
-- 處置：緊急 **TIPS**（經頸靜脈在肝內建立 **portal v. → hepatic v.** 的分流）→ 降低門脈壓、止血
-- 多數病人在癌症治癒後都能適應造口生活
-
----
-
-## Chapter 5: Clinical Cases & Conceptual Overview
-
----
-
-## Case 8 (續)
-
-**Pelvic 神經損傷與門脈高壓**
-
-此患者的 **pelvic nerves** 受到損傷。廣泛性骨盆手術剝離損傷了支配陰莖勃起所需的 **pelvic parasympathetic nerve supply**。不幸的是，這點並未充分告知患者，某種程度上導致了其婚姻關係的破裂。任何骨盆內的廣泛性手術都可能損傷支配陰莖或陰蒂的神經，進而影響**sexual function**。
-
-> **臨床重點**：骨盆手術前應充分告知患者可能出現性功能障礙的風險，特別是涉及直腸、子宮或膀胱根除術時。
-
-此患者同時有**stomatal varices** 出血問題。由於患者出現嚴重的酗酒問題，肝臟發展為**肝硬化 (cirrhosis)**，正常肝臟結構受損。這導致了**門靜脈 (portal vein)** 的壓力升高，形成**門脈高壓 (portal hypertension)**。
-
-在門脈高壓患者中，門靜脈系統與體循環靜脈之間會形成細小的**吻合血管 (anastomoses)**。這些**門體循環吻合 (portosystemic anastomoses)** 通常影響不大；然而，在**胃食道接合處 (gastroesophageal junction)**，它們位於**黏膜下層 (submucosal)** 及**黏膜層 (mucosal)** 位置，容易受到創傷。即使是輕微的外傷也可能導致大出血，甚至因失血過多而死亡。這些**靜脈曲張 (varices)** 需要緊急處理，包括注射**硬化劑 (sclerosant substances)**、**結紮術 (banding)** 甚至**手術結紮 (surgical ligation)**。
-
-> **臨床重點**：肝硬化合併門脈高壓患者出現嘔血或黑便時，應高度懷疑胃食道靜脈曲張破裂出血，需立即搶救。
-
-幸運的是，其他大多數門體循環吻合的臨床意義相對較小。在**結腸造口 (colostomy)** 患者中，來自大腸靜脈（門靜脈系統引流）與腹壁前側皮膚靜脈（體循環靜脈）之間可能形成細小靜脈。若這些靜脈因門脈高壓而擴大，在糞便通過**colostomy** 時容易受到創傷，若受損則可能導致大出血。
-
-### 門脈壓力降低術
-
-為了降低此患者的門靜脈壓力，醫師考慮了多種手術方式，包括將門靜脈側壁縫合至**下腔靜脈 (inferior vena cava)**（**門腔靜脈分流術 (portacaval shunt)**）以及將**脾靜脈 (splenic vein)** 縫合至**腎靜脈 (renal vein)**（**脾腎靜脈分流術 (splenorenal shunt)**）。然而，這些手術需要大型腹部切口且極為複雜。作為替代方案，決定採用**經頸靜脈肝內門體循環分流術 (transjugular intrahepatic portosystemic shunt, TIPS)**。
-
-**經頸靜脈肝內門體循環分流術**是一項相對新穎的技術，可在局部麻醉下進行。採用右側**頸內靜脈 (internal jugular vein)** 途徑，將長針經由頸內靜脈、上腔靜脈 (superior vena cava)、右心房 (right atrium) 進入下腔靜脈。接著進行**右肝靜脈 (right hepatic vein)** 插管，並使用特殊導絲將針穿過肝實質，直接進入**門靜脈右支 (right branch of the portal vein)**。沿導絲送入小球囊，穿過肝實質後充氣擴張。移除球囊後，在肝臟內放置**金屬支架 (metallic stent)**（柔性金屬管）以維持通道暢通。此時，血液可自由從門靜脈流入右肝靜脈，形成門體循環分流。
-
-> **臨床重點**：TIPS 術後需定期追蹤肝功能及分流通暢度，並注意可能併發的肝性腦病變。
-
-此手術後，患者的門靜脈系統壓力降低至與體循環靜脈壓力相近，減少了**portosystemic anastomoses**（即結腸造口處）出血的風險。
-
----
-
-## Case 9
-
-## Carcinoma of the Head of the Pancreas（胰頭癌）
-一位52歲女性因持續疲倦及嘔吐就診。醫師檢查發現，與先前就診時相比，患者體重明顯下降，並出現**黃疸 (jaundice)**。腹部觸診時，在右季肋部肝緣下方可觸及一個邊界清楚、直徑約10公分的圓形腫塊（圖4.176）。
-
-**臨床診斷：胰頭癌**
-
-> **臨床重點**：僅凭三個臨床徵象（體重下降、黃疸、可觸及的膽囊）即可作出胰頭癌的臨床診斷，對於有經驗的臨床醫師而言是可能的。
-
-### 阻塞發生在遠端膽管
-
-**圖 4.176** 胰頭腫瘤。軸向電腦斷層影像。
-
-當患者出現黃疸時，原因包括：紅血球過度分解（**肝前性黃疸 (prehepatic jaundice)**）、肝臟衰竭（**肝性黃疸 (hepatic jaundice)**）以及**肝後性原因**，後者包括膽道系統任一部位的阻塞。
-
-患者右季肋部的腫塊位於肝臟下方可觸及——這是**膽囊 (gallbladder)**。健康人的膽囊是不可觸及的。**膽囊擴大**表示**膽囊管 (cystic duct)** 或膽囊管匯入處以下的膽管（即**膽總管 (bile duct)**）發生阻塞。
-
-> **臨床重點**：臨床上可觸及的膽囊幾乎總是病理性擴大的表現，常見於膽總管結石或胰頭癌引起的膽道阻塞。
-
-### 嘔吐與腫瘤位置的關係
-
-嘔吐和體重減輕（**惡病質 (cachexia)**）在惡性腫瘤患者中並不少見。**胰頭 (head of pancreas)** 位於**十二指腸 (duodenum)** 曲內，主要緊鄰**十二指腸降部 (descending part of the duodenum)**。胰頭的任何腫塊都可能增大並包繞或侵犯十二指腸。不幸的是，此患者的腫瘤確實發生了這種情況，造成幾乎完全的腸道阻塞。進一步詢問患者後發現，她每餐飯後不久就會嘔吐未消化的食物。
-
-### CT（掃描顯示的進一步併發症）
-胰頭及胰頸區域有複雜的解剖結構，可能受到惡性疾病的侵犯。CT 掃描確認胰頭處有腫塊，侵犯了**十二指腸降部**。腫塊延伸至**胰頸 (neck of pancreas)**，阻塞了**膽總管**和**胰管 (pancreatic duct)**。在後方，腫瘤直接侵犯了**脾靜脈 (splenic vein)** 和**腸繫膜上靜脈 (superior mesenteric vein)** 匯合成的**門靜脈 (portal venous confluence)**，形成了一系列**胃靜脈曲張 (gastric varices)**、**脾靜脈曲張 (splenic varices)** 和**小腸靜脈曲張 (small bowel varices)**。
-
-此患者接受了緩解性化學治療，但在7個月後去世。
-
----
-
-## Case 10
-
-## Caval Obstruction（下腔靜脈阻塞）
-一位62歲男性因雙腿腫脹及大型左側**精索靜脈曲張 (varicocele)**（左側睪丸周圍及左側**蔓狀靜脈叢 (pampiniform plexus)** 靜脈擴大紆曲）至急診就診。
-
-該患者已知患有**左側腎細胞癌 (left renal cell carcinoma)**，預定於隔週進行手術治療。
-
-> **臨床重點**：腎細胞癌的生物學行為具有特徵性，了解其生長模式對於解釋臨床症狀至關重要。
-
-從解剖學角度，可以通過了解腫瘤的生物學特性，將所有發現與腎細胞癌聯繫起來。
-
-**腎細胞癌**傾向於穩定且可預測地生長。通常，當腫瘤小於3至4公分時，仍局限於腎臟內。較大的腫瘤則可能長入**腎靜脈 (renal vein)**、**下腔靜脈**甚至**右心房 (right atrium)**，並可穿過心臟進入**肺動脈 (pulmonary artery)**。
-
-### 腫瘤長入腎靜脈
-
-隨著腫瘤長入腎靜脈，它阻斷了所有引流至腎靜脈的分支靜脈，其中最大的是**左睪丸靜脈 (left testicular vein)**。左睪丸靜脈的阻塞導致左側睪丸周圍靜脈擴張（形成**精索靜脈曲張**）。
-
-### 腿部腫脹的原因
-
-雙腿腫脹是由**下腔靜脈阻塞**所致。腫瘤沿腎靜脈生長，進入下腔靜脈向心臟方向延伸。腎腫瘤可能快速生長；此案例中，腫瘤迅速長入下腔靜脈並造成阻塞。這增加了下肢靜脈的壓力，導致腫脹及腳踝**凹陷性水腫 (pitting edema)**。
-
-> **臨床重點**：此患者在手術中不幸死亡。腫瘤組織的「舌狀」延伸長入了下腔靜脈。手術時，初始剝離將腎臟從血管蒂游離，但一大塊腫瘤組織在下腔靜脈內脫落。腫瘤栓子通過右心房和右心室，阻塞了肺動脈。術中無法清除，患者最終死亡。
-
----
-
-## Case 11
-
-## Diverticular Disease（憩室疾病）
-一位65歲男性商人因嚴重的下腹部疼痛至急診就診，疼痛主要位於中線及左側。他同時有疼痛放射至左側腰背部，並注意到排尿時有排氣和糞便殘渣。
-
-對其腹部和骨盆進行了CT掃描（圖4.177）。
-
-CT掃描顯示左側**髂窩 (iliac fossa)** 有液體聚積（可能為**骨盆腔膿瘍 (pelvic abscess)**）。與此液體聚積相關的是**乙狀結腸 (sigmoid colon)** 腸壁明顯增厚，以及遍佈乙狀結腸的多發小**憩室 (diverticula)**。膀胱內有氣體。左側**輸尿管 (ureter)** 及左側**腎盞系統 (pelvicalyceal system)** 發現阻塞。
-
-> **臨床重點**：排氣和糞便殘渣隨尿液排出（**氣尿 (pneumaturia)** 和**糞尿 (fecaluria)**）是腸道與膀胱之間形成異常連通（**瘻管 (fistula)**）的特徵性表現，常見於憩室炎併發膀胱侵犯。
-
-### 緊急手術
-
-患者接受了緊急手術。外科醫師通過正中切口進入腹腔時，發現左側髂窩的組織顯著發炎。外科醫師用手游離**乙狀結腸**，進入一個腔隙，CT所示的膿瘍處有「呼嘯」狀膿液湧出。膿液被沖洗並引流。**乙狀結腸**明顯增厚發炎，黏連於**膀胱頂部 (dome of the bladder)**。細心手指剝離後發現**膀胱頂部有一小穿孔**，允許糞便物質和氣體進入膀胱，產生了患者的**氣尿**和**糞尿**症狀。進行了**乙狀結腸切除術 (sigmoid colectomy)**。直腸殘端被縫合封閉，**降結腸 (descending colon)** 通過腹壁前側引出形成**結腸造口 (colostomy)**。膀胱留置導尿管，**膀胱頂部的小孔被縫合封閉**。
-
-患者在加護病房經歷了艱難的術後恢復過程，持續發燒並敗血症。結腸造口功能良好。
-
-超聲波檢查顯示左腎持續擴張，患者接受了**腎造口術 (nephrostomy)**。在超聲波引導下，將引流導管通過左側**腎皮質 (renal cortex)** 置入**腎盂 (renal pelvis)**。最初從腎道引流出大量膿液；然而24小時後，尿液自由流出。
-
-> **臨床重點**：左側遠端輸尿管周圍的炎症可能是造成阻塞的原因。也可能發生了小的**輸尿管穿孔 (ureteric perforation)**，使得細菌進入泌尿系統。
-
-患者恢復順利，腎功能恢復正常後出院。
-
-數週後門診回診時，患者不願繼續使用結腸造口袋。經討論後，手術計劃「重新接通」患者。
-
-手術中，游離了**結腸造口**並識別出直腸殘端。然而，腸道兩端之間有明顯距離。為了能夠縫合腸道，將**降結腸**從後腹壁游離。進行了**腸道吻合術 (anastomosis)**，患者一週後出院，目前情況良好。
-
----
-
-## Case 12
-
-## Endoleak after Endovascular Repair of Abdominal Aortic Aneurysm（腹主動脈瘤血管內修復後的內漏）
-一位72歲男性因**腹主動脈瘤 (abdominal aortic aneurysm)**（腎下腹主動脈擴張）被送至急診。**主動脈瘤**直徑達10公分，經與患者討論後安排修復手術。
-
-**腹主動脈瘤的治療**多年來一直是手術方法，切除擴張的主動脈並植入**人工血管移植片 (graft)**。現代的替代方案是從血管內放置移植片襯附於瘤壁（**血管內動脈瘤修復術 (endovascular aneurysm repair)**）。此技術中，外科醫師游離**股總動脈 (femoral artery)** 並做一小切口。移植片被壓縮在**導管 (catheter)** 內，導管經股動脈、髂動脈系統進入遠端腹主動脈。移植片可在主動脈內釋放，有效地襯附主動脈壁，防止主動脈瘤進一步擴張。
-
-> **臨床重點**：血管內修復術後仍需定期影像追蹤，以早期發現內漏或其他併發症。
-
-偶爾，襯附後的動脈瘤在植入血管內移植片後可能繼續增大，需要找出原因。
-
-超聲波都卜勒檢查和CT掃描顯示，在血管內襯附物與**主動脈瘤壁**之間有血流存在。
-
-### 出血的可能來源
-
-移植片通常起始於**腎動脈 (renal arteries)** 水平以下，分為兩支延伸至**髂總動脈 (common iliac arteries)**。主動脈瘤可能繼續從移植片與瘤壁之間的任何血管獲得血液供應。這些血管包括**腰動脈 (lumbar arteries)** 和**下腸繫膜動脈 (inferior mesenteric artery)**。有趣的是，血液通常從腹主動脈流入下腸繫膜動脈和腰動脈；然而，當移植片植入後血流動力學發生變化，血液可能通過這些分支以相反方向流動，導致主動脈瘤增大。
-
-血液流動是從**腸繫膜上動脈 (superior mesenteric artery)** 進入**主動脈瘤囊 (aneurysm sac)**。
-
-在移植片水平以上，**腸繫膜上動脈**正常起源。從**右結腸動態 (right colic artery)** 和**中結腸動態 (middle colic artery)** 分支發出的結腸邊緣分支，於**脾曲 (splenic flexure)** 區域與**下腸繫膜動態**的邊緣分支吻合（可形成增粗的**Drummond 邊緣動態 (marginal artery of Drummond)**）。在這種情況下，血液逆流進入下腸繫膜動態，充盈主動脈瘤囊，使其保持壓力並繼續擴大。
-
-> **臨床重點**：腸繫膜上動脈與下腸繫膜動態之間的側枝循環在這種情況下成為了持續灌注主動脈瘤囊的途徑。
-
-**腹腔鏡下結紮下腸繫膜動態**後，主動脈瘤停止擴大。在接下來的6個月中，主動脈瘤收縮。患者目前健康良好，腹股溝有兩個小疤痕。
-
----
-
-## Case 13
-
-## Metastatic Lesions in the Liver（肝臟轉移性病灶）
-一位44歲女性因腳趾發現**黑色素瘤 (melanoma)**，接受了系列檢查。
-
-**黑色素瘤**（正式名稱為**惡性黑色素瘤 (malignant melanoma)**）是一種侵襲性強的皮膚癌，可轉移至淋巴結和體內多個器官。其惡性潛能取決於細胞結構和**皮膚穿透深度**。
-
-患者足部發生了惡性黑色素瘤，轉移至**腹股溝淋巴結 (lymph nodes of the groin)**。進行了**腹股溝淋巴結切除術 (inguinal lymph node resection)**；然而，後續影像檢查發現患者肝臟右葉有兩個轉移性病灶。
-
-外科醫師和內科醫師考慮了切除這些病灶的可能性。
-
-CT掃描顯示病灶位於**肝臟第V和第VI段**（圖4.178）。
-
-> **臨床重點**：肝臟的分段解剖對於制定切除手術計畫至關重要。 Couinaud 分段法是臨床上最常用的肝臟功能分區方法。
-
-手術包括識別**門靜脈 (portal vein)** 和**左右肝管 (hepatic ducts)** 匯合處。將肝臟沿**肝中靜脈 (middle hepatic vein)** 的想像主平面分開。結紮主肝管和膽管分支，成功進行了**右肝切除術 (right hepatectomy)**。
-
-殘留的肝段包括**肝左葉**。
-
-患者接受了**第V、VI、VII、VIII段**的手術切除。殘留的肝段包括IVa、IVb、I、II和III段。重要的是要記住，**肝臟葉 (lobes)** 與肝臟體積並不完全對應。**肝左葉**僅包含第II和III段。**肝右葉**包含第IV、V、VI、VII和VIII段。因此，在規劃手術分段切除時，橫截面影像至關重要。
-
-**圖 4.178** 靜脈注射顯影劑後的電腦斷層掃描軸向影像，顯示兩個轉移灶位於肝臟右葉。左葉清晰。較大的轉移灶位於肝中靜脈右側，該靜脈位於分開肝臟左右側的主平面上。
-
----
-
-## Chapter 5: Pelvis and Perineum
-
-### 章節內容概覽
-
-| 單元 | 內容 |
-|------|------|
-| **Regional Anatomy — Pelvis** | |
-| Bones | 441 |
-| Joints | 446 |
-| Orientation | 448 |
-| Differences between men and women | 448 |
-| True pelvis | 449 |
-| Viscera | 460 |
-| **Fascia** | 481 |
-| **Peritoneum** | 481 |
-| **Nerves** | 486 |
-| **Blood vessels** | 495 |
-| **Lymphatics** | 501 |
-| **Perineum** | 502 |
-| Borders and ceiling | 502 |
-| **Ischio-anal fossae** and anterior recesses | 504 |
-| Anal triangle | 504 |
-| **Urogenital triangle** | 506 |
-| Somatic nerves | 513 |
-| Visceral nerves | 515 |
-| Blood vessels | 516 |
-| Veins | 516 |
-| Lymphatics | 519 |
-| **Surface Anatomy** | 520 |
-
----
-
 ## Conceptual Overview — Pelvis and Perineum
 
 ### General Description
@@ -391,10 +38,10 @@ CT掃描顯示病灶位於**肝臟第V和第VI段**（圖4.178）。
 
 **直腸**在**SIII 椎體**水平與**乙狀結腸 (sigmoid colon)** 連續，延伸至**肛管 (anal canal)**，肛管穿過骨盆底向會陰開口。肛管在直腸上向後成角。此彎曲由**骨盆底肌肉**維持，在排便時放鬆。當肛管和尿道各自穿過骨盆底時，都有**骨骼肌括約肌 (skeletal muscle sphincter)** 與之相伴。
 
-> **臨床重點**：骨盆底肌肉在維持尿失禁和糞便控制中起關鍵作用。任何導致骨盆底損傷的狀況（如分娩、神經損傷或手術）都可能導致失禁。
+> **臨床重點**：骨盆底肌肉在維持排尿和排便控制（continence）中起關鍵作用。任何導致骨盆底損傷的狀況（如分娩、神經損傷或手術）都可能導致失禁。
 
 骨盆腔容納女性的大部分生殖道和男性的一部分生殖道：
-- 在女性中，**陰道 (vagina)** 穿過骨盆底，與骨盆腔內的**，子宮 (uterus)** 相連。**卵巢 (uterine/fallopian) tube** 向兩側延伸至骨盆壁，開口於**卵巢 (ovary)** 附近。
+- 在女性中，**陰道 (vagina)** 穿過骨盆底，與骨盆腔內的**子宮 (uterus)** 相連。**輸卵管 (uterine/fallopian tube)** 向兩側延伸至骨盆壁，開口於**卵巢 (ovary)** 附近。
 - 在男性中，骨盆腔包含泌尿與生殖道的連接部位，還容納與生殖系統相關的主要腺體——**前列腺 (prostate)** 和兩個**精囊 (seminal vesicles)**。
 
 ---
@@ -409,45 +56,29 @@ CT掃描顯示病灶位於**肝臟第V和第VI段**（圖4.178）。
 
 ---
 
-## 線上學習資源
-
-- Chapter 5 Image Library — 骨盆和會陰解剖圖庫
-- Self-Assessment — 國家 Board 風格多選題
-- Short Questions — 短答題
-- Interactive Surface Anatomy — 互動表面解剖動畫
-- Medical Clinical Case Studies — 臨床病例研究
-- Free Online Self-Study Course: Anatomy and Embryology
- - Anatomy modules 18–22
- - Embryology modules 68–70
-
----
-
-> **臨床重點**：本章節涵蓋骨盆和會陰的核心解剖結構。臨床相關內容包括：骨盆底功能障礙導致的尿失禁/糞便失禁、骨盆神經損傷對性功能的影響、以及門脈高壓的解剖學基礎。
-
-
 ## 骨盆 Pelvic Bones
 
 ### 骨盆 Pelvic Bone
 
-**Pelvic bone** 的形狀不規則，以骨髂內側表面的** oblique line** 區分為兩大部分：
+**Pelvic bone** 的形狀不規則，以髖骨內側表面的一條<strong>斜線（oblique line）</strong>區分為兩大部分：
 
-- **oblong line** 以上：構成** false pelvis**（屬於腹腔）的外側壁
-- **oblong line** 以下：構成包含** pelvic cavity** 的** true pelvis** 外側壁
+- 此線以上：構成**false pelvis**（屬於腹腔）的外側壁
+- 此線以下：構成包含**pelvic cavity** 的**true pelvis** 外側壁
 
-**Linea terminalis** 為此線的下 2/3，構成** pelvic inlet** 的邊緣。
+**Linea terminalis** 為此線的下 2/3，構成**pelvic inlet** 的邊緣。
 
-骨髂外側表面有大型關節窩 **acetabulum**，與** femur** 的股骨頭形成** hip joint**。
+髖骨外側表面有大型關節窩 **acetabulum**，與**femur** 的股骨頭形成**hip joint**。
 
 > **臨床重點**：**Acetabulum** 為髖關節的核心結構，其完整性對於步態和負重至關重要。
 
-**Acetabulum** 下方為大型** obturator foramen**，大部分由扁平結締組織膜 **obturator membrane** 封閉，上方留有小的** obturator canal**，作為** lower limb** 與** pelvic cavity** 之間的交通路線。
+**Acetabulum** 下方為大型**obturator foramen**，大部分由扁平結締組織膜 **obturator membrane** 封閉，上方留有小的**obturator canal**，作為**lower limb** 與**pelvic cavity** 之間的交通路線。
 
-骨骼後緣有兩個切跡，由** ischial spine** 分隔：
+骨骼後緣有兩個切跡，由**ischial spine** 分隔：
 
 - **greater sciatic notch**
 - **lesser sciatic notch**
 
-後緣向下延伸為大型** ischial tuberosity**。
+後緣向下延伸為大型**ischial tuberosity**。
 
 骨骼前緣不規則，有以下標記：
 
@@ -460,10 +91,10 @@ CT掃描顯示病灶位於**肝臟第V和第VI段**（圖4.178）。
 ## Perineum（會陰）
 ### 會陰 Perineum — 概念性總覽
 
-**Perineum** 位於** pelvic floor** 下方、** lower limbs** 之間。其邊界由** pelvic outlet** 形成。**Ischial tuberosities**之間的假想線將會陰分為兩個三角區域：
+**Perineum** 位於**pelvic floor** 下方、**lower limbs** 之間。其邊界由**pelvic outlet** 形成。**Ischial tuberosities**之間的假想線將會陰分為兩個三角區域：
 
-- **urogenital triangle**（泌尿生殖三角）：女性的** clitoris** 根部、** urethral orifice** 及** vaginal orifice**；男性的** penis** 根部及** penile urethra** 終端開口
-- **anal triangle**（肛門三角）：包含** anal aperture**
+- **urogenital triangle**（泌尿生殖三角）：女性的**clitoris** 根部、**urethral orifice** 及**vaginal orifice**；男性的**penis** 根部及**penile urethra** 終端開口
+- **anal triangle**（肛門三角）：包含**anal aperture**
 
 > **臨床重點**：會陰的完整性對於泌尿生殖功能和肛門控制至關重要。會陰撕裂常見於分娩過程，需妥善評估與處理。
 
@@ -471,97 +102,97 @@ CT掃描顯示病灶位於**肝臟第V和第VI段**（圖4.178）。
 
 ## Pelvic Floor（骨盆底）
 ### Pelvic Floor（概念性總覽）
-**Pelvic floor** 由肌肉和筋膜構成，分隔** pelvic cavity** 與** perineum**。
+**Pelvic floor** 由肌肉和筋膜構成，分隔**pelvic cavity** 與**perineum**。
 
-兩側** levator ani muscles** 附著於** pelvic walls**，於中線以結締組織縫隙相連。它們是構成盆狀或漏斗狀結構 **pelvic diaphragm** 的最大部分，後方由** coccygeus muscles** 完成。
+兩側**levator ani muscles** 附著於**pelvic walls**，於中線以結締組織縫隙相連。它們是構成盆狀或漏斗狀結構 **pelvic diaphragm** 的最大部分，後方由**coccygeus muscles** 完成。
 
 **Pelvic diaphragm** 的前方區域包含 **U-shaped defect**（U 形缺陷），與泌尿生殖系統結構相關。
 
-**Anal canal** 從** pelvis** 穿過** pelvic diaphragm** 的後方圓形開口進入** perineum**。
+**Anal canal** 從**pelvis** 穿過**pelvic diaphragm** 的後方圓形開口進入**perineum**。
 
 **Pelvic floor** 前方由以下結構支撐：
 
 - **perineal membrane**
 - **deep perineal pouch** 的肌肉
 
-**Perineal membrane** 為厚的三角形筋膜板，填充** pubic arch** 兩臂之間的空間，具有游離的後緣。**Deep perineal pouch** 為** perineal membrane** 上方的狹窄區域。
+**Perineal membrane** 為厚的三角形筋膜板，填充**pubic arch** 兩臂之間的空間，具有游離的後緣。**Deep perineal pouch** 為**perineal membrane** 上方的狹窄區域。
 
-**U-shaped defect** 的邊緣與相關臟器的管壁融合，並與** deep perineal pouch** 下方的肌肉相連。
+**U-shaped defect** 的邊緣與相關臟器的管壁融合，並與**deep perineal pouch** 下方的肌肉相連。
 
-**Vagina** 和** urethra** 穿過** pelvic floor**，從** pelvic cavity** 進入** perineum**。
+**Vagina** 和**urethra** 穿過**pelvic floor**，從**pelvic cavity** 進入**perineum**。
 
-> **臨床重點**：**Pelvic floor** 肌肉的弱化（常見於產後或老年）可導致** pelvic organ prolapse**（骨盆器官脫垂）和尿失禁。
+> **臨床重點**：**Pelvic floor** 肌肉的弱化（常見於產後或老年）可導致**pelvic organ prolapse**（骨盆器官脫垂）和尿失禁。
 
 ---
 
 ## Pelvic Cavity（骨盆腔）
 ### Pelvic Cavity（概念性總覽）
-**Pelvic cavity** 襯有** peritoneum**，與腹腔** peritoneum** 相延續，包覆** pelvic viscera** 的上方，但在大多數區域未達** pelvic floor**。
+**Pelvic cavity** 襯有**peritoneum**，與腹腔**peritoneum** 相延續，包覆**pelvic viscera** 的上方，但在大多數區域未達**pelvic floor**。
 
-**Pelvic viscera** 位於** pelvic cavity** 中線：
+**Pelvic viscera** 位於**pelvic cavity** 中線：
 
 - **bladder** 位於前方
 - **rectum** 位於後方
-- 女性：**uterus** 位於** bladder** 和** rectum** 之間
+- 女性：**uterus** 位於**bladder** 和**rectum** 之間
 
-其他結構如** vessels**、**nerves** 和** lymphatics** 位於** peritoneum** 深層，沿** pelvic walls** 和** pelvic viscera** 兩側分布。
+其他結構如**vessels**、**nerves** 和**lymphatics** 位於**peritoneum** 深層，沿**pelvic walls** 和**pelvic viscera** 兩側分布。
 
 ---
 
 ## 組成部分 Component Parts
 
 ### Pelvic Inlet（骨盆入口）
-**Pelvic inlet** 呈心形，完全由骨骼環繞。後方以** SI vertebra** 的** body** 為界，突入 inlet 形成** sacral promontory**。椎骨兩側的翼狀橫突稱為** alae**（wings），構成 inlet 邊緣。外側，** pelvic bone** 上的突出邊緣延續邊界向前至** pubic symphysis**（兩側** pelvic bones** 於中線相連之處）。
+**Pelvic inlet** 呈心形，完全由骨骼環繞。後方以**SI vertebra** 的**body** 為界，突入 inlet 形成**sacral promontory**。椎骨兩側的翼狀橫突稱為**alae**（wings），構成 inlet 邊緣。外側，**pelvic bone** 上的突出邊緣延續邊界向前至**pubic symphysis**（兩側**pelvic bones** 於中線相連之處）。
 
-> **臨床重點**：**Pelvic inlet** 的徑線在分娩過程中至關重要。胎兒需通過** pelvic inlet** 從腹腔進入** pelvic outlet**。
+> **臨床重點**：**Pelvic inlet** 的徑線在分娩過程中至關重要。胎兒需通過**pelvic inlet** 從腹腔進入**pelvic outlet**。
 
 ### Pelvic Walls（骨盆壁）
-**True pelvis** 的壁主要由骨骼、肌肉和韌帶構成，**sacrum**、**coccyx** 和** pelvic bones** 的下半部構成其大部分。
+**True pelvis** 的壁主要由骨骼、肌肉和韌帶構成，**sacrum**、**coccyx** 和**pelvic bones** 的下半部構成其大部分。
 
-兩條韌帶——**sacrospinous ligament** 和** sacrotuberous ligament**——是壁的重要建築元素，連接每側** pelvic bone** 至** sacrum** 和** coccyx**。這些韌帶也將** pelvic bones** 上的兩個切跡——**greater** 和** lesser sciatic notches**——轉換為** lateral pelvic walls** 上的** foramina**。
+兩條韌帶——**sacrospinous ligament** 和**sacrotuberous ligament**——是壁的重要建築元素，連接每側**pelvic bone** 至**sacrum** 和**coccyx**。這些韌帶也將**pelvic bones** 上的兩個切跡——**greater** 和**lesser sciatic notches**——轉換為**lateral pelvic walls** 上的**foramina**。
 
-完成壁的肌肉有** obturator internus** 和** piriformis muscles**（起源於** pelvis**，穿過** sciatic foramina** 作用於** hip joint**）。
+完成壁的肌肉有**obturator internus** 和**piriformis muscles**（起源於**pelvis**，穿過**sciatic foramina** 作用於**hip joint**）。
 
-> **臨床重點**：**Sacrospinous ligament** 和** sacrotuberous ligament** 在維持骨盆穩定性中扮演關鍵角色，並可作為微創手術的定位標誌。
+> **臨床重點**：**Sacrospinous ligament** 和**sacrotuberous ligament** 在維持骨盆穩定性中扮演關鍵角色，並可作為微創手術的定位標誌。
 
 ### Pelvic Outlet（骨盆出口）
-菱形的** pelvic outlet** 由骨骼和韌帶共同構成。前方以中線的** pubic symphysis** 為界。
+菱形的**pelvic outlet** 由骨骼和韌帶共同構成。前方以中線的**pubic symphysis** 為界。
 
-每側，** pelvic bone** 的下緣從** pubic symphysis** 向後外側延伸，終止於明顯的** ischial tuberosity**。這些結構共同構成** pubic arch**，形成** pelvic outlet** 前半的邊緣。
+每側，**pelvic bone** 的下緣從**pubic symphysis** 向後外側延伸，終止於明顯的**ischial tuberosity**。這些結構共同構成**pubic arch**，形成**pelvic outlet** 前半的邊緣。
 
-**Sacrotuberous ligament** 從** ischial tuberosity** 向後延續至** coccyx** 和** sacrum**，構成 outlet 的後半邊緣。
+**Sacrotuberous ligament** 從**ischial tuberosity** 向後延續至**coccyx** 和**sacrum**，構成 outlet 的後半邊緣。
 
-**Pubic symphysis**、**ischiopubic tuberosities** 和** coccyx** 均可觸診。
+**Pubic symphysis**、**ischial tuberosities** 和**coccyx** 均可觸診。
 
 > **臨床重點**：**Ischial tuberosities** 的觸診常用於評估會陰解剖，並在某些婦科手術中作為定位標誌。
 
 ### Pelvic Floor（骨盆底）
-**Pelvic floor** 分隔** pelvic cavity** 與** perineum**，由肌肉和筋膜構成。
+**Pelvic floor** 分隔**pelvic cavity** 與**perineum**，由肌肉和筋膜構成。
 
-兩側** levator ani muscles** 周邊附著於** pelvic walls**，於中線以結締組織縫隙相連。它們是構成盆狀或漏斗狀結構** pelvic diaphragm** 的最大部分，後方由** coccygeus muscles** 完成。這些肌肉覆於** sacrospinous ligaments** 之上，介於** sacrum** 和** coccyx** 的邊緣與** pelvic bone** 上的明顯** ischial spine** 之間。
+兩側**levator ani muscles** 周邊附著於**pelvic walls**，於中線以結締組織縫隙相連。它們是構成盆狀或漏斗狀結構**pelvic diaphragm** 的最大部分，後方由**coccygeus muscles** 完成。這些肌肉覆於**sacrospinous ligaments** 之上，介於**sacrum** 和**coccyx** 的邊緣與**pelvic bone** 上的明顯**ischial spine** 之間。
 
-**Pelvic diaphragm** 構成大部分** pelvic floor**，其前方區域包含與泌尿生殖系統結構相關的 **U-shaped defect**。
+**Pelvic diaphragm** 構成大部分**pelvic floor**，其前方區域包含與泌尿生殖系統結構相關的 **U-shaped defect**。
 
-**Anal canal** 從** pelvis** 穿過** pelvic diaphragm** 的後方圓形開口進入** perineum**。
+**Anal canal** 從**pelvis** 穿過**pelvic diaphragm** 的後方圓形開口進入**perineum**。
 
 **Pelvic floor** 前方由以下結構支撐：
 
 - **perineal membrane**
 - **deep perineal pouch** 的肌肉
 
-**Perineal membrane** 為厚的三角形筋膜板，填充** pubic arch** 兩臂之間的空間，具有游離的後緣。**Deep perineal pouch** 為** perineal membrane** 上方的狹窄區域。
+**Perineal membrane** 為厚的三角形筋膜板，填充**pubic arch** 兩臂之間的空間，具有游離的後緣。**Deep perineal pouch** 為**perineal membrane** 上方的狹窄區域。
 
-**U-shaped defect** 的邊緣與相關臟器的管壁融合，並與** deep perineal pouch** 下方的肌肉相連。
+**U-shaped defect** 的邊緣與相關臟器的管壁融合，並與**deep perineal pouch** 下方的肌肉相連。
 
-**Vagina** 和** urethra** 穿過** pelvic floor**，從** pelvic cavity** 進入** perineum**。
+**Vagina** 和**urethra** 穿過**pelvic floor**，從**pelvic cavity** 進入**perineum**。
 
 ### Perineum（會陰）
-**Perineum** 位於** pelvic floor** 下方、** lower limbs** 之間。其邊界由** pelvic outlet** 形成。**Ischial tuberosities** 之間的假想線將會陰分為兩個三角區域：
+**Perineum** 位於**pelvic floor** 下方、**lower limbs** 之間。其邊界由**pelvic outlet** 形成。**Ischial tuberosities** 之間的假想線將會陰分為兩個三角區域：
 
 - **Urogenital triangle**（泌尿生殖三角）位於前方，包含：
- - 女性：**clitoris** 根部、**urethra** 和** vagina** 開口（圖 5.9A）
+ - 女性：**clitoris** 根部、**urethra** 和**vagina** 開口（圖 5.9A）
  - 男性：**penis** 根部，**urethra** 末端被勃起組織包圍，開口於**penis** 末端（圖 5.9B）
-- **Anal triangle**（肛門三角）位於後方，包含** anal aperture**
+- **Anal triangle**（肛門三角）位於後方，包含**anal aperture**
 
 ---
 
@@ -569,13 +200,13 @@ CT掃描顯示病灶位於**肝臟第V和第VI段**（圖4.178）。
 
 ### 腹部 Abdomen
 
-**True pelvis** 的腔隙通過** pelvic inlet** 與腹腔相通。所有通過** pelvic cavity** 與腹腔之間的結構——包括** major vessels**、**nerves**、**lymphatics**、**sigmoid colon** 和** ureters**——均通過此入口。
+**True pelvis** 的腔隙通過**pelvic inlet** 與腹腔相通。所有通過**pelvic cavity** 與腹腔之間的結構——包括**major vessels**、**nerves**、**lymphatics**、**sigmoid colon** 和**ureters**——均通過此入口。
 
-男性：每側的** ductus deferens** 穿過前腹壁，通過入口進入** pelvic cavity**。
+男性：每側的**ductus deferens** 穿過前腹壁，通過入口進入**pelvic cavity**。
 
-女性：**ovarian vessels**、**nerves** 和** lymphatics** 通過入口到達卵巢，卵巢位於入口下方兩側。
+女性：**ovarian vessels**、**nerves** 和**lymphatics** 通過入口到達卵巢，卵巢位於入口下方兩側。
 
-> **臨床重點**：**Ureter** 在** pelvic inlet** 附近與** ovarian vessels** 關係密切，在婦科手術中需特別注意以避免損傷。
+> **臨床重點**：**Ureter** 在**pelvic inlet** 附近與**ovarian vessels** 關係密切，在婦科手術中需特別注意以避免損傷。
 
 ### 下肢 Lower Limb
 
@@ -585,17 +216,17 @@ CT掃描顯示病灶位於**肝臟第V和第VI段**（圖4.178）。
 - **Greater sciatic foramen**
 - **Lesser sciatic foramen**
 
-**Obturator canal** 構成** pelvic cavity** 與大腿** adductor region** 之間的通道，位於** obturator foramen** 上方，由骨骼、結締組織膜和填充** foramen** 的肌肉共同構成。
+**Obturator canal** 構成**pelvic cavity** 與大腿**adductor region** 之間的通道，位於**obturator foramen** 上方，由骨骼、結締組織膜和填充**foramen** 的肌肉共同構成。
 
-**Lesser sciatic foramen** 位於** pelvic floor** 下方，提供** gluteal region** 與** perineum** 之間的交通（圖 5.10B）。
+**Lesser sciatic foramen** 位於**pelvic floor** 下方，提供**gluteal region** 與**perineum** 之間的交通（圖 5.10B）。
 
-**Pelvic cavity** 也通過** pubic symphysis** 與** perineal membrane** 之間的小間隙直接與** perineum** 相通。通過此間隙的結構包括：
+**Pelvic cavity** 也通過**pubic symphysis** 與**perineal membrane** 之間的小間隙直接與**perineum** 相通。通過此間隙的結構包括：
 
 - **Dorsal vein of penis / clitoris**
 - **Urethra**
 - **Vagina**
 
-> **臨床重點**：了解** pelvic cavity** 與** perineum** 之間的交通路徑對於盆腔和會陰手術入路至關重要。
+> **臨床重點**：了解**pelvic cavity** 與**perineum** 之間的交通路徑對於盆腔和會陰手術入路至關重要。
 
 ---
 
@@ -603,74 +234,74 @@ CT掃描顯示病灶位於**肝臟第V和第VI段**（圖4.178）。
 
 ### 骨盆腔向後投射
 
-在解剖姿勢下，**anterior superior iliac spines** 和** pubic symphysis** 的上緣位於同一垂直面。因此，**pelvic inlet** 相對於水平面向前傾斜 50°-60°，** pelvic cavity** 從腹腔向後投射。
+在解剖姿勢下，**anterior superior iliac spines** 和**pubic symphysis** 的上緣位於同一垂直面。因此，**pelvic inlet** 相對於水平面向前傾斜 50°-60°，**pelvic cavity** 從腹腔向後投射。
 
-同時，** pelvic outlet** 的泌尿生殖部分（**pubic arch**）幾乎呈水平方向，而 outlet 的後部則更垂直。因此，會陰的** urogenital triangle** 朝向下方的泌尿生殖區域，而** anal triangle** 則朝向後方的肛門區域。
+同時，**pelvic outlet** 的泌尿生殖部分（**pubic arch**）幾乎呈水平方向，而 outlet 的後部則更垂直。因此，會陰的**urogenital triangle** 朝向下方的泌尿生殖區域，而**anal triangle** 則朝向後方的肛門區域。
 
 > **臨床重點**：骨盆傾斜角度的變化可反映骨盆創傷或先天性異常。理解骨盆的正常方向對於影像學評估和手術規劃至關重要。
 
 ### 重要結構跨越輸尿管
 
-**Ureters** 引流** kidneys**，沿後腹壁下行，跨越** pelvic inlet** 進入** pelvic cavity**。它們沿** lateral pelvic wall** 繼續下行，最終連接至** bladder** 的底部。
+**Ureters** 引流**kidneys**，沿後腹壁下行，跨越**pelvic inlet** 進入**pelvic cavity**。它們沿**lateral pelvic wall** 繼續下行，最終連接至**bladder** 的底部。
 
-一個重要結構在男性和女性的** pelvic cavity** 中跨越** ureters**：
+一個重要結構在男性和女性的**pelvic cavity** 中跨越**ureters**：
 
-- 女性：**uterine artery** 在** cervix** 外側跨越** ureter**
-- 男性：**ductus deferens** 在** bladder** 後方跨越** ureter**
+- 女性：**uterine artery** 在**cervix** 外側跨越**ureter**
+- 男性：**ductus deferens** 在**bladder** 後方跨越**ureter**
 
-> **臨床重點**：在** ureter** 跨越** uterine artery**（女性）或** ductus deferens**（男性）的部位，** ureter** 容易在手術中受損。**Radical hysterectomy**（根治性子宮切除術）中識別此解剖關係對預防術中併發症至關重要。
+> **臨床重點**：在**ureter** 跨越**uterine artery**（女性）或**ductus deferens**（男性）的部位，**ureter** 容易在手術中受損。**Radical hysterectomy**（根治性子宮切除術）中識別此解剖關係對預防術中併發症至關重要。
 
 ### 男性的前列腺與女性的、子宮位於直腸前方
 
-男性：**prostate gland** 位於直腸前方，恰在** pelvic floor** 上方。可以通過直腸指檢進行觸診。
+男性：**prostate gland** 位於直腸前方，恰在**pelvic floor** 上方。可以通過直腸指檢進行觸診。
 
-兩性：**anal canal** 和** lower rectum** 也可以在直腸檢查中進行評估。女性：**cervix** 和** uterus** 下部也可觸診。然而，這些結構更適合通過** bimanual examination**（雙合診）進行檢查——臨床醫生的食指和中指放入陰道，另一隻手放在下前腹壁上。臟器在雙手之間被觸診。**Bimanual examination** 技術也可用於檢查** ovaries** 和** uterine tubes**。
+兩性：**anal canal** 和**lower rectum** 也可以在直腸檢查中進行評估。女性：**cervix** 和**uterus** 下部也可觸診。然而，這些結構更適合通過**bimanual examination**（雙合診）進行檢查——臨床醫生的食指和中指放入陰道，另一隻手放在下前腹壁上。臟器在雙手之間被觸診。**Bimanual examination** 技術也可用於檢查**ovaries** 和**uterine tubes**。
 
-> **臨床重點**：**Prostate-specific antigen (PSA)** 血液檢測與直腸指檢相結合是篩查** prostate cancer**（前列腺癌）的重要工具。**Digital rectal examination (DRE)** 是評估前列腺大小、質地和有無結節的常規方法。
+> **臨床重點**：**Prostate-specific antigen (PSA)** 血液檢測與直腸指檢相結合是篩查**prostate cancer**（前列腺癌）的重要工具。**Digital rectal examination (DRE)** 是評估前列腺大小、質地和有無結節的常規方法。
 
 ### 會陰由骶脊髓節段支配
 
-兩性會陰的** dermatomes** 來自** spinal cord levels S3** 至 **S5**，前方區域主要由** spinal cord level T11**（通過與腹壁相關的神經）支配。**T12** 至 **S2 dermatomes** 主要分布於下肢。
+兩性會陰的**dermatomes** 來自**spinal cord levels S3** 至 **S5**，前方區域主要由**spinal cord level L1**（通過與腹壁相關的神經，如 ilio-inguinal n.）支配。**L2** 至 **S2 dermatomes** 主要分布於下肢。
 
-大多數位於** perineum** 和** pelvic floor** 的骨骼肌——包括** external anal sphincter** 和** external urethral sphincter**——由** spinal cord levels S2** 至 **S4** 支配。
+大多數位於**perineum** 和**pelvic floor** 的骨骼肌——包括**external anal sphincter** 和**external urethral sphincter**——由**spinal cord levels S2** 至 **S4** 支配。
 
-**Perineum** 的大部分軀體運動和感覺神經支配由來自 **S2** 至 **S4** 的** pudendal nerve** 提供。
+**Perineum** 的大部分軀體運動和感覺神經支配由來自 **S2** 至 **S4** 的**pudendal nerve** 提供。
 
 ### 神經與骨骼相關
 
-**Pudendal nerve** 是會陰的主要神經，直接與** pelvis** 的** ischial spine** 相關。在身體每側，這些** spines** 和附著的** sacrospinous ligaments** 分隔** lateral pelvic wall** 上的** greater sciatic foramina** 與** lesser sciatic foramina**。
+**Pudendal nerve** 是會陰的主要神經，直接與**pelvis** 的**ischial spine** 相關。在身體每側，這些**spines** 和附著的**sacrospinous ligaments** 分隔**lateral pelvic wall** 上的**greater sciatic foramina** 與**lesser sciatic foramina**。
 
-**Pudendal nerve** 通過** greater sciatic foramen** 離開** pelvic cavity**，然後立即繞過** ischial spine** 並通過** lesser sciatic foramen** 進入** pelvic floor** 下方的** perineum**。
+**Pudendal nerve** 通過**greater sciatic foramen** 離開**pelvic cavity**，然後立即繞過**ischial spine** 並通過**lesser sciatic foramen** 進入**pelvic floor** 下方的**perineum**。
 
-> **臨床重點**：**Ischial spine** 可經陰道觸診（女性），是進行** pudendal nerve block**（陰部神經阻滯）的定位標誌。**Pudendal nerve block** 主要用於分娩時會陰側切修復的止痛。
+> **臨床重點**：**Ischial spine** 可經陰道觸診（女性），是進行**pudendal nerve block**（陰部神經阻滯）的定位標誌。**Pudendal nerve block** 主要用於分娩時會陰側切修復的止痛。
 
 ### 來自 S2 至 S4 的副交感神經支配控制勃起
 
-來自 **S2** 至 **S4** 的副交感神經支配控制女性和男性的生殖勃起。每側，來自** sacral spinal nerves** 前根的** preganglionic parasympathetic nerves** 進入** lateral pelvic wall** 上的** inferior hypogastric plexus (pelvic plexus)**。
+來自 **S2** 至 **S4** 的副交感神經支配控制女性和男性的生殖勃起。每側，來自**sacral spinal nerves** 前根的**preganglionic parasympathetic nerves** 進入**lateral pelvic wall** 上的**inferior hypogastric plexus (pelvic plexus)**。
 
-兩個** inferior hypogastric plexuses** 是沿後腹壁與** abdominal aorta** 相關聯的** abdominal prevertebral plexus** 的向下延伸。來自這些神經叢的神經穿透** pelvic floor**，支配** clitoris**（女性）和** penis**（男性）的勃起組織。
+兩個**inferior hypogastric plexuses** 是沿後腹壁與**abdominal aorta** 相關聯的**abdominal prevertebral plexus** 的向下延伸。來自這些神經叢的神經穿透**pelvic floor**，支配**clitoris**（女性）和**penis**（男性）的勃起組織。
 
 > **臨床重點**：**Erectile dysfunction (ED)** 的評估需考慮副交感神經功能。**Pelvic splanchnic nerves**（骨盆內臟神經）的損傷可導致勃起功能障礙。
 
 ### 骨盆底和會陰的肌肉與筋膜在會陰體交匯
 
-**Pelvic floor** 的結構與** perineum** 的結構在** perineal body**（會陰體）交匯。這個界定不清的纖維肌性結節位於會陰中央，大約位於兩個** ischial tuberosities** 的中點。匯聚於** perineal body** 的結構包括：
+**Pelvic floor** 的結構與**perineum** 的結構在**perineal body**（會陰體）交匯。這個界定不清的纖維肌性結節位於會陰中央，大約位於兩個**ischial tuberosities** 的中點。匯聚於**perineal body** 的結構包括：
 
-- **Pelvic diaphragm** 的** levator ani muscles**
-- **Perineum** 的泌尿生殖三角和肛門三角中的肌肉，包括與** urethra**、**vagina** 和** anus** 相關的骨骼肌** sphincters**
+- **Pelvic diaphragm** 的**levator ani muscles**
+- **Perineum** 的泌尿生殖三角和肛門三角中的肌肉，包括與**urethra**、**vagina** 和**anus** 相關的骨骼肌**sphincters**
 
-> **臨床重點**：**Perineal body** 的完整性對於維持盆腔器官的支持至關重要。**Episiotomy**（會陰切開術）時需注意保護** perineal body**，以避免產後會陰疼痛和功能障礙。
+> **臨床重點**：**Perineal body** 的完整性對於維持盆腔器官的支持至關重要。**Episiotomy**（會陰切開術）時需注意保護**perineal body**，以避免產後會陰疼痛和功能障礙。
 
 ### 男女尿道走勢不同
 
-女性：**urethra** 較短，從** bladder** 向下穿過** pelvic floor**，直接開口於** perineum**。
+女性：**urethra** 較短，從**bladder** 向下穿過**pelvic floor**，直接開口於**perineum**。
 
-男性：**urethra** 穿過** prostate**，然後穿過** deep perineal pouch** 和** perineal membrane**，之後被包埋在** penis** 的勃起組織內，最終開口於** penis** 末端。男性尿道的** penile part** 有兩個角度：
+男性：**urethra** 穿過**prostate**，然後穿過**deep perineal pouch** 和**perineal membrane**，之後被包埋在**penis** 的勃起組織內，最終開口於**penis** 末端。男性尿道的**penile part** 有兩個角度：
 
-- 較重要的一個是固定角度：尿道穿過** perineal membrane** 後，在** penis** 根部向前彎曲
-- 另一個角度位於遠端：**penis** 的游離部分向下彎曲——當** penis** 勃起時，這第二個角度消失
+- 較重要的一個是固定角度：尿道穿過**perineal membrane** 後，在**penis** 根部向前彎曲
+- 另一個角度位於遠端：**penis** 的游離部分向下彎曲——當**penis** 勃起時，這第二個角度消失
 
-> **臨床重點**：在導尿和評估會陰損傷及骨盆病理時，必須考慮男女尿道的不同走勢。男性** membranous urethra**（膜部尿道）穿過** urogenital diaphragm**（泌尿生殖膈），是最容易受損的部位之一。
+> **臨床重點**：在導尿和評估會陰損傷及骨盆病理時，必須考慮男女尿道的不同走勢。男性**membranous urethra**（膜部尿道）穿過**urogenital diaphragm**（泌尿生殖膈），是最容易受損的部位之一。
 
 ---
 
@@ -678,14 +309,14 @@ CT掃描顯示病灶位於**肝臟第V和第VI段**（圖4.178）。
 
 ### 骨盆 Pelvis
 
-**Pelvis** 是由** pelvic bones** 和** vertebral column** 下部環繞的身體區域。分為兩個主要區域：
+**Pelvis** 是由**pelvic bones** 和**vertebral column** 下部環繞的身體區域。分為兩個主要區域：
 
-- 上方為** false (greater) pelvis**，屬於腹腔的一部分
-- 下方為** true (lesser) pelvis**，包含** pelvic cavity**
+- 上方為**false (greater) pelvis**，屬於腹腔的一部分
+- 下方為**true (lesser) pelvis**，包含**pelvic cavity**
 
-盆狀的** pelvic cavity** 在上方與腹腔相延續。**Pelvic cavity** 的邊緣（**pelvic inlet**）完全由骨骼環繞。**Pelvic floor** 是分隔上方** pelvic cavity** 與下方** perineum** 的纖維肌肉結構。
+盆狀的**pelvic cavity** 在上方與腹腔相延續。**Pelvic cavity** 的邊緣（**pelvic inlet**）完全由骨骼環繞。**Pelvic floor** 是分隔上方**pelvic cavity** 與下方**perineum** 的纖維肌肉結構。
 
-**Perineum** 位於** pelvic floor** 下方，其邊界由** pelvic outlet** 形成。**Perineum** 包含：
+**Perineum** 位於**pelvic floor** 下方，其邊界由**pelvic outlet** 形成。**Perineum** 包含：
 
 - 胃腸道和泌尿系統的終端開口
 - 生殖道的外部開口
@@ -693,29 +324,29 @@ CT掃描顯示病灶位於**肝臟第V和第VI段**（圖4.178）。
 
 #### 骨骼 Bones
 
-**Pelvis** 的骨骼由右側和左側** pelvic (hip) bones**、**sacrum** 和** coccyx** 構成。**Sacrum** 在上方通過** lumbosacral joint** 與** LV vertebra** 相連。
+**Pelvis** 的骨骼由右側和左側**pelvic (hip) bones**、**sacrum** 和**coccyx** 構成。**Sacrum** 在上方通過**lumbosacral joint** 與**LV vertebra** 相連。
 
-**Pelvic bones** 在後方通過** sacroiliac joints** 與** sacrum** 相連，在前方通過** pubic symphysis** 彼此相連。
+**Pelvic bones** 在後方通過**sacroiliac joints** 與**sacrum** 相連，在前方通過**pubic symphysis** 彼此相連。
 
 ##### Pelvic Bone
 
-**Pelvic bone** 形狀不規則，有兩個主要部分，由骨髂內側表面的一條** oblique line** 分開：
+**Pelvic bone** 形狀不規則，有兩個主要部分，由髖骨內側表面的一條<strong>斜線（oblique line）</strong>分開：
 
-- 此線上方的** pelvic bone** 代表** false pelvis** 的外側壁，屬於腹腔
-- 此線下方的** pelvic bone** 代表** true pelvis** 的外側壁，包含** pelvic cavity**
+- 此線上方的**pelvic bone** 代表**false pelvis** 的外側壁，屬於腹腔
+- 此線下方的**pelvic bone** 代表**true pelvis** 的外側壁，包含**pelvic cavity**
 
-**Linea terminalis** 為此線的下 2/3，構成** pelvic inlet** 的邊緣。
+**Linea terminalis** 為此線的下 2/3，構成**pelvic inlet** 的邊緣。
 
-**Pelvic bone** 的外側表面有大型關節窩 **acetabulum**，與** femur** 的股骨頭形成** hip joint**。
+**Pelvic bone** 的外側表面有大型關節窩 **acetabulum**，與**femur** 的股骨頭形成**hip joint**。
 
-**Acetabulum** 下方為大型** obturator foramen**，大部分由扁平結締組織膜 **obturator membrane** 封閉。上方留有小的** obturator canal**，提供** lower limb** 與** pelvic cavity** 之間的交通路線。
+**Acetabulum** 下方為大型**obturator foramen**，大部分由扁平結締組織膜 **obturator membrane** 封閉。上方留有小的**obturator canal**，提供**lower limb** 與**pelvic cavity** 之間的交通路線。
 
-骨骼的後緣有兩個切跡，由** ischial spine** 分隔：
+骨骼的後緣有兩個切跡，由**ischial spine** 分隔：
 
 - **greater sciatic notch**
 - **lesser sciatic notch**
 
-後緣向下終止為大型** ischial tuberosity**。
+後緣向下終止為大型**ischial tuberosity**。
 
 骨骼的不規則前緣有以下標記：
 
@@ -723,7 +354,7 @@ CT掃描顯示病灶位於**肝臟第V和第VI段**（圖4.178）。
 - **anterior inferior iliac spine**
 - **pubic tubercle**
 
-> **臨床重點**：**Pelvic bone** 的骨折，特別是涉及** acetabulum** 或** sacroiliac joint** 的骨折，通常與高能量創傷相關，需要仔細的手術規劃和複雜的骨折固定技術。
+> **臨床重點**：**Pelvic bone** 的骨折，特別是涉及**acetabulum** 或**sacroiliac joint** 的骨折，通常與高能量創傷相關，需要仔細的手術規劃和複雜的骨折固定技術。
 
 
 ## 骨盆骨骼（重點筆記）
@@ -999,7 +630,7 @@ CT掃描顯示病灶位於**肝臟第V和第VI段**（圖4.178）。
 | 路徑 | 穿過骨盆底 → deep perineal pouch → perineal membrane → 開口在小陰唇之間的前庭（陰道開口前方）；下半段和陰道前壁緊貼 | 膀胱底 → 攝護腺 → deep perineal pouch → perineal membrane → 陰莖根部；出 deep pouch 後**往前彎**，陰莖疲軟時在根部和體部交界處再**往下彎**（勃起時這個彎曲消失） |
 | 附屬腺體 | **Skene's（paraurethral）glands**：開口在尿道外口兩側；是**攝護腺**的同源構造 | Bulbourethral glands 等 |
 
-> **更正**：原文把 Skene's glands 寫成「前列腺素（prostaglandin）的同源結構」，應該是**前列腺（prostate）**的同源構造。
+> **更正**：原文把 Skene's glands 寫成「前列腺素（prostaglandin）的同源結構」，應該是<strong>前列腺（prostate）</strong>的同源構造。
 
 ### 男性尿道四段
 
@@ -1096,10 +727,10 @@ CT掃描顯示病灶位於**肝臟第V和第VI段**（圖4.178）。
 
 ### Zonal Anatomy（分區解剖）
 
-- **Transitional zone**（過渡區）：前方（非腺體區域）
-- **Peripheral zone**（周邊區）
-- **Central zone**（中央區）
-- **Area of seminal colliculus**（精阜區域）
+- **Anterior fibromuscular stroma**：前方，**非腺體**區域
+- **Transition zone**（移行區）：環繞近端（preprostatic）尿道 → **BPH** 好發處
+- **Central zone**（中央區）：圍繞射精管
+- **Peripheral zone**（周邊區）：後外側，DRE 摸得到 → 大多數**攝護腺癌**發生於此
 
 ---
 
@@ -1113,7 +744,7 @@ CT掃描顯示病灶位於**肝臟第V和第VI段**（圖4.178）。
 
 ## In the Clinic — Prostate Problems
 
-> **臨床重點**：**Prostate cancer**（前列腺癌）是男性最常見的惡性腫瘤之一，確診時往往已屬晚期。前列腺癌通常發生於前列腺的**周邊區（peripheral zone）**（見圖 5.47），且相對無症狀。多數病例透過**數位直腸檢查（DRE）**（圖 5.48A）及血液檢查確診，包括血清酸性磷酸酶及**血清前列腺特異抗原（PSA）**。直腸檢查時，腫瘤化的前列腺觸感如「石頭」般堅硬。診斷通常需取得前列腺多處活檢組織。超聲波在活檢過程中用於成像，以測量前列腺大小及引導針頭定位。
+> **臨床重點**：**Prostate cancer**（前列腺癌）是男性最常見的惡性腫瘤之一，以往確診時常已屬晚期，PSA 篩檢普及後早期發現的比例增加。前列腺癌通常發生於前列腺的**周邊區（peripheral zone）**（見圖 5.47），且相對無症狀。多數病例透過**數位直腸檢查（DRE）**（圖 5.48A）及血液檢查確診，包括血清酸性磷酸酶及**血清前列腺特異抗原（PSA）**。直腸檢查時，腫瘤化的前列腺觸感如「石頭」般堅硬。診斷通常需取得前列腺多處活檢組織。超聲波在活檢過程中用於成像，以測量前列腺大小及引導針頭定位。
 
 > **臨床重點**：**Benign prostatic hypertrophy**（良性前列腺增生）是一種隨年齡增長而影響大多數男性的疾病（圖 5.48B）。此病通常涉及前列腺較中央的區域（見圖 5.47），使前列腺逐漸增大。直腸檢查時前列腺觸感「厚實」。由於前列腺中央區域的增生性改變，尿道受到壓迫，部分患者出現**尿路出口阻塞**。長期下來，膀胱可能因應尿路出口阻塞而出現肥厚。某些男性患者阻塞嚴重到無法排尿，需進行經尿道或恥骨上導尿。儘管是良性疾病，良性前列腺增生對許多患者的日常生活有顯著影響。
 
@@ -1147,13 +778,13 @@ CT掃描顯示病灶位於**肝臟第V和第VI段**（圖4.178）。
 >
 > 許多因素與卵巢腫瘤的發生相關，包括強烈的家族史。卵巢癌可發生於任何年齡，但更典型地見於老年女性。
 >
-> 卵巢癌可經血液和淋巴管轉移，並經常直接擴散至腹膜腔。這種直接腹膜腔擴散使腫瘤細胞可沿**腸繫膜溝槽（paracolic gutters）**及肝臟表面傳播，導致疾病輕易蔓延。不幸的是，許多患者確診時已有轉移性和瀰漫性疾病（圖 5.51）。
+> 卵巢癌可經血液和淋巴管轉移，並經常直接擴散至腹膜腔。這種直接腹膜腔擴散使腫瘤細胞可沿<strong>結腸旁溝（paracolic gutters）</strong>及肝臟表面傳播，導致疾病輕易蔓延。不幸的是，許多患者確診時已有轉移性和瀰漫性疾病（圖 5.51）。
 
 ---
 
 ## In the Clinic — Imaging the Ovary
 
-> **臨床重點**：卵巢可使用**超聲波**進行顯像。若患者飲入足夠水分，膀胱會擴張充盈。這一充滿液體的腔隙提供絕佳的聲學窗口，經此可由經腹壁超聲波掃描識別，子宮和卵巢。此技術也讓婦產科醫師和技術人員能夠觀察胎兒並記錄其整個孕期的生長發育。
+> **臨床重點**：卵巢可使用**超聲波**進行顯像。若患者飲入足夠水分，膀胱會擴張充盈。這一充滿液體的腔隙提供絕佳的聲學窗口，經此可由經腹壁超聲波掃描識別子宮和卵巢。此技術也讓婦產科醫師和技術人員能夠觀察胎兒並記錄其整個孕期的生長發育。
 >
 > 部分患者不適合經腹壁掃描，此時可將探頭插入陰道，近距離顯像子宮、子宮直腸窩（**pouch of Douglas**，道格拉斯窩）內容物及卵巢。卵巢亦可透過**腹腔鏡**進行顯像。
 
@@ -1171,19 +802,19 @@ CT掃描顯示病灶位於**肝臟第V和第VI段**（圖4.178）。
 
 ## In the Clinic — Hysterectomy
 
-> **臨床重點**：**Hysterectomy**（子宮切除術）是手術切除子宮。通常完全切除子宮體、底和宮頸，偶爾可保留宮頸。有時也一併切除**輸卵管（uterine/fallopian tubes）**和**卵巢**，此稱為**經腹全子宮切除術及雙側輸卵管卵巢切除術（total abdominal hysterectomy and bilateral salpingo-oophorectomy）**。
+> **臨床重點**：**Hysterectomy**（子宮切除術）是手術切除子宮。通常完全切除子宮體、底和宮頸，偶爾可保留宮頸。有時也一併切除<strong>輸卵管（uterine/fallopian tubes）</strong>和**卵巢**，此稱為**經腹全子宮切除術及雙側輸卵管卵巢切除術（total abdominal hysterectomy and bilateral salpingo-oophorectomy）**。
 >
-> 子宮切除術、卵巢切除術及輸卵管卵巢切除術可應用于生殖系統惡性腫瘤（如子宮頸癌、子宮體癌及卵巢癌）的患者。其他適應症包括強烈的家族性生殖疾病史、**子宮內膜異位症（endometriosis）** 及異常出血。偶爾因產後出血過多，需進行產後子宮切除。
+> 子宮切除術、卵巢切除術及輸卵管卵巢切除術可應用於生殖系統惡性腫瘤（如子宮頸癌、子宮體癌及卵巢癌）的患者。其他適應症包括強烈的家族性生殖疾病史、**子宮內膜異位症（endometriosis）** 及異常出血。偶爾因產後出血過多，需進行產後子宮切除。
 >
-> 子宮切除術經由橫向耻骨上切口（**Pfannenstiel's incision**）進行。術中需極大謹慎辨認远端輸尿管，并在不損傷輸尿管的情况下結扎附近的子宮動脈。
+> 子宮切除術經由橫向恥骨上切口（**Pfannenstiel's incision**）進行。術中需極大謹慎辨認遠端輸尿管，並在不損傷輸尿管的情況下結紮附近的子宮動脈。
 
 ---
 
 ## Uterine Tubes
 
-**Uterine tubes**（輸卵管）從子宮體上端两側延伸至骨盆側壁，包埋于**broad ligament**（寬韌帶）**mesosalpinx** 部的上緣內（見 p. 483）。由於卵巢懸吊于寬韌帶後方，輸卵管從其上方越過，終止于卵巢的外側。
+**Uterine tubes**（輸卵管）從子宮體上端兩側延伸至骨盆側壁，包埋於**broad ligament**（寬韌帶）**mesosalpinx** 部的上緣內（見 p. 483）。由於卵巢懸吊於寬韌帶後方，輸卵管從其上方越過，終止於卵巢的外側。
 
-每條輸卵管末端呈喇叭狀擴大（**infundibulum**，漏斗部），環繞相關卵巢的上外極（圖 5.53）。**infundibulum** 邊緣有稱為 **fimbriae**（纖毛）的指狀突起。輸卵管腔經 infundibulum 的狹窄端開口于腹膜腔。infundibulum 內側，管腔擴大形成 **ampulla**（壶腹），隨後變窄形成 **isthmus**（峽部），最後連于子宮體。
+每條輸卵管末端呈喇叭狀擴大（**infundibulum**，漏斗部），環繞相關卵巢的上外極（圖 5.53）。**infundibulum** 邊緣有稱為 **fimbriae**（繖）的指狀突起。輸卵管腔經 infundibulum 的狹窄端開口於腹膜腔。infundibulum 內側，管腔擴大形成 **ampulla**（壺腹），隨後變窄形成 **isthmus**（峽部），最後連於子宮體。
 
 纖毛狀 infundibulum 有助於收集卵巢排出的卵子。**受精通常在 ampulla 發生**。
 
@@ -1193,7 +824,7 @@ CT掃描顯示病灶位於**肝臟第V和第VI段**（圖4.178）。
 
 > **臨床重點**：排卵後，未受精卵由輸卵管纖毛收集。卵子進入輸卵管，通常在 **ampulla** 受精。受精卵隨即開始發育，進入子宮腔，植入子宮壁。
 >
-> 一種簡單有效的避孕方法是手術結扎（夾閉）輸卵管，阻止精子到達卵子。這一簡短手術在全身麻醉下進行。經腹膜腔置入小型腹腔鏡，使用特殊設備辨識輸卵管後進行夾閉。
+> 一種簡單有效的避孕方法是手術結紮（夾閉）輸卵管，阻止精子到達卵子。這一簡短手術在全身麻醉下進行。經腹膜腔置入小型腹腔鏡，使用特殊設備辨識輸卵管後進行夾閉。
 
 ---
 
@@ -1221,7 +852,7 @@ CT掃描顯示病灶位於**肝臟第V和第VI段**（圖4.178）。
 
 **陰道穹窿（vaginal fornix）** 是宮頸邊緣與陰道壁之間的凹陷。按位置分為**後穹窿（posterior fornix）**、**前穹窿（anterior fornix）** 和兩個**側穹窿（lateral fornices）**（圖 5.56A，見圖 5.54）。
 
-陰道腔通常處於塌陷狀態，前壁與後壁相接。醫師可使用**窺器（speculum）**打開陰道腔，觀察宮腔下端的穹頂狀末端、陰道穹窿及宮頸管外口（圖 5.56B）。
+陰道腔通常處於塌陷狀態，前壁與後壁相接。醫師可使用<strong>窺器（speculum）</strong>打開陰道腔，觀察宮頸下端的穹頂狀末端、陰道穹窿及宮頸管外口（圖 5.56B）。
 
 性交時，精液沉積於**陰道穹窿**。精子進入宮頸管外口，穿過宮頸管進入子宮腔，然後繼續進入輸卵管，受精通常在 **ampulla** 發生。
 
@@ -1241,7 +872,7 @@ CT掃描顯示病灶位於**肝臟第V和第VI段**（圖4.178）。
 
 這些韌帶連同會陰膜、**levator ani muscles**（提肛肌）及**perineal body**（會陰體），共同維持子宮在骨盆腔中的穩定。其中最重要的是**宮頸橫韌帶/主韌帶**，從宮頸和陰道穹窿每側延伸到相應的骨盆壁。
 
-> **臨床重點**：**Recto-uterine pouch**（直腸，子宮窩，又稱 **pouch of Douglas**）是介於直腸與子宮之間極為重要的臨床區域。病人仰臥時，**recto-uterine pouch 是腹膜腔的最低處**，是感染和液體聚集的常見部位。經腹壁無法觸診此區域，但可通過**經陰道**和**經直腸指檢**進行檢查。若疑似膿腫，可經陰道或直腸引流，無需經腹手術。
+> **臨床重點**：**Recto-uterine pouch**（直腸子宮陷凹，又稱 **pouch of Douglas**）是介於直腸與子宮之間極為重要的臨床區域。**直立或半坐臥時**，**recto-uterine pouch 是腹膜腔的最低處**，是感染和液體聚集的常見部位。經腹壁無法觸診此區域，但可通過**經陰道**和**經直腸指檢**進行檢查。若疑似膿腫，可經陰道或直腸引流，無需經腹手術。
 
 ### In Men
 
@@ -1260,9 +891,9 @@ CT掃描顯示病灶位於**肝臟第V和第VI段**（圖4.178）。
 
 ### In Women
 
-女性中，**uterus** 位於膀胱與直腸之間，**uterine tubes** 從子宮上部延伸到骨盆側壁（圖 5.58A）。因此，前方在膀胱與子宮之間形成淺的**膀胱，子宮窩（vesico-uterine pouch）**，後方在子宮與直腸之間形成深的**直腸，子宮窩（recto-uterine pouch，pouch of Douglas）**。此外，每側子宮旁有一大片腹膜皺襞（**broad ligament**，寬韌帶），其上緣包繞輸卵管，後方附著卵巢，從子宮延伸到骨盆側壁。
+女性中，**uterus** 位於膀胱與直腸之間，**uterine tubes** 從子宮上部延伸到骨盆側壁（圖 5.58A）。因此，前方在膀胱與子宮之間形成淺的**膀胱子宮陷凹（vesico-uterine pouch）**，後方在子宮與直腸之間形成深的**直腸子宮陷凹（recto-uterine pouch，pouch of Douglas）**。此外，每側子宮旁有一大片腹膜皺襞（**broad ligament**，寬韌帶），其上緣包繞輸卵管，後方附著卵巢，從子宮延伸到骨盆側壁。
 
-正中線上，腹膜下降覆蓋子宮和宮頸的後表面，並延伸到陰道後壁鄰近**後陰道穹窿**處，然後折返覆蓋直腸的前壁和側壁。在直腸前表面與子宮、宮頸及陰道後表面之間形成的深腹膜窩即為**直腸，子宮窩**。在直腸，子宮窩基部附近，每側有一尖銳的鏟形腹膜皺襞（**recto-uterine fold**），覆蓋於**宮骶韌帶（uterosacral ligaments）**之上，宮骶韌帶是從宮頸延伸到骨盆後側壁的骨盆筋膜增厚帶。
+正中線上，腹膜下降覆蓋子宮和宮頸的後表面，並延伸到陰道後壁鄰近**後陰道穹窿**處，然後折返覆蓋直腸的前壁和側壁。在直腸前表面與子宮、宮頸及陰道後表面之間形成的深腹膜窩即為**直腸子宮陷凹**。在直腸子宮陷凹基部附近，每側有一尖銳的鏟形腹膜皺襞（**recto-uterine fold**），覆蓋於<strong>宮骶韌帶（uterosacral ligaments）</strong>之上，宮骶韌帶是從宮頸延伸到骨盆後側壁的骨盆筋膜增厚帶。
 
 ---
 
@@ -1305,7 +936,7 @@ Mesovarium 的腹膜與卵巢表面緊密附著，成為卵巢的**表面上皮�
 > - **子宮體** → **髂外淋巴結（external iliac lymph nodes）** 及 **腰淋巴結**
 > - **睾丸（男性）** → **腰淋巴結**
 >
-> 這些淋巴引流模式解釋了為何卵巢癌確診時常已發生腹膜腔廣泛轉移——卵巢淋巴引流可進入腹膜腔，腫瘤細胞易沿腹膜液播散。
+> 卵巢癌確診時常已有腹膜腔廣泛轉移，主要原因不是淋巴，而是卵巢**直接暴露在腹膜腔**：腫瘤細胞從表面脫落後隨腹膜液播散（transcoelomic spread）。
 
 ---
 
@@ -1319,14 +950,11 @@ Mesovarium 的腹膜與卵巢表面緊密附著，成為卵巢的**表面上皮�
 
 **Internal iliac artery** 是骨盆腔與會陰的主要動脈（Fig. 5.63）。除了供應大多數骨盆腔內臟、骨盆腔壁與地板，以及會陰結構（包括陰蒂與陰莖的勃起組織）外，該動脈還發出分支伴隨神經進入下肢的臀區。起源於腹腔、並參與骨盆腔結構供應的其他血管包括 **median sacral artery**（正中骶動脈）以及女性身上的 **ovarian arteries**（卵巢動脈）。
 
-### Posterior Trunk（分支）
-#### Iliolumbar Artery（髂腰動脈）
+### Posterior Trunk（後幹分支）
 
-#### Lateral Sacral Arteries（骶外側動脈）
-
-- **Superior gluteal artery**（臀上動脈）
-- **Lumbar branch**（腰支）
-- **Spinal branch**（脊支）
+- **Iliolumbar artery**（髂腰動脈）：分 lumbar branch 和 iliac branch
+- **Lateral sacral arteries**（骶外側動脈）：分出 spinal branches 進入 anterior sacral foramina
+- **Superior gluteal artery**（臀上動脈）：後幹的終末支
 
 > **臨床重點**：Internal iliac artery 的分支分為前、後兩幹。後幹主要供應骨盆腔後壁與臀區結構；前幹則供應骨盆腔臟器、會陰及下肢的主要血管路徑。臨床上，angiogram 或栓塞治療時常需辨識此分佈模式。
 
@@ -1344,7 +972,7 @@ Mesovarium 的腹膜與卵巢表面緊密附著，成為卵巢的**表面上皮�
 ### Pelvic Splanchnic Nerves（骨盆腔內臟神經）
 
 - 來自 **S2 至 S4** 的副交感神經前節纖維
-- 進入 prevertebral plexus（腹腔前神經叢）的骨盆腔部分
+- 進入 prevertebral plexus（椎前神經叢）的骨盆腔部分
 
 > **臨床重點**：Pelvic splanchnic nerves 攜帶副交感纖維，負責引發勃起反應。臨床上，骨盆腔手術（如直腸癌切除、子宮全切除術）若不慎損傷此等神經，可能導致勃起功能障礙或排便/排尿功能異常。
 
@@ -1367,8 +995,8 @@ Mesovarium 的腹膜與卵巢表面緊密附著，成為卵巢的**表面上皮�
 - 在大腿分為：
  - **Common fibular nerve**（腓總神經）/ Common peroneal nerve：攜帶 L4, L5, S1, S2 的背側分支
  - **Tibial nerve**（脛神經）：攜帶 L4, L5, S1, S2, S3 的腹側分支
-- 支配大腿後側腔室所有肌肉（小腿二頭肌短頭除外）
-- 支配小腿與足部肌肉
+- 支配大腿後側腔室所有肌肉：tibial 部分支配 hamstrings（含 adductor magnus 的 hamstring part），**biceps femoris 短頭**由 common fibular 部分支配
+- 支配小腿與足部所有肌肉
 - 感覺纖維來自足部與小腿外側皮膚
 
 ### Pudendal Nerve（陰部神經）
@@ -1379,7 +1007,7 @@ Mesovarium 的腹膜與卵巢表面緊密附著，成為卵巢的**表面上皮�
 - 全程伴隨 **internal pudendal vessels**
 - 支配會陰皮膚與骨骼肌（包括 **external anal sphincter** 與 **external urethral sphincter**）
 
-> **臨床重點**：**Pudendal nerve block（陰部神經阻斷）** 是緩解分娩疼痛的止痛技術。當患者有椎管內麻醉禁忌症時（如脊椎結構異常、血小板過低、接近分娩），此方法提供良好替代。注射點位於 pudendal nerve 越過 sacrospinous ligament 外側之處。操作時可將手指伸入陰道觸摸 ischial spine，針頭由皮膚穿刺繞過 sacrospinous ligament 至 ischial spine 內側進行浸潤麻醉。
+> **臨床重點**：**Pudendal nerve block（陰部神經阻斷）** 是緩解分娩疼痛的止痛技術。當患者有椎管內麻醉禁忌症時（如脊椎結構異常、血小板過低、接近分娩），此方法提供良好替代。注射點在 pudendal nerve 繞過 ischial spine／sacrospinous ligament 之處：手指經陰道摸到 ischial spine，針頭（常經陰道）刺向 ischial spine 稍內下方、穿過 sacrospinous ligament 後注射。
 
 ### Superior Gluteal Nerve（臀上神經）
 
@@ -1456,22 +1084,22 @@ Mesovarium 的腹膜與卵巢表面緊密附著，成為卵巢的**表面上皮�
 
 **功能**：
 - 經 **gray rami communicantes** 將節後交感纖維傳送至骶神經前支，分布至下肢與會陰
-- 經 **sacral splanchnic nerves** 進入腹腔前神經叢的骨盆腔部分
+- 經 **sacral splanchnic nerves** 進入椎前神經叢的骨盆腔部分
 
-### Pelvic Extensions of the Prevertebral Plexus（腹腔前神經叢的骨盆腔延伸）
+### Pelvic Extensions of the Prevertebral Plexus（椎前神經叢的骨盆腔延伸）
 
-骨盆腔部分的腹腔前神經叢攜帶交感、副交感與內臟感覺纖維，與骨盆腔內臟及會陰勃起組織的神經支配相關。
+骨盆腔部分的椎前神經叢攜帶交感、副交感與內臟感覺纖維，與骨盆腔內臟及會陰勃起組織的神經支配相關。
 
-#### 上腹腔神經叢（Superior Hypogastric Plexus）
+#### 上腹下神經叢（Superior Hypogastric Plexus）
 
 - 位於 **LV 椎體前方**，在骶骨岬與主動脈分叉之間
 
 #### 腹下神經（Hypogastric Nerves）
 
-- 由上腹腔神經叢的纖維分出左、右兩束
+- 由上腹下神經叢的纖維分出左、右兩束
 - 越過骨盆腔入口（internal iliac vessels 的內側）
 
-#### 下腹神經叢（Inferior Hypogastric Plexuses）
+#### 下腹下神經叢（Inferior Hypogastric Plexuses）
 
 - 由腹下神經與 **pelvic splanchnic nerves**（S2-S4 副交感）會合形成
 - 每側各一，沿骨盆腔壁下行
@@ -1487,11 +1115,11 @@ Mesovarium 的腹膜與卵巢表面緊密附著，成為卵巢的**表面上皮�
 - 支配陰莖與陰蒂的勃起組織
 - 男性稱為 **cavernous nerves**（海綿狀神經），為前列腺神經叢的延伸
 
-> **臨床重點**：根治性前列腺切除術需將前列腺連同膀胱底部的附著組織（包括精囊）整塊切除。此區域的**下腹神經叢**發出支配陰莖勃起組織的神經。若手術中無法保留或意外損傷這些神經，將導致術後勃起功能障礙。同樣地，女性在骨盆腔手術（如全性子宮切除術）中若損傷類似神經，也可能發生性功能障礙。
+> **臨床重點**：根治性前列腺切除術需將前列腺連同膀胱底部的附著組織（包括精囊）整塊切除。此區域的**下腹神經叢**發出支配陰莖勃起組織的神經。若手術中無法保留或意外損傷這些神經，將導致術後勃起功能障礙。同樣地，女性在骨盆腔手術（如根除性子宮切除術）中若損傷類似神經，也可能發生性功能障礙。
 
 ### Sympathetic Fibers（交感纖維）
 
-- 來源：主要來自 **T10 至 T12** 的節前纖維（經腹下神經與 sacral splanchnic nerves）
+- 來源：主要來自 **T10 至 L2** 的節前纖維（經腹下神經與 sacral splanchnic nerves）
 - 功能：
  - 支配血管平滑肌
  - 引起男性**內尿道括約肌**及男女**內肛門括約肌**收縮
@@ -1522,7 +1150,7 @@ Mesovarium 的腹膜與卵巢表面緊密附著，成為卵巢的**表面上皮�
 
 | 分支 | 脊髓節段 | 運動功能 | 感覺（皮節）功能 |
 |------|----------|----------|----------------|
-| **Sciatic — Tibial part** | L4 至 S3 | 大腿後側腔室所有肌肉（小腿二頭肌短頭除外）| 足部後外側與足底皮膚 |
+| **Sciatic — Tibial part** | L4 至 S3 | 大腿後側腔室肌肉（**biceps femoris 短頭除外**）；小腿後側與足底所有肌肉 | 足部後外側與足底皮膚 |
 | **Sciatic — Common fibular part** | L4 至 S2 | 小腿前側與外側腔室所有肌肉 | 小腿前外側與足背皮膚 |
 | **Pudendal** | S2 至 S4 | 會陰部骨骼肌，包括外尿道與肛門括約肌、levator ani | 會陰部大部分皮膚；陰莖與陰蒂 |
 | **Superior gluteal** | L4 至 S1 | Gluteus medius、gluteus minimus、tensor fasciae latae | — |
@@ -1533,12 +1161,12 @@ Mesovarium 的腹膜與卵巢表面緊密附著，成為卵巢的**表面上皮�
 | **Perforating cutaneous** | S2, S3 | — | 臀溝上方皮膚（與 posterior femoral cutaneous 重疊）|
 | **Nerve to piriformis** | S1, S2 | Piriformis muscle | — |
 | **Nerves to levator ani, coccygeus, external anal sphincter** | S4 | Levator ani、coccygeus、external anal sphincter | — |
+| **Pelvic splanchnic nerves** | S2 至 S4 | 椎前神經叢骨盆腔部分的內臟運動（節前副交感）；刺激勃起；調節結腸活動；抑制內尿道括約肌 | 骨盆腔內臟與結腸遠端的內臟感覺；可能包括膀胱與近端尿道的疼痛 |
 
 ### Coccygeal Plexus
 
 | 分支 | 脊髓節段 | 運動功能 | 感覺（皮節）功能 |
 |------|----------|----------|----------------|
-| **Pelvic splanchnic nerves** | S2 至 S4 | 腹腔前神經叢骨盆腔部分的內臟運動（節前副交感）；刺激勃起；調節結腸活動；抑制內尿道括約肌 | 骨盆腔內臟與結腸遠端的內臟感覺；可能包括膀胱與近端尿道的疼痛 |
 | **Anococcygeal nerves** | S4 至 Co | — | 肛門與尾骨之間的小塊皮膚 |
 
 ---
@@ -1626,6 +1254,6 @@ Mesovarium 的腹膜與卵巢表面緊密附著，成為卵巢的**表面上皮�
 |------|------------------|
 | **Posterior Trunk** | Iliolumbar artery, Lateral sacral arteries, Superior gluteal artery |
 | **Anterior Trunk** | Superior vesical, Umbilical, Inferior vesical, Middle rectal, Uterine, Vaginal, Obturator, Internal pudendal, Inferior gluteal arteries |
-| **Pelvic Veins** | 追隨內髂動脈分支（除臍動脈及髂腰動脈），引流至內髂靜器 |
-| **直腸靜脈叢** | 上直腸靜器→肝門系統；中/下直腸靜器→腔靜脈系統 |
+| **Pelvic Veins** | 追隨內髂動脈分支（除臍動脈及髂腰動脈），引流至內髂靜脈 |
+| **直腸靜脈叢** | 上直腸靜脈→門脈系統；中/下直腸靜脈→腔靜脈系統 |
 

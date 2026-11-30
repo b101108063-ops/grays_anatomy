@@ -5,16 +5,16 @@ weight: 1
 
 ## 本章重點
 
-- 髖骨由**髂骨（ilium）**、**坐骨（ischium）**、**恥骨（pubis）**三部分組成，中心為**髖臼（acetabulum）**
+- 髖骨由**髂骨（ilium）**、**坐骨（ischium）**、<strong>恥骨（pubis）</strong>三部分組成，中心為**髖臼（acetabulum）**
 - 骶骨由 **S1-S5** 融合構成，參與形成**骶髂關節（sacroiliac joint）**
-- 骨盆以**骨盆分界（Pelvic Brim）**分為**真骨盆（True Pelvis）**與**假骨盆（False Pelvis）**
+- 骨盆以<strong>骨盆分界（Pelvic Brim）</strong>分為<strong>真骨盆（True Pelvis）</strong>與**假骨盆（False Pelvis）**
 - 女性骨盆較寬淺，**恥骨下角（subpubic angle）** > 90°，為分娩的適應性變化
 
 ---
 
 ## 髖骨（Hipp Bone）
 
-髖骨是構成骨盆的最大的骨骼結構，在成年以前由三塊獨立的骨骼組成，於**髖臼（acetabulum）**處融合。
+髖骨是構成骨盆的最大的骨骼結構，在成年以前由三塊獨立的骨骼組成，於<strong>髖臼（acetabulum）</strong>處融合。
 
 ### 組成結構
 
@@ -22,7 +22,7 @@ weight: 1
 |------|-------------|----------|
 | **髂骨** | Ilium | 構成髖骨上方最寬大的部分，含**髂嵴（iliac crest）** |
 | **坐骨** | Ischium | 構成髖骨後下方，含**坐骨結節（ischial tuberosity）** |
-| **恥骨** | Pubis | 構成髖骨前下方，兩側恥骨由**恥骨聯合（pubic symphysis）**連接 |
+| **恥骨** | Pubis | 構成髖骨前下方，兩側恥骨由<strong>恥骨聯合（pubic symphysis）</strong>連接 |
 | **髖臼** | Acetabulum | 髖關節的關節窩，由三骨匯聚而成 |
 
 > **髖臼窩（acetabular fossa）**：髖臼中央的凹陷，非關節面，供韌帶附著。
@@ -36,7 +36,7 @@ weight: 1
 ### 重要特徵
 
 - **骶骨底（base of sacrum）**：與 **L5** 形成 **L5/S1 椎間盤**
-- **骶骨尖（sacral apex）**：與**尾骨（Coccyx）**形成 **sacrococcygeal joint**
+- **骶骨尖（sacral apex）**：與<strong>尾骨（Coccyx）</strong>形成 **sacrococcygeal joint**
 - **骶髂關節（sacroiliac joint）**：骶骨與髂骨之間的滑膜關節，活動度極小，卻承受巨大機械應力
 - **骶正中嵴（median sacral crest）**：骶椎棘突融合形成
 - **骶管（sacral canal）**：椎管延續，容納 **S1–S5 與尾神經根**（馬尾 cauda equina）；硬膜囊約在 S2 結束
@@ -118,8 +118,8 @@ weight: 1
 
 - 類型：**軟骨結合（synchondrosis）**/**纖維軟骨關節**
 - 結構：兩側恥骨面覆以透明軟骨，之間夾有**纖維軟骨盤**
-- 激素影響：**懷孕期間**在**弛緩素（relaxin）**與**雌激素**作用下，可輕度鬆弛以擴大分娩通道
-- 臨床：**恥骨聯合分離（symphysis pubis diastasis）**可見於難產
+- 激素影響：**懷孕期間**在<strong>弛緩素（relaxin）</strong>與**雌激素**作用下，可輕度鬆弛以擴大分娩通道
+- 臨床：<strong>恥骨聯合分離（symphysis pubis diastasis）</strong>可見於難產
 
 ---
 

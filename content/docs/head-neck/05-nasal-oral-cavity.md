@@ -180,12 +180,12 @@ weight: 7
 ### Nasal Cavities（鼻腔）
 鼻腔是呼吸道最上部的結構，含有**嗅覺受體（olfactory receptors）**。鼻腔為狹長楔形空間，底部寬大，頂部狹窄，由主要由骨和軟骨構成的骨骼框架支撐。
 
-鼻腔前部較小，由**外鼻（external nose）**包圍；後部較大，位於顱骨中央。鼻腔前孔為**鼻孔（nares）**，位於鼻下表面；後孔為**後鼻孔（choanae）**，通向**鼻咽（nasopharynx）**。
+鼻腔前部較小，由<strong>外鼻（external nose）</strong>包圍；後部較大，位於顱骨中央。鼻腔前孔為**鼻孔（nares）**，位於鼻下表面；後孔為**後鼻孔（choanae）**，通向**鼻咽（nasopharynx）**。
 
 鼻腔：
 
-- 由**鼻中隔（nasal septum）**分隔左右
-- 下方由**硬腭（hard palate）**與口腔相隔
+- 由<strong>鼻中隔（nasal septum）</strong>分隔左右
+- 下方由<strong>硬腭（hard palate）</strong>與口腔相隔
 - 上方由**額骨、篩骨、蝶骨**與顱腔相隔
 
 鼻腔外側為**眼眶（orbits）**。
@@ -204,10 +204,10 @@ weight: 7
 
 **鼻甲**增加了外側壁組織與呼吸空氣之間的接觸面積。
 
-**副鼻竇（Paranasal sinuses）**的開口位於外側壁及鼻腔屋頂。此外，外側壁也含有**鼻淚管（nasolacrimal duct）**的開口，將淚液從眼睛排入鼻腔。
+<strong>副鼻竇（Paranasal sinuses）</strong>的開口位於外側壁及鼻腔屋頂。此外，外側壁也含有<strong>鼻淚管（nasolacrimal duct）</strong>的開口，將淚液從眼睛排入鼻腔。
 
 #### Regions（鼻腔分區）
-每側鼻腔由三個大致區域組成——**鼻前庭（nasal vestibule）、呼吸區（respiratory region）**與**嗅覺區（olfactory region）**：
+每側鼻腔由三個大致區域組成——<strong>鼻前庭（nasal vestibule）、呼吸區（respiratory region）</strong>與**嗅覺區（olfactory region）**：
 
 - **鼻前庭**：緊接鼻孔內側的小擴張空間，由**皮膚**襯裡，含有毛囊
 - **呼吸區**：鼻腔最大的部分，神經血管供應豐富，由主要由**纖毛細胞**與**黏液細胞**組成的**呼吸上皮**襯裡
@@ -448,7 +448,7 @@ weight: 7
 #### Sphenopalatine Foramen（蝶顎孔）
 神經與血管進入和離開鼻腔的最重要通道之一是**蝶顎孔（sphenopalatine foramen）**，位於上鼻道（superior nasal meatus）的後外側壁。此孔洞正好在**中鼻甲（middle nasal concha）** 後端附著處的上方，由**腭骨（palatine bone）** 的蝶顎切跡與**蝶骨（sphenoid bone）** 體形成。
 
-蝶顎孔是鼻腔與**翼齶窩（pterygopalatine fossa）**之間的通訊途徑。通過此孔的主要結構包括：
+蝶顎孔是鼻腔與<strong>翼齶窩（pterygopalatine fossa）</strong>之間的通訊途徑。通過此孔的主要結構包括：
 
 - **蝶顎動脈（sphenopalatine artery）** 的蝶顎分支——**上頜動脈（maxillary artery）** 的分支
 - **上頜神經（maxillary nerve [V2]）** 的**鼻顎神經（nasopalatine nerve）** 分支
@@ -654,7 +654,7 @@ L 形腭骨對口腔頂部有貢獻的部分是**水平板（horizontal plate）
 #### Spine of Sphenoid（蝶骨棘）
 此窩為**軟腭**（soft palate）肌肉之一——**tensor veli palatini**（腭帆張肌）——的附著處。
 
-蝶骨的棘（spine），左右各一，是**蝶骨大翼**（greater wing of sphenoid）下表面的垂直骨性突起（圖 8.244A）。每個棘緊鄰** foramen spinosum**（棘孔）的後內側。棘的內側面為**軟腭**（soft palate）**tensor veli palatini**（腭帆張肌）最外側部分的附著點。
+蝶骨的棘（spine），左右各一，是**蝶骨大翼**（greater wing of sphenoid）下表面的垂直骨性突起（圖 8.244A）。每個棘緊鄰**foramen spinosum**（棘孔）的後內側。棘的內側面為**軟腭**（soft palate）**tensor veli palatini**（腭帆張肌）最外側部分的附著點。
 
 > **臨床重點**：蝶骨棘骨折可能損傷 **foramen spinosum** 附近的神經血管結構，包括 **meningeal artery**，導致顱內出血。
 
@@ -665,7 +665,7 @@ L 形腭骨對口腔頂部有貢獻的部分是**水平板（horizontal plate）
 
 莖突與顳骨岩部的下面分別為與**舌**及**軟腭**相關肌肉的附著處。
 
-**莖突**（styloid process）從顳骨下表面向前下方向突出，長可達 2.5 公分（1 英寸），朝向**舌骨小角**（lesser horn of hyoid bone），兩者由**莖突舌骨韌帶**（stylohyoid ligament）相連（圖 8.244B）。莖突根部緊鄰** stylomastoid foramen**（莖乳孔）前方，位於**jugular foramen**（頸靜脈孔）外側。舌的**styloglossus muscle**（莖突舌肌）附著於莖突的前外側面。
+**莖突**（styloid process）從顳骨下表面向前下方向突出，長可達 2.5 公分（1 英寸），朝向**舌骨小角**（lesser horn of hyoid bone），兩者由**莖突舌骨韌帶**（stylohyoid ligament）相連（圖 8.244B）。莖突根部緊鄰**stylomastoid foramen**（莖乳孔）前方，位於**jugular foramen**（頸靜脈孔）外側。舌的**styloglossus muscle**（莖突舌肌）附著於莖突的前外側面。
 
 顳骨下面在**carotid canal**（頸總動脈管）入口前內側有一三角形粗糙區域（圖 8.244A）。軟腭的**levator veli palatini**（腭帆提肌）附著於此。
 
@@ -789,7 +789,7 @@ L 形腭骨對口腔頂部有貢獻的部分是**水平板（horizontal plate）
 
 大型唾液腺——**submandibular gland**（頜下腺）——「鉤」過**mylohyoid** 的遊離後緣，因此也通過此開口。
 
-> **臨床重點**：口腔底膿腫（floor-of-mouth abscess）可經由此通道擴散至**下頜下隙**（submandibular space）或**頸部深隙**（deep neck spaces），甚至向下延伸至縱隔，屬於** Ludwig's angina** 的典型表現。
+> **臨床重點**：口腔底膿腫（floor-of-mouth abscess）可經由此通道擴散至**下頜下隙**（submandibular space）或**頸部深隙**（deep neck spaces），甚至向下延伸至縱隔，屬於**Ludwig's angina** 的典型表現。
 
 ---
 
