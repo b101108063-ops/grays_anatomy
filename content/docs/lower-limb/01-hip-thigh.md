@@ -37,7 +37,7 @@ summary: "髖關節結構、股三角、大腿肌肉群"
 |------|----------|
 | **髂股韌帶**（iliofemoral ligament） | 關節囊前方，限制過伸 |
 | **恥股韌帶**（pubofemoral ligament） | 關節囊前下方，限制外展與過伸 |
-| **坐股韌帶**（ischiofemoral ligament） | 關節囊後方，限制內收與過伸 |
+| **坐股韌帶**（ischiofemoral ligament） | 關節囊後方，限制內旋與過伸 |
 | **股骨頭韌帶**（ligamentum teres） | 內含至股骨頭的動脈，供應股骨頭血液 |
 
 ### 1.4 血液供應
