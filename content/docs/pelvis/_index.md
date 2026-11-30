@@ -726,275 +726,94 @@ CT掃描顯示病灶位於**肝臟第V和第VI段**（圖4.178）。
 > **臨床重點**：**Pelvic bone** 的骨折，特別是涉及** acetabulum** 或** sacroiliac joint** 的骨折，通常與高能量創傷相關，需要仔細的手術規劃和複雜的骨折固定技術。
 
 
-## Pelvic Bone Components
+## 骨盆骨骼（重點筆記）
 
-Each **pelvic bone** is formed by three elements: the **ilium**, **pubis**, and **ischium**. At birth, these bones are connected by cartilage in the area of the **acetabulum**; later, between 16 and 18 years of age, they fuse into a single bone.
+- 每一側的 **pelvic bone（髖骨）** 由 **ilium、pubis、ischium** 三塊組成；出生時在 **acetabulum** 以軟骨（Y 形軟骨）相連，**16–18 歲**癒合成一塊
 
----
+### 三塊骨的重點
 
-## Ilium
+| 骨 | 部位 | 重點構造 |
+|----|------|---------|
+| **Ilium**（最上方） | 內側面的稜線把它分成上下兩部分：後段是銳利的稜（在薦骨關節面上方），前段是圓鈍的 **arcuate line** | **上部（wing）**：內面是 **iliac fossa**，外面是臀肌面；整個上緣增厚成 **iliac crest**，前端是 **ASIS**、後端是 **PSIS**，靠前方有 tubercle of iliac crest，後方有 iliac tuberosity；ASIS 下方的 **AIIS** 附著 rectus femoris 和 iliofemoral ligament；PIIS 在 greater sciatic notch 上緣。**下部（pelvic part）**：arcuate line 以下，構成真骨盆的壁；內側有 **L 形耳狀面**接薦骨，後方粗糙區附著 SI 韌帶 |
+| **Pubis**（前下方） | Body ＋ 上、下兩支 | Body 在中線形成 **pubic symphysis**；上緣是 **pubic crest**，外側端是 **pubic tubercle**；**superior ramus** 上緣是 **pecten pubis**，下面有 **obturator groove**（obturator canal 的上緣）；inferior ramus 往外下接 ischial ramus |
+| **Ischium**（後下方） | Body ＋ ramus | **Ischial spine** 分隔上方的 greater sciatic notch 和下方的 lesser sciatic notch；**ischial tuberosity**：坐的時候承重，也是 hamstrings 的附著點 |
 
-Of the three components of the pelvic bone, the **ilium** is the most superior in position.
+> **臨床重點**：**Iliac crest**（通常是 posterior iliac crest）位置表淺、容易摸到 → 是**骨髓抽吸／切片**的常用部位（局部麻醉後用切片針穿過皮質骨）。
 
-The ilium is separated into upper and lower parts by a ridge on the medial surface.
+### 薦骨與尾骨
 
-- **Posteriorly**, the ridge is sharp and lies immediately superior to the surface of the bone that articulates with the **sacrum**. This sacral surface has a large **L-shaped facet** for articulating with the sacrum and an expanded, posterior roughened area for the attachment of the strong **ligaments** that support the **sacro-iliac joint**.
+- **Sacrum**：5 節薦椎融合而成的倒三角形
+  - Base 接 **L5**，apex 接尾骨
+  - 兩側有 **L 形耳狀面**接 ilium，後方粗糙區附著 SI 韌帶
+  - 上面：S1 椎體＋兩側翼狀的 **ala**；椎體前緣往前突出 → **promontory**
+  - 前面凹、後面凸
+  - 椎間孔外側的橫突融合在一起 → S1–S4 的前、後枝分別從 **4 對 anterior sacral foramina** 和 **4 對 posterior sacral foramina** 穿出
+  - **Sacral canal** 往下終止在 **sacral hiatus**（caudal epidural 的注射點）
+- **Coccyx**：4 節尾椎融合成的倒三角形；base 有接薦骨的關節面和兩個 **cornua**；只有第一節有小橫突；**沒有椎弓 → 沒有椎管**
 
-- **Anteriorly**, the ridge separating the upper and lower parts of the ilium is rounded and termed the **arcuate line**.
+### 骨盆的關節
 
-> **Clinical重點：骨髓切片檢查 (Bone Marrow Biopsy)**
-> 在某些疾病（如白血病）中，需取得骨髓樣本以評估病程與嚴重程度。**髂骨嵴 (iliac crest)** 因其位置淺近、易於觸摸，常作為骨髓切片檢查的部位。操作方式為：先在皮膚注射局部麻醉劑，再以切割針穿透髂骨嵴的皮質骨，抽取骨髓進行顯微鏡檢查。此方法亦可取得皮質骨樣本，用於評估骨質代謝狀況。
+| 關節 | 類型 | 重點 |
+|------|------|------|
+| **Lumbosacral** | 兩個 facet joints ＋ L5/S1 椎間盤 | 薦骨相對 L5 往後傾 → 椎間盤**前厚後薄**；由 **iliolumbar**（L5 橫突 → ilium）和 lumbosacral（L5 橫突 → sacrum）韌帶加強 |
+| **Sacro-iliac** | **滑液關節**（關節面凹凸不平、互相卡住，限制活動；老年常纖維化甚至骨化） | 把下肢的力量傳到脊椎；三條韌帶：anterior（關節囊增厚）、**interosseous（最大最強，填在兩骨之間的空隙）**、posterior（蓋在 interosseous 上） |
+| **Pubic symphysis** | 軟骨聯合：兩側關節面覆蓋 **hyaline cartilage**，中間由 **fibrocartilage** 相連 | Superior 和 inferior pubic ligaments |
 
----
+> **臨床重點**：SI joint 會退化而疼痛；**HLA-B27 相關的 spondyloarthropathy**（ankylosing spondylitis、psoriatic arthritis、IBD 相關關節炎、reactive arthritis）常以 **sacroiliitis** 表現。（原文把 rheumatoid arthritis 也列進來，但 RA 和 HLA-B27 無關。）
 
-### Ilium — Superior Part (Wing)
+### 骨盆的方向與性別差異
 
-The upper part of the ilium expands to form a flat, fan-shaped "wing," which provides bony support for the lower abdomen, or **false pelvis**. This part of the ilium provides attachment for muscles functionally associated with the **lower limb**.
+- 解剖姿勢下，**恥骨聯合上緣和兩側 ASIS 在同一個冠狀面** → pelvic inlet 朝前傾；恥骨體和 pubic arch 幾乎呈水平、朝向地面
 
-- The **anteromedial surface** of the wing is concave and forms the **iliac fossa**.
-- The **external (gluteal) surface** is marked by lines and roughenings and is related to the gluteal region of the lower limb.
+| | 女性 | 男性 |
+|---|---|---|
+| Pelvic inlet | **圓形**（promontory 較不突出、ala 較寬） | 心形 |
+| Pubic arch 角度 | **80°–85°** | 50°–60° |
+| Ischial spines | 往內突出較少 | 往內突出較多 |
 
-The entire superior margin of the ilium is thickened to form a prominent **iliac crest**, which is the site of attachment for muscles and fascia of the abdomen, back, and lower limb, and terminates:
+## 真骨盆（True Pelvis）
 
-- **Anteriorly** as the **anterior superior iliac spine**
-- **Posteriorly** as the **posterior superior iliac spine**
+- 圓筒狀，有 inlet、wall、outlet；inlet 開放，outlet 由 **pelvic floor** 封住，分隔上方的骨盆腔和下方的會陰
+- **Pelvic inlet（pelvic brim）**：完全由骨和關節圍成 → 後方是 promontory 和 ala → 跨過 SI joint → 沿著 **linea terminalis**（arcuate line → pecten pubis → pubic crest）→ 恥骨聯合
 
-A prominent tubercle, the **tuberculum of the iliac crest**, projects laterally near the anterior end of the crest; the posterior end of the crest thickens to form the **iliac tuberosity**.
+## 骨盆壁
 
-Inferior to the **anterior superior iliac spine**, on the anterior margin of the ilium, is a rounded protuberance called the **anterior inferior iliac spine**. This structure serves as the point of attachment for the **rectus femoris** muscle of the anterior compartment of the thigh and the **iliofemoral ligament** associated with the **hip joint**.
+- 組成：薦骨、尾骨、linea terminalis 以下的髖骨、**兩條韌帶**和**兩條肌肉**
 
-A less prominent **posterior inferior iliac spine** occurs along the posterior border of the sacral surface of the ilium, where the bone angles forward to form the superior margin of the **greater sciatic notch**.
+### 韌帶
 
----
+| 韌帶 | 附著 | 位置 |
+|------|------|------|
+| **Sacrospinous**（較小、三角形） | 尖端接 **ischial spine**，底部接薦骨和尾骨邊緣 | 較深 |
+| **Sacrotuberous**（三角形） | 底部從 PSIS 沿薦骨背外側到尾骨，尖端接 **ischial tuberosity** 內緣 | 較淺 |
 
-### Ilium — Inferior Part (Pelvic Part)
+- 作用：防止薦骨下端往上翹；把坐骨大、小切跡變成兩個孔：
+  - **Greater sciatic foramen**：sacrospinous ligament 和 ischial spine **上方**
+  - **Lesser sciatic foramen**：ischial spine 和 sacrospinous ligament **下方**，夾在兩條韌帶之間
 
-The portion of the ilium lying inferiorly to the **arcuate line** is the **pelvic part of the ilium** and contributes to the wall of the **lesser (true) pelvis**.
+> **臨床重點：骨盆骨折**
+> - 骨盆可以看成好幾個環：三個**骨性環**（pelvic inlet 大環、兩個 obturator foramen）和四個**纖維骨性環**（兩側的坐骨大孔、坐骨小孔）
+> - 骨性環很硬、不容易只斷一處 → **一處骨折時要找第二處**
+> - 併發症：大量出血和大血腫（壓迫膀胱、輸尿管）、**尿道損傷**、腸穿孔、神經損傷
 
-The **arcuate line** forms part of the **linea terminalis** and the **pelvic brim**.
+### 肌肉（起於骨盆內、止於股骨）
 
----
+| 肌肉 | 起點 | 路徑 | 止點 | 神經 | 作用 |
+|------|------|------|------|------|------|
+| **Obturator internus** | Obturator membrane 深面和 obturator foramen 周圍的骨 | 肌腱經 **lesser sciatic foramen** 離開骨盆，在 ischial spine 和 tuberosity 之間轉 90°，經過髖關節後方 | Greater trochanter **內側面** | Nerve to obturator internus（**L5、S1**） | 伸髖時外旋；屈髖時外展 |
+| **Piriformis** | 薦骨前面，anterior sacral foramina 之間 | 經 **greater sciatic foramen** 往外，跨過髖關節後上方 | Greater trochanter 上緣內側 | **S1、S2** 分支 | 同上 |
 
-## Pubis
+- Obturator internus 構成骨盆的**前外側壁**，piriformis 構成**後外側壁**
 
-The anterior and inferior part of the pelvic bone is the **pubis**. It has a body and two **rami**:
+## 骨盆壁的開口
 
-- **Body**: Flattened dorsoventrally; articulates with the body of the opposite pubic bone at the **pubic symphysis**. The body has a rounded **pubic crest** on its superior surface that ends laterally as the prominent **pubic tubercle**.
+| 開口 | 邊界 | 通過構造 |
+|------|------|---------|
+| **Obturator canal** | Obturator foramen 頂端：obturator membrane、obturator 肌、superior pubic ramus | **Obturator n. 和血管** → 大腿內側 |
+| **Greater sciatic foramen**（骨盆到下肢的主要通道） | Greater sciatic notch、sacrotuberous 和 sacrospinous ligaments、ischial spine；被 **piriformis** 分成上下兩部分 | **Piriformis 上方**：superior gluteal n./vessels；**piriformis 下方**：inferior gluteal n./vessels、**sciatic n.**、**pudendal n.**、internal pudendal vessels、posterior femoral cutaneous n.、nerves to obturator internus 和 quadratus femoris |
+| **Lesser sciatic foramen** | Lesser sciatic notch、ischial spine、兩條韌帶 | **Obturator internus 肌腱**（往臀部）；pudendal n. 和 internal pudendal vessels（往會陰） |
 
-- **Superior pubic ramus**: Projects posterolaterally from the body and joins with the ilium and ischium at its base, positioned toward the **acetabulum**. Its sharp superior margin is termed the **pecten pubis (pectineal line)**, which forms part of the **linea terminalis** of the pelvic bone and the **pelvic inlet**. Anteriorly, this line is continuous with the **pubic crest**, also part of the linea terminalis and pelvic inlet. The superior pubic ramus is marked on its inferior surface by the **obturator groove**, which forms the upper margin of the **obturator canal**.
-
-- **Inferior ramus**: Projects laterally and inferiorly to join with the ramus of the **ischium**.
-
----
-
-## Ischium
-
-The **ischium** is the posterior and inferior part of the pelvic bone. It has:
-
-- A large **body** that projects superiorly to join with the ilium and the superior ramus of the pubis.
-- A **ramus** that projects anteriorly to join with the inferior ramus of the pubis.
-
-The posterior margin of the bone is marked by a prominent **ischial spine** that separates the **lesser sciatic notch** (below) from the **greater sciatic notch** (above).
-
-The most prominent feature of the ischium is a large **ischial tuberosity** on the posteroinferior aspect of the bone. This tuberosity is an important site for the attachment of lower limb muscles and for supporting the body when sitting.
-
----
-
-## Sacrum
-
-The **sacrum**, which has the appearance of an inverted triangle, is formed by the fusion of the five **sacral vertebrae**.
-
-- **Base**: Articulates with vertebra **LV**
-- **Apex**: Articulates with the **coccyx**
-
-Each lateral surface of the bone bears a large **L-shaped facet** for articulation with the ilium of the pelvic bone. Posterior to the facet is a large roughened area for the attachment of ligaments that support the **sacro-iliac joint**.
-
-The **superior surface** of the sacrum is characterized by the superior aspect of the body of vertebra **SI** and is flanked on each side by an expanded wing-like transverse process termed the **ala**. The anterior edge of the vertebral body projects forward as the **promontory**.
-
-The **anterior surface** of the sacrum is concave; the **posterior surface** is convex.
-
-Because the transverse processes of adjacent sacral vertebrae fuse lateral to the position of the intervertebral foramina and lateral to the bifurcation of spinal nerves into posterior and anterior rami, the **posterior and anterior rami of spinal nerves S1 to S4** emerge from the sacrum through separate foramina:
-
-- **Four pairs of anterior sacral foramina** (anterior surface) — for anterior rami
-- **Four pairs of posterior sacral foramina** (posterior surface) — for posterior rami
-
-The **sacral canal** is a continuation of the vertebral canal that terminates as the **sacral hiatus**.
-
----
-
-## Coccyx
-
-The small terminal part of the vertebral column is the **coccyx**, which consists of four fused **coccygeal vertebrae** and, like the sacrum, has the shape of an inverted triangle.
-
-- **Base**: Directed superiorly; bears a facet for articulation with the **sacrum** and two **cornua** (horns), one on each side, that project upward to articulate or fuse with similar downward-projecting cornua from the sacrum.
-- Each lateral surface has a small rudimentary **transverse process**, extending from the first coccygeal vertebra.
-- **Vertebral arches are absent** from coccygeal vertebrae; therefore no bony vertebral canal is present in the coccyx.
-
----
-
-## Joints
-
-### Lumbosacral Joints
-
-The sacrum articulates superiorly with the lumbar part of the vertebral column. The **lumbosacral joints** are formed between vertebra **LV** and the **sacrum** and consist of:
-
-- The two **zygapophysial joints**, between adjacent inferior and superior articular processes
-- An **intervertebral disc** that joins the bodies of vertebrae **LV** and **SI**
-
-These joints are similar to those between other vertebrae, with the exception that the sacrum is angled posteriorly on vertebra **LV**. As a result, the **anterior part** of the intervertebral disc is thicker than the **posterior part**.
-
-The lumbosacral joints are reinforced by strong **iliolumbar** and **lumbosacral ligaments** that extend from the expanded transverse processes of vertebra **LV** to the **ilium** and the **sacrum**, respectively.
-
----
-
-### Sacro-iliac Joints
-
-The **sacro-iliac joints** transmit forces from the lower limbs to the vertebral column. They are **synovial joints** between the **L-shaped articular facets** on the lateral surfaces of the sacrum and similar facets on the iliac parts of the pelvic bones. The joint surfaces have an irregular contour and interlock to resist movement. The joints often become fibrous with age and may become completely ossified.
-
-Each sacro-iliac joint is stabilized by three ligaments:
-
-- **Anterior sacro-iliac ligament**: A thickening of the fibrous membrane of the joint capsule; runs anteriorly and inferiorly to the joint.
-- **Interosseous sacro-iliac ligament**: The largest, strongest of the three; positioned immediately posterosuperior to the joint; attaches to adjacent expansive roughened areas on the ilium and sacrum, filling the gap between the two bones.
-- **Posterior sacro-iliac ligament**: Covers the interosseous sacro-iliac ligament.
-
-> **臨床重點：Sacro-iliac Joint 常見問題**
-> Sacro-iliac joints 兼具纖維性與滑膜性成分，與許多承重關節相同，可能發生退化性變化並導致疼痛。此外，與 MHC antigen HLA-B27 相關的疾病（如類風濕性關節炎、乾癬、發炎性腸道疾病）可在這些關節中產生特定的發炎性變化。
-
----
-
-### Pubic Symphysis
-
-The **pubic symphysis** lies anteriorly between the adjacent surfaces of the pubic bones. Each of the joint's surfaces is covered by **hyaline cartilage** and is linked across the midline to adjacent surfaces by **fibrocartilage**. The joint is surrounded by interwoven layers of collagen fibers.
-
-The two major ligaments associated with it are:
-
-- **Superior pubic ligament**: Located above the joint
-- **Inferior pubic ligament**: Located below the joint
-
----
-
-## Orientation of the Pelvis
-
-In the **anatomical position**, the pelvis is oriented so that the front edge of the top of the pubic symphysis and the **anterior superior iliac spines** lie in the same vertical plane. As a consequence:
-
-- The **pelvic inlet** is tilted to face anteriorly
-- The bodies of the pubic bones and the pubic arch are positioned in a nearly horizontal plane facing the ground
-
----
-
-## Differences Between Men and Women
-
-The pelvises of women and men differ in a number of ways, many of which relate to passage of a baby through a woman's pelvic cavity during childbirth:
-
-- **Pelvic inlet**: Circular in women vs. heart-shaped in men (the more circular shape is partly caused by the less distinct promontory and broader alae in women)
-- **Pubic arch angle**: Larger in women (80°–85°) than in men (50°–60°)
-- **Ischial spines**: Generally do not project as far medially in women as they do in men
-
----
-
-## True Pelvis
-
-The **true pelvis** is cylindrical and has an **inlet**, a **wall**, and an **outlet**. The inlet is open, whereas the **pelvic floor** closes the outlet and separates the pelvic cavity (above) from the perineum (below).
-
-### Pelvic Inlet
-
-The **pelvic inlet** is the circular opening between the abdominal cavity and the pelvic cavity through which structures traverse between the abdomen and pelvic cavity. It is completely surrounded by bones and joints:
-
-- **Posterior margin**: Formed by the **promontory** of the sacrum (midline) and the **alae** of the sacrum (on either side)
-- The margin then crosses the **sacro-iliac joint** and continues along the **linea terminalis** (arcuate line, **pecten pubis**, **pubic crest**) to the **pubic symphysis**
-
----
-
-## Pelvic Wall
-
-The walls of the pelvic cavity consist of the **sacrum**, **coccyx**, pelvic bones inferior to the **linea terminalis**, two ligaments, and two muscles.
-
-### Ligaments of the Pelvic Wall
-
-The **sacrospinous** and **sacrotuberous ligaments** are major components of the lateral pelvic walls that help define the apertures between the pelvic cavity and adjacent regions:
-
-- **Sacrospinous ligament**: The smaller of the two; triangular; apex attached to the **ischial spine**; base attached to related margins of the **sacrum** and **coccyx**.
-- **Sacrotuberous ligament**: Triangular and superficial to the sacrospinous ligament; base extends from the **posterior superior iliac spine** of the pelvic bone, along the dorsal and lateral margin of the sacrum, and onto the dorsolateral surface of the **coccyx**; apex attached to the medial margin of the **ischial tuberosity**.
-
-These ligaments stabilize the sacrum by resisting upward tilting of the inferior aspect of the sacrum. They also convert the greater and lesser sciatic notches of the pelvic bone into foramina:
-
-- **Greater sciatic foramen**: Superior to the sacrospinous ligament and ischial spine
-- **Lesser sciatic foramen**: Inferior to the ischial spine and sacrospinous ligament, between the sacrospinous and sacrotuberous ligaments
-
-> **臨床重點：骨盆骨折 (Pelvic Fracture)**
-> 骨盆可視為一系列解剖學環結構造。共有三個骨性環結（major bony pelvic ring 形成 pelvic inlet，兩個較小的 obturator foramina）和四個纖維骨性環結（greater and lesser sciatic foramina）。
-> 骨性環結（如 pelvic inlet 和 obturator foramina）屬於脆性環結，臨床上若在一側發現骨折，必須懷疑對側也存在骨折。
-> 骨盆骨折可能造成大量出血，形成巨大血腫，壓迫膀胱和輸尿管等器官。此外，可能導致尿道損傷、腸道破裂及神經損傷。
-
----
-
-### Muscles of the Pelvic Wall
-
-Two muscles — the **obturator internus** and the **piriformis** — contribute to the lateral walls of the pelvic cavity. These muscles originate in the pelvic cavity but attach peripherally to the **femur**.
-
-#### Obturator Internus
-
-The **obturator internus** is a flat, fan-shaped muscle that originates from the deep surface of the **obturator membrane** and from associated regions of the pelvic bone surrounding the **obturator foramen**.
-
-The muscle fibers converge to form a tendon that:
-
-1. Leaves the pelvic cavity through the **lesser sciatic foramen**
-2. Makes a 90° bend around the ischium between the **ischial spine** and **ischial tuberosity**
-3. Passes posterior to the **hip joint**
-4. Inserts on the **medial surface of the greater trochanter of the femur**
-
-The obturator internus forms a large part of the **anterolateral wall** of the pelvic cavity.
-
-| Muscle | Origin | Insertion | Innervation | Function |
-|---|---|---|---|---|
-| **Obturator internus** | Anterolateral wall of true pelvis (deep surface of obturator membrane and surrounding bone) | Medial surface of greater trochanter of femur | Nerve to obturator internus (L5, S1) | Lateral rotation of extended hip joint; abduction of flexed hip |
-
-#### Piriformis
-
-The **piriformis** is triangular and originates in the bridges of bone between the four **anterior sacral foramina**. It passes laterally through the **greater sciatic foramen**, crosses the posterosuperior aspect of the **hip joint**, and inserts on the **greater trochanter of the femur** above the insertion of the obturator internus.
-
-A large part of the **posterolateral wall** of the pelvic cavity is formed by the piriformis. This muscle separates the **greater sciatic foramen** into two regions (one above, one below), through which vessels and nerves pass between the pelvic cavity and the gluteal region.
-
-| Muscle | Origin | Insertion | Innervation | Function |
-|---|---|---|---|---|
-| **Piriformis** | Anterior surface of sacrum between anterior sacral foramina | Medial side of superior border of greater trochanter of femur | Branches from S1 and S2 | Lateral rotation of extended hip joint; abduction of flexed hip |
-
-
----
-
-## Pelvis and Perineum
-
----
-
-## Apertures in the Pelvic Wall（骨盆腔壁的開口）
-
-Each lateral pelvic wall has three major apertures through which structures pass between the pelvic cavity and other regions:
-
-- **obturator canal（閉孔管）**
-- **greater sciatic foramen（坐骨大孔）**
-- **lesser sciatic foramen（坐骨小孔）**
-
-### Obturator Canal（閉孔管）
-
-At the top of the **obturator foramen** is the **obturator canal**, which is bordered by the **obturator membrane**, the associated **obturator muscles**, and the **superior pubic ramus**（圖 5.31）。**Obturator nerve** and vessels pass from the pelvic cavity to the thigh through this canal.
-
-### Greater Sciatic Foramen（坐骨大孔）
-
-The **greater sciatic foramen** is a major route of communication between the pelvic cavity and the lower limb（圖 5.31）。It is formed by the **greater sciatic notch** in the pelvic bone, the **sacrotuberous** and the **sacrospinous ligaments**, and the **spine of the ischium**。
-
-The **piriformis muscle** passes through the greater sciatic foramen, dividing it into two parts:
-
-- The **superior gluteal nerves and vessels** pass through the foramen **above** the piriformis.
-- Passing through the foramen **below** the piriformis are the **inferior gluteal nerves and vessels**, the **sciatic nerve**, the **pudendal nerve**, the **internal pudendal vessels**, the **posterior femoral cutaneous nerves**, and the **nerves to the obturator internus and quadratus femoris muscles**.
-
-### Lesser Sciatic Foramen（坐骨小孔）
-
-The **lesser sciatic foramen** is formed by the **lesser sciatic notch** of the pelvic bone, the **ischial spine**, the **sacrospinous ligament**, and the **sacrotuberous ligament**（圖 5.31）。
-
-The tendon of the **obturator internus muscle** passes through this foramen to enter the gluteal region of the lower limb.
-
-> **Clinical Point（臨床重點）：**
-> Because the lesser sciatic foramen is positioned below the attachment of the pelvic floor, it acts as a route of communication between the perineum and the gluteal region. The **pudendal nerve** and **internal pudendal vessels** pass between the pelvic cavity (above the pelvic floor) and the perineum (below the pelvic floor), by first passing out of the pelvic cavity through the greater sciatic foramen and then looping around the ischial spine and sacrospinous ligament to pass through the lesser sciatic foramen to enter the perineum.
+> **臨床重點**：Lesser sciatic foramen 在骨盆底附著處的**下方** → 是會陰和臀部之間的通道。**Pudendal n.** 和 internal pudendal vessels 先從 greater sciatic foramen 出骨盆，繞過 **ischial spine／sacrospinous ligament**，再從 lesser sciatic foramen 進入會陰 → **pudendal nerve block** 就是在 **ischial spine** 附近注射。
 
 ---
 
