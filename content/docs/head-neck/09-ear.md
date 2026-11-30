@@ -70,268 +70,89 @@ summary: "外耳、中耳、內耳、顳骨內顏面神經、聲音傳導"
 - 耳廓感覺神經支配複雜，來自耳大神經（C2, C3）、枕小神經（C2）、耳顳神經（V₃）及迷走神經（X）
 
 
-## External Acoustic Meatus
+## 外耳道（External Acoustic Meatus）
 
-Its walls consist of **cartilage** and **bone**. The lateral one-third is formed from cartilaginous extensions from some of the auricular cartilages and the medial two-thirds is a bony tunnel in the **temporal bone**.
+- 外 1/3 是軟骨、內 2/3 是 temporal bone 的骨性管道；外寬內窄，皮膚有毛髮和分泌 **cerumen** 的腺體
+- 走向呈 S 形 → 用 otoscope 檢查時把耳廓往**後上外**拉，讓耳道變直
+- 感覺：前上壁由 **auriculotemporal n.（V3）** 支配；後下壁由 **auricular branch of vagus（X）** 支配，VII 有少量參與
 
-Throughout its length the **external acoustic meatus** is covered with skin, some of which contains hair and modified sweat glands producing **cerumen** (earwax). Its diameter varies, being wider laterally and narrow medially.
+## 鼓膜（Tympanic Membrane）
 
-The external acoustic meatus does not follow a straight course. From the external opening it passes upward in an anterior direction, then turns slightly posteriorly still passing upward, and finally, turns again in an anterior direction with a slight descent.
+- 分隔外耳道與中耳；斜放，外表面朝前下
+- 三層：外層皮膚、中間結締組織、內層黏膜；周圍以纖維軟骨環固定在 temporal bone 的 tympanic part
+- 地標：
+  - **Umbo**：malleus handle 末端附著處
+  - **Cone of light**：在 umbo 前下方（右耳約 5 點鐘方向）
+  - **Lateral process of malleus**：handle 上端的小突起
+- Malleolar folds 以上是 **pars flaccida**（薄、鬆），其餘是 **pars tensa**（厚、緊）
+- 外表面以 V3 為主，加上 X、VII，IX 可能也有少量參與；內表面黏膜**只由 IX** 支配
 
-> **臨床重點**：For examination purposes, observation of the external acoustic meatus and tympanic membrane can be improved by pulling the ear superiorly, posteriorly, and slightly laterally.
+## 中耳（Middle Ear）
 
-### Innervation
+- 位於 temporal bone 內的含氣腔，分成 **tympanic cavity** 和上方的 **epitympanic recess**
+- 往後通 mastoid area；往前經 **pharyngotympanic tube** 通到 nasopharynx
+- 功能：由三塊聽小骨（malleus → incus → stapes）把鼓膜振動傳到 **oval window**
 
-Sensory innervation of the external acoustic meatus is from several of the cranial nerves. The major sensory input travels through branches of the **auriculotemporal nerve**, a branch of the **mandibular nerve [V3]** (anterior and superior walls), and in the **auricular branch of the vagus nerve [X]** (posterior and inferior walls). A minor sensory input may also come from a branch of the **facial nerve [VII]** to the auricular branch of the vagus nerve [X].
+### 六個壁
 
----
+| 壁 | 組成／相鄰 | 重點結構 |
+|----|-----------|---------|
+| 頂（Tegmental） | **Tegmen tympani**，上方就是顱中窩 | 骨板很薄 → 感染可往顱內擴散 |
+| 底（Jugular） | 薄骨板，下方是 **IJV** | IX 的 tympanic branch 從這裡進入 |
+| 外（Membranous） | 主要是鼓膜；epitympanic recess 的部分是骨壁 | — |
+| 後（Mastoid） | 下半是骨隔，上半經 **aditus** 通 mastoid antrum | **Pyramidal eminence**（stapedius 肌腱）、chorda tympani 入口 |
+| 前 | 下半薄骨板與 **ICA** 相隔 | Pharyngotympanic tube 開口、tensor tympani 管、chorda tympani 出口 |
+| 內（Labyrinthine） | 就是內耳的外壁 | **Promontory**（cochlea 基底迴）、oval / round window、facial canal 隆起、lateral semicircular canal 隆起 |
 
-## Tympanic Membrane
-
-The **tympanic membrane** separates the external acoustic meatus from the **middle ear**. It is at an angle, sloping medially from top to bottom and posteriorly to anteriorly. Its lateral surface therefore faces inferiorly and anteriorly. It consists of a connective tissue core lined with skin on the outside and mucous membrane on the inside.
-
-### Structure
-
-Around the periphery of the tympanic membrane a fibrocartilaginous ring attaches it to the **tympanic part of the temporal bone**. At its center, a concavity is produced by the attachment on its internal surface of the lower end of the handle of the **malleus**, part of the malleus bone in the middle ear. This point of attachment is the **umbo** of the tympanic membrane.
-
-Anteroinferior to the umbo of the tympanic membrane a bright reflection of light, referred to as the **cone of light**, is usually visible when examining the tympanic membrane with an otoscope.
-
-Superior to the umbo in an anterior direction is the attachment of the rest of the handle of the malleus. At the most superior extent of this line of attachment a small bulge in the membrane marks the position of the **lateral process of the malleus** as it projects against the internal surface of the tympanic membrane.
-
-Extending away from this elevation, on the internal surface of the membrane, are the **anterior and posterior malleolar folds**. Superior to these folds the tympanic membrane is thin and slack (the **pars flaccida**), whereas the rest of the membrane is thick and taut (the **pars tensa**).
-
-### Innervation
-
-Innervation of the external and internal surfaces of the tympanic membrane is by several cranial nerves:
-
-- **Sensory innervation of the skin on the outer surface** of the tympanic membrane is primarily by the **auriculotemporal nerve**, a branch of the **mandibular nerve [V3]** with additional participation of the **auricular branch of the vagus nerve [X]**, a small contribution by a branch of the **facial nerve [VII]** to the auricular branch of the vagus nerve [X], and possibly a contribution from the **glossopharyngeal nerve [IX]**.
-- **Sensory innervation of the mucous membrane on the inner surface** of the tympanic membrane is carried entirely by the **glossopharyngeal nerve [IX]**.
-
----
-
-## Middle Ear
-
-The **middle ear** is an air-filled, mucous membrane-lined space in the temporal bone between the tympanic membrane laterally and the lateral wall of the internal ear medially. It is described as consisting of two parts:
-
-- the **tympanic cavity** immediately adjacent to the tympanic membrane, and
-- the **epitympanic recess** superiorly.
-
-The middle ear communicates with the mastoid area posteriorly and the nasopharynx (via the **pharyngotympanic tube**) anteriorly. Its basic function is to transmit vibrations of the tympanic membrane across the cavity of the middle ear to the internal ear. It accomplishes this through three interconnected but movable bones that bridge the space between the tympanic membrane and the internal ear. These bones are the **malleus** (connected to the tympanic membrane), the **incus** (connected to the malleus by a synovial joint), and the **stapes** (connected to the incus by a synovial joint, and attached to the lateral wall of the internal ear at the **oval window**).
-
-### Boundaries
-
-The middle ear has a roof and a floor, and anterior, posterior, medial, and lateral walls.
-
-#### Tegmental Wall (Roof)
-
-The tegmental wall (roof) of the middle ear consists of a thin layer of bone, which separates the middle ear from the middle cranial fossa. This layer of bone is the **tegmen tympani** on the anterior surface of the petrous part of the temporal bone.
-
-#### Jugular Wall (Floor)
-
-The jugular wall (floor) of the middle ear consists of a thin layer of bone that separates it from the **internal jugular vein**. Occasionally, the floor is thickened by the presence of mastoid air cells.
-
-Near the medial border of the floor is a small aperture, through which the **tympanic branch from the glossopharyngeal nerve [IX]** enters the middle ear.
-
-#### Membranous Wall (Lateral)
-
-The membranous (lateral) wall of the middle ear consists almost entirely of the **tympanic membrane**, but because the tympanic membrane does not extend superiorly into the epitympanic recess, the upper part of the membranous wall of the middle ear is the bony lateral wall of the epitympanic recess.
-
-#### Mastoid Wall (Posterior)
-
-The mastoid (posterior) wall of the middle ear is only partially complete. The lower part of this wall consists of a bony partition between the tympanic cavity and mastoid air cells. Superiorly, the epitympanic recess is continuous with the **aditus to the mastoid antrum**.
-
-Associated with the mastoid wall are:
-
-- the **pyramidal eminence**, a small elevation through which the tendon of the **stapedius muscle** enters the middle ear; and
-- the opening through which the **chorda tympani nerve**, a branch of the **facial nerve [VII]**, enters the middle ear.
-
-#### Anterior Wall
-
-The anterior wall of the middle ear is only partially complete. The lower part consists of a thin layer of bone that separates the tympanic cavity from the **internal carotid artery**. Superiorly, the wall is deficient because of the presence of:
-
-- a large opening for the entrance of the **pharyngotympanic tube** into the middle ear, and
-- a smaller opening for the canal containing the **tensor tympani muscle**.
-
-The foramen for the exit of the **chorda tympani nerve** from the middle ear is also associated with this wall.
-
-#### Labyrinthine Wall (Medial)
-
-The labyrinthine (medial) wall of the middle ear is also the lateral wall of the internal ear. A prominent structure on this wall is a rounded bulge (the **promontory**) produced by the basal coil of the **cochlea**, which is an internal ear structure involved with hearing.
-
-Associated with the mucous membrane covering the promontory is a plexus of nerves (the **tympanic plexus**), which consists primarily of contributions from the **tympanic branch of the glossopharyngeal nerve [IX]** and branches from the internal carotid plexus. It supplies the mucous membrane of the middle ear, the mastoid area, and the pharyngotympanic tube.
-
-Additionally, a branch of the tympanic plexus (the **lesser petrosal nerve**) leaves the promontory and the middle ear, travels across the anterior surface of the petrous part of the temporal bone, and leaves the middle cranial fossa through the **foramen ovale** to enter the otic ganglion.
-
-Other structures associated with the labyrinthine wall are two openings, the **oval** and **round windows**, and two prominent elevations:
-
-- The **oval window** is posterosuperior to the promontory, is the point of attachment for the base of the stapes (footplate), and ends the chain of bones that transfer vibrations initiated by the tympanic membrane to the cochlea of the internal ear.
-- The **round window** is posteroinferior to the promontory.
-- Posterior and superior to the oval window on the medial wall is the **prominence of the facial canal**, which is a ridge of bone produced by the facial nerve [VII] in its canal as it passes through the temporal bone.
-- Just above and posterior to the prominence of the facial canal is a broader ridge of bone (**prominence of the lateral semicircular canal**) produced by the lateral semicircular canal, which is a structure involved in detecting motion.
-
----
+- Promontory 表面有 **tympanic plexus**（IX 的 tympanic n. ＋ ICA 周圍的交感纖維），支配中耳、mastoid、耳咽管的黏膜
+- **Lesser petrosal n.** 由 tympanic plexus 分出，經 **foramen ovale** 到 **otic ganglion**（副交感 → parotid）
 
 ## Mastoid Area
 
-Posterior to the epitympanic recess of the middle ear is the **aditus to the mastoid antrum**, which is the opening to the **mastoid antrum**.
+- 經 epitympanic recess → aditus → **mastoid antrum** → mastoid air cells
+- 黏膜和中耳相連 → **otitis media 容易擴散成 mastoiditis**；上方只隔著薄薄的 tegmen tympani
 
-The mastoid antrum is a cavity continuous with collections of air-filled spaces (the **mastoid cells**), throughout the mastoid part of the temporal bone, including the mastoid process. The mastoid antrum is separated from the middle cranial fossa above by only the thin **tegmen tympani**.
+## 耳咽管（Pharyngotympanic Tube）
 
-The mucous membrane lining the mastoid air cells is continuous with the mucous membrane throughout the middle ear. Therefore infections in the middle ear can easily spread into the mastoid area.
+- 連接中耳與 nasopharynx，平衡鼓膜兩側壓力
+- 近中耳的 1/3 是骨性，其餘 2/3 是軟骨；骨性開口在 foramen ovale、foramen spinosum 的後方
+- 動脈：ascending pharyngeal a.、middle meningeal a.、artery of pterygoid canal；靜脈回流到 pterygoid plexus
+- 黏膜神經：tympanic plexus（主要來自 IX）
 
-> **臨床重點**：Infection within the mastoid antrum and mastoid cells is usually secondary to infection in the middle ear. The mastoid cells provide an excellent culture medium for infection. Infection of the bone (osteomyelitis) may also develop, spreading into the middle cranial fossa.
->
-> Drainage of the pus within the mastoid air cells is necessary and there are numerous approaches for doing this. When undertaking this type of surgery, it is extremely important that care is taken not to damage the mastoid wall of the middle ear to prevent injury to the facial nerve [VII]. Any breach of the inner table of the cranial vault may allow bacteria to enter the cranial cavity and meningitis will ensue.
+## 聽小骨（Auditory Ossicles）
 
----
+| 骨 | 部位 | 連接 |
+|----|------|------|
+| **Malleus**（最大） | Head、neck、anterior / lateral process、handle | Handle 附著鼓膜；head 在 epitympanic recess 和 incus 相接 |
+| **Incus** | Body、long limb、short limb | Long limb 往內彎接 stapes；short limb 以韌帶固定在後壁 |
+| **Stapes**（最內側） | Head、anterior / posterior limb、base | Base（footplate）嵌在 oval window |
 
-## Pharyngotympanic Tube
+## 中耳肌肉（保護內耳，對抗大聲音）
 
-The **pharyngotympanic tube** connects the middle ear with the **nasopharynx** and equalizes pressure on both sides of the tympanic membrane. Its opening in the middle ear is on the anterior wall, and from here it extends forward, medially, and downward to enter the nasopharynx just posterior to the inferior meatus of the nasal cavity.
+| 肌肉 | 位置／止點 | 神經 | 作用 |
+|------|-----------|------|------|
+| **Tensor tympani** | 耳咽管上方的骨管 → malleus handle 上部 | **V3** | 把 malleus 往內拉，鼓膜變緊 |
+| **Stapedius** | Pyramidal eminence → stapes neck | **VII** | 把 stapes 往後拉，限制振動幅度 |
 
-It consists of:
+> **臨床重點**：VII 在 stapedius 分支以上受損 → **hyperacusis**（對聲音過度敏感）。
 
-- a **bony part** (the one-third nearest the middle ear); and
-- a **cartilaginous part** (the remaining two-thirds).
+## 中耳血管與神經
 
-The opening of the bony part is clearly visible on the inferior surface of the skull at the junction of the squamous and petrous parts of the temporal bone immediately posterior to the foramen ovale and foramen spinosum.
+- 動脈：主要是 maxillary a. 的 tympanic branch，以及 occipital 或 posterior auricular a. 的 mastoid branch；另外 middle meningeal、ascending pharyngeal、artery of pterygoid canal、ICA 有小分支
+- 靜脈：pterygoid plexus、superior petrosal sinus
+- 神經：IX 出 **jugular foramen** 後分出 tympanic n. → 回到中耳形成 tympanic plexus → 分出 lesser petrosal n. → 出 foramen ovale → otic ganglion
 
-### Vessels
+## 臨床整理
 
-The arterial supply to the pharyngotympanic tube is from several sources. Branches arise from the **ascending pharyngeal artery** (a branch of the external carotid artery) and from two branches of the **maxillary artery** (the **middle meningeal artery** and the **artery of the pterygoid canal**).
-
-Venous drainage of the pharyngotympanic tube is to the **pterygoid plexus of veins** in the infratemporal fossa.
-
-### Innervation
-
-Innervation of the mucous membrane lining the pharyngotympanic tube is primarily from the tympanic plexus because it is continuous with the mucous membrane lining the tympanic cavity, the internal surface of the tympanic membrane, and the mastoid antrum and mastoid cells. This plexus receives its major contribution from the **tympanic nerve**, a branch of the **glossopharyngeal nerve [IX]**.
-
----
-
-## Auditory Ossicles
-
-The bones of the middle ear consist of the **malleus**, **incus**, and **stapes**. They form an osseous chain across the middle ear from the tympanic membrane to the oval window of the internal ear.
-
-### Malleus
-
-The **malleus** is the largest of the auditory ossicles and is attached to the tympanic membrane. Identifiable parts include the **head of the malleus**, **neck of the malleus**, **anterior and lateral processes**, and **handle of the malleus**.
-
-The head of the malleus is the rounded upper part of the malleus in the epitympanic recess. Its posterior surface articulates with the incus.
-
-Inferior to the head of the malleus is the constricted neck of the malleus, and below this are the anterior and lateral processes:
-
-- The **anterior process** is attached to the anterior wall of the middle ear by a ligament.
-- The **lateral process** is attached to the anterior and posterior malleolar folds of the tympanic membrane.
-
-The downward extension of the malleus, below the anterior and lateral processes, is the **handle of the malleus**, which is attached to the tympanic membrane.
-
-### Incus
-
-The second bone in the series of auditory ossicles is the **incus**. It consists of the **body of the incus** and **long and short limbs**:
-
-- The enlarged **body of the incus** articulates with the head of the malleus and is in the epitympanic recess.
-- The **long limb** extends downward from the body, paralleling the handle of the malleus, and ends by bending medially to articulate with the stapes.
-- The **short limb** extends posteriorly and is attached by a ligament to the upper posterior wall of the middle ear.
-
-### Stapes
-
-The **stapes** is the most medial bone in the osseous chain and is attached to the oval window. It consists of the **head of the stapes**, **anterior and posterior limbs**, and **base of the stapes**:
-
-- The **head of the stapes** is directed laterally and articulates with the long process of the incus.
-- The two limbs separate from each other and attach to the oval base.
-- The **base of the stapes** fits into the oval window on the labyrinthine wall of the middle ear.
+> **臨床重點**
+> - **耳鏡檢查**：把耳廓往後上拉。正常鼓膜半透明、呈灰紅色，中央可見 malleus handle，cone of light 在 5 點鐘方向；中耳與內耳要看 CT / MRI
+> - **Swimmer's ear** = otitis externa（外耳道感染，會痛）
+> - **Surfer's ear**：常在冷水中游泳或衝浪的人，外耳道長出骨性增生 → 耳道變窄、聽力下降
+> - **鼓膜穿孔**：最常見的原因是外傷和感染，多數會自行癒合，大的穿孔才需要手術。鼓膜切開一律在**下方**進行（chorda tympani 走在上 1/3），標準位置是**後下象限**
+> - **Otitis media** 可能造成鼓膜穿孔；慢性發炎會破壞聽小骨鏈，導致聽力損失
+> - **Mastoiditis**：通常由中耳感染延伸而來，可能變成 osteomyelitis 並擴散到顱中窩。引流手術時要保護 mastoid wall，避免傷到 **VII**；若穿破顱骨內板，可能引起 meningitis
 
 ---
-
-## Muscles Associated with the Auditory Ossicles
-
-Two muscles are associated with the bony ossicles of the middle ear — the **tensor tympani** and **stapedius**.
-
-### Tensor Tympani
-
-The **tensor tympani muscle** lies in a bony canal above the pharyngotympanic tube. It originates from the cartilaginous part of the pharyngotympanic tube, the greater wing of the sphenoid, and its own bony canal, and passes through its canal in a posterior direction, ending in a rounded tendon that inserts into the upper part of the handle of the malleus.
-
-Innervation of the tensor tympani is by a branch from the **mandibular nerve [V3]**.
-
-Contraction of the tensor tympani pulls the handle of the malleus medially. This tenses the tympanic membrane, reducing the force of vibrations in response to loud noises.
-
-### Stapedius
-
-The **stapedius muscle** is a very small muscle that originates from inside the **pyramidal eminence**, which is a small projection on the mastoid wall of the middle ear. Its tendon emerges from the apex of the pyramidal eminence and passes forward to attach to the posterior surface of the neck of the stapes.
-
-The stapedius is innervated by a branch from the **facial nerve [VII]**.
-
-Contraction of the stapedius muscle, usually in response to loud noises, pulls the stapes posteriorly and prevents excessive oscillation.
-
-### Summary Table
-
-| Muscle | Origin | Insertion | Innervation | Function |
-|--------|--------|-----------|-------------|----------|
-| **Tensor tympani** | Cartilaginous part of pharyngotympanic tube, greater wing of sphenoid, its own bony canal | Upper part of handle of malleus | Branch from **mandibular nerve [V3]** | Contraction pulls handle of malleus medially, tensing tympanic membrane |
-| **Stapedius** | Attached to inside of pyramidal eminence | Neck of stapes | Branch of **facial nerve [VII]** | Contraction pulls stapes posteriorly, preventing excessive oscillation |
-
----
-
-## Vessels
-
-Numerous arteries supply the structures in the middle ear:
-
-- the two largest branches are the **tympanic branch of the maxillary artery** and the **mastoid branch of the occipital or posterior auricular arteries**;
-- smaller branches come from the **middle meningeal artery**, the **ascending pharyngeal artery**, the **artery of the pterygoid canal**, and tympanic branches from the **internal carotid artery**.
-
-Venous drainage of the middle ear returns to the **pterygoid plexus of veins** and the **superior petrosal sinus**.
-
----
-
-## Innervation
-
-The **tympanic plexus** innervates the mucous membrane lining the walls and contents of the middle ear, which includes the mastoid area and the pharyngotympanic tube. It is formed by the **tympanic nerve**, a branch of the **glossopharyngeal nerve [IX]**, and from branches of the internal carotid plexus. The tympanic plexus occurs in the mucous membrane covering the promontory, which is the rounded bulge on the labyrinthine wall of the middle ear.
-
-As the glossopharyngeal nerve [IX] exits the skull through the **jugular foramen**, it gives off the tympanic nerve. This branch reenters the skull through a small foramen and passes through the bone to the middle ear. Once in the middle ear, the tympanic nerve forms the tympanic plexus, along with branches from the plexus of nerves surrounding the internal carotid artery (caroticotympanic nerves). Branches from the tympanic plexus supply the mucous membranes of the middle ear, including the pharyngotympanic tube and the mastoid area.
-
-The tympanic plexus also gives off a major branch (the **lesser petrosal nerve**), which supplies preganglionic parasympathetic fibers to the **otic ganglion**.
-
-The lesser petrosal nerve leaves the area of the promontory, exits the middle ear, travels through the petrous part of the temporal bone, and exits onto the anterior surface of the petrous part of the temporal bone through a hiatus just below the hiatus for the **greater petrosal nerve**. It continues diagonally across the anterior surface of the temporal bone before exiting the middle cranial fossa through the **foramen ovale**. Once outside the skull it enters the otic ganglion.
-
----
-
-## Clinical Summary
-
-### Examination of the Ear
-
-The ear comprises three components — the external, middle, and internal ear.
-
-Clinical examination is carried out to assess hearing and balance. Further examination involves use of an otoscope or other imaging techniques.
-
-> **臨床重點**：The external ear is easily examined. The external acoustic meatus and the tympanic membrane require otoscopic examination. An otoscope is a device through which light can be shone and the image magnified to inspect the external acoustic meatus and the tympanic membrane.
->
-> The examination begins by grasping the posterosuperior aspect of the ear and gently retracting it to straighten the external auditory meatus. The normal tympanic membrane is relatively translucent and has a gray-reddish tinge. The handle of the malleus is visible near the center of the membrane. In the 5 o'clock position a cone of light is always demonstrated.
->
-> The middle ear is investigated by CT and MRI to visualize the malleus, incus, and stapes. The relationship of these bones to the middle ear cavity is determined and any masses identified. The inner ear is also assessed by CT and MRI.
-
-### Swimmer's Ear
-
-> **臨床重點**：Swimmer's ear, often called **otitis externa**, is a painful condition resulting from an infection in the external acoustic meatus. It frequently occurs in swimmers.
-
-### Surfer's Ear
-
-> **臨床重點**：Surfer's ear, which is prevalent among individuals who surf or swim in cold water, results from the development of a "bony lump" in the external acoustic meatus. Growth of the lump eventually constricts the meatus and reduces hearing in the affected ear.
-
-### Tympanic Membrane Perforation
-
-> **臨床重點**：Although perforation of the tympanic membrane (eardrum) has many causes, trauma and infection are still the commonest causes today.
->
-> Most ruptures of the tympanic membrane tend to heal spontaneously, but surgical intervention may be necessary if the rupture is large.
->
-> From time to time it is necessary to enter the middle ear through the tympanic membrane. As the chorda tympani runs in the upper one-third of the tympanic membrane, incisions are always below this level. The richer blood supply to the posterior aspect of the tympanic membrane determines the standard surgical approach in the posteroinferior aspect.
->
-> **Otitis media** (infection of the middle ear) is common and can lead to perforation of the tympanic membrane. The infection can usually be treated with antibiotics. If the infection persists, the chronic inflammatory change may damage the ossicular chain and other structures within the middle ear to produce deafness.
-
-### Mastoiditis
-
-> **臨床重點**：Infection within the mastoid antrum and mastoid cells is usually secondary to infection in the middle ear. The mastoid cells provide an excellent culture medium for infection. Infection of the bone (osteomyelitis) may also develop, spreading into the middle cranial fossa.
->
-> Drainage of the pus within the mastoid air cells is necessary and there are numerous approaches for doing this. When undertaking this type of surgery, it is extremely important that care is taken not to damage the mastoid wall of the middle ear to prevent injury to the facial nerve [VII]. Any breach of the inner table of the cranial vault may allow bacteria to enter the cranial cavity and meningitis will ensue.
 
 ## Internal Ear, Facial Nerve & Temporal/Infratemporal Fossae
 

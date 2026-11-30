@@ -586,7 +586,7 @@ Tympanic nerve 重新進入顳骨，通過位於 jugular foramen 與 carotid can
 
 ---
 
-## Pterygopalatine Fossa（翼突窩）
+## Pterygopalatine Fossa（翼顎窩）
 
 ### Regional Anatomy — Pterygopalatine Fossa
 
@@ -598,7 +598,7 @@ The **greater petrosal nerve** from the **facial nerve [VII]** and sympathetic f
 
 The **pterygoid canal** (Fig. 8.150A) is a bony canal running horizontally through the root of the **pterygoid process** of the **sphenoid bone**. It opens anteriorly into the **pterygopalatine fossa**. Posteriorly it continues through the cartilage filling the **foramen lacerum** and opens into the **middle cranial fossa** just anteroinferior to the **internal carotid artery** as the vessel enters the cranial cavity through the **carotid canal** (Fig. 8.150B).
 
-> **臨床重點**：翼管是翼突窩與顱中窩之間的重要通道。臨床上，鼻內鏡手術中若損傷此區域，可能影響翼管神經，導致面部感覺異常或腺體分泌障礙。
+> **臨床重點**：翼管是翼顎窩與顱中窩之間的重要通道。臨床上，鼻內鏡手術中若損傷此區域，可能影響翼管神經，導致面部感覺異常或腺體分泌障礙。
 
 ---
 
@@ -626,7 +626,7 @@ The preganglionic parasympathetic fibers synapse in the **pterygopalatine gangli
 
 In addition to nerves and arteries, **veins** and **lymphatics** also pass through the pterygopalatine fossa.
 
-> **臨床重點**：翼突窩是顱外神經血管進入顱內及面部各區域的樞紐。臨床上，翼突窩病變（如腫瘤或感染）可同時影響眼眶、鼻腔、口腔及顱底結構。
+> **臨床重點**：翼顎窩是顱外神經血管進入顱內及面部各區域的樞紐。臨床上，翼顎窩病變（如腫瘤或感染）可同時影響眼眶、鼻腔、口腔及顱底結構。
 
 ---
 
@@ -698,7 +698,7 @@ The infra-orbital nerve exits the **infra-orbital canal** through the **infra-or
 
 ---
 
-## Nerve of the Pterygoid Canal & Pterygopalatine Ganglion（翼管神經與翼突窩神經節）
+## Nerve of the Pterygoid Canal & Pterygopalatine Ganglion（翼管神經與翼顎窩神經節）
 
 The **nerve of the pterygoid canal** (Fig. 8.153) is formed in the **middle cranial fossa** by the union of:
 
@@ -731,7 +731,7 @@ The internal carotid nerve forms the **internal carotid plexus** around the inte
 
 The deep petrosal nerve carries postganglionic sympathetic fibers destined mainly for **blood vessels**.
 
-### Pterygopalatine Ganglion（翼突窩神經節）
+### Pterygopalatine Ganglion（翼顎窩神經節）
 
 The **nerve of the pterygoid canal** enters the superior surface of the cartilage that fills the **foramen lacerum** and passes anteriorly through the cartilage to enter the **pterygoid canal** in the root of the **pterygoid process** of the sphenoid bone. It passes through the canal and into the **pterygopalatine fossa** where it joins the pterygopalatine ganglion formed around the branches of the **maxillary nerve [V₂]** (Fig. 8.153).
 
