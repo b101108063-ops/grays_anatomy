@@ -937,7 +937,7 @@ Cord 內部有一個小的 **central canal**，周圍被 **gray matter** 和 **w
 
 腰椎區域是進入 **subarachnoid space** 的理想部位，因為成人的 **spinal cord** 終於約 **vertebra L1-L2** 之間的椎間盤。**Subarachnoid space** 延伸至 **SII** 椎骨下緣區域。因此有一個大的 CSF-filled space 包含腰骶神經根但無 **spinal cord**。
 
-根據臨床醫師的偏好，患者可採**側臥（膝胸捲曲）**或**坐姿前彎**，讓腰椎棘突間隙張開。針在中線穿過相鄰 **spinous processes** 進入 **extradural space**。繼續進針穿過 **dura mater** 和 **arachnoid mater** 進入 **subarachnoid space**。大多數針會將神經根從尖端推開而不會引起患者任何症狀。一旦針在 **subarachnoid space** 內，可以抽取液體。在某些情況下，測量 **CSF pressure** 是重要的。
+根據臨床醫師的偏好，患者可採<strong>側臥（膝胸捲曲）</strong>或**坐姿前彎**，讓腰椎棘突間隙張開。針在中線穿過相鄰 **spinous processes** 進入 **extradural space**。繼續進針穿過 **dura mater** 和 **arachnoid mater** 進入 **subarachnoid space**。大多數針會將神經根從尖端推開而不會引起患者任何症狀。一旦針在 **subarachnoid space** 內，可以抽取液體。在某些情況下，測量 **CSF pressure** 是重要的。
 
 局部麻醉劑可以注射到 **extradural space** 或 **subarachnoid space** 以麻醉骶骨和腰神經根。此種麻醉對於骨盆和下肢的手術很有用，使患者無需全身麻醉即可進行手術。注射後的**姿勢**會影響麻醉範圍：坐姿時（重比重藥物）往下集中在薦、腰神經根；側臥時麻醉可能偏向單側；頭低位時麻醉劑可能往上擴散，甚至抑制呼吸。
 
@@ -1077,3 +1077,66 @@ Cord 內部有一個小的 **central canal**，周圍被 **gray matter** 和 **w
   - 多數**不會膨脹**：溶骨性，或硬化性（**prostate、breast**）
   - **膨脹性＋溶骨性**：典型是 **renal cell carcinoma** 轉移，也見於 multiple myeloma → 會膨脹壓迫鄰近的神經根
 - 處置：放射治療、切除原發腎臟腫瘤、化學免疫治療
+
+---
+
+## Clinical Terms（臨床術語）
+
+### PT Case Studies（物理治療案例研究）
+
+以下為常見的背部臨床病症：
+
+| 英文術語 | 繁體中文 |
+|---|---|
+| **Low back instability** | 下背不穩定 |
+| **Stenosis** | 椎管狹窄 |
+| **Herniated nucleus pulposus** | 椎間盤髓核突出 |
+| **Atlanto-occipital dysfunction** | 寰枕關節功能障礙 |
+| **Atlanto-axial dysfunction** | 寰樞關節功能障礙 |
+| **Mid-cervical dysfunction** | 中頸椎功能障礙 |
+| **Cauda equina syndrome** | 馬尾症候群 |
+| **Cervical degenerative joint disease** | 頸椎退化性關節疾病 |
+| **Cervical radiculopathy** | 頸椎神經根病變 |
+
+### Medical Clinical Case Studies（醫學臨床案例研究）
+
+| 英文術語 | 繁體中文 |
+|---|---|
+| **Ankylosing spondylitis** | 僵直性脊椎炎 |
+| **Atlas fracture** | 寰椎骨折 |
+| **Cervical facet syndrome** | 頸椎小面關節症候群 |
+| **Lumbar puncture** | 腰椎穿刺 |
+| **Spinal cord infarction** | 脊髓梗塞 |
+
+> **臨床重點**：這些臨床病症涉及 spinal cord、vertebral column 及周圍神經結構的各種病理變化，需要詳細的解剖學知識以進行準確診斷與治療。
+
+---
+
+## Key Anatomical Terms（重要解剖術語對照）
+
+| 英文 | 繁體中文 |
+|---|---|
+| **Vertebrae** | 脊椎骨 |
+| **Vertebral column** | 脊柱 |
+| **Spinal cord** | 脊髓 |
+| **Spinal nerves** | 脊神經 |
+| **Pelvis** | 骨盆 |
+| **Ribs** | 肋骨 |
+| **Skull** | 顱骨 |
+| **Extrinsic muscles** | 外在肌 |
+| **Intrinsic muscles** | 內在肌 |
+| **Flexion** | 前屈 |
+| **Extension** | 後伸 |
+| **Lateral flexion** | 側屈 |
+| **Rotation** | 旋轉 |
+| **Primary curvature** | 原發性曲度 |
+| **Secondary curvature** | 次發性曲度 |
+| **Meninges** | 腦膜 |
+| **Subarachnoid space** | 蜘蛛網膜下腔 |
+| **Spinous processes** | 棘突 |
+| **Cauda equina** | 馬尾神經 |
+| **Nucleus pulposus** | 髓核 |
+| **Atlanto-occipital joint** | 寰枕關節 |
+| **Atlanto-axial joint** | 寰樞關節 |
+| **Facet joint** | 小面關節 |
+| **Radiculopathy** | 神經根病變 |
