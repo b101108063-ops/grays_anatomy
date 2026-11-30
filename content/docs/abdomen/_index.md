@@ -27,7 +27,7 @@ weight: 4
 
 #### 四部分結構（圖 4.63）
 
-- **Superior part（上部／第一部分）**：從胃幽門口延伸至膽囊頸部，位於第一腰椎（LI）體部右側，前方經過 **bile duct（膽管）**、**gastroduodenal artery（胃十二指腸動脈）**、**portal vein（門靜脈）** 與 **inferior vena cava（下腔靜脈）**。臨床上，此部分起始處稱為 **ampulla（壺腹）** 或 **duodenal cap（十二指腸冠）**，大多數 **duodenal ulcers（十二指腸潰瘍）** 發生於此處。
+- **Superior part（上部／第一部分）**：從胃幽門口延伸至膽囊頸部，位於第一腰椎（LI）體部右側，行經 **bile duct（膽管）**、**gastroduodenal artery（胃十二指腸動脈）**、**portal vein（門靜脈）** 與 **inferior vena cava（下腔靜脈）** 的**前方**（這些構造在它後面）。臨床上，此部分起始處稱為 **ampulla（壺腹）** 或 **duodenal cap（十二指腸冠）**，大多數 **duodenal ulcers（十二指腸潰瘍）** 發生於此處。
 
 - **Descending part（降部／第二部分）**：位於中線右側，從膽囊頸部延伸至第三腰椎（LIII）下緣。前方有 **transverse colon（橫結腸）** 跨過，後方為 **right kidney（右腎）**，內側為 **pancreas head（胰臟頭部）**。此部分包含 **major duodenal papilla（十二指腸大乳頭）**，即 **bile duct（膽管）** 與 **pancreatic duct（胰管）** 的共同開口處，以及 **minor duodenal papilla（十二指腸小乳頭）**，為 **accessory pancreatic duct（副胰管）** 的開口。foregut（前腸）與 midgut（中腸）的交界即位於大乳頭下方。
 
@@ -71,13 +71,13 @@ weight: 4
 
 ### Epithelial Transition between the Abdominal Esophagus and Stomach（腹部食道與胃之間的上皮轉換）
 
-**Gastroesophageal junction（胃食道接合處）** 的特徵是一種上皮類型向另一種上皮類型的轉換。在部分人群中，組織學上的接合處並不在生理性的胃食道接合處，而是位於食道下三分之一處。這可能使患者易患食道潰瀆，並與 **adenocarcinoma（腺癌）** 風險增加有關。
+**Gastroesophageal junction（胃食道接合處）** 的特徵是一種上皮類型向另一種上皮類型的轉換。在部分人群中，組織學上的接合處並不在生理性的胃食道接合處，而是位於食道下三分之一處。這可能使患者易患食道潰瘍，並與 **adenocarcinoma（腺癌）** 風險增加有關。
 
-### Duodenal Ulceration（十二指腸潰瀆）
+### Duodenal Ulceration（十二指腸潰瘍）
 
-十二指腸潰瀆通常發生在十二指腸上部，但現今已比五十年前少見得多。早期無有效治療，患者死於出血或腹膜炎。隨著外科技術發展，患者接受廣泛的上胃腸手術以預防潰瀆復發，對部分患者而言治療本身具有危險性。隨著對胃酸分泌機制認識的深入，藥物相繼問世，包括間接阻斷 acid stimulation（酸刺激）的 **histamine H2-receptor antagonists（H2 受體拮抗劑）**，以及直接抑制胃壁細胞產酸的 **proton pump inhibitors（氫離子幫浦抑制劑）**。患者亦需篩檢 **Helicobacter pylori（幽門螺旋桿菌）**，除菌治療（抗生素）可顯著減少十二指腸潰瀆的形成。
+十二指腸潰瘍通常發生在十二指腸上部，但現今已比五十年前少見得多。早期無有效治療，患者死於出血或腹膜炎。隨著外科技術發展，患者接受廣泛的上胃腸手術以預防潰瘍復發，對部分患者而言治療本身具有危險性。隨著對胃酸分泌機制認識的深入，藥物相繼問世，包括間接阻斷 acid stimulation（酸刺激）的 **histamine H2-receptor antagonists（H2 受體拮抗劑）**，以及直接抑制胃壁細胞產酸的 **proton pump inhibitors（氫離子幫浦抑制劑）**。患者亦需篩檢 **Helicobacter pylori（幽門螺旋桿菌）**，除菌治療（抗生素）可顯著減少十二指腸潰瘍的形成。
 
-> **臨床重點**：從解剖學角度，十二指腸潰瀆可分為前壁潰瀆與後壁潰瀆。**後壁潰瀆**侵蝕 **gastroduodenal artery（胃十二指腸動脈）** 或更常見的 **posterior superior pancreaticoduodenal artery（後上胰十二指腸動脈）**，可能導致大出血甚至致命。治療可能需要廣泛上腹部手術結紮血管，或由放射科醫師從股動脈逆行插管至腹腔動脈，以線圈栓塞出血區域。**前壁潰瀆**侵蝕進入腹膜腔，引起腹膜炎，強烈的發炎反應與局部腸阻塞促使 **greater omentum（大網膜）** 黏連封堵穿孔。胃與十二指腸中大量的氣體進入腹膜腔，可在患者站立時的胸部 X 光片中見到橫膈膜下氣體。手街治療在多數情況下仍是必要的。
+> **臨床重點**：從解剖學角度，十二指腸潰瘍可分為前壁潰瘍與後壁潰瘍。**後壁潰瘍**侵蝕 **gastroduodenal artery（胃十二指腸動脈）** 或更常見的 **posterior superior pancreaticoduodenal artery（後上胰十二指腸動脈）**，可能導致大出血甚至致命。治療可能需要廣泛上腹部手術結紮血管，或由放射科醫師從股動脈逆行插管至腹腔動脈，以線圈栓塞出血區域。**前壁潰瘍**侵蝕進入腹膜腔，引起腹膜炎，強烈的發炎反應與局部腸阻塞促使 **greater omentum（大網膜）** 黏連封堵穿孔。胃與十二指腸中大量的氣體進入腹膜腔，可在患者站立時的胸部 X 光片中見到橫膈膜下氣體。手術治療在多數情況下仍是必要的。
 
 ### Examination of the Upper Gastrointestinal Tract（上胃腸道檢查）
 
@@ -89,7 +89,7 @@ weight: 4
 
 ### Meckel's Diverticulum（Meckel 憩室）
 
-**Meckel's diverticulum（Meckel 憩室）**（圖 4.73）是胚胎期延伸至臍帶的卵黃管（vitelline duct）近端殘餘，位於迴腸的 **antimesenteric border（對腸繫膜緣）**。外觀為盲端管狀突出的腸道結構。雖然相對少見（約占人口 2%），但因其可能引起症狀，臨床上應始終考慮此診斷。常見表現包括：出血、**intussusception（腸套疊）**、憩室炎、潰瀆與阻塞。
+**Meckel's diverticulum（Meckel 憩室）**（圖 4.73）是胚胎期延伸至臍帶的卵黃管（vitelline duct）近端殘餘，位於迴腸的 **antimesenteric border（對腸繫膜緣）**。外觀為盲端管狀突出的腸道結構。雖然相對少見（約占人口 2%），但因其可能引起症狀，臨床上應始終考慮此診斷。常見表現包括：出血、**intussusception（腸套疊）**、憩室炎、潰瘍與阻塞。
 
 ### Computed Tomography (CT) Scanning and Magnetic Resonance Imaging (MRI)（電腦斷層掃描與磁振造影）
 
@@ -145,7 +145,7 @@ weight: 4
 
 **升結腸與橫結腸交界** 為 **right colic flexure（右結腸曲）**，位於肝臟右葉正下方（圖 4.83）。**橫結腸與降結腸交界** 有相似的急性彎曲（**left colic flexure（左結腸曲）**），位於脾臟正下方，位置較右結腸曲更高且更偏後方，並由 **phrenicocolic ligament（膈結腸韌帶）** 附著於橫膈。
 
-**升結腸與降結腸外側** 分別有 **right（左） paracolic gutter（結腸旁溝）**（圖 4.82）。這些凹陷形成於結腸外側緣與後外側腹壁之間，是腹膜腔內容物可在各區域間流通的通道。由於主要血管與淋巴管位於升結腸與降結腸的內側或後內側，沿這些外側結腸旁溝切開腹膜，可使升結腸與降結腸以相對無血管的方式遊離。
+**升結腸與降結腸外側** 分別有 **右、左 paracolic gutters（結腸旁溝）**（圖 4.82）。這些凹陷形成於結腸外側緣與後外側腹壁之間，是腹膜腔內容物可在各區域間流通的通道。由於主要血管與淋巴管位於升結腸與降結腸的內側或後內側，沿這些外側結腸旁溝切開腹膜，可使升結腸與降結腸以相對無血管的方式遊離。
 
 **Sigmoid colon（乙狀結腸）** 從骨盆入口上方開始，延伸至第三骶椎（SIII）水平與直腸延續（圖 4.82）。此 S 形結構相當活動，唯有在與降結腸延續處及其與直腸延續處較為固定，兩者之間由 **sigmoid mesocolon（乙狀結腸繫膜）** 懸吊。
 
@@ -267,10 +267,10 @@ weight: 4
 偶爾需要以手術方式將腸道外置於前腹壁。這些異常解剖繞道手術運用了我們的解剖學知識，在許多情況下可挽救生命。
 
 ### Gastrostomy（胃造口術）
-**Gastrostomy**（胃造口術）是將胃固定於前腹壁，並經皮膚插入導管的手術。通常用於無法經口進食與液體的患者（例如複雜的頭頸部癌症）。可經外科手術或直接在前腹壁進行穿刺注射Sedation後完成。
+**Gastrostomy**（胃造口術）是將胃固定於前腹壁，並經皮膚插入導管的手術。通常用於無法經口進食與液體的患者（例如複雜的頭頸部癌症）。可經外科手術，或在鎮靜下經內視鏡／經皮穿刺置放（如 PEG）。
 
 ### Jejunostomy（空腸造口術）
-同理，**jejunum**（空腸）被拉至前腹壁並固定。**Jejunostomy**（空腸造口術）作為餵食管的位置，導管經前腹壁進入近端輸出小腸。
+同理，**jejunum**（空腸）被拉至前腹壁並固定。**Jejunostomy**（空腸造口術）作為餵食管的位置，導管經前腹壁進入近端空腸。
 
 ### Ileostomy（迴腸造口術）
 **Ileostomy**（迴腸造口術）在需要將小腸內容物分流至遠端腸道時進行，常用於保護遠端手術吻合口，例如讓結腸在術後癒合。
@@ -378,8 +378,8 @@ weight: 4
 - **Gastroduodenal artery**（胃十二指腸動脈）——來自**common hepatic artery**（肝總動脈），為**celiac trunk**（腹腔幹）的分支
 - **Anterior superior pancreaticoduodenal artery**（胰十二指腸上前動脈）——來自胃十二指腸動脈
 - **Posterior superior pancreaticoduodenal artery**（胰十二指腸上後動脈）——來自胃十二指腸動脈
-- **Dorsal pancreatic artery**（胰背動脈）——來自**inferior pancreatic artery**（胰下動脈），為**splenic artery**（脾動脈）的分支
-- **Great pancreatic artery**（胰大動脈）——來自胰下動脈，脾動脈的分支
+- **Dorsal pancreatic artery**（胰背動脈）——通常來自**splenic artery**（脾動脈）近端，並分出 **inferior pancreatic artery**（胰下動脈）沿胰體下緣走
+- **Great pancreatic artery**（胰大動脈）——脾動脈的分支，供應胰體與胰尾
 - **Anterior inferior pancreaticoduodenal artery**（胰十二指腸下前動脈）——來自**inferior pancreaticoduodenal artery**（胰十二指腸下動脈），為**superior mesenteric artery**（上腸繫膜動脈）的分支
 - **Posterior inferior pancreaticoduodenal artery**（胰十二指腸下後動脈）——來自胰十二指腸下動脈，上腸繫膜動脈的分支
 
@@ -422,7 +422,7 @@ weight: 4
 
 ### 發育與位置
 
-**脾臟**（spleen）起源於**背側腸繫膜**（dorsal mesentery）中、懸吊發育中胃與體壁的血管系統部分。成人脾臟位於**橫膈**下方，對應**第 IX 至第 X 肋**區（圖 4.103），因此位於腹部**左上象限**（left upper quadrant），亦稱**左季肋區**（left hypochondrium）。
+**脾臟**（spleen）起源於**背側腸繫膜**（dorsal mesentery）中、懸吊發育中胃與體壁的血管系統部分。成人脾臟位於**橫膈**下方，對應**第 IX 至第 XI 肋**區（圖 4.103），因此位於腹部**左上象限**（left upper quadrant），亦稱**左季肋區**（left hypochondrium）。
 
 ### 韌帶連接
 
@@ -476,7 +476,7 @@ weight: 4
 
 膽結石有時會嵌頓於**Hartmann's pouch**（膽囊頸部的囊狀膨大）區域。結石嵌頓後，膽囊無法正常排空，膽囊壁的收縮會引起劇烈疼痛。若此情況持續，可能需要進行**膽囊切除術**（cholecystectomy）。
 
-有時膽囊會發生**發炎**（cholecystitis）。若發炎波及橫膈相關的**壁層腹膜**，疼痛不僅出現於**右上腹部**，亦可能放射至**右肩**。此**牽涉痛**（referred pain）的機轉為：橫膈臟層腹膜的神經支配與肩膀皮膚皆由**C3–C5**脊髓節段支配——低感覺輸出的臟器區域（橫膈）被投射至高感覺輸出的體表區域（皮節）。
+有時膽囊會發生**發炎**（cholecystitis）。若發炎波及橫膈相關的**壁層腹膜**，疼痛不僅出現於**右上腹部**，亦可能放射至**右肩**。此**牽涉痛**（referred pain）的機轉為：覆蓋橫膈的**壁層腹膜**（phrenic n.）與肩膀皮膚皆由**C3–C5**脊髓節段支配——低感覺輸出的臟器區域（橫膈）被投射至高感覺輸出的體表區域（皮節）。
 
 ### Gallstones — Clinical Summary
 
@@ -492,7 +492,7 @@ weight: 4
 
 ### 膽紅素的正常代謝
 
-當**網狀內皮系統**（reticuloendothelial system）破壞紅血球時，血紅蛋白分子中的**鐵質**被回收利用，而**亞鐵血紅素**（porphyrin ring / globin）化合物被分解為**脂溶性膽紅素**（fat-soluble bilirubin）。此物質經血流送至**肝臟**，轉化為**水溶性膽紅素**（water-soluble bilirubin）。水溶性膽紅素分泌至**膽道系統**，再進入腸道，形成糞便的深色。
+當**網狀內皮系統**（reticuloendothelial system）破壞紅血球時，血紅蛋白分子中的**鐵質**被回收利用，**globin** 分解成胺基酸，heme 的 **porphyrin ring** 則被分解為**脂溶性（未結合）膽紅素**（fat-soluble bilirubin）。此物質經血流送至**肝臟**，轉化為**水溶性膽紅素**（water-soluble bilirubin）。水溶性膽紅素分泌至**膽道系統**，再進入腸道，形成糞便的深色。
 
 有時小膽結石會掉入**膽管**，嵌頓於**壺腹括約肌**（sphincter of ampulla）處，阻礙膽汁流入十二指腸，進而產生黃疸。
 
@@ -538,7 +538,7 @@ weight: 4
 
 ### Spleen Disorders — Clinical Summary
 
-> **臨床重點**：脾臟破裂為急診腹部創傷的重要考量，死亡率極高，需快速液體復甦並評估手術必要性。脾切除後患者感染風險升高，建議施打**肺炎鏈球菌**、**腦膜炎球菌**及**B型流感嗜血桿菌**疫苗。
+> **臨床重點**：脾臟破裂為急診腹部創傷的重要考量，可能大量內出血而致命，需快速液體復甦並評估手術必要性。脾切除後患者感染風險升高，建議施打**肺炎鏈球菌**、**腦膜炎球菌**及**B型流感嗜血桿菌**疫苗。
 
 ---
 
@@ -560,7 +560,7 @@ weight: 4
 |---|---|---|
 | **Foregut（前腸）** | 腹部食道 → 十二指腸降部大乳頭（major duodenal papilla）下方 | **腹腔幹**（Celiac trunk） |
 | **Midgut（中腸）** | 十二指腸降部大乳頭以下 → 橫結腸近端 2/3 與遠端 1/3 交界處 | **上腸繫膜動脈**（SMA） |
-| **Hindgut（後腸）** | 左結腸彎（橫結腸遠端 1/3 交界處）→ 肛門管中部 | **下腸繫膜動脈**（IMA） |
+| **Hindgut（後腸）** | 橫結腸近端 2/3 與遠端 1/3 交界處 → 肛管中段（pectinate line） | **下腸繫膜動脈**（IMA） |
 
 **前腸**包含：腹部食道、**胃**（stomach）、**十二指腸**（上部）、**肝臟**、**胰臟**及**膽囊**，以及與前腸發育相關的**脾臟**。
 
@@ -587,7 +587,7 @@ weight: 4
 
 **總肝動脈**為腹腔幹的中等大小分支，向右走行，分為兩條終支：**肝固有動脈**（hepatic artery proper）與**胃十二指腸動脈**（gastroduodenal artery）（圖 4.112、4.113）。
 
-**肝固有動脈**沿**小網膜**游離緣向上朝向肝臟，走行於**膽管左側**、**肝門靜脈**前方，於**肝門**（porta hepatis）附近分為**左右肝固有動脈**（圖 4.114）。右肝固有動脈接近肝臟時發出**膽囊動脈**（cystic artery）至**膽囊**。
+**肝固有動脈**沿**小網膜**游離緣向上朝向肝臟，走行於**膽管左側**、**肝門靜脈**前方，於**肝門**（porta hepatis）附近分為**左、右肝動脈**（圖 4.114）。右肝動脈接近肝臟時發出**膽囊動脈**（cystic artery）至**膽囊**。
 
 **胃十二指腸動脈**可能發出**十二指腸上動脈**（supraduodenal artery），並在**十二指腸上部上緣**發出**胰十二指腸上後動脈**（posterior superior pancreaticoduodenal artery）。之後胃十二指腸動脈於十二指腸上部後方下行，達十二指腸上部**下緣**時分為兩條終支：
 
@@ -621,17 +621,17 @@ weight: 4
 
 ### Inferior Pancreaticoduodenal Artery（胰十二指腸下動脈）
 
-**胰十二指腸下動脈**是上腸繫膜動脈的第一條分支，立即分為**前支**與**後支**，沿胰臟頭部相應側向上攀升。上方與**胰十二指腸上下動脈**的前後支**吻合**（圖 4.114、4.115）。此血管網供應**胰臟頭部、鉤突**與**十二指腸**。
+**胰十二指腸下動脈**是上腸繫膜動脈的第一條分支，立即分為**前支**與**後支**，沿胰臟頭部相應側向上攀升。上方與**胰十二指腸上前、上後動脈**互相**吻合**（圖 4.114、4.115）。此血管網供應**胰臟頭部、鉤突**與**十二指腸**。
 
 ### Jejunal and Ileal Arteries（空腸與迴腸動脈）
 
-胰十二指腸下動脈遠端，上腸繫膜動頸左側發出大量**空腸動脈**與**迴腸動脈**，供應**空腸**與**大部分迴腸**（圖 4.116）。這些分支離開主幹後，走行於**腸繫膜兩層之間**，在向外走行供應小腸的過程中，形成**吻合弓**（anastomosing arches / arcades）。空腸區以單弓為主，隨著向遠端走
+胰十二指腸下動脈遠端，上腸繫膜動脈左側發出大量**空腸動脈**與**迴腸動脈**，供應**空腸**與**大部分迴腸**（圖 4.116）。這些分支離開主幹後，走行於**腸繫膜兩層之間**，在向外走行供應小腸的過程中，形成**吻合弓**（anastomosing arches / arcades）。空腸區以單弓為主，隨著向遠端走
 
-行，動頸弓的數量逐步增加。
+行，動脈弓的數量逐步增加。
 
 ### SMA — Clinical Summary
 
-> **臨床重點**：上腸繫膜動脈在急性腸繫膜缺血（acute mesenteric ischemia）中扮演關鍵角色。SMA 開口處粥樣硬化斑塊或栓塞可導致小腸大面積缺血壞死，典型症狀為「腹痛與身體理學檢查不符」（pain out of proportion to exam）。腸繫膜血栓形成亦可發生於心房顫動、心內膜炎或主動脈夾層的患者。
+> **臨床重點**：上腸繫膜動脈在急性腸繫膜缺血（acute mesenteric ischemia）中扮演關鍵角色。SMA 開口處粥樣硬化斑塊或栓塞可導致小腸大面積缺血壞死，典型症狀為「腹痛與身體理學檢查不符」（pain out of proportion to exam）。SMA **栓塞**常來自心房顫動、心內膜炎的栓子；主動脈夾層延伸到 SMA 開口也會造成缺血。
 
 ---
 
@@ -640,20 +640,20 @@ weight: 4
 | 器官 | 位置 | 主要血液供應 | 重要解剖關係 |
 |---|---|---|---|
 | **Stomach（胃）** | 左上腹，介於食道與十二指腸之間 | **腹腔幹**（左胃、右胃、胃網膜、胃短血管） | 胃小彎（小網膜）、胃大彎（大網膜） |
-| **Spleen（脾臟）** | 左上象限，IX–X 肋 | **脾動脈**（腹腔幹分支） | 胃脾韌帶、脾腎韌帶、胰尾 |
+| **Spleen（脾臟）** | 左上象限，IX–XI 肋 | **脾動脈**（腹腔幹分支） | 胃脾韌帶、脾腎韌帶、胰尾 |
 | **Liver（肝臟）** | 右上腹，橫膈下方 | **肝固有動脈**（腹腔幹→總肝動脈） | 肝門（porta hepatis）、肝靜脈、下腔靜脈 |
 | **Gallbladder（膽囊）** | 肝臟膽囊窩，肝臟下面 | **膽囊動脈**（右肝動脈分支） | 膽囊管→總肝管→膽管 |
 
 ### Key Ligaments（關鍵韌帶）
 
-- **小網膜**（lesser omentum）：含肝固有動頸、膽管、肝門靜脈
+- **小網膜**（lesser omentum）：含肝固有動脈、膽管、肝門靜脈
 - **胃脾韌帶**（gastrosplenic ligament）：含胃短血管、胃網膜左血管
 - **脾腎韌帶**（splenorenal ligament）：含脾血管
 - **大網膜**（greater omentum）：含胃網膜血管
 
 ### Key Ports and Papillae（重要開口與乳頭）
 
-- **肝門**（porta hepatis）：肝固有動頸、門靜脈、膽管進出肝臟之處
+- **肝門**（porta hepatis）：肝固有動脈、門靜脈、膽管進出肝臟之處
 - **大乳頭**（major duodenal papilla）：膽管與胰管會合後進入十二指腸降部之處
 - **網膜孔**（omental foramen / foramen of Winslow）：小網膜游離緣後方通道
 
@@ -678,7 +678,7 @@ weight: 4
 
 **形成：** 由**脾靜脈 (Splenic Vein)** 與**上腸繫膜靜脈 (Superior Mesenteric Vein)** 在**胰臟頸部 (Neck of Pancreas)** 後方會合形成，約在**第二腰椎 (LII)** 高度。
 
-**行徑：** 門靜脈朝肝臟方向上升時，經過**十二指腸上部 (Superior Part of Duodenum)** 後方，進入**肝胃韌帶 (Lesser Omentum)** 右緣。在通過肝胃韌帶此段時，位於**網膜孔 (Omental Foramen)** 前方，**膽管 (Bile Duct)** 稍偏右側，**肝固有動脈 (Hepatic Artery Proper)** 稍偏左側。
+**行徑：** 門靜脈朝肝臟方向上升時，經過**十二指腸上部 (Superior Part of Duodenum)** 後方，進入**小網膜（hepatoduodenal ligament）**的游離右緣。在通過這段時，位於**網膜孔 (Omental Foramen)** 前方，**膽管 (Bile Duct)** 稍偏右側，**肝固有動脈 (Hepatic Artery Proper)** 稍偏左側。
 
 **入肝後分支：** 接近肝臟時，門靜脈分為**左、右分支**進入肝臟實質。
 
@@ -693,7 +693,7 @@ weight: 4
 ### Splenic Vein（脾靜脈）
 **形成：** 由多條離開**脾門 (Hilum of Spleen)** 的小血管會合而成。
 
-**行徑：** 脾靜脈向右走行，通過**脾胃韌帶 (Splenorenal Ligament)** 時與**脾動脈**及**胰臟尾部 (Tail of Pancreas)** 相伴。繼續向右，大而直的脾靜脈沿**胰臟體部 (Body of Pancreas)** 表面，橫過**後腹壁 (Posterior Abdominal Wall)**。在**胰臟頸部**後方，脾靜脈會合**上腸繫膜靜脈**形成**門靜脈**。
+**行徑：** 脾靜脈向右走行，通過**脾腎韌帶 (Splenorenal Ligament)** 時與**脾動脈**及**胰臟尾部 (Tail of Pancreas)** 相伴。繼續向右，大而直的脾靜脈沿**胰臟體部 (Body of Pancreas)** 的**後面**，橫過**後腹壁 (Posterior Abdominal Wall)**。在**胰臟頸部**後方，脾靜脈會合**上腸繫膜靜脈**形成**門靜脈**。
 
 **脾靜脈的屬支：**
 
@@ -761,8 +761,8 @@ weight: 4
 > **臨床重點**：當門靜脈壓力升高時，靜脈會在門體吻合部位及周圍發生**靜脈曲張 (Varices)**：
 >
 > - **肛門直腸交接處**：**痔瘡 (Hemorrhoids)**
-> - **胃食道交接處**：**食道靜脈曲張 (Esophageal Varices)**，容易受創傷破裂大出血，需要緊急手術處理
-> - **臍周圍**：**臍周靜脈曲張 (Caput Medusae)**（又稱**聖托馬斯徵候群**）
+> - **胃食道交接處**：**食道靜脈曲張 (Esophageal Varices)**，容易破裂大出血，需要緊急處理（現今以內視鏡結紮或硬化治療為主）
+> - **臍周圍**：**臍周靜脈曲張（Caput Medusae，海蛇頭）**
 >
 > **胃腸道系統的血管供應**
 >
@@ -837,7 +837,7 @@ weight: 4
 - **骶部**：4或5個神經節
 - **奇神經節 (Ganglion Impar)**：位於尾骨前方
 
-交感神經節及交感幹透過**灰交通支**與相鄰脊神經連接（全段），並透過**白交通支**連接（僅胸及上腰部：T1–T12）。交感幹中的神經纖維包括：**節前及節後交感纖維**以及**內臟傳入纖維**。
+交感神經節及交感幹透過**灰交通支**與相鄰脊神經連接（全段），並透過**白交通支**連接（僅胸及上腰部：T1–L2）。交感幹中的神經纖維包括：**節前及節後交感纖維**以及**內臟傳入纖維**。
 
 ---
 
@@ -853,14 +853,14 @@ weight: 4
 **胸部內臟神經**共三條：
 
 - **大內臟神經 (Greater Splanchnic Nerve)**：起源於**第5–9（或第10）胸神經節**，穿行至**腹腔神經節 (Celiac Ganglion)**
-- **小內臟神經 (Lesser Splanchnic Nerve)**：起源於**第10–11胸神經節**，穿行至**主動脈腎節 (Aorticorenal Ganglion)**
+- **小內臟神經 (Lesser Splanchnic Nerve)**：起源於**第9–10（或10–11）胸神經節**，穿行至**主動脈腎節 (Aorticorenal Ganglion)**
 - **最小內臟神經 (Least Splanchnic Nerve)**：起源於**第12胸神經節**，穿行至**腎叢 (Renal Plexus)**
 
 #### 骨盆內臟神經 (Pelvic Splanchnic Nerves)（副交感根）
 
 攜帶**節前副交感纖維**，從**S2、S3、S4** 脊神經前支至**骨盆腔**（**下腹叢/骨盆腔叢，Inferior Hypogastric Plexus / Pelvic Plexus**）。
 
-> **臨床重點**：臨床上，腹部內臟神經損傷或刺激可導致各種臨床症狀。**大內臟神經**含**降鈣素基因相關肽 (CGRP)** 及**交感節前纖維**，其損傷與某些**內臟疼痛症候群**相關。**骨盆內臟神經**（S2–S4副交感）支配**膀胱、乙狀結腸、直腸及生殖器官**的功能，臨床上對**排尿障礙、排便功能障礙**的評估具有重要意義。
+> **臨床重點**：臨床上，腹部內臟神經損傷或刺激可導致各種臨床症狀。內臟痛的傳入纖維跟著內臟神經走 → 上腹部頑固性癌痛（如胰臟癌）可做 **celiac plexus block** 或 splanchnic nerve block。**骨盆內臟神經**（S2–S4副交感）支配**膀胱、乙狀結腸、直腸及生殖器官**的功能，臨床上對**排尿障礙、排便功能障礙**的評估具有重要意義。
 
 ---
 
@@ -897,7 +897,7 @@ weight: 4
 | 名稱 | 起源 | 抵達 |
 |------|------|------|
 | **大內臟神經** | T5–T9/10 | 腹腔神經節 |
-| **小內臟神經** | T10–T11 | 主動脈腎節 |
+| **小內臟神經** | T9–T10（或 T10–T11） | 主動脈腎節 |
 | **最小內臟神經** | T12 | 腎叢 |
 
 
@@ -936,7 +936,7 @@ Greater splanchnic nerve 起源於 **T5–T9** 或 **T6–T10** thoracic ganglia
 
 | Plexus | 主要神經節 | 位置 |
 |---|---|---|
-| **Celiac plexus** | 兩側 **Celiac ganglia**、單一 **Superior mesenteric ganglion**、兩側 **Aorticorenal ganglia** | 主裂孔下方 |
+| **Celiac plexus** | 兩側 **Celiac ganglia**、單一 **Superior mesenteric ganglion**、兩側 **Aorticorenal ganglia** | 主動脈裂孔下方 |
 | **Aortic plexus** | **Inferior mesenteric ganglion**（於 **Inferior mesenteric artery** 根部） | 腹主動脈前外側面 |
 | **Superior hypogastric plexus** | 數目眾多小神經節 | 進入骨盆腔前之分界 |
 
@@ -975,7 +975,7 @@ Vagus nerves [X] 隨 **esophagus** 穿過橫膈膜進入腹腔（圖 4.127），
 由運動與感覺神經元組成，分布於兩層互聯神經叢：
 
 - **Myenteric plexus（Auerbach's plexus）**：位於 Longitudinal muscle 與 Circular muscle 之間
-- **Submucosal plexus（Meissner's plexus）**：位於黏膜肌肉層（Mucosal muscle）與黏膜之間
+- **Submucosal plexus（Meissner's plexus）**：位於**黏膜下層（submucosa）**，在 muscularis mucosae 和環狀肌之間
 
 ### Function（功能）
 Enteric system 調節與協調多項胃腸道活動，包括：
@@ -1005,7 +1005,7 @@ Enteric system 調節與協調多項胃腸道活動，包括：
 ---
 
 ## Obesity Surgery（臨床應用：減重手術）
-> **臨床重點**：減重手術（又稱 bariatric surgery）已日益普及，主要適用於無法透過飲食與運動減重的患者。手術患者面臨 1–5% 的死亡率及顯著併發症風險。
+> **臨床重點**：減重手術（又稱 bariatric surgery）已日益普及，主要適用於無法透過飲食與運動減重的患者。手術仍有死亡與併發症風險（書中引用的早期數據為 1–5%，現代大型中心的手術死亡率已降到 1% 以下）。
 
 ### 手術類型
 
@@ -1013,7 +1013,7 @@ Enteric system 調節與協調多項胃腸道活動，包括：
 |---|---|---|
 | **Malabsorptive procedures** | 各種繞道手術，產生吸收不良狀態 | 貧血、骨質疏鬆症、腹瀉（如空腸迴腸繞道） |
 | **Restrictive procedures** | 在胃部放置束帶或釘合，減少胃容量 | 早期飽足感，但可能過度限制 |
-| **Combination procedure** | 將胃近端釘合，並連接小腸環至小胃殘餘（美國最常用） | 綜合併發症 |
+| **Combination procedure** | 將胃近端釘合，並連接小腸環至小胃殘餘（Roux-en-Y gastric bypass）；目前全球最常做的則是 restrictive 的 **sleeve gastrectomy** | 綜合併發症 |
 
 ---
 
@@ -1103,7 +1103,7 @@ Enteric system 調節與協調多項胃腸道活動，包括：
 ## Structures Passing Through or Around the Diaphragm（通過橫膈膜的結構）
 | 結構 | 位置 | 通過處 |
 |---|---|---|
-| **Aorta** | T12 水平，兩 crura 之間，median arcuate ligament 後方 | **Aortic hiatus**（偏左） |
+| **Aorta** | T12 水平，兩 crura 之間，median arcuate ligament 後方 | **Aortic hiatus**（中線） |
 | **Thoracic duct** | 隨主動脈 | Aortic hiatus |
 | **Azygos vein**（有時） | 隨主動脈 | Aortic hiatus |
 | **Esophagus** | T10 水平，右 crus 肌肉內 | **Esophageal hiatus**（偏左） |
@@ -1115,7 +1115,7 @@ Enteric system 調節與協調多項胃腸道活動，包括：
 | **Greater, lesser, least splanchnic nerves** | 穿過 crura | Crura 內 |
 | **Hemi-azygos vein** | 穿過左 crus | 左 crus |
 | **Sympathetic trunks** | 通過 medial arcuate ligament 後方 | 兩側 |
-| **Superior epigastric vessels** | 隨腹壁上靜脈 | 肋骨深面 |
+| **Superior epigastric vessels** | 從 internal thoracic vessels 延續 | xiphoid 和第 7 肋軟骨之間（sternocostal triangle） |
 
 ---
 
@@ -1203,8 +1203,8 @@ Enteric system 調節與協調多項胃腸道活動，包括：
 
 | 類型 | 位置／成因 | 表現 |
 |------|-----------|------|
-| **Morgagni** | 前方，右側 xiphoid 和肋緣之間 | 先天性，出生前後或嬰兒期出現；腸子進入胸腔壓迫肺 → 多半要手術修補 |
-| **Bochdalek** | 後外側，**左側**較常見；pleuroperitoneal membrane 沒有關閉 pericardioperitoneal canal | 同上 |
+| **Morgagni** | 前方，右側 xiphoid 和肋緣之間 | 較少見、缺損通常較小，可能到成人才偶然發現；有症狀或疝入腸子時手術修補 |
+| **Bochdalek** | 後外側，**左側**較常見；pleuroperitoneal membrane 沒有關閉 pericardioperitoneal canal | 最常見的先天性橫膈疝；新生兒腸子進入胸腔壓迫肺 → **肺發育不全**、呼吸窘迫，需手術修補 |
 | 其他 | Central tendon 缺損、先天性過大的 esophageal hiatus | — |
 | 小缺損 | 只有液體能通過 | 腹水 ↔ 肋膜積液可以互相流通 |
 
@@ -1330,7 +1330,7 @@ Enteric system 調節與協調多項胃腸道活動，包括：
 ### Investigation of the Urinary Tract（泌尿道的檢查）
 > **臨床重點**：在詳盡的病史詢問及身體檢查（包括男性的 digital rectal examination 以評估攝護腺）之後，需要進行特殊的檢查。
 
-#### 靜脈注射尿路造影（IVU, Intravenous Uurogram）
+#### 靜脈注射尿路造影（IVU, Intravenous Urogram）
 
 > **臨床重點**：IVU 是最重要且最常使用的放射學檢查之一（圖 4.149）。患者注射含碘對比劑。多數對比劑含有三個碘原子，圍繞苯環排列。碘的原子序較碳、氫、氧高，能衰減 X 光。靜脈注射後，對比劑主要由**腎絲球濾過**（glomerular filtration）排出，另有部分由**腎小管分泌**（renal tubules）。這使得集尿系統、輸尿管及膀胱得以顯影。
 
@@ -1466,11 +1466,11 @@ Enteric system 調節與協調多項胃腸道活動，包括：
 >
 > DVT 的診斷可能困難，症狀包括腿部腫脹、小腿疼痛不適，也可能無症狀僅為偶然發現。
 >
-> 臨床上，疑似 DVT 的患者會接受 **D-二聚體（D-dimer）** 血液檢查——測量纖維蛋白降解產物。若結果為陽性，與 DVT 有高度相關。
+> 臨床上，疑似 DVT 的患者會接受 **D-二聚體（D-dimer）** 血液檢查——測量纖維蛋白降解產物。**陰性**時可大致排除 DVT（陰性預測值高）；**陽性**則不具特異性（手術、感染、懷孕等都會升高），需以**下肢靜脈超音波**確認。
 >
 > DVT 的後果有兩方面：血塊有時會脫落，經靜脈系統進入心臟右側，再進入肺總動脈。若血塊夠大，會阻塞肺部血流，可能造成猝死。續發性併發症包括腿部正常瓣膜系統破壞，導致**靜脈逆流及慢性腿部腫脹伴隨潰瘍**。
 >
-> DVT 的治療在於**預防**。患者需去除所有可能的危險因子。可注射**皮下肝素（subcutaneous heparin）**，住院期間穿著**彈性加壓襪**以預防靜脈瘀滯。
+> 最好的處理是**預防**；確診後以**抗凝治療**為主。患者需去除所有可能的危險因子。可注射**皮下肝素（subcutaneous heparin）**，住院期間穿著**彈性加壓襪**以預防靜脈瘀滯。
 >
 > 某些情況下無法以預防性治療優化患者，就需要在**下腔靜脈**中放置過濾器，捕捉大型血塊。該過濾器可在危險期結束後移除。
 
@@ -1478,7 +1478,7 @@ Enteric system 調節與協調多項胃腸道活動，包括：
 
 ## Lymphatic System（淋巴系統）
 
-後腹壁主要血管相關的**淋巴結**及**淋巴管**收集大 部分橫膈以下深層結構及區域的淋巴（圖 4.155）。淋巴主要注入**胸管（thoracic duct）**。
+後腹壁主要血管相關的**淋巴結**及**淋巴管**收集大部分橫膈以下深層結構及區域的淋巴（圖 4.155）。淋巴主要注入**胸管（thoracic duct）**。
 
 ### Pre-aortic and Lateral Aortic (Lumbar) Nodes（主動脈前淋巴結及主動脈側/腰淋巴結）
 
@@ -1595,7 +1595,7 @@ Enteric system 調節與協調多項胃腸道活動，包括：
 
 | 器官 | 傳入路徑 | 脊髓節 | 轉移痛位置 |
 |------|---------|--------|-----------|
-| 心臟 | Thoracic splanchnic nn. | T1–T4 | 上胸、手臂內側 |
+| 心臟 | Cardiac nn.（跟著交感神經走） | T1–T4 | 上胸、手臂內側 |
 | **前腸**（celiac trunk 供應） | **Greater splanchnic n.** | T5–T9（或 T10） | 下胸、**上腹部（epigastric）** |
 | **中腸**（SMA 供應） | **Lesser splanchnic n.** | T9–T10（或 T10–T11） | **肚臍周圍** |
 | 腎臟、上段輸尿管 | Least splanchnic n. | T11–T12 | 側腹（flank） |
