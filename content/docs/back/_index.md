@@ -955,15 +955,15 @@ Cord 內部有一個小的 **central canal**，周圍被 **gray matter** 和 **w
 **Posterior ramus（後支）** - supplies intrinsic back muscles
 **Anterior ramus（前支）** - supplies all muscles except intrinsic back muscles
 
-> **臨床重點**：Near the point of division into anterior and posterior rami, each spinal nerve gives rise to two to four small **recurrent meningeal nerves (sinuvertebral nerves)**. These nerves reenter the intervertebral foramen to supply **dura, ligaments, intervertebral discs, and blood vessels**. All major somatic plexuses (cervical, brachial, lumbar, and sacral) are formed by anterior rami.
+> **臨床重點**：脊神經在分成前、後支附近，會分出 2–4 條 **recurrent meningeal nerves（sinuvertebral nerves，返腦膜支）**，回頭穿過椎間孔，支配 **dura、韌帶、椎間盤和血管**。這些結構的疼痛（如椎間盤源性背痛）就是靠它們傳導。
 
 ### Course of Spinal Nerves in the Vertebral Canal（椎管內脊神經的路徑）
 
-Because the **spinal cord** is much shorter than the vertebral column, the roots of spinal nerves become longer and pass more obliquely from the cervical to coccygeal regions of the vertebral canal.
+因為 **spinal cord** 比脊柱短很多，越往下的脊神經根在椎管內要往下走越長的距離，才能到達對應的椎間孔出去。
 
-> **臨床重點**：In adults, the **spinal cord terminates** at a level approximately between vertebrae **LI and LII**, but this can range between vertebra **TXII** and the disc between vertebrae **LII and LIII**. Consequently, posterior and anterior roots forming spinal nerves emerging between vertebrae in the lower regions of the vertebral column are connected to the spinal cord at higher vertebral levels.
+> **臨床重點**：成人 **spinal cord** 大約終止於 **LI–LII** 之間，範圍可從 **TXII** 到 **LII/LIII 椎間盤**。所以腰、薦椎之間發出的神經根，在椎管內都要下行一大段距離。
 
-Below the end of the spinal cord, the posterior and anterior roots of lumbar, sacral, and coccygeal nerves pass inferiorly to reach their exit points from the vertebral canal. This terminal cluster of roots is the **cauda equina（馬尾）**.
+脊髓末端以下，腰、薦、尾神經的前後根在蜘蛛膜下腔裡往下走，合稱 **cauda equina（馬尾）**。
 
 ### Nomenclature of Spinal Nerves（脊神經命名）
 
@@ -975,11 +975,11 @@ There are approximately **31 pairs** of spinal nerves:
 - **五對薦神經** - S1 to S5
 - **一對尾神經** - Co
 
-> **臨床重點**：The first cervical nerve (C1) emerges from the vertebral canal between the skull and vertebra CI. Therefore cervical nerves C2 to C7 also emerge from the vertebral canal **above** their respective vertebrae. Because there are only seven cervical vertebrae, **C8 emerges between vertebrae CVII and TI**. As a consequence, all remaining spinal nerves, beginning with T1, emerge from the vertebral canal **below** their respective vertebrae.
+> **臨床重點**：**C1** 從顱骨和 CI 之間出來，所以 **C1–C7 都從同號椎骨的上方**穿出；頸椎只有 7 節，**C8 從 CVII 和 TI 之間**出來；因此 **T1 以下的脊神經都從同號椎骨的下方**穿出。
 
 #### Herpes Zoster（帶狀皰疹）
 
-> **臨床重點**：Herpes zoster is the virus that produces chickenpox in children. In some patients the virus remains **dormant in the cells of the spinal ganglia**. Under certain circumstances, the virus becomes activated and travels along the neuronal bundles to the areas supplied by that nerve (the **dermatome**). A rash ensues, which is characteristically exquisitely painful. Importantly, this typical **dermatomal distribution** is characteristic of this disorder.
+> **臨床重點**：**Varicella-zoster virus** 在兒童造成水痘，之後可潛伏在**脊神經節（spinal ganglia）的神經元**中。再活化時沿神經往外走，在該神經的**皮節**出現疼痛和水泡（帶狀皰疹，shingles），通常只侷限單側、單一或相鄰幾個皮節。
 
 #### 背痛：別漏掉脊椎以外的原因
 

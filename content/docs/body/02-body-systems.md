@@ -247,7 +247,7 @@ weight: 2
 > **氣胸（Pneumothorax）**：
 > - 空氣進入肋膜腔導致肺塌陷
 > - 自發性氣胸常見於瘦高年輕男性
-> - 張力性氣胸（Tension pneumothorax）是急診危急癥
+> - 張力性氣胸（Tension pneumothorax）是急診危急症
 
 ---
 
