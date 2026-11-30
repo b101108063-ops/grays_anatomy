@@ -9,7 +9,7 @@ weight: 7
 > - 鼻出血（Epistaxis）常見於 **Little's area（Kiesselbach's plexus）**
 > - 牙齒分為切牙、犬齒、前磨牙、磨牙；恆齒共 **32 顆**
 > - 舌頭味覺：**前 2/3 由 VII 神經**、**後 1/3 由 IX 神經**分布
-> - 唾液腺：**腮腺（parotid）** 由 VII 支配，**下頜下腺**、**舌下腺** 由 IX 支配
+> - 唾液腺：**腮腺（parotid）** 的副交感由 **IX** 支配，**下頜下腺**、**舌下腺** 由 **VII** 支配
 
 ## 鼻腔（Nasal Cavity）
 
@@ -38,7 +38,7 @@ weight: 7
 
 | 鼻道 | 位置 | 開口結構 |
 |------|------|----------|
-| **上鼻道**（Superior meatus） | 上鼻甲下方 | 後篩竇（Posterior ethmoidal sinus）、蝶竇（Sphenoidal sinus） |
+| **上鼻道**（Superior meatus） | 上鼻甲下方 | 後篩竇（Posterior ethmoidal sinus）；蝶竇開口在上鼻甲後上方的**蝶篩隱窩** |
 | **中鼻道**（Middle meatus） | 中鼻甲下方 | 額竇（Frontal sinus）、前篩竇、中篩竇、上頜竇（Maxillary sinus） |
 | **下鼻道**（Inferior meatus） | 下鼻甲下方 | 鼻淚管（Nasolacrimal duct）開口 |
 
@@ -49,8 +49,8 @@ weight: 7
 | 副鼻竇 | 位置 | 開口 | 臨床意義 |
 |--------|------|------|----------|
 | **額竇**（Frontal sinus） | 額骨內 | 中鼻道（經額鼻管） | 額竇炎可致眼眶上方疼痛 |
-| **篩竇**（Ethmoidal sinus） | 篩骨迷路內 | 上鼻道（前/後篩竇） | 前篩竇炎→眼眶蜂窩組織炎 |
-| **蝶竇**（Sphenoidal sinus） | 蝶骨體內 | 上鼻道最上後方 | 蝶竇炎可致枕部疼痛、顱神經症狀 |
+| **篩竇**（Ethmoidal sinus） | 篩骨迷路內 | 前、中篩竇 → 中鼻道；後篩竇 → 上鼻道 | 前篩竇炎→眼眶蜂窩組織炎 |
+| **蝶竇**（Sphenoidal sinus） | 蝶骨體內 | 蝶篩隱窩（sphenoethmoidal recess） | 蝶竇炎可致枕部疼痛、顱神經症狀 |
 | **上頜竇**（Maxillary sinus） | 上頜骨內 | 中鼻道 | 最大竇；引流口高位，易積液 |
 
 > **臨床應用：副鼻竇炎的擴散途徑**
@@ -78,7 +78,7 @@ weight: 7
 | 項目 | 說明 |
 |------|------|
 | **位置** | 鼻中隔前下部，距離鼻前庭約 2.5cm |
-| **構成** | 蝶腭動脈、篩前動脈、上唇動脈、鼻腭動脈分支吻合 |
+| **構成** | 蝶腭動脈（鼻中隔支）、篩前動脈、腭大動脈、上唇動脈的分支吻合 |
 | **臨床意義** | 小兒及青少年鼻出血最常見部位 |
 
 ## 口腔（Oral Cavity）
@@ -132,14 +132,14 @@ weight: 7
 |----------|------|------|----------|
 | **絲狀乳頭**（Filiform papillae） | Filiform | 舌背廣泛分布 | 無味覺（觸覺） |
 | **蕈狀乳頭**（Fungiform papillae） | Fungiform | 舌尖與舌緣 | **VII 面神經** |
-| **輪廓乳頭**（Circumvallate papillae） | Circumvallate | 舌背前部，約 7-12 顆 | **IX 舌咽神經** |
+| **輪廓乳頭**（Circumvallate papillae） | Circumvallate | 界溝（sulcus terminalis）正前方，約 7-12 顆 | **IX 舌咽神經** |
 | **葉狀乳頭**（Foliate papillae） | Foliate | 舌背外側緣 | **IX 舌咽神經** |
 
 #### 舌頭神經支配
 
 | 功能 | 神經 |
 |------|------|
-| **運動** | XII 舌下神經（所有舌肌） |
+| **運動** | XII 舌下神經（腭舌肌除外，由 X 支配） |
 | **感覺（前 2/3）** | 舌神經（V3 分支） |
 | **味覺（前 2/3）** | VII 面神經（鼓索神經） |
 | **感覺（後 1/3）** | IX 舌咽神經 |
@@ -152,8 +152,8 @@ weight: 7
 | 唾液腺 | 位置 | 分泌管道 | 神經支配 | 分泌類型 |
 |--------|------|----------|----------|----------|
 | **腮腺**（Parotid gland） | 耳垂前下方，嚼肌表面 | 腮腺管（Stensen's duct）→口腔前庭上頜第二磨牙對面 | IX 舌咽神經（副交感） | 漿液性（ watery） |
-| **下頜下腺**（Submandibular gland） | 下頜下三角內 | 下頜下管（Wharton's duct）→舌下阜 | IX 舌咽神經（副交感） | 混合性（漿-黏液） |
-| **舌下腺**（Sublingual gland） | 口腔底部，舌下 | 多條小管→舌下皺襞 | IX 舌咽神經（副交感） | 黏液性 |
+| **下頜下腺**（Submandibular gland） | 下頜下三角內 | 下頜下管（Wharton's duct）→舌下阜 | VII 顏面神經（鼓索 → 下頜下神經節，副交感） | 混合性（漿-黏液） |
+| **舌下腺**（Sublingual gland） | 口腔底部，舌下 | 多條小管→舌下皺襞 | VII 顏面神經（鼓索 → 下頜下神經節，副交感） | 黏液性 |
 
 > **臨床應用：唾液腺結石（ salivary gland stones）**
 >
@@ -167,7 +167,7 @@ weight: 7
 ### 小唾液腺
 
 口腔黏膜內散在許多小唾液腺：
-- **頜腺**（Buccal glands）
+- **頰腺**（Buccal glands）
 - **唇腺**（Labial glands）
 - **舌腺**（Lingual glands）
 - **齶腺**（Palatine glands）
