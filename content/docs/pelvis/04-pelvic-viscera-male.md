@@ -24,7 +24,7 @@ weight: 4
 | **前方鄰近** | 恥骨聯合、恥骨上支 |
 | **後方鄰近** |男性的：攝護腺、儲精囊、直腸（腹膜直腸膀胱陷凹介於膀胱與直腸之間） |
 | **上方鄰近** | 乙狀結腸（小腸） |
-| **下方鄰近** | 攝護腺（男性）/ 子宮頸（女性） |
+| **下方鄰近** | 攝護腺（男性）／骨盆底與尿道（女性；子宮位於膀胱後上方） |
 
 ### 膀胱分部
 
@@ -113,7 +113,7 @@ weight: 4
 
 | 血管 | 來源 |
 |------|------|
-| **攝護腺動骻（Prostatic Artery）** | 髂內動脈（internal iliac artery）→ 膀胱下動脈分支 |
+| **攝護腺動脈（Prostatic Artery）** | 髂內動脈（internal iliac artery）→ 膀胱下動脈分支 |
 | **直腸中動脈（Middle Rectal Artery）** | 髂內動脈 |
 | **閉孔動脈（Obturator Artery）** | 髂內動脈（變異分支） |
 
@@ -153,13 +153,13 @@ weight: 4
 | **位置** | **陰囊（Scrotum）**內，左睪丸通常低於右側 |
 | **形狀** | 扁橢圓形 |
 | **大小** | 長約 4-5 cm，厚約 2-3 cm |
-| **被膜** | 由外向內：陰囊皮膚 → 肉膜（dartos fascia）→ 提睪肌（cremasteric muscle）→ 睪丸鞘膜（tunica vaginalis）→ 白膜（tunica albuginea） |
+| **被膜** | 由外向內：陰囊皮膚 → 肉膜（dartos fascia）→ 精索外筋膜 → 提睪肌（cremasteric muscle）與筋膜 → 精索內筋膜 → 睪丸鞘膜（tunica vaginalis）→ 白膜（tunica albuginea） |
 
 ### 血液供應
 
 | 血管 | 來源 | 說明 |
 |------|------|------|
-| **睪丸動脈（Testicular Artery）** | 主動骻（Abdominal Aorta，腎動脈下方） | 直接來自主動骻，血氧含量高 |
+| **睪丸動脈（Testicular Artery）** | 主動脈（Abdominal Aorta，腎動脈下方） | 直接來自主動脈，血氧含量高 |
 | **提睪肌動脈（Cremasteric Artery）** | 腹壁下動脈（inferior epigastric artery） | 營養提睪肌 |
 | **輸精管動脈（Deferential Artery）** | 膀胱上動脈 | 營養輸精管 |
 

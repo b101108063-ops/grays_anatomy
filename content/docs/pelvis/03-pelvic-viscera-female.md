@@ -6,7 +6,7 @@ weight: 3
 ## 本章重點
 
 - **子宮（Uterus）**位於骨盆腔中央，呈前傾前屈位，主要韌帶為**主韌帶（cardinal ligament）**與**圓韌帶（broad ligament）**
-- **卵巢（Ovary）**血液供應來自**卵巢動脈（ovarian artery）**（主動骻）和**子宮動脈**卵巢支
+- **卵巢（Ovary）**血液供應來自**卵巢動脈（ovarian artery）**（主動脈）和**子宮動脈**卵巢支
 - **輸卵管（Uterine Tube）**分為間質部、峽部、壺腹部、漏斗部，**壺腹部**是宮外孕最常見部位
 - **陰道（Vagina）**前壁約 4 cm、後壁約 7 cm，子宮頸周圍形成**陰道穹（fornix）**
 - 子宮動脈是**髂內動脈（internal iliac artery）**的分支，在輸尿管下方跨過
