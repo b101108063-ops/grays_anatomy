@@ -3,14 +3,12 @@ title: "顱骨與顱腔（Skull & Cranial Cavity）"
 weight: 1
 ---
 
-::: {.callout-tip appearance="note"}
-## 本章重點
-
-- 顱骨由 **8 塊腦顱骨** 與 **15 塊面顱骨** 組成
-- 顱底內面分為 **顱前窩**、**顱中窩**、**顱後窩**，各有重要神經血管通過
-- 顱腔內容物包括 **大腦（cerebrum）**、**小腦（cerebellum）**、**腦幹（brain stem）**
-- 硬膜皺襞：**大腦鐮（falx cerebri）** 與 **小腦幕（tentorium cerebelli）**
-:::
+> **本章重點**
+>
+> - 顱骨由 **8 塊腦顱骨** 與 **15 塊面顱骨** 組成
+> - 顱底內面分為 **顱前窩**、**顱中窩**、**顱後窩**，各有重要神經血管通過
+> - 顱腔內容物包括 **大腦（cerebrum）**、**小腦（cerebellum）**、**腦幹（brain stem）**
+> - 硬膜皺襞：**大腦鐮（falx cerebri）** 與 **小腦幕（tentorium cerebelli）**
 
 ## 顱骨組成
 
@@ -75,13 +73,11 @@ weight: 1
 
 硬膜在特定部位形成皺襞，將顱腔分隔：
 
-::: {.callout-note appearance="default"}
-### 臨床應用：硬膜皺襞的重要意義
-
-- **大腦鐮**將左右大腦半球分開
-- **小腦幕**將大腦與小腦分開，形成顱後窩的「天花板」
-- 小腦幕切跡（Tentorial notch）是顱內壓升高時腦組織可能嵌頓的部位
-:::
+> **臨床應用：硬膜皺襞的重要意義**
+>
+> - **大腦鐮**將左右大腦半球分開
+> - **小腦幕**將大腦與小腦分開，形成顱後窩的「天花板」
+> - 小腦幕切跡（Tentorial notch）是顱內壓升高時腦組織可能嵌頓的部位
 
 | 皺襞名稱 | 位置 | 功能 |
 |----------|------|------|
@@ -94,98 +90,46 @@ weight: 1
 
 ## 完整筆記（Full Notes）
 
-### Regional Anatomy — Skull
+### 顱骨總覽（重點筆記）
 
-#### Overview
+- 不算聽小骨，顱骨共 **22 塊**；除了 **mandible** 之外，都以骨縫固定成 **cranium**
+- Cranium 分成三部分：
+  - **Calvaria**（顱頂）：主要是成對的 temporal、parietal，加上 frontal、sphenoid、occipital 的一部分
+  - **顱底**：主要是 sphenoid、temporal、occipital
+  - **Facial skeleton（viscerocranium）**：成對的 nasal、palatine、lacrimal、zygomatic、maxilla、inferior nasal concha，加上單一的 vomer
+- 依原書的分法，mandible 不屬於 cranium，也不屬於 facial skeleton
 
-The **skull** has 22 bones, excluding the ossicles of the ear. Except for the **mandible**, which forms the lower jaw, the bones of the skull are attached to each other by sutures, are immobile, and form the **cranium**.
+#### 前面觀的地標
 
-The cranium can be subdivided into:
+| 骨 | 重點 |
+|----|------|
+| **Frontal** | 額頭、眶上緣；superciliary arches（男性較明顯），兩弓之間是 **glabella**；眶上緣內側有 **supra-orbital foramen／notch**；zygomatic process 和顴骨相接 |
+| **Zygomatic** | 眼眶外下緣，也就是顴骨突起 |
+| **Nasal** | 兩側在中線相接，往上接額骨；frontonasal suture 的中點是 **nasion** |
+| **Piriform aperture** | 鼻腔的前開口，上方是 nasal bones，兩側與下方是 maxilla；從開口可以看到 nasal crest（骨性鼻中隔下部，前端是 **anterior nasal spine**）和 inferior nasal conchae |
+| **Maxilla** | 構成眼眶下緣與內緣；眶下緣下方有 **infra-orbital foramen**；往下是含有上排牙齒的 **alveolar process** |
+| **Mandible** | Body ＋ ramus，交會成 **angle**；body 分成下方的 base 和上方的 alveolar part（拔牙後會被吸收）；**mental protuberance**／tubercles；**mental foramen** 大約在 body 的半高處；**oblique line** 附著下壓下唇的肌肉 |
 
-- an upper domed part (the **calvaria**), which covers the cranial cavity containing the brain,
-- a **base** that consists of the floor of the cranial cavity, and
-- a lower anterior part—the **facial skeleton** (viscerocranium).
+#### 顱外孔洞總表
 
-The bones forming the calvaria are mainly the paired **temporal** and **parietal bones**, and parts of the unpaired **frontal**, **sphenoid**, and **occipital bones**.
+| 孔 | 通過構造 |
+|----|---------|
+| Supra-orbital / infra-orbital / **mental foramen** | 同名神經與血管（分別是 V1 / V2 / V3 的終末支） |
+| Zygomaticofacial foramen | Zygomaticofacial n. |
+| Parietal foramen、condylar canal | Emissary veins |
+| **Incisive foramen** | Nasopalatine n.、sphenopalatine 血管 |
+| Greater / lesser palatine foramen | 同名神經與血管 |
+| Pterygoid canal | 翼管神經與血管 |
+| **Foramen ovale** | **V3**、lesser petrosal n. |
+| **Foramen spinosum** | **Middle meningeal a.** |
+| Foramen lacerum | 生前由軟骨填滿 |
+| Carotid canal | **ICA** 與交感神經叢 |
+| **Foramen magnum** | 延腦／脊髓、**vertebral aa.**、anterior / posterior spinal aa.、XI 脊髓根、腦膜 |
+| **Hypoglossal canal** | **XII** |
+| **Jugular foramen** | **IJV**、inferior petrosal sinus、**IX、X、XI** |
+| **Stylomastoid foramen** | **VII**（顱外段） |
 
-The bones forming the base of the cranium are mainly parts of the **sphenoid**, **temporal**, and **occipital bones**.
-
-The bones forming the facial skeleton are the paired **nasal bones**, **palatine bones**, **lacrimal bones**, **zygomatic bones**, **maxillae** and **inferior nasal conchae** and the unpaired **vomer**.
-
-The **mandible** is not part of the cranium nor part of the facial skeleton.
-
-#### Anterior View
-
-The anterior view of the skull includes the forehead superiorly, and, inferiorly, the **orbits**, the **nasal region**, the part of the face between the orbit and the upper jaw, the upper jaw, and the lower jaw (Fig. 8.18).
-
-#### Frontal Bone
-
-The forehead consists of the **frontal bone**, which also forms the superior part of the rim of each orbit (Fig. 8.18). Just superior to the rim of the orbit on each side are the raised **superciliary arches**. These are more pronounced in men than in women. Between these arches is a small depression (the **glabella**).
-
-Clearly visible in the medial part of the superior rim of each orbit is the **supra-orbital foramen** (supra-orbital notch; Table 8.1).
-
-Medially, the frontal bone projects inferiorly forming a part of the medial rim of the orbit. Laterally, the **zygomatic process of the frontal bone** projects inferiorly forming the upper lateral rim of the orbit. This process articulates with the **frontal process of the zygomatic bone**.
-
-#### Zygomatic and Nasal Bones
-
-The lower lateral rim of the orbit, as well as the lateral part of the inferior rim of the orbit is formed by the **zygomatic bone** (the cheekbone).
-
-Superiorly, in the nasal region the paired **nasal bones** articulate with each other in the midline, and with the frontal bone superiorly. The center of the frontonasal suture formed by the articulation of the nasal bones and the frontal bone is the **nasion**. Laterally, each nasal bone articulates with the **frontal process of each maxilla**.
-
-Inferiorly, the **piriform aperture** is the large opening in the nasal region and the anterior opening of the nasal cavity. It is bounded superiorly by the nasal bones and laterally and inferiorly by each maxilla. Visible through the piriform aperture are the fused **nasal crests**, forming the lower part of the **bony nasal septum** and ending anteriorly as the **anterior nasal spine**, and the paired **inferior nasal conchae**.
-
-#### Maxillae
-
-The part of the face between the orbit and the upper teeth and each upper jaw is formed by the paired **maxillae**. Superiorly, each maxilla contributes to the inferior and medial rims of the orbit. Laterally, the **zygomatic process of each maxilla** articulates with the zygomatic bone and medially, the **frontal process of each maxilla** articulates with the frontal bone.
-
-Inferiorly, the part of each maxilla, lateral to the opening of the nasal cavity, is the **body of the maxilla**. On the anterior surface of the body of the maxilla, just below the inferior rim of the orbit, is the **infra-orbital foramen** (Table 8.1). Inferiorly, each maxilla ends as the **alveolar process**, which contains the teeth and forms the upper jaw.
-
-#### Mandible
-
-The lower jaw (**mandible**) is the most inferior structure in the anterior view of the skull. It consists of the **body of the mandible** anteriorly and the **ramus of the mandible** posteriorly. These meet posteriorly at the **angle of the mandible**. All these parts of the mandible are visible, to some extent, in the anterior view.
-
-The body of the mandible is arbitrarily divided into two parts:
-
-- The lower part is the **base of the mandible**.
-- The upper part is the **alveolar part of the mandible**.
-
-The alveolar part of the mandible contains the teeth and is resorbed when the teeth are removed. The base of the mandible has a midline swelling (the **mental protuberance**) on its anterior surface where the two sides of the mandible come together. Just lateral to the mental protuberance, on either side, are slightly more pronounced bumps (**mental tubercles**).
-
-Laterally, a **mental foramen** (Table 8.1) is visible halfway between the upper border of the alveolar part of the mandible and the lower border of the base of the mandible. Continuing past this foramen is a ridge (the **oblique line**) passing from the front of the ramus onto the body of the mandible. The oblique line is a point of attachment for muscles that depress the lower lip.
-
-#### Lateral View
-
-The lateral view of the skull consists of the lateral wall of the cranium, which includes lateral portions of the calvaria and the facial skeleton, and half of the lower jaw (Fig. 8.19).
-
-### Table 8.1 — External Foramina of the Skull
-
-| **Foramen** | **Structures Passing Through** |
-|---|---|
-| **ANTERIOR VIEW** | |
-| Supra-orbital foramen | Supra-orbital nerve and vessels |
-| Infra-orbital foramen | Infra-orbital nerve and vessels |
-| Mental foramen | Mental nerve and vessels |
-| **LATERAL VIEW** | |
-| Zygomaticofacial foramen | Zygomaticofacial nerve |
-| **SUPERIOR VIEW** | |
-| Parietal foramen | Emissary veins |
-| **INFERIOR VIEW** | |
-| Incisive foramen | Nasopalatine nerve; sphenopalatine vessels |
-| Greater palatine foramen | Greater palatine nerve and vessels |
-| Lesser palatine foramen | Lesser palatine nerves and vessels |
-| Pterygoid canal | Pterygoid nerve and vessels |
-| Foramen ovale | Mandibular nerve [V3]; lesser petrosal nerve |
-| Foramen spinosum | Middle meningeal artery |
-| Foramen lacerum | Filled with cartilage |
-| Carotid canal | Internal carotid artery and nerve plexus |
-| Foramen magnum | Continuation of brain and spinal cord; vertebral arteries and nerve plexuses; anterior spinal artery; posterior spinal arteries; roots of accessory nerve [XI]; meninges |
-| Condylar canal | Emissary veins |
-| Hypoglossal canal | Hypoglossal nerve [XII] and vessels |
-| Jugular foramen | Internal jugular vein; inferior petrosal sinus; glossopharyngeal nerve [IX]; vagus nerve [X]; accessory nerve [XI] |
-| Stylomastoid foramen | Facial nerve [VII] |
-
-> **臨床重點**：顱底的孔洞（Foramina）為神經和血管提供了出入顱腔的通道。臨床上，這些孔洞的位置對於顱底手術至關重要，術前影像學評估應仔細確認這些結構的解剖關係。
-
+> **記憶點**：V1、V2、V3 分別從 superior orbital fissure、foramen rotundum、foramen ovale 出顱（"**S**tanding **R**oom **O**nly"）；三條終末感覺支從臉部的 supra-orbital、infra-orbital、mental 三個孔穿出，三個孔大致排在同一條垂直線上（神經阻滯的定位點）。
 
 ---
 
@@ -473,134 +417,46 @@ The lateral view of the skull consists of the lateral wall of the cranium, which
 | Foramen spinosum（棘孔） | 腦膜中動脈、腦膜中靜脈 |
 | Foramen lacerum（破裂孔） | 頸內動脈（通過）、軟骨部 |
 
-### Cranial Fossa: Middle & Posterior | Meninges
+### 顱中窩與顱後窩（重點筆記）
 
----
+#### 顱中窩的孔洞
 
-### Middle Cranial Fossa
+| 孔／裂 | 通往 | 通過構造 |
+|--------|------|---------|
+| **Optic canal** | 眼眶 | **II**、ophthalmic a. |
+| **Superior orbital fissure** | 眼眶 | **III、IV、V1、VI**、superior ophthalmic v. |
+| **Foramen rotundum** | 翼顎窩 | **V2** |
+| **Foramen ovale** | 顳下窩 | **V3**、lesser petrosal n. |
+| **Foramen spinosum** | 顳下窩 | **Middle meningeal a.** |
+| Foramen lacerum | — | 生前由軟骨填滿，沒有構造完整穿過 |
+| Greater / lesser petrosal hiatus | 顳骨岩部 | Greater petrosal n.（VII）／lesser petrosal n.（IX） |
 
-#### Key Foramina and Structures
+#### Sphenoid 中央區（sella turcica）
 
-| Foramen/Fissure | Structures Passing Through |
-|-----------------|---------------------------|
-| **Optic canal** | **Optic nerve [II]**; **Ophthalmic artery** |
-| **Superior orbital fissure** | **Oculomotor nerve [III]**; **Trochlear nerve [IV]**; **Ophthalmic division of trigeminal nerve [V₁]**; **Abducent nerve [VI]**; Ophthalmic veins |
-| **Foramen rotundum** | **Maxillary division of trigeminal nerve [V₂]** |
-| **Foramen ovale** | **Mandibular division of trigeminal nerve [V₃]**; Lesser petrosal nerve |
-| **Foramen spinosum** | **Middle meningeal artery** |
-| Hiatus for greater petrosal nerve | **Greater petrosal nerve** |
-| Hiatus for lesser petrosal nerve | **Lesser petrosal nerve** |
+- 顱中窩中線由 **sphenoid body** 墊高；chiasmatic sulcus 後方是 **sella turcica**
+- **Hypophyseal fossa** 容納**腦下垂體**；前壁上緣是 tuberculum sellae，後壁是 **dorsum sellae**，頂端的 **posterior clinoid processes** 附著 tentorium cerebelli
 
----
+#### 顳骨岩部的前表面（顱中窩面）
 
-### Posterior Cranial Fossa
+- **Trigeminal impression**：trigeminal ganglion 的位置
+- **Greater petrosal n. 的溝和裂孔**
+- **Arcuate eminence**：底下是 anterior（superior）semicircular canal
+- **Tegmen tympani**：在 arcuate eminence 前外側，是中耳的薄骨頂
 
-#### Key Foramina and Structures
+#### 顱後窩
 
-| Foramen | Structures Passing Through |
-|---------|---------------------------|
-| **Foramen magnum** | End of brainstem/beginning of spinal cord; **Vertebral arteries**; Spinal roots of **Accessory nerve [XI]**; Meninges |
-| **Internal acoustic meatus** | **Facial nerve [VII]**; **Vestibulocochlear nerve [VIII]**; Labyrinthine artery |
-| **Jugular foramen** | **Glossopharyngeal nerve [IX]**; **Vagus nerve [X]**; **Accessory nerve [XI]**; Inferior petrosal sinus, Sigmoid sinus (forming internal jugular vein) |
-| **Hypoglossal canal** | **Hypoglossal nerve [XII]**; Meningeal branch of ascending pharyngeal artery |
-| Condylar canal | Emissary vein |
+- 邊界：前方中線是 dorsum sellae 和 **clivus**（sphenoid body ＋ occipital 的 basilar part）；前外側是 petrous ridge；後方是 occipital squamous part
+- 枕骨內面：internal occipital crest、internal occipital protuberance，往兩側延伸 **transverse sinus** 溝，再往下轉成 **sigmoid sinus** 溝，通往 jugular foramen
 
----
+| 孔 | 通過構造 |
+|----|---------|
+| **Foramen magnum**（最大） | 延腦接脊髓、**vertebral aa.**、XI 脊髓根、腦膜 |
+| **Internal acoustic meatus** | **VII、VIII**、labyrinthine a. |
+| **Jugular foramen** | **IX、X、XI**；sigmoid sinus → **IJV**；inferior petrosal sinus 也在這裡匯入 IJV |
+| **Hypoglossal canal** | **XII** 出顱；ascending pharyngeal a. 的 meningeal branch 進顱 |
+| Condylar canal | Emissary v.（不一定存在） |
 
-### Sphenoid — Sella Turcica Region
+> **臨床重點**
+> - Transverse sinus 和 sigmoid sinus 都是硬膜內的靜脈竇；sigmoid sinus 穿過 jugular foramen 後成為 IJV
+> - **Jugular foramen syndrome（Vernet）**：IX、X、XI 同時受損 → 吞嚥困難、聲音沙啞、同側 SCM 和 trapezius 無力
 
-The floor in the midline of the middle cranial fossa is elevated and formed by the **body of the sphenoid**. Just posterior to the chiasmatic sulcus is the uniquely modified remainder of the body of the sphenoid (the **sella turcica**), which consists of a deep central area (the **hypophyseal fossa**) containing the **pituitary gland** with anterior and posterior vertical walls of bone.
-
-- **Anterior wall**: Vertical position; superior extent visible as a slight elevation (**tuberculum sellae**)
-- **Posterior wall**: **Dorsum sellae** — large ridge of bone projecting upward and forward
-- **Posterior clinoid processes**: Rounded projections at the top of dorsum sellae; points of attachment for the **tentorium cerebelli**
-
----
-
-### Temporal Bone — Middle Cranial Fossa Surface
-
-- **Trigeminal impression**: Slight depression marking the location of the sensory ganglion for the **trigeminal nerve [V]**
-- **Groove and hiatus for greater petrosal nerve**: Small linear groove passing superolaterally; greater petrosal nerve is a branch of the **facial nerve [VII]**
-- **Arcuate eminence**: Rounded protrusion of bone produced by the underlying **anterior semicircular canal** of the inner ear
-- **Tegmen tympani**: Slightly depressed region just anterior and lateral to the arcuate eminence; marks the thin bony roof of the **middle ear cavity**
-
----
-
-### Posterior Cranial Fossa — Boundaries & Contents
-
-#### Boundaries
-
-- **Anterior boundaries (midline)**: **Dorsum sellae** and **clivus** (slope of bone extending upward from foramen magnum; formed by body of sphenoid and basilar part of occipital bone)
-- **Lateral anterior boundaries**: Superior border of the **petrous part of temporal bone**
-- **Posterior**: Squamous part of **occipital bone** to the level of the transverse groove
-- **Laterally**: Petromastoid part of temporal bone and small parts of occipital and parietal bones
-
-#### Foramen Magnum
-
-The largest foramen in the skull. Structures passing through:
-
-- **Spinal cord** continues superiorly as the **brainstem**
-- **Vertebral arteries**
-- **Meninges**
-- **Spinal roots of accessory nerve [XI]**
-
-#### Internal Acoustic Meatus
-
-Oval foramen in the upper half of the posterior surface of the **petrous part of temporal bone**:
-
-- **Facial nerve [VII]**
-- **Vestibulocochlear nerve [VIII]**
-- **Labyrinthine artery**
-
-#### Jugular Foramen
-
-Between the **temporal bone** and **occipital bone**:
-
-- **Glossopharyngeal nerve [IX]**
-- **Vagus nerve [X]**
-- **Accessory nerve [XI]**
-- **Sigmoid sinus** → continuous with **internal jugular vein**
-- **Inferior petrosal sinus** → empties into internal jugular vein in the area of the jugular foramen
-
-#### Hypoglossal Canal
-
-- **Hypoglossal nerve [XII]** exits posterior cranial fossa
-- Meningeal branch of **ascending pharyngeal artery** enters
-
-#### Squamous Part of Occipital Bone — Prominent Features
-
-- **Internal occipital crest**: Runs upward in the midline from foramen magnum
-- **Internal occipital protuberance**: Bony prominence at the superior end of internal occipital crest
-- Grooves for **transverse sinuses** extend laterally from internal occipital protuberance
-- **Sigmoid sinus grooves** turn inferiorly toward jugular foramina
-
----
-
-### Intracranial Venous Sinuses
-
-> **臨床重點**：**Transverse sinuses** and **sigmoid sinuses** are intradural venous sinuses. The sigmoid sinus passes into the jugular foramen and is continuous with the internal jugular vein.
-
----
-
-### Foramina Summary
-
-#### Middle Cranial Fossa
-
-| Foramen | Communication | Key Structures |
-|---------|--------------|----------------|
-| **Optic canal** | Cranial cavity ↔ Orbit | **Optic nerve [II]**, **Ophthalmic artery** |
-| **Superior orbital fissure** | Middle cranial fossa ↔ Orbit | **[III] Oculomotor**, **[IV] Trochlear**, **[V₁] Ophthalmic**, **[VI] Abducent**; Superior ophthalmic vein |
-| **Foramen rotundum** | Middle cranial fossa ↔ Pterygopalatine fossa | **[V₂] Maxillary division of [V]** |
-| **Foramen ovale** | Middle cranial fossa ↔ Infratemporal fossa | **[V₃] Mandibular division of [V]**, Lesser petrosal nerve |
-| **Foramen spinosum** | Middle cranial fossa ↔ Infratemporal fossa | **Middle meningeal artery** |
-| **Foramen lacerum** | (filled with cartilage in life — no structures pass completely through) | — |
-
-#### Posterior Cranial Fossa
-
-| Foramen | Communication | Key Structures |
-|---------|--------------|----------------|
-| **Foramen magnum** | Posterior cranial fossa ↔ Neck | **Spinal cord**, **Vertebral arteries**, Roots of **[XI] Accessory nerve** |
-| **Internal acoustic meatus** | Posterior cranial fossa ↔ Ear | **[VII] Facial nerve**, **[VIII] Vestibulocochlear nerve**, Labyrinthine artery |
-| **Jugular foramen** | Posterior cranial fossa ↔ Neck | **[IX] Glossopharyngeal**, **[X] Vagus**, **[XI] Accessory**; Internal jugular vein |
-| **Hypoglossal canal** | Posterior cranial fossa ↔ Neck | **[XII] Hypoglossal nerve** |
-| Condylar canal | (when present) | Emissary vein |

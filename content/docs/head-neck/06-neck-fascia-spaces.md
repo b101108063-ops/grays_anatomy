@@ -3,15 +3,13 @@ title: "頸部筋膜與間隙（Fascia & Spaces of Neck）"
 weight: 8
 ---
 
-::: {.callout-tip appearance="note"}
-## 本章重點
-
-- 頸部筋膜分為 **淺層** 與 **深層** 頸部筋膜
-- 深層頸部筋膜又分為 **臟層** 與 **壁層**
-- 頸部分為 **舌骨上區** 與 **舌骨下區**
-- 重要間隙：椎前間隙、氣管前間隙、嚼肌旁間隙、翼間隙
-- 胸鎖乳突肌分為 **頸前三角** 與 **頸後三角**
-:::
+> **本章重點**
+>
+> - 頸部筋膜分為 **淺層** 與 **深層** 頸部筋膜
+> - 深層頸部筋膜又分為 **臟層** 與 **壁層**
+> - 頸部分為 **舌骨上區** 與 **舌骨下區**
+> - 重要間隙：椎前間隙、氣管前間隙、嚼肌旁間隙、翼間隙
+> - 胸鎖乳突肌分為 **頸前三角** 與 **頸後三角**
 
 ## 頸部筋膜層（Cervical Fascia）
 
@@ -68,16 +66,14 @@ weight: 8
 
 ## 頸部重要間隙（Cervical Spaces）
 
-::: {.callout-note appearance="default"}
-### 臨床應用：頸部間隙感染的臨床意義
-
-頸部筋膜間隙是感染蔓延的重要通道：
-- **椎前間隙感染**：可蔓延至縱隔（Mediastinum）
-- **氣管前間隙感染**：可向上、下蔓延
-- **嚼肌旁間隙感染**：可導致牙關緊閉（Trismus）
-
-感染源常為**牙源性**或**咽源性**，應及早引流。
-:::
+> **臨床應用：頸部間隙感染的臨床意義**
+>
+> 頸部筋膜間隙是感染蔓延的重要通道：
+> - **椎前間隙感染**：可蔓延至縱隔（Mediastinum）
+> - **氣管前間隙感染**：可向上、下蔓延
+> - **嚼肌旁間隙感染**：可導致牙關緊閉（Trismus）
+>
+> 感染源常為**牙源性**或**咽源性**，應及早引流。
 
 ### 椎前間隙（Prevertebral Space）
 
@@ -181,62 +177,38 @@ weight: 8
 
 ## 完整筆記（Full Notes）
 
-### The Neck（頸部）
+### 頸部總覽與筋膜（重點筆記）
 
-The neck is a tube providing continuity from the head to the trunk. It extends anteriorly from the lower border of the **mandible** to the upper surface of the **manubrium of the sternum**, and posteriorly from the **superior nuchal line** on the **occipital bone** of the skull to the **intervertebral disc between CVII and TI vertebrae**. Within the tube, four compartments provide longitudinal organization (Fig. 8.156):
+- 範圍：前方從下頜骨下緣到胸骨柄上緣；後方從 superior nuchal line 到 C7/T1 椎間盤
+- 四個縱向分區：
 
-- The **visceral compartment** is anterior and contains parts of the **digestive** and **respiratory systems**, and several **endocrine glands**.
-- The **vertebral compartment** is posterior and contains the **cervical vertebrae**, **spinal cord**, **cervical nerves**, and **muscles** associated with the vertebral column.
-- The two **vascular compartments**, one on each side, are lateral and contain the **major blood vessels** and the **vagus nerve [X]**.
+| 分區 | 位置 | 內容物 |
+|------|------|--------|
+| **Visceral** | 前方 | 消化道、呼吸道、內分泌腺（甲狀腺、副甲狀腺） |
+| **Vertebral** | 後方 | 頸椎、脊髓、頸神經、脊椎周圍肌肉 |
+| **Vascular**（左右各一） | 兩側 | 頸動脈、IJV、**X**（包在 carotid sheath 內） |
 
-All these compartments are contained within unique layers of **cervical fascia**.
+- 頸部三角的邊界見章首頁
 
-For descriptive purposes the neck is divided into **anterior** and **posterior triangles** (Fig. 8.157):
+#### 淺筋膜：Platysma
 
-- The boundaries of the **anterior triangle** are the **anterior border of the sternocleidomastoid muscle**, the **inferior border of the mandible**, and the **midline of the neck**.
-- The boundaries of the **posterior triangle** are the **posterior border of the sternocleidomastoid muscle**, the **anterior border of the trapezius muscle**, and the **middle one-third of the clavicle**.
+- 夾在淺筋膜裡的薄片肌肉，從胸壁往上到下頜骨並和臉部肌肉相連
+- 由 **VII 的 cervical branch** 支配；是全身唯一長在淺筋膜裡的這類肌肉
 
-> **臨床重點**：頸部是頭顱與軀幹之間的唯一通道，病變可同時影響呼吸、消化、神經及血管系統。頸部三角區域是頸部淋巴結清掃、甲狀腺手術及頸總動脈手術的重要參考標誌。
+#### 深頸筋膜的四層
+
+| 層 | 包住什麼 | 附著／特點 |
+|----|---------|-----------|
+| **Investing layer** | 整個頸部；分開包住 **trapezius** 和 **SCM**，前方包住 infrahyoid muscles；在兩肌之間形成**後三角的頂** | 後方：ligamentum nuchae、C7 棘突；上方：external occipital protuberance、superior nuchal line、mastoid、zygomatic arch；下方：scapular spine、acromion、clavicle、manubrium |
+| **Prevertebral layer** | 脊椎、prevertebral muscles、三條 scalene、深層背肌 | 後方沿 ligamentum nuchae；上方環狀附著於顱底（前方從 occipital 的 basilar part 經 jugular foramen、carotid canal 一圈） |
+| **Pretracheal layer** | 頸部內臟（甲狀腺、氣管、食道） | — |
+| **Carotid sheath** | 頸動脈、IJV、X | 由上面三層各貢獻一部分 |
+
+- 穿過 investing layer 的構造：**EJV、anterior jugular v.**，以及 cervical plexus 的皮神經（lesser occipital、great auricular、transverse cervical、supraclavicular nn.）
+
+> **臨床重點**：深頸部感染會沿著筋膜之間的間隙擴散；prevertebral layer 後方的 "danger space" 可以一路往下通到後縱隔 → 縱隔炎。
 
 ---
-
-### Fascia（筋膜）
-
-The fascia of the neck has a number of unique features. The **superficial fascia** in the neck contains a thin sheet of muscle (the **platysma**), which begins in the superficial fascia of the thorax, runs upward to attach to the **mandible** and blend with the muscles on the face, is innervated by the **cervical branch of the facial nerve [VII]**, and is only found in this location.
-
-Deep to the superficial fascia, the **deep cervical fascia** is organized into several distinct layers (Fig. 8.156):
-
-- an **investing layer**, which surrounds all structures in the neck
-- the **prevertebral layer**, which surrounds the vertebral column and the deep muscles associated with the back
-- the **pretracheal layer**, which encloses the viscera of the neck
-- the **carotid sheaths**, which receive a contribution from the other three fascial layers and surround the two major neurovascular bundles on either side of the neck
-
-#### Investing Layer（頸筋膜淺層）
-
-The **investing layer** completely surrounds the neck (Fig. 8.158).
-
-Attaching posteriorly to the **ligamentum nuchae** and the **spinous process of the CVII vertebra**, this fascial layer splits as it passes forward to enclose the **trapezius muscle**, reunites into a single layer as it forms the roof of the **posterior triangle**, splits again to surround the **sternocleidomastoid muscle**, and reunites again to join its twin from the other side.
-
-Anteriorly, the investing fascia surrounds the **infrahyoid muscles**.
-
-The investing fascia is attached:
-
-- **superiorly** to the **external occipital protuberance** and the **superior nuchal line**
-- **laterally** to the **mastoid process** and **zygomatic arch**
-- **inferiorly** to the **spine of the scapula**, the **acromion**, the **clavicle**, and the **manubrium of the sternum**
-
-The **external** and **anterior jugular veins**, and the **lesser occipital**, **great auricular**, **transverse cervical**, and **supraclavicular nerves**, all branches of the **cervical plexus**, pierce the investing fascia.
-
-> **臨床重點**：頸筋膜淺層是頸部蜂窩性組織炎擴散的重要屏障。感染可沿筋膜層擴散，臨床上需注意追蹤感染範圍。
-
-#### Prevertebral Layer（椎前筋膜）
-
-The **prevertebral layer** is a cylindrical layer of fascia that surrounds the **vertebral column** and the muscles associated with it (Fig. 8.158). Muscles in this group include the **prevertebral muscles**, the **anterior**, **middle**, and **posterior scalene muscles**, and the **deep muscles of the back**.
-
-The **prevertebral fascia** is attached posteriorly along the length of the **ligamentum nuchae**, and superiorly forms a continuous circular line attaching to the **base of the skull**. This circle begins:
-
-- **anteriorly** as the fascia attaches to the **basilar part of the occipital bone**, the area of the **jugular foramen**, and the **carotid canal**
-
 
 ### Fascia of the Neck（頸部筋膜）
 #### Prevertebral Fascia（椎前筋膜）

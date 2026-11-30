@@ -3,14 +3,12 @@ title: "腦膜與顱神經概述（Meninges & Cranial Nerves Overview）"
 weight: 2
 ---
 
-::: {.callout-tip appearance="note"}
-## 本章重點
-
-- 腦膜三層：**硬膜（dura mater）**、**蛛網膜（arachnoid mater）**、**軟膜（pia mater）**
-- 蛛網膜下腔含 **腦脊液（CSF）**，保護腦組織
-- 腦脊液循環：側腦室→Monro孔→第三腦室→Cerebral aqueduct→第四腦室→蛛網膜下腔
-- 12 對顱神經分為 **感覺神經**、**運動神經**、**混合神經**
-:::
+> **本章重點**
+>
+> - 腦膜三層：**硬膜（dura mater）**、**蛛網膜（arachnoid mater）**、**軟膜（pia mater）**
+> - 蛛網膜下腔含 **腦脊液（CSF）**，保護腦組織
+> - 腦脊液循環：側腦室→Monro孔→第三腦室→Cerebral aqueduct→第四腦室→蛛網膜下腔
+> - 12 對顱神經分為 **感覺神經**、**運動神經**、**混合神經**
 
 ## 腦膜三層結構（Meninges）
 
@@ -29,11 +27,9 @@ weight: 2
 | **硬膜下腔**（Subdural space） | 硬膜與蛛網膜之間 | 含少量液體，正常為潛在腔隙 |
 | **蛛網膜下腔**（Subarachnoid space） | 蛛網膜與軟膜之間 | 含 **腦脊液（CSF）**、腦表面血管 |
 
-::: {.callout-note appearance="default"}
-### 臨床應用：蛛網膜下腔出血
-
-外傷或動脈瘤破裂可導致蛛網膜下腔出血，血液進入腦脊液中。由於腦脊液不斷循環，出血後血細胞會在數天內被清除，但可能引起腦血管痙攣等併發症。
-:::
+> **臨床應用：蛛網膜下腔出血**
+>
+> 外傷或動脈瘤破裂可導致蛛網膜下腔出血，血液進入腦脊液中。由於腦脊液不斷循環，出血後血細胞會在數天內被清除，但可能引起腦血管痙攣等併發症。
 
 ## 腦脊液循環（Cerebrospinal Fluid Circulation）
 
@@ -90,11 +86,9 @@ weight: 2
 | **V2** | 上頜神經（Maxillary nerve） | 顏面中部、上頜牙齒、上唇 |
 | **V3** | 下頜神經（Mandibular nerve） | 顏面下部、下頜牙齒、咀嚼肌（運動）、部分耳廓與外耳道 |
 
-::: {.callout-note appearance="default"}
-### 臨床應用：三叉神經痛
-
-三叉神經痛（Trigeminal neuralgia）是常見的顏面部疼痛疾病，表現為短暫、劇烈的電擊樣疼痛，常因觸碰特定「觸發點」而誘發。好發於 V2 或 V3 分佈區域，常見於中老年人。
-:::
+> **臨床應用：三叉神經痛**
+>
+> 三叉神經痛（Trigeminal neuralgia）是常見的顏面部疼痛疾病，表現為短暫、劇烈的電擊樣疼痛，常因觸碰特定「觸發點」而誘發。好發於 V2 或 V3 分佈區域，常見於中老年人。
 
 ### 顱神經與眼眶的關係
 
@@ -110,57 +104,28 @@ weight: 2
 
 ## 完整筆記（Full Notes）
 
-### MENINGES
+### 腦膜（重點筆記）
 
-The brain and spinal cord are surrounded by three layers of membranes (the **meninges**):
+- 三層由外到內：**dura mater**（硬、厚）→ **arachnoid mater**（薄）→ **pia mater**（緊貼腦表面）
+- 顱內腦膜經 foramen magnum 和脊髓腦膜相連，但**顱內硬膜有兩層**，只有其中一層會延續下去
 
-- **Dura mater**: Tough, outer layer
-- **Arachnoid mater**: Delicate, middle layer
-- **Pia mater**: Inner layer, firmly attached to the brain surface
+| 硬膜層 | 特點 |
+|--------|------|
+| **Periosteal（外層）** | 就是顱腔內面的骨膜，緊貼顱骨；**meningeal arteries 走在這一層**；在 foramen magnum 和各孔洞處接到顱骨外面的骨膜 |
+| **Meningeal（內層）** | 貼著 arachnoid；經 foramen magnum 延續成**脊髓硬膜** |
 
-> **臨床重點**：The cranial meninges are continuous with the spinal meninges through the **foramen magnum**, with one important distinction: the **cranial dura mater consists of two layers**, and only one of these is continuous through the foramen magnum.
+- 兩層在某些位置分開，形成 **dural partitions**（往內伸的隔板）和 **dural venous sinuses**
 
-#### Cranial Dura Mater
+#### 硬膜隔板
 
-Consists of two layers:
+| 隔板 | 位置 | 附著 | 重點 |
+|------|------|------|------|
+| **Falx cerebri** | 兩側大腦半球之間（鐮刀形、垂直） | 前方 crista galli、frontal crest；後方併入 tentorium | 上緣含 superior sagittal sinus |
+| **Tentorium cerebelli** | 小腦和大腦枕葉之間（水平） | 後方 transverse sinus 溝；外側 petrous ridge；前方到 anterior / posterior clinoid processes | 前內緣游離，形成 **tentorial notch**，**中腦**從這裡通過 |
+| **Falx cerebelli** | 兩側小腦半球之間（小、垂直） | Internal occipital crest、tentorium 下面 | 前緣游離 |
+| **Diaphragma sellae** | 蓋住 hypophyseal fossa（小、水平） | Sella turcica 周圍 | 中央開口讓 **infundibulum**（垂體柄）通過 |
 
-- **Outer periosteal layer**: Firmly attached to the skull; is the periosteum of the cranial cavity; contains **meningeal arteries**; continuous with periosteum on outer surface of skull at foramen magnum and other intracranial foramina
-- **Inner meningeal layer**: In close contact with the **arachnoid mater**; continuous with **spinal dura mater** through foramen magnum
-
-The two layers of dura separate from each other at numerous locations to form:
-
-1. **Dural partitions** — project inward and incompletely separate parts of the brain
-2. **Intracranial venous structures**
-
----
-
-### Dural Partitions
-
-#### Falx Cerebri
-
-- Crescent-shaped downward projection of meningeal dura mater from the dura lining the calva
-- Passes between the two cerebral hemispheres
-- Attached anteriorly to the **crista galli of ethmoid bone** and **frontal crest of frontal bone**
-- Posteriorly attached to and blends with the **tentorium cerebelli**
-
-#### Tentorium Cerebelli
-
-- Horizontal projection of meningeal dura mater
-- Covers and separates the **cerebellum** in the posterior cranial fossa from the posterior parts of the cerebral hemispheres
-- Attached posteriorly to the occipital bone along the grooves for the **transverse sinuses**
-- Laterally attached to the **superior border of petrous part of temporal bone**, ending anteriorly at the **anterior and posterior clinoid processes**
-- **Anterior and medial borders are free**, forming an oval opening (the **tentorial notch**) through which the **midbrain** passes
-
-#### Falx Cerebelli
-
-- Small midline projection of meningeal dura mater in the posterior cranial fossa
-- Attached posteriorly to the **internal occipital crest of occipital bone** and superiorly to the **tentorium cerebelli**
-- Anterior edge is free, between the two cerebellar hemispheres
-
-#### Diaphragma Sellae
-
-- Small horizontal shelf of meningeal dura mater covering the **hypophyseal fossa** in the **sella turcica of sphenoid bone**
-- Has an opening in the center through which the **infundibulum** passes, connecting the **pituitary gland** with the base of the brain, along with accompanying blood vessels
+> **臨床重點**：顳葉內側的 uncus 從 tentorial notch 往下疝出（**uncal herniation**）會壓迫同側 **III** → 瞳孔放大、對光反射消失。
 
 ---
 
@@ -715,34 +680,31 @@ Glasgow 昏迷量表於 1974 年提出，現已廣泛被全世界接受。總分
 - **圖 8.48**：慢性（低密度）硬膜下血腫（腦部軸向 CT）
 - **圖 8.49**：蛛網膜下腔出血（腦部軸向 CT）
 
-### Cranial Nerves
+### 十二對腦神經總表（重點筆記）
 
----
+| 腦神經 | 纖維 | 出顱 | 主要功能 |
+|--------|------|------|---------|
+| **I** Olfactory | SA | Cribriform plate | 嗅覺 |
+| **II** Optic | SA | Optic canal | 視覺 |
+| **III** Oculomotor | GSE、GVE | Superior orbital fissure | 運動：上瞼提肌、上／下／內直肌、下斜肌；副交感：瞳孔括約肌（縮瞳）、睫狀肌（看近調節） |
+| **IV** Trochlear | GSE | Superior orbital fissure | 上斜肌 |
+| **V** Trigeminal | GSA、BE | V1 superior orbital fissure／V2 foramen rotundum／V3 foramen ovale | 感覺：V1（眼、鼻上部、前頭皮、前顱窩硬膜）、V2（中臉、上牙、腭、鼻腔、上頜竇、上唇）、V3（下臉、下牙、**舌前 2/3 一般感覺**、外耳前部）；運動（V3）：咀嚼肌、tensor tympani、tensor veli palatini、二腹肌前腹、mylohyoid |
+| **VI** Abducent | GSE | Superior orbital fissure | 外直肌 |
+| **VII** Facial | GSA、SA、GVE、BE | Internal acoustic meatus 進入 → **stylomastoid foramen** 出顱（有些分支在顏面神經管內就先分出） | 表情肌、stapedius、二腹肌後腹、stylohyoid；**舌前 2/3 味覺**；副交感：淚腺、submandibular／sublingual gland、鼻腔與腭的腺體；外耳道部分感覺 |
+| **VIII** Vestibulocochlear | SA | Internal acoustic meatus（不出顱） | 平衡、聽覺 |
+| **IX** Glossopharyngeal | GVA、GSA、SA、GVE、BE | **Jugular foramen** | **Carotid body／sinus** 感覺；舌後 1/3 的感覺與味覺、扁桃腺、口咽、中耳；副交感：**parotid**；運動：**stylopharyngeus**（唯一） |
+| **X** Vagus | GSA、GVA、SA、GVE、BE | **Jugular foramen** | 喉、喉咽感覺；aortic body 與主動脈弓感受器；胸腔和前腸／中腸內臟的感覺與副交感；會厭和咽部的味覺；運動：palatoglossus、軟腭肌（tensor veli palatini 除外）、咽肌（stylopharyngeus 除外）、**喉肌** |
+| **XI** Accessory | GSE | Jugular foramen | **SCM、trapezius** |
+| **XII** Hypoglossal | GSE | Hypoglossal canal | 舌內在肌、genioglossus、hyoglossus、styloglossus |
 
-### Cranial Nerves（顱神經概覽）
-#### 表 8.5 顱神經（續）
+- 纖維縮寫：SA = special afferent（特殊感覺）、GSA／GVA = 一般體／臟感覺、GSE = 體運動、GVE = 副交感、BE = branchial efferent（咽弓來源的肌肉）
 
-| Component | Nerve | Afferent / Efferent | Exit from skull | Function |
-|---|---|---|---|---|
-| **Olfactory nerve [I]** | SA | — | **Cribriform plate of ethmoid bone** | Smell |
-| **Optic nerve [II]** | SA | — | **Optic canal** | Vision |
-| **Oculomotor nerve [III]** | GSE, GVE | — | **Superior orbital fissure** | GSE—innervates levator palpebrae superioris, superior rectus, inferior rectus, medial rectus, and inferior oblique muscles; GVE—innervates sphincter pupillae for pupillary constriction; ciliary muscles for accommodation of the lens for near vision |
-| **Trochlear nerve [IV]** | GSE | — | **Superior orbital fissure** | Innervates superior oblique muscle |
-| **Trigeminal nerve [V]** | GSA, BE | — | BE | GSA—sensory from: ophthalmic division [V1]—eyes, conjunctiva, orbital contents, nasal cavity, frontal sinus, ethmoidal cells, upper eyelid, dorsum of nose, anterior part of scalp, dura in anterior cranial fossa, superior part of tentorium cerebelli; maxillary nerve [V2]—dura in middle cranial fossa, nasopharynx, palate, nasal cavity, upper teeth, maxillary sinus, skin covering the side of the nose, lower eyelid, cheek, upper lip; mandibular division [V3]—skin of lower face, cheek, lower lip, anterior part of external ear, part of external acoustic meatus, temporal fossa, anterior two-thirds of tongue, lower teeth, mastoid air cells, mucous membranes of cheek, mandible, dura in middle cranial fossa; BE—innervates temporalis, masseter, medial and lateral pterygoids, tensor tympani, tensor veli palatini, anterior belly of digastric, and mylohyoid muscles |
-| **Abducent nerve [VI]** | GSE | — | **Superior orbital fissure** | Innervates lateral rectus muscle |
-| **Facial nerve [VII]** | GSA, SA, GVE, BE | — | **Stylomastoid foramen** (nerve leaves cranial cavity through internal acoustic meatus and gives rise to branches in the facial canal of the temporal bone prior to exiting through the stylomastoid foramen; these branches leave the skull through other fissures and canals) | GSA—sensory from part of external acoustic meatus and deeper parts of auricle; SA—taste from anterior two-thirds of tongue; GVE—inervates lacrimal gland, submandibular and sublingual salivary glands, and mucous membranes of nasal cavity, hard and soft palates; BE—inervates muscles of face (muscles of facial expression) and scalp derived from the second pharyngeal arch, and stapedius, posterior belly of digastric, stylohyoid muscles |
-| **Vestibulocochlear nerve [VIII]** | SA | — | (Nerve leaves cranial cavity through internal acoustic meatus) | Vestibular division—balance; Cochlear division—hearing |
-| **Glossopharyngeal nerve [IX]** | GVA, SA, GSA | GVE, BE | **Jugular foramen** | GVA—sensory from carotid body and sinus; GSA—posterior one-third of tongue, palatine tonsils, oropharynx, and mucosa of middle ear, pharyngotympanic tube, and mastoid air cells; SA—taste from posterior one-third of tongue; GVE—inervates parotid salivary gland; BE—inervates stylopharyngeus muscle |
-| **Vagus nerve [X]** | GSA, GVA, SA | GVE, BE | **Jugular foramen** | GSA—sensory from larynx, laryngopharynx, deeper parts of auricle, part of external acoustic meatus, and dura in posterior cranial fossa; GVA—sensory from aortic body chemoreceptors and aortic arch baroreceptors, esophagus, bronchi, lungs, heart, and abdominal viscera of the foregut and midgut; SA—taste from the epiglottis and pharynx; GVE—inervates smooth muscle and glands in the pharynx, larynx, thoracic viscera, and abdominal viscera of the foregut and midgut; BE—inervates one tongue muscle (palatoglossus), muscles of soft palate (except tensor veli palatini), pharynx (except stylopharyngeus), and larynx |
-| **Accessory nerve [XI]** | GSE | — | **Jugular foramen** | Innervates sternocleidomastoid and trapezius muscles |
-| **Hypoglossal nerve [XII]** | GSE | — | **Hypoglossal canal** | Innervates hyoglossus, genioglossus, and styloglossus muscles and all intrinsic muscles of the tongue |
-
-> **臨床重點**：這些顱神經攜帶支配衍生自咽弓（pharyngeal arch）的肌肉組織的傳出纖維。五個咽弓的神經支配如下：
-> - 第一咽弓 — **Trigeminal nerve [V3]**
-> - 第二咽弓 — **Facial nerve [VII]**
-> - 第三咽弓 — **Glossopharyngeal nerve [IX]**
-> - 第四咽弓 — **Superior laryngeal branch of vagus nerve [X]**
-> - 第六咽弓 — **Recurrent laryngeal branch of vagus nerve [X]**
+> **記憶點：咽弓與神經**
+> - 第 1 弓：**V3**（咀嚼肌）
+> - 第 2 弓：**VII**（表情肌）
+> - 第 3 弓：**IX**（stylopharyngeus）
+> - 第 4 弓：**X superior laryngeal n.**（cricothyroid、咽縮肌）
+> - 第 6 弓：**X recurrent laryngeal n.**（其餘喉內肌）
 
 ---
 

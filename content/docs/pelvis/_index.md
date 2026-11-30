@@ -37,291 +37,134 @@ Each of the vertebral levels in the abdomen is related to the origin of major bl
 
 ---
 
-## Surface Anatomy（表面解剖）
-### Using Abdominal Quadrants to Locate Major Viscera
+## 腹部表面解剖（重點筆記）
 
-The abdomen can be divided into quadrants by a vertical median plane and a horizontal **transumbilical plane**, which passes through the **umbilicus** (Fig. 4.168):
+### 四象限（正中矢狀面＋經肚臍的水平面）
 
-- The **liver** and **gallbladder** are in the **right upper quadrant**.
-- The **stomach** and **spleen** are in the **left upper quadrant**.
-- The **cecum** and **appendix** are in the **right lower quadrant**.
-- The end of the **descending colon** and **sigmoid colon** are in the **left lower quadrant**.
+| 象限 | 主要器官 |
+|------|---------|
+| 右上（RUQ） | 肝、膽囊 |
+| 左上（LUQ） | 胃、脾 |
+| 右下（RLQ） | 盲腸、闌尾 |
+| 左下（LLQ） | 降結腸末端、乙狀結腸 |
 
-> **臨床重點**：
-> - 大部分 **liver** 位於 right dome of the diaphragm 下方，深藏在 lower thoracic wall 之後。囑患者深吸氣時，liver 的下緣可沿 right costal margin 觸及，臨床上稱為 **liver edge slipping sign**。
-> - **McBurney's point** 是臨床上闌尾的常見體表投影點，位於 right anterior superior iliac spine 至 umbilicus 連線的上三分之一處。
+> **臨床重點**
+> - 肝大部分藏在右側橫膈頂和下胸壁後方；請病人**深吸氣**時，肝下緣會往下滑過放在右肋緣下的手指
+> - **McBurney's point**：右 ASIS 到肚臍連線的**外 1/3** 處（從 ASIS 往肚臍量 1/3）→ 闌尾的體表投影
 
-Most of the liver is under the right dome of the diaphragm and is deep to the lower thoracic wall. The inferior margin of the liver can be palpated descending below the right costal margin when a patient is asked to inhale deeply.
+### 九分區與轉移痛
 
-On deep inspiration, the edge of the liver can be felt "slipping" under the palpating fingers placed under the costal margin.
+- 兩條 midclavicular 矢狀面＋**subcostal plane**、**intertubercular plane** → 九區：中間三區是 epigastric、umbilical、pubic；兩側各三區是 hypochondrium、flank、groin
 
-A common surface projection of the appendix is **McBurney's point**, which is one-third of the way up along a line from the right **anterior superior iliac spine** to the **umbilicus**.
+| 區域 | 疼痛來源 |
+|------|---------|
+| **Epigastric** | 前腸（胃、十二指腸、肝、胰） |
+| **Umbilical** | 中腸（小腸、盲腸、闌尾） |
+| **Pubic** | 後腸（降結腸、乙狀結腸、直腸） |
 
----
+### 腎臟與脾臟的體表位置
 
-### Defining Surface Regions to Which Pain from the Gut is Referred
+- **腎臟**：在背部中線兩側，和下肋骨相鄰
+  - 左腎較高，上極到**第 11 肋**；右腎上極只到**第 12 肋**
+  - 下極約在 **L3/L4 椎間盤**；腎門和輸尿管起點約在 **L1**
+  - 輸尿管沿著下腰椎**橫突尖端前方**垂直往下進入骨盆
+- **脾臟**：在左側背部的**第 9–11 肋**之間，沿著**第 10 肋**的走向，從左腎上極延伸到腋中線稍後方
 
-The abdomen can be divided into nine regions by a midclavicular sagittal plane on each side and by the **subcostal** and **intertubercular planes**, which pass through the body transversely (Fig. 4.169). These planes separate the abdomen into:
-
-- **Three central regions**: epigastric region, umbilical region, pubic region
-- **Three regions on each side**: hypochondrium, flank, groin
-
-| Region | Referred Pain Origin |
-|---|---|
-| **Epigastric region** | Foregut (abdominal part) |
-| **Umbilical region** | Midgut |
-| **Pubic region** | Hindgut |
-
-> **臨床重點**：內臟痛（visceral pain）會依據相同的脊髓節段而被投射（referred）到特定的體表區域。Foregut 結構（如 stomach、duodenum、liver、pancreas）的疼痛投射至 epigastric region；Midgut（如 small intestine、cecum、appendix）的疼痛投射至 umbilical region；Hindgut（如 descending colon、sigmoid colon、rectum）的疼痛則投射至 pubic region。
-
-Pain from the abdominal part of the foregut is referred to the epigastric region, pain from the midgut is referred to the umbilical region, and pain from the hindgut is referred to the pubic region.
+> **臨床重點**：**左下肋骨骨折**要高度懷疑**脾臟**（以及左腎）損傷 → 安排超音波或 CT。
 
 ---
 
-### Where to Find the Kidneys
+## 臨床案例（重點筆記）
 
-The kidneys project onto the back on either side of the midline and are related to the lower ribs (Fig. 4.170):
+### Case 1：外傷性橫膈破裂
 
-- The **left kidney** is a little higher than the right and reaches as high as **rib XI**.
-- The **superior pole** of the right kidney reaches only as high as **rib XII**.
-- The **lower poles** of the kidneys occur around the level of the disc between the **LIII and LIV** vertebrae.
-- The **hila** of the kidneys and the beginnings of the **ureters** are at approximately the **LI** vertebra.
-- The **ureters** descend vertically anterior to the tips of the transverse processes of the lower lumbar vertebrae and enter the pelvis.
+- 情境：上腹痛被當成胃食道逆流治療，CXR 意外發現**左側橫膈有隆起**和陳舊肋骨骨折；追問病史，多年前機車事故後做過剖腹手術
+- 當年是**脾臟破裂**做了脾臟切除，但沒發現**左側橫膈**的小破口 → 腸子慢慢經破口進入胸腔
+- 重點：嚴重鈍傷合併**左下肋骨骨折** → 想到脾臟和左側橫膈損傷；陳舊的小破口若沒有症狀，預後通常不錯
 
-> **臨床重點**：臨床上以肋骨定位 kidney 位置時，應注意左右側高度差異（左側略高於右側）。Kidney 位置與 lower ribs 的關係在胸部或腹部外傷評估中非常重要，特別是 lower left rib fractures 可能暗示左側 kidney 或 spleen 受損。
+### Case 2：腹壁靜脈曲張的兩種方向
 
-The ureters descend vertically anterior to the tips of the transverse processes of the lower lumbar vertebrae and enter the pelvis.
+| | 病人 1 | 病人 2 |
+|---|---|---|
+| 表現 | 靜脈**從肚臍往外放射** | 靜脈從**鼠蹊部往上**流到胸部（caudocranial） |
+| 診斷 | **Caput medusae** → **門脈高壓**（肝硬化） | **IVC 慢性血栓** |
+| 機轉 | 已經閉鎖的 umbilical vein 周圍小靜脈擴張 → 經肚臍形成 **portosystemic anastomosis** | 下肢和骨盆的血回不了 IVC → 走 **superficial inferior epigastric v.** → 和 superior／deep epigastric 系統吻合 → **internal thoracic v.** → brachiocephalic v. → **SVC** |
 
----
+> **臨床重點**：觀察腹壁靜脈的**血流方向**可以分辨門脈高壓和 IVC 阻塞。
 
-### Where to Find the Spleen
+### Case 3：肝硬化合併腹水的肝臟切片
 
-The spleen projects onto the left side and back in the area of **ribs IX to XI** (Fig. 4.171). The spleen follows the contour of **rib X** and extends from the **superior pole of the left kidney** to just posterior to the **midaxillary line**.
+- 經皮肝切片在這類病人有兩大風險：
+  1. **凝血功能差**（肝臟製造的凝血因子不足）→ 容易出血
+  2. **腹水**：平常切片後讓病人壓著切片處躺，肝臟被壓在腹壁上可以止血；有腹水時肝臟浮在腹水中壓不住，血會流進腹水
+- 解法：**Transjugular liver biopsy**
+  - 路徑：右 IJV → 右 brachiocephalic v. → SVC → 沿著右心房後壁 → IVC 上端 → **right hepatic v.** → 經肝靜脈壁取肝組織
+  - 只要針沒有穿出肝包膜，出血會流進肝靜脈、回到循環，不會積在腹腔
 
-> **臨床重點**：**Spleen** 的表面投影範圍從 left kidney 的 superior pole 延伸至 midaxillary line 後方。臨床上，left lower rib fractures 是脾臟受傷的重要指標，任何左側下肋骨骨折都應高度懷疑脾臟損傷的可能性，並進一步以超聲或 CT 評估。
+### Case 4：Hodgkin lymphoma（和睪丸腫瘤的鑑別）
 
-The spleen follows the contour of rib X and extends from the superior pole of the left kidney to just posterior to the midaxillary line.
+- 情境：年輕男性，上腹部腫塊＋單側陰囊腫大
+- 首先想到**睪丸癌**合併主動脈旁淋巴結轉移：睪丸癌是 **25–34 歲男性最常見的腫瘤**；危險因子是家族史和**隱睪**
+- 胚胎學關鍵：睪丸原本在上腹部**腎血管附近**發育，出生前經 inguinal canal 下降到陰囊，並把血管、神經、**淋巴**一起帶下來 → 睪丸的淋巴引流到 **lateral aortic（para-aortic）nodes**，而不是鼠蹊部淋巴結
+- CT 看到主動脈旁淋巴結腫大，**但 iliac 淋巴結也腫大** → 睪丸癌很少這樣
+- 陰囊：**透光試驗陽性**，超音波兩側睪丸正常、右側睪丸周圍積液 → **hydrocele**，不是腫瘤
 
----
+> **臨床重點**：陰囊腫塊的第一步是確定**解剖來源**：來自睪丸本身 → 一定要排除睪丸癌；來自副睪（epididymal cyst）、積液（hydrocele）、疝氣 → 都不是惡性。
 
-## Clinical Cases（臨床案例）
-### Case 1: TRAUMATIC RUPTURE OF THE DIAPHRAGM
+- 懷疑淋巴瘤 → **CT 導引後方切片**：病人趴著，從**左側**進針（IVC 在右側，從右邊要穿過 IVC 和主動脈之間很困難）；在 **quadratus lumborum 外緣**局部麻醉，約 45° 進入後腹腔到左側主動脈旁淋巴結
+- 診斷 Hodgkin lymphoma，化療後完全緩解
 
-A 45-year-old man had mild epigastric pain, and a diagnosis of esophageal reflux was made. He was given appropriate medication, which worked well. However, at the time of the initial consultation, the family practitioner requested a chest radiograph, which demonstrated a prominent hump on the left side of the diaphragm and old rib fractures.
+### Case 5：Indirect inguinal hernia
 
-The patient was recalled for further questioning. He was extremely pleased with the treatment he had been given for his gastroesophageal reflux, but was concerned about being recalled for further history and examination. During the interview, he revealed that he had previously been involved in a motorcycle accident and had undergone a laparotomy for a "rupture." The patient did not recall what operation was performed, but was assured at the time that the operation was a great success.
+- 情境：右側陰囊約 3 cm 的軟塊
+- 理學檢查重點：
+  - 摸不到腫塊上緣（**"can't get above it"**）→ 從腹腔延伸下來
+  - 睪丸和腫塊可以分開摸
+  - **透光試驗陰性**（不是積液）
+  - 站立咳嗽時有 **cough impulse**
+  - 可以推回 inguinal canal，放手後又掉回陰囊
 
-> **臨床重點**：
-> - 任何因機車事故導致的嚴重鈍性腹部創傷（blunt abdominal trauma），**lower left-sided rib fractures** 是極為重要的創傷指標，強烈暗示 **spleen** 受傷可能。
-> - 回顧患者舊病歷發現，創傷當時已進行 **splenectomy（脾臟切除術）**，但當時未發現 **left hemidiaphragm dome** 有輕微破裂。隨著時間推移，腸道逐漸通過裂孔進入胸腔，形成臨床上所見的「hump」影像。
-> - 此類陳舊性創傷，患者若長期無症狀，預後通常良好，但仍需長期追蹤。
+| | Indirect | Direct |
+|---|---|---|
+| 路徑 | **Deep ring** → 整條 inguinal canal → superficial ring → 沿精索進入陰囊 | 直接頂穿 **inguinal canal 後壁**，不走整條 canal；夠大時也可能經 superficial ring 到陰囊 |
+| 和 inferior epigastric vessels 的關係 | 外側 | 內側（Hesselbach's triangle） |
 
----
+- 疝氣囊在 **pubic tubercle 的上內側**（femoral hernia 則在外下方）
 
-### Case 2: CHRONIC THROMBOSIS OF THE INFERIOR VENA CAVA
+### Case 6：輸尿管結石
 
-A medical student was asked to inspect the abdomen of two patients. On the first patient he noted irregular veins radiating from the umbilicus. On the second patient he noted irregular veins, coursing in a caudal to cranial direction, over the anterior abdominal wall from the groin to the chest. He was asked to explain his findings and determine the significance of these features.
+- 情境：年輕男性，左下腹到鼠蹊部的劇痛，往後放射到左腰；尿液潛血陽性
+- **痛的來源是輸尿管被撐大**；結石阻塞讓輸尿管擴張，蠕動波疊加上去 → **一陣一陣加劇又緩解**（renal colic）
+- **轉移痛**：輸尿管的內臟感覺纖維進入 **L1–L2** → 痛轉移到 L1–L2 的皮節（鼠蹊部、腰部）
+- 影像：
+  - 傳統用 X 光（約 **90% 腎結石不透光**）
+  - 超音波看腎盂腎盞擴張，以及 UPJ／UVJ 的結石，也可以看膀胱輸尿管開口附近的腫瘤
+  - IVU 評估上泌尿道、精確定位
+  - CT 同時看腎臟、輸尿管、膀胱和其他病變
+- 如果痛在右側 → 一定要排除**闌尾炎**（CT 可以區分）
 
-**Patient 1 — Radiating veins from umbilicus (Caput medusae):**
+### Case 7：術後腹腔膿瘍
 
-In the first patient the veins were draining radially away from the periumbilical region. In normal individuals, enlarged veins do not radiate from the umbilicus. In patients with **portal hypertension** the portal venous pressure is increased as a result of hepatic disease. Small collateral veins develop at and around the obliterated **umbilical vein**. These veins pass through the umbilicus and drain onto the anterior abdominal wall, forming a **portosystemic anastomosis**. The eventual diagnosis for this patient was **cirrhosis of the liver**.
+- 情境：闌尾穿孔手術後第 7 天，**右肩痛**＋**swinging fever**
+- 腸道手術都可能讓糞便菌叢污染腹腔 → 術後形成膿瘍
+- 平躺時腹腔最低的位置 → 膿瘍最常出現的地方：
+  - **Hepatorenal recess（Morison's pouch）**
+  - 骨盆（女性是 **recto-uterine pouch／pouch of Douglas**）
+- **右肩痛**：橫膈下面的壁層腹膜由 **phrenic n.（C3–C5）** 傳導 → 痛轉移到同節支配的**肩膀**皮膚
+- CXR：**右側橫膈升高**（膿從 hepatorenal recess 沿肝臟外前方繞到肝上方，形成 **subphrenic abscess**）
+- 超音波：探頭放在**第 11–12 肋間**（腋中線）→ 這裡低於肺下緣（腋中線第 10 肋）但仍在胸膜反折內，音波穿過胸膜和橫膈看到下方的膿瘍
+- 引流：**不要經肋間**（會穿過胸膜腔，把腹腔的膿帶進胸腔 → **empyema**）；改在 CT 導引下從**肋下**放引流管
 
-> **臨床重點**：此種從臍部向四周輻射的靜脈曲張，臨床上稱為 **Caput medusae**（蛇髮女妖頭），是 **portal hypertension** 導致 **portosystemic anastomosis** 開放的特徵性表現，常見於 **liver cirrhosis** 患者。
+### Case 8：腹會陰切除術後的造口出血
 
-**Patient 2 — Caudocranial draining veins (IVC obstruction):**
-
-The finding of veins draining in a caudocranial direction on the anterior abdominal wall in the second patient is not typical for veins on the anterior abdominal wall. When veins are so prominent, it usually implies that there is an obstruction to the normal route of venous drainage and an alternative route has been taken.
-
-Typically, blood from the lower limbs and the retroperitoneal organs drains into the **inferior vena cava** and from here to the right atrium of the heart. This patient had a **chronic thrombosis of the inferior vena cava**, preventing blood from returning to the heart by the "usual" route.
-
-Blood from the lower limbs and the pelvis may drain via a series of collateral vessels, some of which include the **superficial inferior epigastric veins**, which run in the superficial fascia. These anastomose with the superior, superficial, and deep **epigastric venous systems** to drain into the **internal thoracic veins**, which in turn drain into the **brachiocephalic veins** and the **superior vena cava**.
-
-> **臨床重點**：當 **Inferior vena cava (IVC)** 慢性血栓形成時，下肢及骨盆的靜脈血液無法經正常途徑回流心臟，必須繞道而行。**Superficial inferior epigastric veins** 與 **epigastric venous systems** 之間的吻合支（anastomoses）擴張形成替代途徑，最終經 **internal thoracic veins** 進入 **superior vena cava** 返回心臟。臨床上觀察到腹部靜脈血流方向由下而上（caudocranial）時，應高度懷疑 **IVC obstruction**。
-
-After the initial inferior vena cava thrombosis, the veins of the anterior abdominal wall and other collateral pathways hypertrophy to accommodate the increase in blood flow.
-
----
-
-### Case 3: LIVER BIOPSY IN PATIENTS WITH SUSPECTED LIVER CIRRHOSIS
-
-A 55-year-old man developed severe jaundice and a massively distended abdomen. A diagnosis of cirrhosis of the liver was made, and further confirmatory tests demonstrated that the patient had significant **ascites** (free fluid within the peritoneal cavity). A liver biopsy was necessary to confirm the cirrhosis, but there was some debate about how this biopsy should be obtained (Fig. 4.172).
-
-**Issue 1 — Impaired liver function:**
-
-The liver function of patients with suspected liver disease is poor, as demonstrated by the patient's jaundice—an inability to conjugate bilirubin. Importantly, because some liver products are **blood-clotting factors** involved in the clotting cascade, the blood-clotting ability of patients with severe liver disease is significantly impaired. These patients therefore have a **high risk of bleeding**.
-
-**Issue 2 — Presence of ascites:**
-
-Normally the liver rests against the lateral and anterior abdominal walls. This direct contact can be useful for care after a liver biopsy has been obtained. After the procedure, the patient lies over the region where the biopsy has been obtained and the weight of the liver stems any localized bleeding. When patients have significant ascites, the liver cannot be compressed against the walls of the abdomen and blood may pour freely into the ascitic fluid.
-
-> **臨床重點**：在 **cirrhosis** 合併 **ascites** 的患者身上進行 liver biopsy，傳統經皮穿刺方式面臨兩大風險：
-> 1. **凝血功能障礙**：肝臟無法製造足夠的 clotting factors，導致術後出血風險極高。
-> 2. **Ascites 的存在**：正常肝臟可被腹壁直接壓迫止血，但 ascites 患者肝臟漂浮於腹水中，無法有效壓迫止血，血液會自由流入 ascitic fluid 中。
-
-**Transjugular approach — The solution:**
-
-The patient was referred to the radiology department for a **transjugular liver biopsy**.
-
-The skin around the **jugular vein** in the neck was anesthetized. Access was obtained through insertion of a needle and a guidewire. The guidewire was advanced through the **right internal jugular vein** and into the **right brachiocephalic vein**. It entered the **superior vena cava**, was passed along the posterior wall of the atrium, and entered the **superior aspect of the inferior vena cava**. A catheter was inserted over the wire and directed into the **right hepatic vein**. Using a series of dilators, the hole was enlarged and a biopsy needle was placed over the wire and into the right hepatic vein. The liver was biopsied through the right hepatic vein and the biopsy sample was removed. A simple suture was used to close the internal jugular vein in the neck, and minor compression stemmed any blood flow.
-
-> **臨床重點**：**Transjugular liver biopsy** 的優點在於：穿刺針經由 **right hepatic vein** 進入肝臟組織，若不慎穿透 liver capsule，血液會直接進入 hepatic vein 並立即回流至心臟，不會在腹腔內堆積。相較於傳統經皮穿刺，此法在凝血功能障礙及 ascites 患者中安全性顯著更高。
-
-Assuming that the biopsy needle does not penetrate the liver capsule, it is not important how much the patient bleeds from the liver, because this bleeding will enter the hepatic vein and is immediately returned to the circulation.
-
----
-
-### Case 4: HODGKIN'S LYMPHOMA
-
-A 30-year-old man had a diffuse and poorly defined epigastric mass. Further examination revealed asymmetrical scrotal enlargement.
-
-As part of her differential diagnosis, the resident considered the possibility that the man had **testicular cancer** with regional abdominal **para-aortic nodal involvement** (the lateral aortic, or lumbar, nodes).
-
-A **primary testicular neoplasm** is the most common tumor in men between the ages of 25 and 34 and accounts for between 1% and 2% of all malignancies in men. A family history of testicular cancer and **maldescent of the testis** are strong predisposing factors.
-
-Spread of the tumor is typically to the lymph node chains that drain the testes.
-
-The **testes** develop from structures adjacent to the renal vessels in the upper abdomen, between the **transversalis fascia** and the **peritoneum**. They normally migrate through the **inguinal canals** into the scrotum just before birth. The testes take with them their arterial supply, their venous drainage, their nerve supply, and their lymphatics.
-
-> **臨床重點**：**Testes** 從腎血管附近的結構發育而來，伴隨著它們的 **arterial supply**（testicular artery）、**venous drainage**（testicular vein）、**nerve supply** 和 **lymphatics**。淋巴引流最終進入 **lateral aortic (lumbar) lymph nodes**，因此睪丸腫瘤的淋巴轉移主要發生在腹主動脈旁淋巴結。
-
-A computed tomography scan revealed a **para-aortic lymph node mass** in the upper abdomen and enlarged lymph nodes throughout the internal and common iliac lymph node chains.
-
-Assuming the scrotal mass was a carcinoma of the testes, which would normally drain into the lateral aortic (lumbar) nodes in the upper abdomen, it would be very unusual for **iliac lymphadenopathy** to be present.
-
-**Further examination of the scrotal mass:**
-
-A **transillumination test** of the scrotum on the affected side was positive. An ultrasound scan revealed normal right and left testes and a large fluid collection around the right testis. A diagnosis of a **right-sided hydrocele** was made.
-
-Scrotal masses are common in young males, and determining the exact anatomical site of the scrotal mass is of utmost clinical importance. Any mass that arises from the testis should be investigated to exclude testicular cancer. Masses that arise from the **epididymis** and scrotal lesions, such as fluid (hydrocele) or hernias, are also clinically important but are not malignant.
-
-> **臨床重點**：**Hydrocele**（陰囊積液）在超聲檢查下可見睪丸周圍有 fluid collection，透光試驗（transillumination）呈陽性。**Epididymal cysts**（副睪囊腫）也可在超聲下輕易辨識。臨床上區分睪丸腫瘤與 non-malignant scrotal lesions（如 hydrocele、hernia）非常重要，因為兩者的治療策略截然不同。
-
-A diagnosis of **lymphoma** was suspected.
-
-Lymphoma is a malignant disease of lymph nodes. Most lymphomas are divided into two specific types, namely **Hodgkin's lymphoma** and **non-Hodgkin's lymphoma**. If caught early the prognosis following radical chemotherapy is excellent.
-
-**Biopsy approach:**
-
-The patient underwent a biopsy, which was performed from the **posterior approach**. He was placed in the prone position in the computed tomography (CT) scanner. A fine needle with a special cutting device was used to obtain a lymph node sample. A **left-sided approach** was used because the **inferior vena cava** is on the right side and the nodes were in the para-aortic regions (i.e., the biopsy needle would have to pass between the **inferior vena cava** and the **aorta** from a posterior approach, which is difficult). The skin was anesthetized using local anesthetic at the lateral border of the **quadratus lumborum muscle**. The needle was angled at approximately 45° within the quadratus lumborum muscle and entered the **retroperitoneum** to lie beside the left-sided **para-aortic lymph nodes**.
-
-> **臨床重點**：在 CT 導引下執行 **para-aortic lymph node biopsy** 時，左側進針路徑優於右側，因為 **IVC** 位於右側，若從右側進針，穿刺針必須穿越 **IVC 與 aorta 之間的間隙**，技術難度極高且風險大。以 **quadratus lumborum muscle** 的外側緣為定位點，針身以約 45 度角進入 **retroperitoneum**，可安全到達 left para-aortic lymph nodes。
-
-Because this procedure is performed using CT guidance, the operator can advance the needle slowly, taking care not to "hit" other retroperitoneal structures.
-
-A good biopsy was obtained and the diagnosis was **Hodgkin's lymphoma**. The patient underwent chemotherapy and 2 years later is in full remission and leads an active life.
+- 情境：低位直腸癌做 **abdominoperineal resection（APR）**＋左下腹永久性**結腸造口**；多年後酗酒造成肝硬化，造口周圍靜脈曲張大出血
+- **為什麼要做造口**：腫瘤太靠近肛緣 → 必須切除**肛門括約肌**才能確保切緣乾淨 → 沒有括約肌就不能接回肛門（會失禁）→ 把**乙狀結腸**斷端拉出前腹壁縫合，接集便袋
+- 大腸直腸癌：多從良性**息肉**惡性變化而來；沿腸壁上下延伸幾公分 → 轉移到局部和區域淋巴結 → **pre-aortic nodes** → 最後到 thoracic duct
+- **造口周圍靜脈曲張**：門脈高壓時，造口處的腸黏膜（門脈系統）和腹壁（體循環）之間形成 **portosystemic collaterals**
+- 處置：緊急 **TIPS**（經頸靜脈在肝內建立 **portal v. → hepatic v.** 的分流）→ 降低門脈壓、止血
+- 多數病人在癌症治癒後都能適應造口生活
 
 ---
-
-### Case 5: INGUINAL HERNIA
-
-A 35-year-old man had a soft mass approximately 3 cm in diameter in the right scrotum. The diagnosis was a **right indirect inguinal hernia**.
-
-**What were the examination findings?**
-
-The mass was not tender and the physician was not able to "get above it." The testes were felt separate from the mass, and a **transillumination test** (in which a bright light is placed behind the scrotum and the scrotal sac is viewed from the front) was **negative**. (A positive test occurs when the light penetrates through the scrotum.) When the patient stood up, a positive **cough "impulse"** was felt within the mass.
-
-After careful and delicate maneuvering, the mass could be massaged into the inguinal canal, so emptying from the scrotum. When the massaging hand was removed, the mass recurred in the scrotum.
-
-> **臨床重點**：
-> - **Indirect inguinal hernia**：經 **deep inguinal ring** 進入 **inguinal canal**，再從 **superficial inguinal ring**（位於 external oblique aponeurosis）穿出，沿 **spermatic cord** 進入陰囊。Hernia sac 位於 **pubic tubercle** 的上內側。
-> - **Direct inguinal hernia**：直接穿過 **inguinal canal** 的後壁，不會沿 inguinal canal 全程走行。若夠大，也可能通過 superficial inguinal ring 進入陰囊。
-> - 兩者皆可觸及 **cough impulse**，但 indirect hernia 通常可被「推回」至 inguinal canal，而 direct hernia 的還納通常較困難。
-
-An **indirect inguinal hernia** enters the inguinal canal through the **deep inguinal ring**. It passes through the inguinal canal to exit through the **superficial inguinal ring** in the aponeurosis of the **external oblique muscle**. The hernia sac lies superior and medial to the **pubic tubercle** and enters into the scrotum within the **spermatic cord**.
-
-A **direct inguinal hernia** passes directly through the **posterior wall of the inguinal canal**. It does not pass down the inguinal canal. If large enough, it may pass through the superficial inguinal ring and into the scrotum.
-
----
-
-### Case 6: URETERIC STONE
-
-A 25-year-old man developed severe pain in the left lower quadrant of his abdomen. The pain was diffuse and relatively constant but did ease for short periods of time. On direct questioning the patient indicated that the pain was in the **inguinal region** and radiated posteriorly into his left **infrascapular region** (loin). A urine dipstick was positive for blood (**hematuria**). A diagnosis of a **ureteric stone (calculus)** was made.
-
-**The patient's initial infrascapular pain, which later radiated to the left groin, relates to passage of the ureteric stone along the ureter.**
-
-**The origin of the pain relates to ureteral distention.**
-
-A series of peristaltic waves along the ureter transport urine along the length of the ureter from the kidney to the bladder. As the ureteric stone obstructs the kidney, the ureter becomes distended, resulting in an exacerbation of the pain. The peristaltic waves are superimposed upon the distention, resulting in periods of exacerbation and periods of relief.
-
-> **臨床重點**：Ureteric stone 引起的 **renal colic** 具特徵性的「陣發性加劇」模式（waxing and waning），是因為 **peristaltic waves** 疊加在 ureteral distention 上，造成規律的疼痛週期。疼痛起源於 **ureteral distention**，而非 stone 直接刺激。
-
-**The pain is referred.**
-
-The **visceral afferent (sensory) nerve fibers** from the ureter pass into the spinal cord, entering the **first and second lumbar segments** of the spinal cord. Pain is thus referred to cutaneous regions innervated by somatic sensory nerves from the same spinal cord levels.
-
-> **臨床重點**：Ureter 的內臟感覺神經纖維（visceral afferent fibers）進入 **L1-L2** 脊髓節段，因此 ureteric stone 的疼痛會被投射（referred）到由 **L1-L2** 皮節神經支配的體表區域——即 **inguinal region** 和 **loin（infrascapular region）**。
-
-The patient was investigated by a CT scan.
-
-Traditionally patients are investigated with a **plain radiograph** to look for the radiopaque stone (90% of renal stones are radiopaque).
-
-An **ultrasound scan** may be useful to assess for **pelvicaliceal dilatation** and may reveal stones at the **pelviureteral junction** or the **vesicoureteric junction**. Ultrasound is also valuable for assessing other causes of obstruction (e.g., tumors at and around the ureteric orifices in the bladder).
-
-Usually an **intravenous urogram** would be carried out to enable assessment of the upper urinary tracts and precise location of the stone.
-
-Not infrequently, **CT scans** of the abdomen are also obtained. These scans not only give information about the kidneys, ureters, and bladder but also show the position of the stone and other associated pathology.
-
-If this patient's infrascapular pain was on the right and predominantly within the right lower abdomen, **appendicitis** would also have to be excluded. A CT scan would enable differentiation of appendicitis and urinary colic.
-
----
-
-### Case 7: INTRAABDOMINAL ABSCESS
-
-A 27-year-old woman was admitted to the surgical ward with appendicitis. She underwent an **appendectomy**. It was noted at operation that the **appendix had perforated** and there was pus within the abdominal cavity. The appendix was removed and the stump tied. The abdomen was washed out with warm saline solution. The patient initially made an uneventful recovery, but by day 7 she had become unwell, with pain over her **right shoulder** and spiking temperatures.
-
-This patient had developed an **intraabdominal abscess**.
-
-Any operation on the bowel may involve peritoneal contamination with fecal contents and fecal flora. This may not be appreciated at the time of the operation. Over the postoperative period an inflammatory reaction ensued and an abscess cavity developed, filling with pus. Typically, the observation chart revealed a **"swinging" pyrexia** (fever).
-
-The most common sites for abscess to develop are the **pelvis** and the **hepatorenal recess**.
-
-> **臨床重點**：腸道手術後形成的 **腹腔膿腫**（intraabdominal abscess），最常見的位置是 **骨盆腔** 和 **hepatorenal recess**（又稱 Morison's pouch）。臨床上的 **"swinging pyrexia"**（間歇性高燒）是膿腫形成的特徵性表現。
-
-When a patient is in the supine position, the lowest points in the abdominal and pelvic cavities are the **posterior superior aspect of the peritoneal cavity** (the **hepatorenal recess**) and, in women, the **recto-uterine pouch** (pouch of Douglas).
-
-The shoulder pain suggested that the abscess was in the **hepatorenal recess** and that the pain was referred from the diaphragm.
-
-The motor and sensory innervation of the diaphragm is from **nerves C3 to C5**. The somatic pain sensation from the **parietal peritoneum** covering the undersurface of the diaphragm is carried into the spinal cord by the **phrenic nerve** (C3 to C5) and is interpreted by the brain as coming from skin over the shoulder—a region supplied by other somatic sensory nerves entering the same levels of the spinal cord as those from the diaphragm.
-
-> **臨床重點**：**Phrenic nerve**（C3-C5）同時支配 **diaphragm** 的運動與感覺。**Diaphragm** 下面的 **parietal peritoneum** 受到刺激時，疼痛會被 referred 到由相同脊髓節段（C3-C5）支配的體表區域——即 **shoulder**（由 supraclavicular nerves 支配）。因此，right shoulder pain 可能是 right subphrenic abscess 或 **hepatorenal recess abscess** 的間接證據。
-
-A chest radiograph demonstrated elevation of the right **hemidiaphragm**.
-
-This elevation of the right hemidiaphragm was due to the pus tracking from the **hepatorenal space** around the lateral and anterior aspect of the liver to sit on top of the liver in a **subphrenic position**. An ultrasound scan demonstrated this collection of fluid. The abscess cavity could be clearly seen by placing the ultrasound probe **between ribs XI and XII**. The inferior border of the right lower lobe lies at rib X in the midaxillary line. When the probe is placed between ribs XI and XII the ultrasound waves pass between the intercostal muscles and the parietal pleura laterally on the chest wall, and continue through the parietal pleura overlying the diaphragm into the cavity of the abscess, which lies below the diaphragm.
-
-> **臨床重點**：超聲檢查時，將探頭放置於 **第 XI 和 XII 肋骨之間**（midaxillary line），超聲波穿過肋間肌肉和 **parietal pleura**，再穿透覆蓋在 diaphragm 上的 parietal pleuria，即可清晰顯示存在於 diaphragm 下的膿腫腔。此位置的超聲路徑可避開 lung tissue（right lower lobe 的下緣在 midaxillary line 為第 X 肋骨），是最理想的下胸部/上腹部超聲視窗。
-
-Drainage was not by an intercostal route. Instead, using **CT guidance** and local anesthesia, a **subcostal drain** was established and 1 liter of pus was removed (Fig. 4.173). It is important to bear in mind that placing a drain through the **pleural cavity** into the abdominal cavity effectively allows intraabdominal pus to pass into the thoracic cavity, and that this may produce an **empyema** (pus in the pleural space).
-
-> **臨床重點**：**Subphrenic abscess** 的引流應避免經肋間路徑（intercostal route），因為穿刺針必須穿越 **pleural cavity**，可能將腹腔內的膿汁帶入胸腔，引發 **empyema**（膿胸）。**Subcostal approach**（沿肋骨下緣）可有效避開胸膜腔，是更安全的引流途徑。
-
-The patient made a slow and uneventful recovery.
-
----
-
-### Case 8: COMPLICATIONS OF AN ABDOMINOPERINEAL RESECTION
-
-A 45-year-old man developed a low-grade **rectal carcinoma** just above the **anorectal margin**. He underwent an **abdominoperineal resection** of the tumor and was left with a **left lower abdominal colostomy**. Unfortunately, the man's wife left him for a number of reasons, including lack of sexual desire. He "turned to drink" and over the ensuing years developed **cirrhosis**. He was brought into the emergency room with severe bleeding from enlarged veins around his colostomy. An emergency **transjugular intrahepatic portosystemic shunt (TIPS)** was created, which stopped all bleeding (Figs. 4.174 and 4.175). He is now doing well in a rehabilitation program.
-
-**A colostomy was necessary because of the low site of the tumor.**
-
-**Carcinoma of the colon and rectum** usually develops in older patients, but some people do get tumors early in life. Most tumors develop from benign **polyps**, which undergo malignant change. As the malignancy develops it invades through the wall of the bowel and then metastasizes to local lymphatics. The tumor extends within the wall for a few centimeters above and below its origin. Lymphatic spread is to local and regional lymph nodes and then to the **pre-aortic lymph node chain**. These drain eventually into the **thoracic duct**.
-
-When this man was assessed for surgery, the tumor was so close to the **anal margin** that resection of the **sphincters** was necessary to be certain that the tumor margins were clear. The bowel cannot be joined to the anus without sphincters because the patient would be **fecally incontinent**. At surgery the tumor was excised, including the locoregional lymph node chains and the peritumoral fat around the rectum.
-
-The free end of the **sigmoid colon** was brought through a hole in the anterior abdominal wall. The bowel was then carefully sutured to the anterior abdominal wall to allow placement of a bag to collect the feces. This is a **colostomy**.
-
-> **臨床重點**：當 **rectal carcinoma** 位置極低（close to the anal margin）時，手術必須切除 **anal sphincters**，術後將 **sigmoid colon** 的遊離端經 **anterior abdominal wall** 拉出並縫合固定於腹壁，即形成 **colostomy**（人工肛門）。這類患者術後需終身使用糞袋收集糞便，多數患者經康復訓練後可適應正常生活。
-
-Contrary to their usual immediate negative reaction to having a bag on the anterior abdominal wall, most patients cope extremely well, especially if they have been cured of cancer.
-
-**Bleeding from colostomy — The complication:**
-
-Years after his surgery, the patient developed **cirrhosis of the liver** and **portal hypertension**. **Enlarged veins** (varices) developed around his colostomy stoma as a result of **portosystemic venous collaterals** formation. These varices were prone to bleeding, which in this case was severe.
-
-An emergency **transjugular intrahepatic portosystemic shunt (TIPS)** was created. This procedure involves placing a shunt between the **portal vein** and the **hepatic vein** within the liver substance, thereby reducing portal pressure and decompressing the varices.
-
-> **臨床重點**：**TIPS (Transjugular Intrahepatic Portosystemic Shunt)** 是治療 **portal hypertension** 併發 **variceal bleeding** 的微創介入手術。經 **jugular vein** 穿刺置管，將支架置於 **portal vein** 與 **hepatic vein**之間，建立 liver 內的人工分流通道，直接降低 portal venous pressure，進而減輕 **peristomal varices**（結腸造口周圍靜脈曲張）的壓力並止血。
 
 ## Chapter 5: Clinical Cases & Conceptual Overview
 
@@ -586,14 +429,14 @@ CT掃描顯示病灶位於**肝臟第V和第VI段**（圖4.178）。
 
 ### 骨盆 Pelvic Bone
 
-**Pelvic bone** 的形狀不規則，以骨骼內側表面的** oblique line** 區分為兩大部分：
+**Pelvic bone** 的形狀不規則，以骨髂內側表面的** oblique line** 區分為兩大部分：
 
 - **oblong line** 以上：構成** false pelvis**（屬於腹腔）的外側壁
 - **oblong line** 以下：構成包含** pelvic cavity** 的** true pelvis** 外側壁
 
 **Linea terminalis** 為此線的下 2/3，構成** pelvic inlet** 的邊緣。
 
-骨骼外側表面有大型關節窩 **acetabulum**，與** femur** 的股骨頭形成** hip joint**。
+骨髂外側表面有大型關節窩 **acetabulum**，與** femur** 的股骨頭形成** hip joint**。
 
 > **臨床重點**：**Acetabulum** 為髖關節的核心結構，其完整性對於步態和負重至關重要。
 
@@ -856,7 +699,7 @@ CT掃描顯示病灶位於**肝臟第V和第VI段**（圖4.178）。
 
 ##### Pelvic Bone
 
-**Pelvic bone** 形狀不規則，有兩個主要部分，由骨骼內側表面的一條** oblique line** 分開：
+**Pelvic bone** 形狀不規則，有兩個主要部分，由骨髂內側表面的一條** oblique line** 分開：
 
 - 此線上方的** pelvic bone** 代表** false pelvis** 的外側壁，屬於腹腔
 - 此線下方的** pelvic bone** 代表** true pelvis** 的外側壁，包含** pelvic cavity**
@@ -883,275 +726,94 @@ CT掃描顯示病灶位於**肝臟第V和第VI段**（圖4.178）。
 > **臨床重點**：**Pelvic bone** 的骨折，特別是涉及** acetabulum** 或** sacroiliac joint** 的骨折，通常與高能量創傷相關，需要仔細的手術規劃和複雜的骨折固定技術。
 
 
-## Pelvic Bone Components
+## 骨盆骨骼（重點筆記）
 
-Each **pelvic bone** is formed by three elements: the **ilium**, **pubis**, and **ischium**. At birth, these bones are connected by cartilage in the area of the **acetabulum**; later, between 16 and 18 years of age, they fuse into a single bone.
+- 每一側的 **pelvic bone（髖骨）** 由 **ilium、pubis、ischium** 三塊組成；出生時在 **acetabulum** 以軟骨（Y 形軟骨）相連，**16–18 歲**癒合成一塊
 
----
+### 三塊骨的重點
 
-## Ilium
+| 骨 | 部位 | 重點構造 |
+|----|------|---------|
+| **Ilium**（最上方） | 內側面的稜線把它分成上下兩部分：後段是銳利的稜（在薦骨關節面上方），前段是圓鈍的 **arcuate line** | **上部（wing）**：內面是 **iliac fossa**，外面是臀肌面；整個上緣增厚成 **iliac crest**，前端是 **ASIS**、後端是 **PSIS**，靠前方有 tubercle of iliac crest，後方有 iliac tuberosity；ASIS 下方的 **AIIS** 附著 rectus femoris 和 iliofemoral ligament；PIIS 在 greater sciatic notch 上緣。**下部（pelvic part）**：arcuate line 以下，構成真骨盆的壁；內側有 **L 形耳狀面**接薦骨，後方粗糙區附著 SI 韌帶 |
+| **Pubis**（前下方） | Body ＋ 上、下兩支 | Body 在中線形成 **pubic symphysis**；上緣是 **pubic crest**，外側端是 **pubic tubercle**；**superior ramus** 上緣是 **pecten pubis**，下面有 **obturator groove**（obturator canal 的上緣）；inferior ramus 往外下接 ischial ramus |
+| **Ischium**（後下方） | Body ＋ ramus | **Ischial spine** 分隔上方的 greater sciatic notch 和下方的 lesser sciatic notch；**ischial tuberosity**：坐的時候承重，也是 hamstrings 的附著點 |
 
-Of the three components of the pelvic bone, the **ilium** is the most superior in position.
+> **臨床重點**：**Iliac crest**（通常是 posterior iliac crest）位置表淺、容易摸到 → 是**骨髓抽吸／切片**的常用部位（局部麻醉後用切片針穿過皮質骨）。
 
-The ilium is separated into upper and lower parts by a ridge on the medial surface.
+### 薦骨與尾骨
 
-- **Posteriorly**, the ridge is sharp and lies immediately superior to the surface of the bone that articulates with the **sacrum**. This sacral surface has a large **L-shaped facet** for articulating with the sacrum and an expanded, posterior roughened area for the attachment of the strong **ligaments** that support the **sacro-iliac joint**.
+- **Sacrum**：5 節薦椎融合而成的倒三角形
+  - Base 接 **L5**，apex 接尾骨
+  - 兩側有 **L 形耳狀面**接 ilium，後方粗糙區附著 SI 韌帶
+  - 上面：S1 椎體＋兩側翼狀的 **ala**；椎體前緣往前突出 → **promontory**
+  - 前面凹、後面凸
+  - 椎間孔外側的橫突融合在一起 → S1–S4 的前、後枝分別從 **4 對 anterior sacral foramina** 和 **4 對 posterior sacral foramina** 穿出
+  - **Sacral canal** 往下終止在 **sacral hiatus**（caudal epidural 的注射點）
+- **Coccyx**：4 節尾椎融合成的倒三角形；base 有接薦骨的關節面和兩個 **cornua**；只有第一節有小橫突；**沒有椎弓 → 沒有椎管**
 
-- **Anteriorly**, the ridge separating the upper and lower parts of the ilium is rounded and termed the **arcuate line**.
+### 骨盆的關節
 
-> **Clinical重點：骨髓切片檢查 (Bone Marrow Biopsy)**
-> 在某些疾病（如白血病）中，需取得骨髓樣本以評估病程與嚴重程度。**髂骨嵴 (iliac crest)** 因其位置淺近、易於觸摸，常作為骨髓切片檢查的部位。操作方式為：先在皮膚注射局部麻醉劑，再以切割針穿透髂骨嵴的皮質骨，抽取骨髓進行顯微鏡檢查。此方法亦可取得皮質骨樣本，用於評估骨質代謝狀況。
+| 關節 | 類型 | 重點 |
+|------|------|------|
+| **Lumbosacral** | 兩個 facet joints ＋ L5/S1 椎間盤 | 薦骨相對 L5 往後傾 → 椎間盤**前厚後薄**；由 **iliolumbar**（L5 橫突 → ilium）和 lumbosacral（L5 橫突 → sacrum）韌帶加強 |
+| **Sacro-iliac** | **滑液關節**（關節面凹凸不平、互相卡住，限制活動；老年常纖維化甚至骨化） | 把下肢的力量傳到脊椎；三條韌帶：anterior（關節囊增厚）、**interosseous（最大最強，填在兩骨之間的空隙）**、posterior（蓋在 interosseous 上） |
+| **Pubic symphysis** | 軟骨聯合：兩側關節面覆蓋 **hyaline cartilage**，中間由 **fibrocartilage** 相連 | Superior 和 inferior pubic ligaments |
 
----
+> **臨床重點**：SI joint 會退化而疼痛；**HLA-B27 相關的 spondyloarthropathy**（ankylosing spondylitis、psoriatic arthritis、IBD 相關關節炎、reactive arthritis）常以 **sacroiliitis** 表現。（原文把 rheumatoid arthritis 也列進來，但 RA 和 HLA-B27 無關。）
 
-### Ilium — Superior Part (Wing)
+### 骨盆的方向與性別差異
 
-The upper part of the ilium expands to form a flat, fan-shaped "wing," which provides bony support for the lower abdomen, or **false pelvis**. This part of the ilium provides attachment for muscles functionally associated with the **lower limb**.
+- 解剖姿勢下，**恥骨聯合上緣和兩側 ASIS 在同一個冠狀面** → pelvic inlet 朝前傾；恥骨體和 pubic arch 幾乎呈水平、朝向地面
 
-- The **anteromedial surface** of the wing is concave and forms the **iliac fossa**.
-- The **external (gluteal) surface** is marked by lines and roughenings and is related to the gluteal region of the lower limb.
+| | 女性 | 男性 |
+|---|---|---|
+| Pelvic inlet | **圓形**（promontory 較不突出、ala 較寬） | 心形 |
+| Pubic arch 角度 | **80°–85°** | 50°–60° |
+| Ischial spines | 往內突出較少 | 往內突出較多 |
 
-The entire superior margin of the ilium is thickened to form a prominent **iliac crest**, which is the site of attachment for muscles and fascia of the abdomen, back, and lower limb, and terminates:
+## 真骨盆（True Pelvis）
 
-- **Anteriorly** as the **anterior superior iliac spine**
-- **Posteriorly** as the **posterior superior iliac spine**
+- 圓筒狀，有 inlet、wall、outlet；inlet 開放，outlet 由 **pelvic floor** 封住，分隔上方的骨盆腔和下方的會陰
+- **Pelvic inlet（pelvic brim）**：完全由骨和關節圍成 → 後方是 promontory 和 ala → 跨過 SI joint → 沿著 **linea terminalis**（arcuate line → pecten pubis → pubic crest）→ 恥骨聯合
 
-A prominent tubercle, the **tuberculum of the iliac crest**, projects laterally near the anterior end of the crest; the posterior end of the crest thickens to form the **iliac tuberosity**.
+## 骨盆壁
 
-Inferior to the **anterior superior iliac spine**, on the anterior margin of the ilium, is a rounded protuberance called the **anterior inferior iliac spine**. This structure serves as the point of attachment for the **rectus femoris** muscle of the anterior compartment of the thigh and the **iliofemoral ligament** associated with the **hip joint**.
+- 組成：薦骨、尾骨、linea terminalis 以下的髖骨、**兩條韌帶**和**兩條肌肉**
 
-A less prominent **posterior inferior iliac spine** occurs along the posterior border of the sacral surface of the ilium, where the bone angles forward to form the superior margin of the **greater sciatic notch**.
+### 韌帶
 
----
+| 韌帶 | 附著 | 位置 |
+|------|------|------|
+| **Sacrospinous**（較小、三角形） | 尖端接 **ischial spine**，底部接薦骨和尾骨邊緣 | 較深 |
+| **Sacrotuberous**（三角形） | 底部從 PSIS 沿薦骨背外側到尾骨，尖端接 **ischial tuberosity** 內緣 | 較淺 |
 
-### Ilium — Inferior Part (Pelvic Part)
+- 作用：防止薦骨下端往上翹；把坐骨大、小切跡變成兩個孔：
+  - **Greater sciatic foramen**：sacrospinous ligament 和 ischial spine **上方**
+  - **Lesser sciatic foramen**：ischial spine 和 sacrospinous ligament **下方**，夾在兩條韌帶之間
 
-The portion of the ilium lying inferiorly to the **arcuate line** is the **pelvic part of the ilium** and contributes to the wall of the **lesser (true) pelvis**.
+> **臨床重點：骨盆骨折**
+> - 骨盆可以看成好幾個環：三個**骨性環**（pelvic inlet 大環、兩個 obturator foramen）和四個**纖維骨性環**（兩側的坐骨大孔、坐骨小孔）
+> - 骨性環很硬、不容易只斷一處 → **一處骨折時要找第二處**
+> - 併發症：大量出血和大血腫（壓迫膀胱、輸尿管）、**尿道損傷**、腸穿孔、神經損傷
 
-The **arcuate line** forms part of the **linea terminalis** and the **pelvic brim**.
+### 肌肉（起於骨盆內、止於股骨）
 
----
+| 肌肉 | 起點 | 路徑 | 止點 | 神經 | 作用 |
+|------|------|------|------|------|------|
+| **Obturator internus** | Obturator membrane 深面和 obturator foramen 周圍的骨 | 肌腱經 **lesser sciatic foramen** 離開骨盆，在 ischial spine 和 tuberosity 之間轉 90°，經過髖關節後方 | Greater trochanter **內側面** | Nerve to obturator internus（**L5、S1**） | 伸髖時外旋；屈髖時外展 |
+| **Piriformis** | 薦骨前面，anterior sacral foramina 之間 | 經 **greater sciatic foramen** 往外，跨過髖關節後上方 | Greater trochanter 上緣內側 | **S1、S2** 分支 | 同上 |
 
-## Pubis
+- Obturator internus 構成骨盆的**前外側壁**，piriformis 構成**後外側壁**
 
-The anterior and inferior part of the pelvic bone is the **pubis**. It has a body and two **rami**:
+## 骨盆壁的開口
 
-- **Body**: Flattened dorsoventrally; articulates with the body of the opposite pubic bone at the **pubic symphysis**. The body has a rounded **pubic crest** on its superior surface that ends laterally as the prominent **pubic tubercle**.
+| 開口 | 邊界 | 通過構造 |
+|------|------|---------|
+| **Obturator canal** | Obturator foramen 頂端：obturator membrane、obturator 肌、superior pubic ramus | **Obturator n. 和血管** → 大腿內側 |
+| **Greater sciatic foramen**（骨盆到下肢的主要通道） | Greater sciatic notch、sacrotuberous 和 sacrospinous ligaments、ischial spine；被 **piriformis** 分成上下兩部分 | **Piriformis 上方**：superior gluteal n./vessels；**piriformis 下方**：inferior gluteal n./vessels、**sciatic n.**、**pudendal n.**、internal pudendal vessels、posterior femoral cutaneous n.、nerves to obturator internus 和 quadratus femoris |
+| **Lesser sciatic foramen** | Lesser sciatic notch、ischial spine、兩條韌帶 | **Obturator internus 肌腱**（往臀部）；pudendal n. 和 internal pudendal vessels（往會陰） |
 
-- **Superior pubic ramus**: Projects posterolaterally from the body and joins with the ilium and ischium at its base, positioned toward the **acetabulum**. Its sharp superior margin is termed the **pecten pubis (pectineal line)**, which forms part of the **linea terminalis** of the pelvic bone and the **pelvic inlet**. Anteriorly, this line is continuous with the **pubic crest**, also part of the linea terminalis and pelvic inlet. The superior pubic ramus is marked on its inferior surface by the **obturator groove**, which forms the upper margin of the **obturator canal**.
-
-- **Inferior ramus**: Projects laterally and inferiorly to join with the ramus of the **ischium**.
-
----
-
-## Ischium
-
-The **ischium** is the posterior and inferior part of the pelvic bone. It has:
-
-- A large **body** that projects superiorly to join with the ilium and the superior ramus of the pubis.
-- A **ramus** that projects anteriorly to join with the inferior ramus of the pubis.
-
-The posterior margin of the bone is marked by a prominent **ischial spine** that separates the **lesser sciatic notch** (below) from the **greater sciatic notch** (above).
-
-The most prominent feature of the ischium is a large **ischial tuberosity** on the posteroinferior aspect of the bone. This tuberosity is an important site for the attachment of lower limb muscles and for supporting the body when sitting.
-
----
-
-## Sacrum
-
-The **sacrum**, which has the appearance of an inverted triangle, is formed by the fusion of the five **sacral vertebrae**.
-
-- **Base**: Articulates with vertebra **LV**
-- **Apex**: Articulates with the **coccyx**
-
-Each lateral surface of the bone bears a large **L-shaped facet** for articulation with the ilium of the pelvic bone. Posterior to the facet is a large roughened area for the attachment of ligaments that support the **sacro-iliac joint**.
-
-The **superior surface** of the sacrum is characterized by the superior aspect of the body of vertebra **SI** and is flanked on each side by an expanded wing-like transverse process termed the **ala**. The anterior edge of the vertebral body projects forward as the **promontory**.
-
-The **anterior surface** of the sacrum is concave; the **posterior surface** is convex.
-
-Because the transverse processes of adjacent sacral vertebrae fuse lateral to the position of the intervertebral foramina and lateral to the bifurcation of spinal nerves into posterior and anterior rami, the **posterior and anterior rami of spinal nerves S1 to S4** emerge from the sacrum through separate foramina:
-
-- **Four pairs of anterior sacral foramina** (anterior surface) — for anterior rami
-- **Four pairs of posterior sacral foramina** (posterior surface) — for posterior rami
-
-The **sacral canal** is a continuation of the vertebral canal that terminates as the **sacral hiatus**.
-
----
-
-## Coccyx
-
-The small terminal part of the vertebral column is the **coccyx**, which consists of four fused **coccygeal vertebrae** and, like the sacrum, has the shape of an inverted triangle.
-
-- **Base**: Directed superiorly; bears a facet for articulation with the **sacrum** and two **cornua** (horns), one on each side, that project upward to articulate or fuse with similar downward-projecting cornua from the sacrum.
-- Each lateral surface has a small rudimentary **transverse process**, extending from the first coccygeal vertebra.
-- **Vertebral arches are absent** from coccygeal vertebrae; therefore no bony vertebral canal is present in the coccyx.
-
----
-
-## Joints
-
-### Lumbosacral Joints
-
-The sacrum articulates superiorly with the lumbar part of the vertebral column. The **lumbosacral joints** are formed between vertebra **LV** and the **sacrum** and consist of:
-
-- The two **zygapophysial joints**, between adjacent inferior and superior articular processes
-- An **intervertebral disc** that joins the bodies of vertebrae **LV** and **SI**
-
-These joints are similar to those between other vertebrae, with the exception that the sacrum is angled posteriorly on vertebra **LV**. As a result, the **anterior part** of the intervertebral disc is thicker than the **posterior part**.
-
-The lumbosacral joints are reinforced by strong **iliolumbar** and **lumbosacral ligaments** that extend from the expanded transverse processes of vertebra **LV** to the **ilium** and the **sacrum**, respectively.
-
----
-
-### Sacro-iliac Joints
-
-The **sacro-iliac joints** transmit forces from the lower limbs to the vertebral column. They are **synovial joints** between the **L-shaped articular facets** on the lateral surfaces of the sacrum and similar facets on the iliac parts of the pelvic bones. The joint surfaces have an irregular contour and interlock to resist movement. The joints often become fibrous with age and may become completely ossified.
-
-Each sacro-iliac joint is stabilized by three ligaments:
-
-- **Anterior sacro-iliac ligament**: A thickening of the fibrous membrane of the joint capsule; runs anteriorly and inferiorly to the joint.
-- **Interosseous sacro-iliac ligament**: The largest, strongest of the three; positioned immediately posterosuperior to the joint; attaches to adjacent expansive roughened areas on the ilium and sacrum, filling the gap between the two bones.
-- **Posterior sacro-iliac ligament**: Covers the interosseous sacro-iliac ligament.
-
-> **臨床重點：Sacro-iliac Joint 常見問題**
-> Sacro-iliac joints 兼具纖維性與滑膜性成分，與許多承重關節相同，可能發生退化性變化並導致疼痛。此外，與 MHC antigen HLA-B27 相關的疾病（如類風濕性關節炎、乾癬、發炎性腸道疾病）可在這些關節中產生特定的發炎性變化。
-
----
-
-### Pubic Symphysis
-
-The **pubic symphysis** lies anteriorly between the adjacent surfaces of the pubic bones. Each of the joint's surfaces is covered by **hyaline cartilage** and is linked across the midline to adjacent surfaces by **fibrocartilage**. The joint is surrounded by interwoven layers of collagen fibers.
-
-The two major ligaments associated with it are:
-
-- **Superior pubic ligament**: Located above the joint
-- **Inferior pubic ligament**: Located below the joint
-
----
-
-## Orientation of the Pelvis
-
-In the **anatomical position**, the pelvis is oriented so that the front edge of the top of the pubic symphysis and the **anterior superior iliac spines** lie in the same vertical plane. As a consequence:
-
-- The **pelvic inlet** is tilted to face anteriorly
-- The bodies of the pubic bones and the pubic arch are positioned in a nearly horizontal plane facing the ground
-
----
-
-## Differences Between Men and Women
-
-The pelvises of women and men differ in a number of ways, many of which relate to passage of a baby through a woman's pelvic cavity during childbirth:
-
-- **Pelvic inlet**: Circular in women vs. heart-shaped in men (the more circular shape is partly caused by the less distinct promontory and broader alae in women)
-- **Pubic arch angle**: Larger in women (80°–85°) than in men (50°–60°)
-- **Ischial spines**: Generally do not project as far medially in women as they do in men
-
----
-
-## True Pelvis
-
-The **true pelvis** is cylindrical and has an **inlet**, a **wall**, and an **outlet**. The inlet is open, whereas the **pelvic floor** closes the outlet and separates the pelvic cavity (above) from the perineum (below).
-
-### Pelvic Inlet
-
-The **pelvic inlet** is the circular opening between the abdominal cavity and the pelvic cavity through which structures traverse between the abdomen and pelvic cavity. It is completely surrounded by bones and joints:
-
-- **Posterior margin**: Formed by the **promontory** of the sacrum (midline) and the **alae** of the sacrum (on either side)
-- The margin then crosses the **sacro-iliac joint** and continues along the **linea terminalis** (arcuate line, **pecten pubis**, **pubic crest**) to the **pubic symphysis**
-
----
-
-## Pelvic Wall
-
-The walls of the pelvic cavity consist of the **sacrum**, **coccyx**, pelvic bones inferior to the **linea terminalis**, two ligaments, and two muscles.
-
-### Ligaments of the Pelvic Wall
-
-The **sacrospinous** and **sacrotuberous ligaments** are major components of the lateral pelvic walls that help define the apertures between the pelvic cavity and adjacent regions:
-
-- **Sacrospinous ligament**: The smaller of the two; triangular; apex attached to the **ischial spine**; base attached to related margins of the **sacrum** and **coccyx**.
-- **Sacrotuberous ligament**: Triangular and superficial to the sacrospinous ligament; base extends from the **posterior superior iliac spine** of the pelvic bone, along the dorsal and lateral margin of the sacrum, and onto the dorsolateral surface of the **coccyx**; apex attached to the medial margin of the **ischial tuberosity**.
-
-These ligaments stabilize the sacrum by resisting upward tilting of the inferior aspect of the sacrum. They also convert the greater and lesser sciatic notches of the pelvic bone into foramina:
-
-- **Greater sciatic foramen**: Superior to the sacrospinous ligament and ischial spine
-- **Lesser sciatic foramen**: Inferior to the ischial spine and sacrospinous ligament, between the sacrospinous and sacrotuberous ligaments
-
-> **臨床重點：骨盆骨折 (Pelvic Fracture)**
-> 骨盆可視為一系列解剖學環結構造。共有三個骨性環結（major bony pelvic ring 形成 pelvic inlet，兩個較小的 obturator foramina）和四個纖維骨性環結（greater and lesser sciatic foramina）。
-> 骨性環結（如 pelvic inlet 和 obturator foramina）屬於脆性環結，臨床上若在一側發現骨折，必須懷疑對側也存在骨折。
-> 骨盆骨折可能造成大量出血，形成巨大血腫，壓迫膀胱和輸尿管等器官。此外，可能導致尿道損傷、腸道破裂及神經損傷。
-
----
-
-### Muscles of the Pelvic Wall
-
-Two muscles — the **obturator internus** and the **piriformis** — contribute to the lateral walls of the pelvic cavity. These muscles originate in the pelvic cavity but attach peripherally to the **femur**.
-
-#### Obturator Internus
-
-The **obturator internus** is a flat, fan-shaped muscle that originates from the deep surface of the **obturator membrane** and from associated regions of the pelvic bone surrounding the **obturator foramen**.
-
-The muscle fibers converge to form a tendon that:
-
-1. Leaves the pelvic cavity through the **lesser sciatic foramen**
-2. Makes a 90° bend around the ischium between the **ischial spine** and **ischial tuberosity**
-3. Passes posterior to the **hip joint**
-4. Inserts on the **medial surface of the greater trochanter of the femur**
-
-The obturator internus forms a large part of the **anterolateral wall** of the pelvic cavity.
-
-| Muscle | Origin | Insertion | Innervation | Function |
-|---|---|---|---|---|
-| **Obturator internus** | Anterolateral wall of true pelvis (deep surface of obturator membrane and surrounding bone) | Medial surface of greater trochanter of femur | Nerve to obturator internus (L5, S1) | Lateral rotation of extended hip joint; abduction of flexed hip |
-
-#### Piriformis
-
-The **piriformis** is triangular and originates in the bridges of bone between the four **anterior sacral foramina**. It passes laterally through the **greater sciatic foramen**, crosses the posterosuperior aspect of the **hip joint**, and inserts on the **greater trochanter of the femur** above the insertion of the obturator internus.
-
-A large part of the **posterolateral wall** of the pelvic cavity is formed by the piriformis. This muscle separates the **greater sciatic foramen** into two regions (one above, one below), through which vessels and nerves pass between the pelvic cavity and the gluteal region.
-
-| Muscle | Origin | Insertion | Innervation | Function |
-|---|---|---|---|---|
-| **Piriformis** | Anterior surface of sacrum between anterior sacral foramina | Medial side of superior border of greater trochanter of femur | Branches from S1 and S2 | Lateral rotation of extended hip joint; abduction of flexed hip |
-
-
----
-
-## Pelvis and Perineum
-
----
-
-## Apertures in the Pelvic Wall（骨盆腔壁的開口）
-
-Each lateral pelvic wall has three major apertures through which structures pass between the pelvic cavity and other regions:
-
-- **obturator canal（閉孔管）**
-- **greater sciatic foramen（坐骨大孔）**
-- **lesser sciatic foramen（坐骨小孔）**
-
-### Obturator Canal（閉孔管）
-
-At the top of the **obturator foramen** is the **obturator canal**, which is bordered by the **obturator membrane**, the associated **obturator muscles**, and the **superior pubic ramus**（圖 5.31）。**Obturator nerve** and vessels pass from the pelvic cavity to the thigh through this canal.
-
-### Greater Sciatic Foramen（坐骨大孔）
-
-The **greater sciatic foramen** is a major route of communication between the pelvic cavity and the lower limb（圖 5.31）。It is formed by the **greater sciatic notch** in the pelvic bone, the **sacrotuberous** and the **sacrospinous ligaments**, and the **spine of the ischium**。
-
-The **piriformis muscle** passes through the greater sciatic foramen, dividing it into two parts:
-
-- The **superior gluteal nerves and vessels** pass through the foramen **above** the piriformis.
-- Passing through the foramen **below** the piriformis are the **inferior gluteal nerves and vessels**, the **sciatic nerve**, the **pudendal nerve**, the **internal pudendal vessels**, the **posterior femoral cutaneous nerves**, and the **nerves to the obturator internus and quadratus femoris muscles**.
-
-### Lesser Sciatic Foramen（坐骨小孔）
-
-The **lesser sciatic foramen** is formed by the **lesser sciatic notch** of the pelvic bone, the **ischial spine**, the **sacrospinous ligament**, and the **sacrotuberous ligament**（圖 5.31）。
-
-The tendon of the **obturator internus muscle** passes through this foramen to enter the gluteal region of the lower limb.
-
-> **Clinical Point（臨床重點）：**
-> Because the lesser sciatic foramen is positioned below the attachment of the pelvic floor, it acts as a route of communication between the perineum and the gluteal region. The **pudendal nerve** and **internal pudendal vessels** pass between the pelvic cavity (above the pelvic floor) and the perineum (below the pelvic floor), by first passing out of the pelvic cavity through the greater sciatic foramen and then looping around the ischial spine and sacrospinous ligament to pass through the lesser sciatic foramen to enter the perineum.
+> **臨床重點**：Lesser sciatic foramen 在骨盆底附著處的**下方** → 是會陰和臀部之間的通道。**Pudendal n.** 和 internal pudendal vessels 先從 greater sciatic foramen 出骨盆，繞過 **ischial spine／sacrospinous ligament**，再從 lesser sciatic foramen 進入會陰 → **pudendal nerve block** 就是在 **ischial spine** 附近注射。
 
 ---
 
@@ -1189,429 +851,237 @@ The area enclosed by the boundaries of the pelvic outlet and below the pelvic fl
 
 ---
 
-## Pelvic Floor（骨盆腔底）
+## 骨盆底（重點筆記）
 
-The pelvic floor is formed by the **pelvic diaphragm** and, in the anterior midline, the **perineal membrane** and the muscles in the **deep perineal pouch**。The **pelvic diaphragm** is formed by the **levator ani** and the **coccygeus muscles** from both sides. The pelvic floor separates the pelvic cavity, above, from the perineum, below.
+- 組成：**pelvic diaphragm**（levator ani ＋ coccygeus）＋前方中線的 **perineal membrane** 和 deep perineal pouch 的肌肉
+- 分隔上方的骨盆腔和下方的會陰
+- Pelvic diaphragm 是碗（漏斗）狀，附著在骨盆壁的位置剛好在**坐骨大孔和坐骨小孔之間**：
+  - **Greater sciatic foramen 在骨盆底上方** → 骨盆腔 ↔ 臀部
+  - **Lesser sciatic foramen 在骨盆底下方** → 臀部 ↔ 會陰
 
-### The Pelvic Diaphragm（骨盆橫膈）
+### Levator ani
 
-The **pelvic diaphragm** is the muscular part of the pelvic floor. Shaped like a bowl or funnel and attached superiorly to the pelvic walls, it consists of the **levator ani** and the **coccygeus muscles**（圖 5.34 及 Table 5.2）。
+- 起點沿著骨盆壁繞一圈：**恥骨體後面** → obturator internus 筋膜上的 **tendinous arch** → **ischial spine**
+- 往內下匯合：女性在陰道後方、兩性都在肛門周圍；肛門後方形成 **anococcygeal ligament** 接到尾骨
+- 前方留一個 U 形缺口 → **urogenital hiatus**（尿道、女性的陰道從這裡穿過）
 
-The pelvic diaphragm's circular line of attachment to the cylindrical pelvic wall passes, on each side, between the **greater sciatic foramen** and the **lesser sciatic foramen**。Thus:
+| 部分 | 起點 | 重點 |
+|------|------|------|
+| **Pubococcygeus** | 恥骨體 | 往後到尾骨；依中線器官再分 puboprostaticus（levator prostatae）、pubovaginalis、puboanalis |
+| **Puborectalis** | 恥骨 | 在肛門直腸交界處形成 **U 形吊帶** → 維持 **anorectal angle（perineal flexure）** → 保持禁便 |
+| **Iliococcygeus** | Obturator internus 筋膜（tendinous arch） | 在中線形成從肛門到尾骨的 raphe |
 
-- The **greater sciatic foramen** is situated **above** the level of the pelvic floor and is a route of communication between the pelvic cavity and the gluteal region of the lower limb.
-- The **lesser sciatic foramen** is situated **below** the pelvic floor, providing a route of communication between the gluteal region of the lower limb and the perineum.
+### Pelvic diaphragm 肌肉表
 
----
+| 肌肉 | 神經 | 作用 |
+|------|------|------|
+| **Levator ani** | **S4 前枝**直接分支、pudendal n. 的 inferior rectal branch（S2–S4） | 支撐骨盆器官；維持直腸和肛管的角度；加強 external anal sphincter；女性也有陰道括約的作用 |
+| **Coccygeus** | **S3–S4 前枝** | 蓋在 sacrospinous ligament 上，完成骨盆底後部；排便後把尾骨往前拉 |
 
-### Levator Ani（提肛肌）
+> **臨床重點：排便機轉**
+> - 關閉聲門固定橫膈，腹壁肌肉收縮 → 腹內壓上升
+> - **Puborectalis 放鬆** → anorectal angle 從約 **90°** 打開到 **130°–140°**；內、外括約肌也放鬆
+> - 直腸環狀肌收縮推送糞便；骨盆底稍微下降，**ischio-anal fossa** 的脂肪讓肛管有移動和擴張的空間
+> - 排完後，直腸縱走肌和 levator ani 把肛管拉回原位
 
-The two **levator ani muscles** originate from each side of the pelvic wall, course medially and inferiorly, and join together in the midline. The attachment to the pelvic wall follows the circular contour of the wall and includes:
+## 會陰膜與深會陰囊
 
-- the **posterior aspect of the body of the pubic bone**
-- a linear thickening called the **tendinous arch**（腱弓），in the fascia covering the **obturator internus muscle**
-- the **spine of the ischium**
+- **Perineal membrane**：附著在 **pubic arch** 的三角形厚筋膜，呈水平、後緣游離；前方和 inferior pubic ligament 之間有小空隙
+- 上方是 **deep perineal pouch**：上面沒有明確的筋膜隔開 → 和 urogenital hiatus 一起構成骨盆底的一部分，支撐泌尿生殖器官
+- 外生殖器的根部和相關肌肉附著在 perineal membrane 和 pubic arch 上
+- 尿道垂直穿過 perineal membrane；女性的陰道在尿道後方穿過
 
-At the midline, the muscles blend together posterior to the **vagina** in women and around the **anal aperture** in both sexes. Posterior to the anal aperture, the muscles come together as a ligament or raphe called the **anococcygeal ligament**（肛尾韌帶）and attaches to the **coccyx**。
+| 深會陰囊肌肉 | 位置 | 作用 |
+|-------------|------|------|
+| **External urethral sphincter** | 包住**膜部尿道** | 隨意控制的尿道括約肌；排尿時放鬆 |
+| **Deep transverse perineal** | Ischial ramus → perineal body | 固定 perineal body |
+| **Compressor urethrae**（女性） | Ischiopubic ramus → 在尿道前方左右會合 | 輔助尿道括約 |
+| **Sphincter urethrovaginalis**（女性） | Perineal body → 繞過陰道兩側 → 尿道前方 | 輔助尿道括約，也可能幫助閉合陰道 |
 
-Anteriorly, the muscles are separated by a U-shaped defect or gap termed the **urogenital hiatus**（泌尿生殖裂孔）。The margins of this hiatus merge with the walls of the associated viscera and with muscles in the deep perineal pouch below. The hiatus allows the **urethra**（in both men and women），and the **vagina**（in women），to pass through the pelvic diaphragm.
+- 神經全部是 **pudendal n. 的 perineal branches（S2–S4）**
 
-The levator ani muscles are divided into at least three collections of muscle fibers, based on site of origin and relationship to viscera in the midline: the **pubococcygeus**, the **puborectalis**, and the **iliococcygeus muscles**.
+## 會陰體（Perineal body）
 
-- The **pubococcygeus** originates from the body of the pubis and courses posteriorly to attach along the midline as far back as the coccyx. This part of the muscle is further subdivided on the basis of association with structures in the midline into the **puboprostaticus**（levator prostatae），the **pubovaginalis**，and the **puboanalis muscles**.
-- A second major collection of muscle fibers, the **puborectalis portion** of the levator ani muscles, originates, in association with the pubococcygeus muscle, from the pubis and passes inferiorly on each side to form a sling around the terminal part of the gastrointestinal tract. This muscular sling maintains an angle or flexure, called the **perineal flexure**（會陰彎曲），at the anorectal junction. This angle functions as part of the mechanism that keeps the end of the gastrointestinal system closed.
-- The final part of the levator ani muscle is the **iliococcygeus**。This part of the muscle originates from the fascia that covers the **obturator internus muscle**。It joins the same muscle on the other side in the midline to form a ligament or raphe that extends from the anal aperture to the coccyx.
+- 位於中線、perineal membrane 後緣的結締組織結，界線不清楚但很重要；urogenital hiatus 的後端也接到這裡
+- 附著的肌肉：deep／superficial transverse perineal、**external anal sphincter**、**bulbospongiosus**、女性的 sphincter urethrovaginalis、levator ani
 
-The levator ani muscles help support the pelvic viscera and maintain closure of the rectum and vagina. They are innervated directly by branches from the **anterior ramus of S4** and by branches of the **pudendal nerve**（S2 to S4）。
-
----
-
-### Coccygeus（尾骨肌）
-
-The two **coccygeus muscles**，one on each side, are triangular and overlie the **sacrospinous ligaments**；together they complete the posterior part of the pelvic diaphragm（圖 5.34 及 Table 5.2）。They are attached, by their apices, to the tips of the **ischial spines** and, by their bases, to the lateral margins of the **coccyx** and adjacent margins of the **sacrum**。
-
-These coccygeus muscles are innervated by branches from the **anterior rami of S3 and S4** and participate in supporting the posterior aspect of the pelvic floor.
-
-#### Table 5.2 — Muscles of the Pelvic Diaphragm
-
-| Muscle | Origin | Insertion | Innervation | Function |
-|--------|---------|-----------|-------------|----------|
-| **Levator ani** | In a line around the pelvic wall beginning on the posterior aspect of the pubic bone and extending across the obturator internus muscle as a tendinous arch（thickening of the obturator internus fascia）to the ischial spine | The anterior part is attached to the superior surface of the perineal membrane；the posterior part meets its partner on the other side at the perineal body, around the anal canal, and along the anococcygeal ligament | Branches direct from the anterior ramus of S4, and by the inferior rectal branch of the pudendal nerve（S2 to S4） | Contributes to the formation of the pelvic floor, which supports the pelvic viscera；maintains an angle between the rectum and anal canal；reinforces the external anal sphincter and, in women, functions as a vaginal sphincter |
-| **Coccygeus** | Ischial spine and pelvic surface of the sacrospinous ligament | Lateral margin of coccyx and related border of sacrum | Branches from the anterior rami of S3 and S4 | Contributes to the formation of the pelvic floor, which supports the pelvic viscera；pulls coccyx forward after defecation |
-
-> **Clinical Point（臨床重點）：**
-> **Defecation（排便）**
-> At the beginning of defecation, closure of the larynx stabilizes the diaphragm and intraabdominal pressure is increased by contraction of abdominal wall muscles. As defecation proceeds, the **puborectalis muscle** surrounding the anorectal junction relaxes, which straightens the anorectal angle. Both the internal and the external anal sphincters also relax to allow feces to move through the anal canal. Normally, the puborectal sling maintains an angle of about **90°** between the rectum and the anal canal and acts as a "pinch valve" to prevent defecation. When the puborectalis muscle relaxes, the anorectal angle increases to about **130° to 140°**。
->
-> The fatty tissue of the **ischio-anal fossa**（坐骨直腸窩）allows for changes in the position and size of the anal canal and anus during defecation. During evacuation, the anorectal junction moves down and back and the pelvic floor usually descends slightly.
->
-> During defecation, the circular muscles of the rectal wall undergo a wave of contraction to push feces toward the anus. As feces emerge from the anus, the longitudinal muscles of the rectum and levator ani bring the anal canal back up, the feces are expelled, and the anus and rectum return to their normal positions.
-
----
-
-## The Perineal Membrane and Deep Perineal Pouch（會陰膜與深層會陰腔）
-
-The **perineal membrane** is a thick fascial, triangular structure attached to the bony framework of the **pubic arch**（圖 5.35A）。It is oriented in the horizontal plane and has a free posterior margin. Anteriorly, there is a small gap between the membrane and the **inferior pubic ligament**（a ligament associated with the pubic symphysis）。
-
-The perineal membrane is related above to a thin space called the **deep perineal pouch**（深層會陰腔）（deep perineal space）（圖 5.35B），which contains a layer of skeletal muscle and various neurovascular elements.
-
-The deep perineal pouch is open above and is not separated from more superior structures by a distinct layer of fascia. The parts of the perineal membrane and structures in the deep perineal pouch, enclosed by the **urogenital hiatus** above, therefore contribute to the pelvic floor and support elements of the urogenital system in the pelvic cavity.
-
-The perineal membrane and adjacent pubic arch provide attachment for the roots of the external genitalia and the muscles associated with them.
-
-The **urethra** penetrates vertically through a circular hiatus in the perineal membrane as it passes from the pelvic cavity, above, to the perineum, below. In women, the **vagina** also passes through a hiatus in the perineal membrane just posterior to the urethral hiatus.
-
-Within the deep perineal pouch, a sheet of skeletal muscle functions as a sphincter, mainly for the urethra, and as a stabilizer of the posterior edge of the perineal membrane（圖 5.36 及 Table 5.3）。
-
-- **Anteriorly**, a group of muscle fibers surround the urethra and collectively form the **external urethral sphincter**（尿道外括約肌）。
-- **Two additional groups of muscle fibers** are associated with the urethra and vagina in women:
- - One group forms the **sphincter urethrovaginalis**（尿道陰道括約肌），which surrounds the urethra and vagina as a unit.
- - The second group forms the **compressor urethrae**（尿道壓迫肌），on each side，which originate from the **ischiopubic rami** and meet anterior to the urethra. Together with the external urethral sphincter, the sphincter urethrovaginalis and compressor urethrae facilitate closing of the urethra.
-- In both men and women, a **deep transverse perineal muscle** on each side parallels the free margin of the perineal membrane and joins with its partner at the midline. These muscles are thought to stabilize the position of the **perineal body**（會陰體）。
-
-#### Table 5.3 — Muscles Within the Deep Perineal Pouch
-
-| Muscle | Origin | Insertion | Innervation | Function |
-|--------|---------|-----------|-------------|----------|
-| **External urethral sphincter** | From the inferior ramus of the pubis on each side and adjacent walls of the deep perineal pouch | Surrounds membranous part of urethra | Perineal branches of the pudendal nerve（S2 to S4） | Compresses the membranous urethra；relaxes during micturition |
-| **Deep transverse perineal** | Medial aspect of ischial ramus | Perineal body | Perineal branches of the pudendal nerve（S2 to S4） | Stabilizes the position of the perineal body |
-| **Compressor urethrae**（women only） | Ischiopubic ramus on each side | Blends with partner on other side anterior to the urethra | Perineal branches of the pudendal nerve（S2 to S4） | Functions as an accessory sphincter of the urethra |
-| **Sphincter urethrovaginalis**（women only） | Perineal body | Passes forward lateral to the vagina to blend with partner on other side anterior to the urethra | Perineal branches of the pudendal nerve（S2 to S4） | Functions as an accessory sphincter of the urethra（also may facilitate closing the vagina） |
+> **臨床重點：Episiotomy**
+> - 生產時會陰體可能被撐開撕裂；episiotomy 是在會陰做切口，讓胎頭通過
+> - **Median**：直接切過 perineal body；**mediolateral**：從中線斜 45°
+> - 以前認為可以減少會陰創傷和產後骨盆底功能障礙，但目前證據**不支持常規施行**
 
 ---
 
-## Perineal Body（會陰體）
+## 骨盆內臟
 
-The **perineal body** is an ill-defined but important connective tissue structure into which muscles of the pelvic floor and the perineum attach（圖 5.37）。It is positioned in the midline along the posterior border of the perineal membrane, to which it attaches. The posterior end of the **urogenital hiatus** in the levator ani muscles is also connected to it.
+- 包括腸胃道、泌尿道、生殖系統的骨盆部分；從前到後排在中線，神經血管從骨盆側壁往內分支供應
 
-The deep transverse perineal muscles intersect at the perineal body；in women, the **sphincter urethrovaginalis** also attaches to the perineal body. Other muscles that connect to the perineal body include the **external anal sphincter**, the **superficial transverse perineal muscles**, and the **bulbospongiosus muscles** of the perineum.
+## 直腸
 
-> **Clinical Point（臨床重點）：**
-> **Episiotomy（會陰切開術）**
-> During childbirth the perineal body may be stretched and torn. Traditionally it was felt that if a perineal tear is likely, the obstetrician may proceed with an **episiotomy**. This is a procedure in which an incision is made in the perineal body to allow the head of the fetus to pass through the vagina. There are two types of episiotomies:
->
-> - A **median episiotomy** cuts through the perineal body.
-> - A **mediolateral episiotomy** is an incision 45° from the midline.
->
-> The maternal benefits of this procedure have been thought to be less traumatic to the perineum and to result in decreased pelvic floor dysfunction after childbirth. However, more recent evidence suggests that an episiotomy should **not be performed routinely**. Review of data has failed to show a decrease in pelvic floor damage with routine use of episiotomies.
+- 上端約在 **S3** 接乙狀結腸；下端穿過骨盆底接**肛管**
+- 是骨盆內臟最後方的器官，貼著**薦骨的凹面**
+- Puborectalis 把肛門直腸交界處往前拉（**perineal flexure**）→ 肛管穿過骨盆底時往**後下**走
+- 三個側彎：上、下彎向**右**，中間彎向**左**（對應 transverse rectal folds）；下段膨大成 **rectal ampulla**
+- 和結腸不同：**沒有 taeniae coli、omental appendices、haustra**
 
----
+## 肛管
 
-## Viscera（內臟）
+- 從 rectal ampulla 末端（骨盆底處變窄）到**肛門**；全長被內、外括約肌包住，平常保持閉合
 
-The **pelvic viscera** include parts of the gastrointestinal system, the urinary system, and the reproductive system.
+| 區段 | 內襯 | 構造 |
+|------|------|------|
+| 上段 | 類似直腸的黏膜（柱狀上皮） | **Anal columns**（縱向皺褶），下端由 **anal valves** 相連，瓣膜上方是 **anal sinuses** |
+| — | **Pectinate（dentate）line**：anal valves 圍成的一圈，約是胎兒 anal membrane 的位置 | — |
+| 中段 | **Anal pecten**：非角化複層鱗狀上皮 | 下界是 **anocutaneous（white）line** |
+| 下段 | 真正的皮膚，和肛門周圍皮膚連續 | — |
 
-The viscera are arranged in the midline, from front to back；the neurovascular supply is through branches that pass medially from vessels and nerves associated with the pelvic walls.
+| 括約肌 | 性質 | 神經 |
+|--------|------|------|
+| **Internal anal sphincter** | 直腸環狀**平滑肌**增厚 → 不隨意 | **自主神經**：交感維持收縮，副交感（pelvic splanchnic nn., S2–S4）讓它放鬆 |
+| **External anal sphincter** | **骨骼肌** → 隨意控制；分 subcutaneous、superficial、deep 三部分，上方和 puborectalis 融合 | Pudendal n. 的 **inferior rectal branch（S2–S4）**＋S4 前枝 |
+| **Puborectalis** | 骨骼肌 | S4 前枝 |
 
----
+> **更正**：原文把 internal anal sphincter 寫成由 pudendal n. 支配；內括約肌是平滑肌，由自主神經支配，pudendal n. 支配的是外括約肌。
 
-## Gastrointestinal System（胃腸系統）
+> **記憶點：Pectinate line 上下的差異**
+> - **上方**：內胚層來源；superior rectal a.（IMA）；靜脈回流到**門脈系統**；淋巴到 internal iliac／inferior mesenteric nodes；**內臟感覺 → 痛覺不明顯**（internal hemorrhoids 通常不痛）
+> - **下方**：外胚層來源；inferior rectal a.（internal pudendal）；靜脈回流到**體循環**；淋巴到 **superficial inguinal nodes**；**pudendal n. 體感覺 → 很痛**（external hemorrhoids、肛裂會痛）
 
-Pelvic parts of the gastrointestinal system consist mainly of the **rectum** and the **anal canal**, although the terminal part of the **sigmoid colon** is also in the pelvic cavity（圖 5.38）。
+### 直腸與肛管的臨床
 
-### Rectum（直腸）
+- **Digital rectal examination（DRE）**：可以摸肛門黏膜的腫塊；女性可以隔著直腸前壁摸到陰道後壁和子宮頸；男性可以評估**攝護腺**結節。之後常接著做 proctoscopy／colonoscopy；經直腸超音波可評估婦科構造或在攝護腺切片前使用
+- **大腸直腸癌**：常見且致命；多從良性**息肉**惡性變化而來
+  - 預後取決於**穿透腸壁的深度**、**有沒有淋巴轉移**、**有沒有遠端轉移**
+  - 骨盆內的腫瘤可能侵犯子宮或膀胱 → 需要超音波、CT、MRI 精確分期
 
-The **rectum** is continuous:
+## 陰道（與直腸的關係）
 
-- **Above**, with the **sigmoid colon** at about the level of vertebra **SIII**
-- **Below**, with the **anal canal** as this structure penetrates the pelvic floor and passes through the perineum to end as the **anus**
+- 從前庭延伸到子宮的纖維肌肉管；後壁和直腸、肛管之間隔著 **rectovaginal septum**
+- 陰道開口在前庭，周圍是 deep perineal pouch 和 perineal membrane；**尿道開口在前、陰道開口在後**（導尿和檢查時要分清楚）
 
-The rectum, the most posterior element of the pelvic viscera, is immediately anterior to, and follows the concave contour of the **sacrum**.
-
-The anorectal junction is pulled forward（**perineal flexure**）by the action of the **puborectalis part** of the levator ani muscle, so the anal canal moves in a posterior direction as it passes inferiorly through the pelvic floor.
-
-In addition to conforming to the general curvature of the sacrum in the anteroposterior plane, the rectum has three lateral curvatures: the upper and lower curvatures to the right and the middle curvature to the left. The lower part of the rectum is expanded to form the **rectal ampulla**（直腸壺腹）。
-
-Finally, unlike the colon, the rectum lacks distinct **taeniae coli muscles**, **omental appendices**, and **sacculations**（haustra of the colon）。
-
-### Anal Canal（肛管）
-
-The **anal canal** begins at the terminal end of the rectal ampulla where it narrows at the pelvic floor. It terminates as the **anus** after passing through the perineum. As it passes through the pelvic floor, the anal canal is surrounded along its entire length by the **internal** and **external anal sphincters**, which normally keep it closed.
-
-The lining of the anal canal bears a number of characteristic structural features that reflect the approximate position of the **anococcygeal membrane** in the fetus（which closes the terminal end of the developing gastrointestinal system in the fetus）and the transition from gastrointestinal mucosa to skin in the adult（圖 5.38B）:
-
-- The **upper part** of the anal canal is lined by mucosa similar to that lining the rectum and is distinguished by a number of longitudinally oriented folds known as **anal columns**（肛柱）。
-- The **middle part** of the anal canal is lined by smooth, pale tissue called the **anal pecten**（肛梳），which is bounded above by the **pectinate line**（齒狀線）and below by the **anocutaneous line**（肛皮線）。
-- The **lower part** of the anal canal is lined by skin continuous with the skin surrounding the anus.
-
-The **internal anal sphincter**（肛門內括約肌）is a thickening of the circular smooth muscle of the rectal wall and is therefore involuntary. The **external anal sphincter**（肛門外括約肌）is a cylinder of skeletal muscle that surrounds the internal anal sphincter and is under voluntary control. The external anal sphincter is described as having three parts: **subcutaneous**, **superficial**, and **deep** parts, which blend with each other and with the **puborectalis muscle** superiorly.
-
-> **Clinical Point（臨床重點）：**
-> The **internal anal sphincter** is innervated by the **inferior rectal branch of the pudendal nerve**（S2–S4），and its relaxation is mediated by **parasympathetic**（S2–S4）input from the **pelvic splanchnic nerves**. The **external anal sphincter** is innervated by the **inferior rectal branch of the pudendal nerve**（S2–S4）and by the **branch from the anterior ramus of S4**。The **puborectalis muscle** is innervated by the branch from the **anterior ramus of S4**。
-
-
-## Anal Canal
-
-### Anal Columns, Anal Valves, and Pectinate Line
-
-The **anal columns** are longitudinal folds of mucosa in the upper anal canal. They are united inferiorly by crescentic folds called **anal valves**. Superior to each valve lies a depression termed the **anal sinus**. The anal valves together form a circle around the anal canal at a location known as the **pectinate line**, which marks the approximate position of the anal membrane in the fetus.
-
-### Anal Pecten and Anocutaneous Line
-
-Inferior to the pectinate line is a transition zone known as the **anal pecten** (anal transition zone), which is lined by nonkeratinized stratified squamous epithelium. The anal pecten ends inferiorly at the **anocutaneous line** (also called the "white line"), or where the lining of the anal canal becomes true skin.
-
-Given the position of the colon and rectum in the abdominopelvic cavity and its proximity to other organs, it is extremely important to accurately stage colorectal tumors: a tumor in the pelvis, for example, could invade the uterus or bladder.
-
-> **臨床重點**：評估腫瘤是否發生擴散可能需要超聲波掃描、電腦斷層（CT）和磁振造影（MRI）。
+> **臨床重點**：女性尿道短（約 **4 cm**）→ 比男性更容易得膀胱炎。
 
 ---
 
-## Rectum and Anal Canal — Clinical Correlations
+## 泌尿系統：骨盆部分（重點筆記）
 
-### Digital Rectal Examination (DRE)
+- 包括輸尿管末段、膀胱、尿道近端
 
-A **digital rectal examination (DRE)** is performed by placing the gloved and lubricated index finger into the rectum through the anus. The anal mucosa can be palpated for abnormal masses, and in women, the posterior wall of the vagina and the cervix can be palpated. In men, the prostate can be evaluated for any extraneous nodules or masses.
+### 骨盆段輸尿管
 
-In many instances the digital rectal examination may be followed by proctoscopy or colonoscopy. An ultrasound probe may be placed into the rectum to assess the gynecological structures in females and the prostate in the male before performing a prostatic biopsy.
+- 在 **common iliac a. 分叉處前方**跨過骨盆入口 → 沿骨盆側壁和骨盆底往下 → 接到膀胱底
+- 在骨盆內被跨越：
+  - 男性：**ductus deferens** 從上方跨過
+  - 女性：**uterine a.** 從上方跨過（"**water under the bridge**"）
 
-> **臨床重點**：直腸指檢是快速篩查骨盆腔腫瘤的重要工具，臨床上常作為 Proctoscopy 或 Colonoscopy 的前導檢查。
+> **臨床重點**：子宮切除術或直腸癌手術時，輸尿管在 uterine a. 下方、子宮頸外側約 2 cm 處最容易被誤紮或誤切 → 術中一定要辨認並保護。
 
----
+### 膀胱
 
-### Carcinoma of the Colon and Rectum
+- **骨盆內臟最前方**的器官；空的時候完全在骨盆內，脹滿時往上延伸進腹腔
+- 空膀胱呈倒下的三面錐體：
 
-**Carcinoma of the colon and rectum (colorectum)** is a common and often lethal disease. Recent advances in surgery, radiotherapy, and chemotherapy have only slightly improved 5-year survival rates.
+| 部位 | 重點 |
+|------|------|
+| **Apex** | 朝向恥骨聯合上緣；**median umbilical ligament**（urachus 遺跡）從這裡沿前腹壁往上到肚臍 |
+| **Base**（後下方，倒三角形） | 上方兩角有**輸尿管**進入，下角接**尿道**；內面的平滑三角區 = **trigone** |
+| **Inferolateral surfaces** | 夾在 levator ani 和 obturator internus 之間 |
+| **Superior surface** | 空的時候稍微隆起，脹滿時往上鼓起 |
+| **Neck** | 尿道起點，最低、**最固定**的部分；由纖維肌束固定到恥骨後下方：女性叫 **pubovesical ligaments**，男性叫 **puboprostatic ligaments**（和攝護腺包膜融合） |
 
-The biological behavior of tumors of the colon and rectum is relatively predictable. Most tumors develop from benign polyps, some of which undergo malignant change. The overall prognosis is related to:
+> **臨床重點**：兒童的膀胱位置比較高，出生時幾乎都在腹腔內，青春期後才降到成人的骨盆位置 → 小孩恥骨上穿刺比較容易。
 
-- the degree of tumor penetration through the bowel wall,
-- the presence or absence of lymphatic dissemination, and
-- the presence or absence of systemic metastases.
+### 膀胱結石
 
-> **臨床重點**：大腸直腸癌的預後與腫瘤穿透腸壁深度、淋巴轉移與遠端轉移與否密切相關。骨盆腔內的腫瘤可能侵犯膀胱、子宮或直腸本身。
+- 腎臟的小結石掉進膀胱 → 不溶性鹽類繼續沉積長大；常合併**膀胱排空不良**（殘尿）→ 殘尿感染改變 pH → 更多鹽類析出
+- 小結石：經尿道器械移除；大結石：**恥骨上切口**、經腹膜外進入膀胱取出
 
----
+### 膀胱癌
 
-## Vagina
+- **泌尿道最常見的腫瘤**；好發於 60–70 多歲，年輕病人有增加的趨勢；病理多為 urothelial carcinoma
+- 約 **1/3 是多發性**；約 **2/3 是表淺性**，可以局部治療
+- 擴散：穿透膀胱壁侵犯直腸、子宮（女性）、骨盆側壁；男性常侵犯攝護腺；淋巴轉移到 **internal iliac nodes**；遠端轉移少見到肺
+- 治療：早期 → 局部切除保留膀胱（TURBT）；瀰漫性 → 膀胱內化療；廣泛性 → **radical cystectomy**（男性連攝護腺一起切除）
+- 大腫瘤可能壓迫輸尿管 → 水腎、腎衰竭
 
-*(Content in this segment is primarily referenced within clinical examination contexts. The vagina is described in relation to its anatomical position and proximity to other pelvic organs.)*
+## 尿道
 
-The **vagina** is a fibromuscular canal extending from the vestibule to the uterus. Its posterior wall is closely related to the **rectum** and **anal canal**, separated by the rectovaginal septum. During digital rectal examination in women, the posterior wall of the vagina and the cervix can be palpated through the anterior rectal wall.
+| | 女性 | 男性 |
+|---|---|---|
+| 長度 | 約 **4 cm**，稍微彎曲 | 約 **20 cm**，**兩個彎曲** |
+| 路徑 | 穿過骨盆底 → deep perineal pouch → perineal membrane → 開口在小陰唇之間的前庭（陰道開口前方）；下半段和陰道前壁緊貼 | 膀胱底 → 攝護腺 → deep perineal pouch → perineal membrane → 陰莖根部；出 deep pouch 後**往前彎**，陰莖疲軟時在根部和體部交界處再**往下彎**（勃起時這個彎曲消失） |
+| 附屬腺體 | **Skene's（paraurethral）glands**：開口在尿道外口兩側；是**攝護腺**的同源構造 | Bulbourethral glands 等 |
 
-### Vaginal Openings and Supporting Structures
+> **更正**：原文把 Skene's glands 寫成「前列腺素（prostaglandin）的同源結構」，應該是**前列腺（prostate）**的同源構造。
 
-The vaginal opening in the vestibule is surrounded by the **deep perineal pouch** and **perineal membrane**. The relationship between the urethral opening (anterior) and vaginal opening (posterior) is clinically significant for catheterization and examination.
+### 男性尿道四段
 
-> **臨床重點**：在女性中，尿道較短（約 4 公分），使得她們比男性更容易發生膀胱感染（膀胱炎）。尿道開口位於前庭，陰道開口位於其後方。
+| 分段 | 長度／位置 | 重點 |
+|------|-----------|------|
+| **Preprostatic** | 約 1 cm，膀胱底到攝護腺 | **Internal urethral sphincter**（平滑肌）→ 射精時收縮，防止精液**逆流進膀胱** |
+| **Prostatic** | 3–4 cm，被攝護腺包住 | 後壁中線有 **urethral crest**，兩側凹陷是 **prostatic sinuses**（攝護腺導管開口）；crest 中段隆起成 **seminal colliculus（verumontanum）** → **TURP 的定位標誌**；colliculus 中央有 **prostatic utricle**（子宮的同源構造），兩側是 **ejaculatory ducts** 開口 → 泌尿道和生殖道在這裡會合 |
+| **Membranous** | 最窄，穿過 deep perineal pouch | 被 **external urethral sphincter**（骨骼肌）包住 |
+| **Spongy（penile）** | 最長，被 **corpus spongiosum** 包住 | 在陰莖根部膨大成 **bulb**（bulbourethral glands 開口在這裡），末端膨大成 **navicular fossa**；外口是矢狀裂縫 |
 
----
+> **臨床重點**：男性導尿或膀胱鏡時要注意狹窄處（internal sphincter、membranous urethra、external urethral orifice）和兩個彎曲。
 
-## Urinary System — Pelvic Part
+### 尿道相關的臨床
 
-### Ureters in the Pelvis
+- **膀胱炎**：女性尿道短 → 比男性更容易感染；大多口服抗生素就能痊癒。**一歲以下幼兒**的感染可能經輸尿管往上到腎臟，造成腎損傷甚至腎衰竭 → 要早期診斷治療
+- **男性導尿**：
+  - Deep perineal pouch 正下方的海綿體尿道（bulb 內）管壁薄、而且往上轉彎進入 deep pouch → **最容易被膀胱鏡或導尿管戳破**
+  - 膜部尿道往上走；攝護腺段稍微往前凹
+- **女性導尿**：尿道短而直 → 容易放，很少造成尿道損傷
+- 尿道狹窄或攝護腺肥大導致無法經尿道放管 → 超音波確認脹滿的膀胱 → 改放**恥骨上導管**
 
-The pelvic parts of the urinary system consist of the terminal parts of the **ureters**, the **bladder**, and the proximal part of the **urethra**.
+### 恥骨上導尿（Suprapubic catheterization）
 
-The ureters enter the pelvic cavity from the abdomen by passing through the **pelvic inlet**. On each side, the ureter crosses the pelvic inlet and enters the pelvic cavity in the area anterior to the bifurcation of the **common iliac artery**. From this point, it continues along the pelvic wall and floor to join the base of the bladder.
-
-In the pelvis, the ureter is crossed by:
-
-- the **ductus deferens** in men, and
-- the **uterine artery** in women.
-
-> **臨床重點**：臨床上，輸尿管在骨盆腔的手術中容易被忽略，特別是在，子宮切除術或直腸癌手術中，必須小心辨識並保護輸尿管。
-
----
-
-### Bladder
-
-The bladder is the most anterior element of the pelvic viscera. Although it is entirely situated in the pelvic cavity when empty, it expands superiorly into the abdominal cavity when full.
-
-#### Bladder Shape and Surfaces
-
-The empty bladder is shaped like a three-sided pyramid that has tipped over to lie on one of its margins. It has an **apex**, a **base**, a **superior surface**, and two **inferolateral surfaces**.
-
-- **Apex**: directed toward the top of the pubic symphysis; the **median umbilical ligament** (a remnant of the embryological urachus) continues from it superiorly up the anterior abdominal wall to the umbilicus.
-- **Base**: shaped like an inverted triangle and faces posteroinferiorly. The two **ureters** enter the bladder at each of the upper corners of the base, and the **urethra** drains inferiorly from the lower corner. The smooth triangular area between the openings of the ureters and urethra on the inside of the bladder is known as the **trigone**.
-- **Inferolateral surfaces**: cradled between the **levator ani muscles** of the pelvic diaphragm and the adjacent **obturator internus muscles** above the attachment of the pelvic diaphragm.
-- **Superior surface**: slightly domed when the bladder is empty; balloons upward as the bladder fills.
-
-#### Neck of the Bladder
-
-The neck of the bladder surrounds the origin of the urethra at the point where the two inferolateral surfaces and the base intersect. The neck is the most inferior part of the bladder and also the most "fixed" part. It is anchored into position by a pair of tough **fibromuscular bands**, which connect the neck and pelvic part of the urethra to the posteroinferior aspect of each pubic bone.
-
-- In **women**, these fibromuscular bands are termed **pubovesical ligaments**.
-- In **men**, the paired bands are known as **puboprostatic ligaments** because they blend with the fibrous capsule of the prostate.
-
-> **臨床重點**：雖然膀胱在成人被視為骨盆腔器官，但在兒童時期位置較高。出生時膀胱幾乎完全位於腹腔，隨著年齡增長下降，直到青春期後才達到成人位置。
-
----
-
-#### Bladder Stones
-
-In some patients, small calculi (stones) form in the kidneys. These may pass down the ureter, causing ureteric obstruction, and into the bladder, where insoluble salts further precipitate on these small calculi to form larger calculi. Often these patients develop (or may already have) problems with bladder emptying, which leaves residual urine in the bladder. This urine may become infected, which alters the pH of the urine, permitting further precipitation of insoluble salts.
-
-If small enough, the stones may be removed via a transurethral route using specialized instruments. If the stones are too big, it may be necessary to make a suprapubic incision and enter the bladder retroperitoneally to remove them.
-
-> **臨床重點**：膀胱結石的形成與尿路阻塞、感染及尿液滯留密切相關。治療方式取決於結石大小：小結石可經尿道移除，大結石則需經恥骨上切口進行開放手術。
+- 膀胱是腹膜外器官，**脹滿時直接貼著前腹壁**（腹膜被往上推）
+- 超音波可以確認膀胱大小，並和其他腹部腫塊區分
+- 在**中線、恥骨聯合上方約 2 cm** 處，以帶針的細導管穿刺 → 直接進入膀胱，不會傷到其他構造
+- 好處：避開尿道操作，特別適合攝護腺肥大或尿道狹窄的男性
 
 ---
 
-#### Bladder Cancer
+## 男性生殖系統
 
-Bladder cancer is the most common tumor of the urinary tract and is usually a disease of the sixth and seventh decades, although there is an increasing trend for younger patients to develop this disease.
+- 每側有 testis、epididymis、ductus deferens、ejaculatory duct；中線有尿道和陰莖
+- 附屬腺體：**prostate**（1 個）、**seminal vesicles**（1 對）、**bulbourethral glands**（1 對）
 
-Approximately one-third of bladder tumors are multifocal; fortunately, two-thirds are superficial tumors and amenable to local treatment.
+### 睪丸
 
-Bladder tumors may spread through the bladder wall and invade local structures, including the **rectum**, **uterus** (in women), and lateral walls of the pelvic cavity. Prostatic involvement is not uncommon in male patients. The disease spreads via the **internal iliac lymph nodes**. Spread to distant metastatic sites rarely includes the lung.
+- 在**後腹壁高處**發育，出生前經 **inguinal canal** 下降到陰囊，並把血管、淋巴、神經和 ductus deferens 一起帶下來
+  - → 淋巴引流到 **lateral aortic（lumbar）和 pre-aortic nodes**，**不是**鼠蹊部或骨盆淋巴結
+- 睪丸包在從前腹壁延伸到陰囊的肌筋膜袋末端；**spermatic cord** 是連接陰囊和腹壁的管狀構造
+- **Tunica vaginalis**：包住睪丸前面和兩側的封閉腹膜囊（原本和腹腔相通，下降後連接處閉鎖）→ 閉鎖不全時形成 hydrocele 或 indirect hernia
+- 結構：外面是厚的 **tunica albuginea**；內部有 400–600 條 **seminiferous tubules**（製造精子）→ straight tubules → 位於 **mediastinum testis** 的 **rete testis** → 12–20 條 **efferent ductules** → epididymis
 
-Treatment for early-stage tumors includes local resection with preservation of the bladder. Diffuse tumors may be treated with local chemotherapy; more extensive tumors may require radical surgical removal of the bladder and, in men, the prostate.
+### 睪丸腫瘤
 
-Large bladder tumors may produce complications, including invasion and obstruction of the ureters. Ureteric obstruction can then obstruct the kidneys and induce kidney failure. Moreover, bladder tumors can invade other structures of the pelvic cavity.
+- 只占男性惡性腫瘤的一小部分，但好發於**年輕人（20–40 歲）**；早期發現時多數可以手術加化療治癒
+- 觸診發現硬塊 → **超音波**診斷，同時評估局部範圍
+- 手術採 **inguinal approach（radical inguinal orchiectomy）**，**不從陰囊切開** → 避免把腫瘤細胞種到陰囊皮下（陰囊皮膚的淋巴引流到鼠蹊部，和睪丸不同）
 
-> **臨床重點**：膀胱癌最常見的病理類型為泌尿道上皮癌（urothelial carcinoma）。腫瘤分期決定治療策略：淺表性腫瘤可作局部切除，侵犯性腫瘤可能需要根除性膀胱切除術（radical cystectomy）。
+### 副睪（Epididymis）
 
----
+- 沿著睪丸後外側
+- **Head**：efferent ductules 盤成一團，位於睪丸上極後方
+- **Body → tail**：一條長而盤繞的單一導管（真正的 epididymis），沿後外緣往下，到下極膨大成 tail，接著延續成 ductus deferens
+- 精子在這裡**獲得運動能力和受精能力**，並儲存到射精
 
-## Urethra
+### 輸精管（Ductus deferens）
 
-The urethra begins at the base of the bladder and ends with an external opening in the perineum. The paths taken by the urethra differ significantly in women and men.
+- 厚壁肌肉管，從副睪尾部經 **spermatic cord** 往上，穿過 **inguinal canal**
+- 出 **deep inguinal ring** 後，繞過 **inferior epigastric a. 外側**往內 → 在骨盆入口跨過 external iliac a./v. → 在腹膜下沿骨盆側壁往內下 → 在膀胱後方**從上面跨過輸尿管** → 沿膀胱底、直腸前方往中線走
+- 在輸尿管和射精管之間膨大成 **ampulla**
+- 和 **seminal vesicle 的導管**會合成 **ejaculatory duct** → 穿過攝護腺後部 → 開口在 prostatic urethra
 
-### Urethra in Women
-
-In women, the **urethra** is short, being about 4 cm long. It travels a slightly curved course as it passes inferiorly through the pelvic floor into the perineum, where it passes through the **deep perineal pouch** and **perineal membrane** before opening in the vestibule that lies between the labia minora.
-
-The urethral opening is anterior to the vaginal opening in the vestibule. The inferior aspect of the urethra is bound to the anterior surface of the vagina. Two small **paraurethral mucous glands (Skene's glands)** are associated with the lower end of the urethra. Each drains via a duct that opens onto the lateral margin of the external urethral orifice.
-
-> **臨床重點**：女性尿道較短（約 4 公分），使得她們比男性更容易發生膀胱感染。**Skene's glands**（斯基恩腺）是尿道旁腺，為女性前列腺素（prostaglandin）的同源結構。
-
----
-
-### Urethra in Men
-
-In men, the urethra is long, about 20 cm, and bends twice along its course. Beginning at the base of the bladder and passing inferiorly through the **prostate**, it passes through the **deep perineal pouch** and **perineal membrane** and immediately enters the root of the penis. As the urethra exits the deep perineal pouch, it bends forward to course anteriorly in the root of the penis. When the penis is flaccid, the urethra makes another bend, this time inferiorly, when passing from the root to the body of the penis. During erection, the bend between the root and body of the penis disappears.
-
-The urethra in men is divided into four parts:
-
-#### 1. Preprostatic Part
-
-The **preprostatic part** of the urethra is about 1 cm long, extends from the base of the bladder to the prostate, and is associated with a circular cuff of smooth muscle fibers (the **internal urethral sphincter**). Contraction of this sphincter prevents retrograde movement of semen into the bladder during ejaculation.
-
-#### 2. Prostatic Part
-
-The **prostatic part** of the urethra is 3 to 4 cm long and is surrounded by the **prostate**. In this region, the lumen of the urethra is marked by a longitudinal midline fold of mucosa (the **urethral crest**). The depression on each side of the crest is the **prostatic sinus**; the ducts of the prostate empty into these two sinuses.
-
-Midway along its length, the urethral crest is enlarged to form a somewhat circular elevation (the **seminal colliculus**). In men, the seminal colliculus is used to determine the position of the prostate gland during transurethral resection of the prostate.
-
-A small blind-ended pouch—the **prostatic utricle** (thought to be the homologue of the uterus in women)—opens onto the center of the seminal colliculus. On each side of the prostatic utricle is the opening of the **ejaculatory duct**. Therefore the connection between the urinary and reproductive tracts in men occurs in the prostatic part of the urethra.
-
-#### 3. Membranous Part
-
-The **membranous part** of the urethra is narrow and passes through the **deep perineal pouch**. During its transit through this pouch, the urethra, in both men and women, is surrounded by skeletal muscle of the **external urethral sphincter**.
-
-#### 4. Spongy (Penile) Part
-
-The **spongy urethra** is surrounded by erectile tissue (the **corpus spongiosum**) of the penis. It is enlarged to form a **bulb** at the base of the penis and again at the end of the penis to form the **navicular fossa**. The two **bulbourethral glands** in the deep perineal pouch are part of the male reproductive system and open into the bulb of the spongy urethra. The external urethral orifice is the sagittal slit at the end of the penis.
-
-> **臨床重點**：臨床上，經尿道導尿或膀胱鏡檢查時必須注意男性尿道的三個狹窄處（internal urethral sphincter、membranous urethra 及 external urethral orifice）以及兩個彎曲（preprostatic curve 和 bend at the root-body junction of the penis）。
+> **臨床重點：Vasectomy**
+> - 輸精管壁很厚，在睪丸和 superficial inguinal ring 之間的精索中**很容易摸到**，而且只隔著皮膚和淺筋膜 → 可以簡單地分離並切斷
+> - 雙側切斷 → 不孕，是男性避孕的方法
+> - 術後殘留的精子還會存在一段時間，要等精液分析確認沒有精子才算有效
 
 ---
-
-### Clinical Correlations — Urethra
-
-#### Bladder Infection (Cystitis)
-
-The relatively short length of the urethra in women makes them more susceptible than men to bladder infection. The primary symptom of urinary tract infection in women is usually inflammation of the bladder (**cystitis**). The infection can be controlled in most instances by oral antibiotics and resolves without complication. In children under 1 year of age, infection from the bladder may spread via the ureters to the kidneys, where it can produce renal damage and ultimately lead to renal failure. Early diagnosis and treatment are necessary.
-
-> **臨床重點**：一歲以下幼童的膀胱炎可能經輸尿管逆行上升至腎臟，造成腎損傷甚至腎衰竭，需要早期診斷與治療。
-
----
-
-#### Urethral Catheterization
-
-Urethral catheterization is often performed to drain urine from a patient's bladder when the patient is unable to micturate. When inserting urinary catheters, it is important to appreciate the gender anatomy of the patient.
-
-**In men:**
-
-- The spongy urethra is surrounded by the erectile tissue of the bulb of the penis immediately inferior to the deep perineal pouch. The wall of this short segment of urethra is relatively thin and angles superiorly to pass through the deep perineal pouch; at this position the urethra is vulnerable to damage, notably during cystoscopy.
-- The membranous part of the urethra runs superiorly as it passes through the deep perineal pouch.
-- The prostatic part of the urethra takes a slight concave curve anteriorly as it passes through the prostate gland.
-
-**In women**, it is much simpler to pass catheters and cystoscopes because the urethra is short and straight. Urine may therefore be readily drained from a distended bladder without significant concern for urethral rupture.
-
-Occasionally, it is impossible to pass any form of instrumentation through the urethra to drain the bladder, usually because there is a urethral stricture or prostatic enlargement. In such cases, an ultrasound of the lower abdomen will demonstrate a full bladder behind the anterior abdominal wall. A **suprapubic catheter** may be inserted into the bladder with minimal trauma through a small incision under local anesthetic.
-
-> **臨床重點**：當導尿管無法通過尿道時（如尿道狹窄或前列腺肥大），超聲波可確認膀胱脹大，**恥骨上導管（suprapubic catheter）**可經恥骨上方小切口安全置入膀胱引流。
-
----
-
-### Suprapubic Catheterization
-
-In certain instances it is necessary to catheterize the bladder through the anterior abdominal wall—for example, when the prostate is markedly enlarged and it is impossible to pass a urethral catheter, a suprapubic catheter may be placed.
-
-The bladder is a retroperitoneal structure and when full lies adjacent to the anterior abdominal wall. Ultrasound visualization of the bladder may be useful in assessing the size of this structure and, importantly, differentiating this structure from other potential abdominal masses.
-
-The procedure of suprapubic catheterization is straightforward and involves the passage of a small catheter on a needle in the midline approximately 2 cm above the pubic symphysis. The catheter passes easily into the bladder without compromise of other structures and permits free drainage.
-
-> **臨床重點**：恥骨上導管置入術的優點是可避免尿道操作，減少尿道損傷風險，特別適用於男性前列腺肥大或尿道狹窄病患。
-
----
-
-## Male Reproductive System — Overview
-
-The reproductive system in men has components in the abdomen, pelvis, and perineum. The major components are a **testis**, **epididymis**, **ductus deferens**, and **ejaculatory duct** on each side, and the **urethra** and **penis** in the midline. In addition, three types of accessory glands are associated with the system:
-
-- a single **prostate**,
-- a pair of **seminal vesicles**, and
-- a pair of **bulbourethral glands**.
-
-### Testes
-
-The testes originally develop high on the posterior abdominal wall and then descend, normally before birth, through the **inguinal canal** in the anterior abdominal wall and into the **scrotum** of the perineum. During descent, the testes carry their vessels, lymphatics, and nerves, as well as their principal drainage ducts, the **ductus deferens** (vas deferens) with them. The lymph drainage of the testes is therefore to the **lateral aortic** or **lumbar nodes** and preaortic nodes in the abdomen, and not to the inguinal or pelvic lymph nodes.
-
-Each ellipsoid-shaped testis is enclosed within the end of an elongated musculofascial pouch, which is continuous with the anterior abdominal wall and projects into the scrotum. The **spermatic cord** is the tube-shaped connection between the pouch in the scrotum and the abdominal wall.
-
-The sides and anterior aspect of the testis are covered by a closed sac of peritoneum (the **tunica vaginalis**), which originally connected to the abdominal cavity. Normally after testicular descent, the connection closes, leaving a fibrous remnant.
-
-Each testis is composed of **seminiferous tubules** and interstitial tissue surrounded by a thick connective tissue capsule (the **tunica albuginea**). Spermatozoa are produced by the seminiferous tubules. The 400 to 600 highly coiled seminiferous tubules are modified at each end to become straight tubules, which connect to a collecting chamber (the **rete testis**) in a thick, vertically oriented linear wedge of connective tissue (the **mediastinum testis**), projecting from the capsule into the posterior aspect of the gonad. Approximately 12 to 20 **efferent ductules** originate from the upper end of the rete testis, penetrate the capsule, and connect with the epididymis.
-
-> **臨床重點**：睪丸的淋巴引流至腹主動脈旁淋巴結和腰淋巴結，**而非**腹股溝或骨盆腔淋巴結。這對睪丸腫瘤的分期和治療有重要意義。
-
----
-
-#### Testicular Tumors
-
-Tumors of the testis account for a small percentage of malignancies in men. However, they generally occur in younger patients (between 20 and 40 years of age). When diagnosed at an early stage, most of these tumors are curable by surgery and chemotherapy.
-
-Early diagnosis of testicular tumor is extremely important. Abnormal lumps can be detected by palpation, and diagnosis can be made using ultrasound. Simple ultrasound scanning can reveal the extent of the local tumor, usually at an early stage.
-
-Surgical removal of the malignant testis is often carried out using an **inguinal approach**. The testis is not usually removed through a scrotal incision, because it is possible to spread tumor cells into the subcutaneous tissues of the scrotum, which has a different lymphatic drainage than the testis.
-
-> **臨床重點**：睪丸腫瘤的治療原則是**經腹股溝睪丸切除術**（radical inguinal orchiectomy），而非經陰囊切口，以避免腫瘤細胞擴散至陰囊皮下組織，進而改變淋巴引流路徑。
-
----
-
-### Epididymis
-
-The **epididymis** courses along the posterolateral side of the testis. It has two distinct components:
-
-- the **efferent ductules**, which form an enlarged coiled mass that sits on the posterior superior pole of the testis and forms the **head of the epididymis**; and
-- the **true epididymis**, which is a single, long coiled duct into which the efferent ductules all drain, and which continues inferiorly along the posterolateral margin of the testis as the **body of the epididymis** and enlarges to form the **tail of the epididymis** at the inferior pole of the testis.
-
-During passage through the epididymis, spermatozoa acquire the ability to move and fertilize an egg. The epididymis also stores spermatozoa until ejaculation. The end of the epididymis is continuous with the **ductus deferens**.
-
----
-
-### Ductus Deferens
-
-The **ductus deferens** (vas deferens) is a long muscular duct that transports spermatozoa from the tail of the epididymis in the scrotum to the **ejaculatory duct** in the pelvic cavity. It ascends in the scrotum as a component of the **spermatic cord** and passes through the **inguinal canal** in the anterior abdominal wall.
-
-After passing through the **deep inguinal ring**, the ductus deferens bends medially around the lateral side of the **inferior epigastric artery** and crosses the **external iliac artery** and the **external iliac vein** at the pelvic inlet to enter the pelvic cavity.
-
-The duct descends medially on the pelvic wall, deep to the peritoneum, and crosses the **ureter** posterior to the bladder. It continues inferomedially along the base of the bladder, anterior to the rectum, almost to the midline, where it is joined by the duct of the **seminal vesicle** to form the **ejaculatory duct**. The ejaculatory duct penetrates through the prostate gland to connect with the prostatic urethra.
-
-Between the ureter and ejaculatory duct, the ductus deferens expands to form the **ampulla of the ductus deferens**.
-
-> **臨床重點**：輸精管（Ductus deferens）在骨盆腔中位於腹膜下方，先橫過骼外血管，再於膀胱底與輸尿管交叉，最後與精囊管匯合成射精管。
-
----
-
-#### Vasectomy
-
-The ductus deferens transports spermatozoa from the tail of the epididymis in the scrotum to the ejaculatory duct in the pelvic cavity. Because it has a thick smooth muscle wall, it can be easily palpated in the spermatic cord between the testes and the **superficial inguinal ring**. Also, because it can be accessed through skin and superficial fascia, it is amenable to surgical dissection and surgical division. When this is carried out bilaterally (**vasectomy**), the patient is rendered sterile—this is a useful method for male contraception.
-
-> **臨床重點**：輸精管切除術（Vasectomy）是一種男性絕育手術，通過雙側切斷輸精管阻止精子輸出。術後仍需一段時間（及多次精液分析）才能確認避孕效果，因為殘餘精子可在術後數週內持續存在。
-
 
 ## Seminal Vesicle
 
@@ -2098,99 +1568,68 @@ Mesovarium 的腹膜與卵巢表面緊密附著，成為卵巢的**表面上皮�
 > **臨床重點**：骨盆腔血管與神經解剖是多項臨床技術的基礎，包括神經阻斷（pudendal block）、根治性骨盆腔手術（前列腺/直腸/婦科腫瘤切除）以及血管內介入治療。術前了解 internal iliac artery 分支模式與 sacral plexus 分支走向，對減少術中併發症（尤其勃起功能障礙、感覺異常）至關重要。
 
 
-## Internal Iliac Artery
+## 骨盆動脈（重點筆記）
 
-The **internal iliac artery** originates from the **common iliac artery** on each side, approximately at the level of the intervertebral disc between **LV** and **SI**, and lies anteromedial to the **sacro-iliac joint** (Fig. 5.63). The vessel courses inferiorly over the pelvic inlet and then divides into **anterior** and **posterior trunks** at the level of the superior border of the greater sciatic foramen. Branches from the posterior trunk contribute to the supply of the lower posterior abdominal wall, the posterior pelvic wall, and the gluteal region. Branches from the anterior trunk supply the pelvic viscera, the perineum, the gluteal region, the adductor region of the thigh, and, in the fetus, the placenta.
+### Internal iliac artery
 
-> **臨床重點**：內骼動器的分支部於骨盆入口附近，在胎兒時期還負責將血液輸送至胎盤。出生後，臍動器會閉合並形成內臍韌帶（medial umbilical ligament）。
+- 在 **L5/S1 椎間盤**高度從 common iliac a. 分出，位於 SI joint 前內側
+- 越過骨盆入口往下，在 **greater sciatic foramen 上緣**分成前、後兩幹
 
----
+| 分幹 | 供應範圍 | 分支 |
+|------|---------|------|
+| **Posterior trunk** | 下後腹壁、骨盆後壁、臀部 | **I**liolumbar、**L**ateral sacral、**S**uperior gluteal（"**ILS**"） |
+| **Anterior trunk** | 骨盆內臟、會陰、臀部、大腿內收肌區；胎兒時還供應胎盤 | Umbilical（→ superior vesical）、inferior vesical／vaginal、middle rectal、uterine、obturator、internal pudendal、inferior gluteal |
 
-## Posterior Trunk
+### 後幹分支
 
-Branches of the posterior trunk of the **internal iliac artery** are the **iliolumbar artery**, the **lateral sacral artery**, and the **superior gluteal artery** (Fig. 5.63).
+| 動脈 | 路徑 | 供應 |
+|------|------|------|
+| **Iliolumbar** | 往外上走出骨盆入口，分成 lumbar 和 iliac 兩支 | Lumbar branch：後腹壁、psoas、quadratus lumborum，並經 L5/S1 椎間孔分出 spinal branch 到 cauda equina；iliac branch：iliac fossa 的肌肉和骨頭 |
+| **Lateral sacral**（通常 2 條） | 沿骨盆後壁往內下，分支進入 anterior sacral foramina | 薦骨、薦椎管內構造、薦骨後方的肌肉和皮膚 |
+| **Superior gluteal**（**internal iliac 最大的分支**，後幹的終末支） | 通常從 **lumbosacral trunk 和 S1 前枝之間**穿過 → 經 greater sciatic foramen 從 **piriformis 上方**出骨盆 | 臀部肌肉和皮膚、骨盆壁 |
 
-### Iliolumbar Artery
+### 前幹分支
 
-The **iliolumbar artery** ascends laterally back out of the pelvic inlet and divides into a lumbar branch and an iliac branch. The lumbar branch contributes to the supply of the posterior abdominal wall, **psoas** and **quadratus lumborum muscles**, and cauda equina, via a small spinal branch that passes through the intervertebral foramen between **LV** and **SI**. The iliac branch passes laterally into the iliac fossa to supply muscle and bone.
+| 動脈 | 重點 |
+|------|------|
+| **Umbilical** | 前幹的第一個分支；先分出 superior vesical a.，再沿骨盆入口下方往前、沿前腹壁內面往上到肚臍。胎兒時很粗，把血送到胎盤；出生後在 superior vesical a. 遠端閉鎖成纖維索 → **medial umbilical ligament**（在腹壁上撐起 **medial umbilical fold**） |
+| **Superior vesical** | 膀胱上部、輸尿管遠端；男性可能分出輸精管的動脈 |
+| **Inferior vesical**（男性） | 膀胱、輸尿管、精囊、**攝護腺** |
+| **Vaginal**（女性，相當於 inferior vesical） | 陰道，以及鄰近的膀胱和直腸 |
+| **Middle rectal** | 直腸；和 **superior rectal a.（IMA）**、**inferior rectal a.（internal pudendal）** 吻合 |
+| **Obturator** | 沿骨盆壁往前，經 **obturator canal** 到大腿內收肌區；排列由上到下是 **nerve、artery、vein** |
+| **Internal pudendal**（**會陰的主要動脈**） | 經 greater sciatic foramen 從 **piriformis 下方**出骨盆 → 和 pudendal n.（在內側）一起繞過 **ischial spine** 外側 → 經 lesser sciatic foramen 進入會陰；供應陰莖和陰蒂的勃起組織 |
+| **Inferior gluteal**（前幹的大終末支） | 從 S1–S2 或 S2–S3 前枝之間穿過 → **piriformis 下方**出骨盆 → 臀部，並參與髖關節周圍的血管吻合網 |
+| **Uterine**（女性） | 在 **broad ligament 底部**往內前走到子宮頸，途中**從上方跨過輸尿管**，經過陰道外側穹窿上方 → 沿子宮外緣往上到輸卵管，和 **ovarian a.** 吻合；是子宮的主要血管，**懷孕時明顯變粗**；也參與卵巢和陰道的血液供應 |
 
-### Lateral Sacral Arteries
+> **臨床重點**
+> - Uterine a. 和輸尿管的交叉點是子宮切除時最容易傷到輸尿管的地方
+> - 產後大出血可以做 **uterine artery embolization** 或結紮 internal iliac a. 前幹
 
-The **lateral sacral arteries**, usually two, originate from the posterior division of the internal iliac artery and course medially and inferiorly along the posterior pelvic wall. They give rise to branches that pass into the anterior sacral foramina to supply related bone and soft tissues, structures in the vertebral (sacral) canal, and skin and muscle posterior to the sacrum.
+### 其他骨盆動脈
 
-### Superior Gluteal Artery
+| 動脈 | 重點 |
+|------|------|
+| **Ovarian a.** | 直接從**腹主動脈**分出，往下跨過骨盆入口；走在 **suspensory（infundibulopelvic）ligament** 內 → 經 mesovarium 到卵巢，經 mesometrium 和 uterine a. 吻合；懷孕時也會變粗 |
+| **Median sacral a.** | 在 **L4** 主動脈分叉稍上方從主動脈**後面**分出 → 沿中線經過薦骨、尾骨前面；分出最後一對 lumbar aa.，並和 iliolumbar、lateral sacral aa. 吻合 |
 
-The **superior gluteal artery** is the largest branch of the internal iliac artery and is the terminal continuation of the posterior trunk. It courses posteriorly, usually passing between the **lumbosacral trunk** and **anterior ramus of S1**, to leave the pelvic cavity through the greater sciatic foramen above the **piriformis muscle** and enter the gluteal region of the lower limb. This vessel makes a substantial contribution to the blood supply of muscles and skin in the gluteal region and also supplies branches to adjacent muscles and bones of the pelvic walls.
+> **臨床重點**：卵巢切除時要在 infundibulopelvic ligament 結紮 ovarian vessels；這條韌帶靠近輸尿管跨過骨盆緣的位置，也是傷到輸尿管的高風險處。
 
----
+## 骨盆靜脈
 
-## Anterior Trunk
+- 伴隨 internal iliac a. 的所有分支，**除了 umbilical 和 iliolumbar** → 匯入 **internal iliac v.** → 在骨盆入口外上方和 external iliac v. 會合成 **common iliac v.**
+- 各內臟（膀胱、直腸、攝護腺、子宮、陰道）表面有互相連通的靜脈叢，合稱 **pelvic venous plexus**
 
-Branches of the anterior trunk of the **internal iliac artery** include the **superior vesical artery**, the **umbilical artery**, the **inferior vesical artery**, the **middle rectal artery**, the **uterine artery**, the **vaginal artery**, the **obturator artery**, the **internal pudendal artery**, and the **inferior gluteal artery** (Fig. 5.64).
+### Rectal venous plexus（門脈—體循環吻合）
 
-### Umbilical Artery
+| 回流路徑 | 進入系統 |
+|---------|---------|
+| **Superior rectal v.** → inferior mesenteric v. | **門脈系統** |
+| **Middle、inferior rectal vv.** | **腔靜脈系統** |
 
-The first branch of the anterior trunk is the **umbilical artery**, which gives origin to the **superior vesical artery** and then travels forward just inferior to the margin of the pelvic inlet. Anteriorly, the vessel leaves the pelvic cavity and ascends on the internal aspect of the anterior abdominal wall to reach the umbilicus. In the fetus, the umbilical artery is large and carries blood from the fetus to the placenta. After birth, the vessel closes distally to the origin of the superior vesical artery and eventually becomes a solid fibrous cord. On the anterior abdominal wall, the cord raises a fold of peritoneum termed the **medial umbilical fold**. The fibrous remnant of the umbilical artery itself is the **medial umbilical ligament**.
+- 肛管周圍的下段靜脈叢分成內、外兩部分：**internal rectal plexus** 位於內括約肌和肛管上皮之間，往上接到 anal columns 裡縱走的 superior rectal v. 分支
 
-### Superior Vesical Artery
-
-The **superior vesical artery** normally originates from the root of the umbilical artery and courses medially and inferiorly to supply the superior aspect of the bladder and distal parts of the ureter. In men, it also may give rise to an artery that supplies the ductus deferens.
-
-### Inferior Vesical Artery
-
-The **inferior vesical artery** occurs in men and supplies branches to the bladder, ureter, seminal vesicle, and prostate. The **vaginal artery** in women is the equivalent of the inferior vesical artery in men and, descending to the vagina, supplies branches to the vagina and to adjacent parts of the bladder and rectum.
-
-> **臨床重點**：男性的下膀胱動器供應攝護腺，女性的陰道動器則相當於下膀胱動器，供應陰道、膀胱及直腸的相關結構。
-
-### Middle Rectal Artery
-
-The **middle rectal artery** courses medially to supply the rectum. The vessel anastomoses with the **superior rectal artery**, which originates from the **inferior mesenteric artery** in the abdomen, and the **inferior rectal artery**, which originates from the **internal pudendal artery** in the perineum.
-
-### Obturator Artery
-
-The **obturator artery** courses anteriorly along the pelvic wall and leaves the pelvic cavity via the **obturator canal**. Together with the **obturator nerve**, above, and **obturator vein**, below, it enters and supplies the adductor region of the thigh.
-
-### Internal Pudendal Artery
-
-The **internal pudendal artery** courses inferiorly from its origin in the anterior trunk and leaves the pelvic cavity through the greater sciatic foramen inferior to the **piriformis muscle**. In association with the **pudendal nerve** on its medial side, the vessel passes laterally to the **ischial spine** and then through the lesser sciatic foramen to enter the perineum. The internal pudendal artery is the main artery of the perineum. Among the structures it supplies are the erectile tissues of the **clitoris** and the **penis**.
-
-### Inferior Gluteal Artery
-
-The **inferior gluteal artery** is a large terminal branch of the anterior trunk of the internal iliac artery. It passes between the anterior rami **S1** and **S2** or **S2** and **S3** of the **sacral plexus** and leaves the pelvic cavity through the greater sciatic foramen inferior to the **piriformis muscle**. It enters and contributes to the blood supply of the gluteal region and anastomoses with a network of vessels around the **hip joint**.
-
-### Uterine Artery
-
-The **uterine artery** in women courses medially and anteriorly in the base of the **broad ligament** to reach the cervix (Figs. 5.64B and 5.65). Along its course, the vessel crosses the **ureter** and passes superiorly to the lateral vaginal fornix. Once the vessel reaches the cervix, it ascends along the lateral margin of the uterus to reach the uterine tube, where it curves laterally and anastomoses with the **ovarian artery**. The uterine artery is the major blood supply to the uterus and enlarges significantly during pregnancy. Through anastomoses with other arteries, the vessel contributes to the blood supply of the ovary and vagina as well.
-
-> **臨床重點**：子宮動器在懷孕期間會顯著增大以增加子宮的血流供應。手術中若不慎傷及子宮動器，可能導致大量出血。
-
----
-
-## Ovarian Arteries
-
-In women, the gonadal (ovarian) vessels originate from the **abdominal aorta** and then descend to cross the pelvic inlet and supply the **ovaries**. They anastomose with terminal parts of the **uterine arteries** (Fig. 5.65). On each side, the vessels travel in the **suspensory ligament of the ovary** (the infundibulopelvic ligament) as they cross the pelvic inlet to the ovary. Branches pass through the mesovarium to reach the ovary and through the mesometrium of the broad ligament to anastomose with the uterine artery. The ovarian arteries enlarge significantly during pregnancy to augment the uterine blood supply.
-
----
-
-## Median Sacral Artery
-
-The **median sacral artery** (Figs. 5.64A and 5.65) originates from the posterior surface of the aorta just superior to the aortic bifurcation at vertebral level **LIV** in the abdomen. It descends in the midline, crosses the pelvic inlet, and then courses along the anterior surface of the **sacrum** and **coccyx**. It gives rise to the last pair of **lumbar arteries** and to branches that anastomose with the **iliolumbar** and **lateral sacral arteries**.
-
----
-
-## Pelvic Veins
-
-Pelvic veins follow the course of all branches of the **internal iliac artery** except for the **umbilical artery** and the **iliolumbar artery** (Fig. 5.66A). On each side, the veins drain into **internal iliac veins**, which leave the pelvic cavity to join **common iliac veins** situated just superior and lateral to the pelvic inlet.
-
-Within the pelvic cavity, extensive interconnected venous plexuses are associated with the surfaces of the viscera (bladder, rectum, prostate, uterus, and vagina). Together, these plexuses form the **pelvic plexus of veins**.
-
-### Rectal Venous Plexus
-
-The part of the venous plexus surrounding the rectum and anal canal drains via **superior rectal veins** (tributaries of **inferior mesenteric veins**) into the **hepatic portal system**, and via **middle** and **inferior rectal veins** into the **caval system**. This pelvic plexus is an important **portacaval shunt** when the hepatic portal system is blocked (Fig. 5.66B).
-
-> **臨床重點**：骨盆靜脈叢是肝門靜脈系統阻塞時的重要側支循環路徑（門腔靜脈分流）。臨床上，肝門靜脈高壓患者可見直腸靜脈曲張。
-
-The inferior part of the rectal plexus around the anal canal has two parts, an internal and an external. The internal rectal plexus is in connective tissue between the **internal anal sphincter** and the epithelium lining the canal. This plexus connects superiorly with longitudinally arranged branches of the **superior rectal vein** that lie one in each column of anal tissue.
+> **臨床重點**：門脈高壓時，rectal venous plexus 是重要的 **portacaval shunt** → 可能出現直腸靜脈曲張（和 internal hemorrhoids 是不同的病）。
 
 ---
 
@@ -2200,6 +1639,6 @@ The inferior part of the rectal plexus around the anal canal has two parts, an i
 |------|------------------|
 | **Posterior Trunk** | Iliolumbar artery, Lateral sacral arteries, Superior gluteal artery |
 | **Anterior Trunk** | Superior vesical, Umbilical, Inferior vesical, Middle rectal, Uterine, Vaginal, Obturator, Internal pudendal, Inferior gluteal arteries |
-| **Pelvic Veins** | 追隨內骼動器分支（除臍動器及髂腰動器），引流至內骼靜器 |
+| **Pelvic Veins** | 追隨內髂動脈分支（除臍動脈及髂腰動脈），引流至內髂靜器 |
 | **直腸靜脈叢** | 上直腸靜器→肝門系統；中/下直腸靜器→腔靜脈系統 |
 

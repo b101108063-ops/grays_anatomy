@@ -13,201 +13,126 @@ weight: 3
 
 ---
 
-## General Description
+## 胸部總覽（重點筆記）
 
-The **thorax** is an irregularly shaped cylinder with a narrow opening (**superior thoracic aperture**) superiorly and a relatively large opening (**inferior thoracic aperture**) inferiorly (Fig. 3.1). The **superior thoracic aperture** is open, allowing continuity with the neck; the **inferior thoracic aperture** is closed by the **diaphragm**.
+- 胸腔是不規則的圓筒：上口（**superior thoracic aperture**）小且開放，和頸部相通；下口（**inferior thoracic aperture**）大，由**橫膈**封住
+- 胸壁由脊椎、肋骨、肋間肌和胸骨分節組成，有彈性
+- 三個分區：左右 **pleural cavity**（各包一個肺）＋中間的 **mediastinum**（心臟、食道、氣管、大血管、主要神經）
 
-The musculoskeletal wall of the thorax is flexible and consists of segmentally arranged **vertebrae**, **ribs**, and **muscles** and the **sternum**.
+> **臨床重點**
+> - 兩側胸膜腔被縱膈完全隔開 → 一側的氣胸或積液不一定影響對側；手術也可以只進入縱膈而不打開胸膜腔
+> - 胸膜頂和肺尖會**高出第一肋**、伸進頸根部 → 頸根部病變（或頸部置放中心靜脈導管）可能傷到肺尖，造成氣胸
 
-### Thoracic Cavity Compartments
+### 三大功能
 
-The thoracic cavity enclosed by the thoracic wall and the diaphragm is subdivided into three major compartments:
+| 功能 | 重點 |
+|------|------|
+| **呼吸** | 橫膈上下移動＋肋骨運動讓胸廓前後、左右徑改變 → 胸腔容積改變 |
+| **保護** | 心、肺、大血管；橫膈是圓頂狀，所以下胸壁也保護部分腹腔器官：右邊是**肝**，左邊是**胃、脾**；腎上極的後方貼著橫膈，右腎在第 12 肋前方，左腎在第 11–12 肋前方 |
+| **通道** | 食道、迷走神經、**thoracic duct** 從頸部穿過縱膈到腹部；phrenic n. 從頸部下來支配橫膈；氣管、胸主動脈、SVC 也走在縱膈內 |
 
-- a **left** and a **right pleural cavity**, each surrounding a **lung**, and
-- the **mediastinum**.
+## 胸廓的組成
 
-> **臨床重點**：Each pleural cavity is completely separated from the other by the mediastinum. Therefore, abnormal events in one pleural cavity do not necessarily affect the other cavity. This also means that the mediastinum can be entered surgically without opening the pleural cavities.
+- 後方：12 節胸椎與椎間盤；兩側：每側 12 對肋骨和三層肋間肌；前方：胸骨（manubrium、body、xiphoid）
+- **Sternal angle**：manubrium 和胸骨體交界處，是胸部理學檢查最重要的體表標誌
+- 肋骨前端是 **costal cartilage**，提供胸壁的彈性
 
-The **mediastinum** is a thick, flexible soft tissue partition oriented longitudinally in a median sagittal position. It contains the **heart**, **esophagus**, **trachea**, major nerves, and major systemic blood vessels.
+### 肋骨的關節
 
-> **臨床重點**：Another important feature of the pleural cavities is that they extend above the level of **rib I**. The apex of each lung actually extends into the root of the neck. As a consequence, abnormal events in the root of the neck can involve the adjacent pleura and lung, and events in the adjacent pleura and lung can involve the root of the neck.
+- **典型肋骨（第 2–9 肋）** 後方有三個關節面：肋骨頭接**同一節**和**上一節**椎體，肋結節接同一節的橫突
+- 前方：
 
----
+| 肋骨 | 前端連接 | 名稱 |
+|------|---------|------|
+| 1–7 | 肋軟骨直接接胸骨 | True ribs |
+| 8–10 | 接上一條肋軟骨 | False ribs（形成 costal margin） |
+| 11–12 | 不和任何結構相連，只有尖端有小段軟骨 | **Floating ribs** |
 
-## Functions
+- 胸廓也是頸、腹、背、上肢肌肉的附著點；其中一部分是**呼吸輔助肌**
 
-### Breathing
+## 胸廓上口與下口
 
-One of the most important functions of the thorax is breathing. The thorax not only contains the **lungs** but also provides the machinery necessary — the **diaphragm**, **thoracic wall**, and **ribs** — for effectively moving air into and out of the lungs.
+| | 上口（superior aperture） | 下口（inferior aperture） |
+|---|---|---|
+| 後方 | **T1** 椎體 | **T12** 椎體 |
+| 兩側 | 第 1 肋內緣 | 第 12 肋、第 11 肋末端、第 7–10 肋軟骨（**costal margin**） |
+| 前方 | **Manubrium**（上緣約在 T2/T3 椎間盤高度） | **Xiphoid**（xiphisternal joint 約在 T9/T10） |
+| 傾斜 | 往**前下**傾斜（第 1 肋從後往前往下斜） | 後緣比前緣低 |
+| 封閉 | 開放，通往頸部 | 由**橫膈**封住 |
 
-Up and down movements of the **diaphragm** and changes in the lateral and anterior dimensions of the thoracic wall, caused by movements of the ribs, alter the volume of the thoracic cavity and are key elements in breathing.
+- 上口：兩側是胸膜頂，中間是縱膈入口；進出上肢的構造**跨過第 1 肋**，進出頭頸的構造則垂直穿過上口
 
-### Protection of Vital Organs
+## 橫膈
 
-The thorax houses and protects the **heart**, **lungs**, and **great vessels**. Because of the domed shape of the **diaphragm**, the thoracic wall also offers protection to some important abdominal viscera.
+- 肌纖維從胸廓下口四周呈放射狀往中央的 **central tendon** 匯集；因為下口傾斜，橫膈的後方附著點比前方低
+- 呈左右兩個**圓頂**，**右側較高**（可到第 5 肋）；收縮時圓頂下降 → 胸腔容積變大
 
-> **臨床重點**：Much of the **liver** lies under the right dome of the diaphragm, and the **stomach** and **spleen** lie under the left. The posterior aspects of the superior poles of the **kidneys** lie on the diaphragm and are anterior to **rib XII**, on the right, and to **ribs XI and XII**, on the left.
+| 構造 | 通過方式 | 高度 |
+|------|---------|------|
+| **IVC** | 穿過 central tendon | **T8** |
+| **Esophagus** | 穿過肌肉部（中線偏左） | **T10** |
+| **Aorta** | 從橫膈**後方**通過（aortic hiatus，在中線） | **T12** |
 
-### Conduit
+> **記憶點**："I 8 10 Eggs At 12"（IVC T8、Esophagus T10、Aorta T12）。
 
-The **mediastinum** acts as a conduit for structures that pass completely through the thorax from one body region to another and for structures that connect organs in the thorax to other body regions.
+## 縱膈分區
 
-- The **esophagus**, **vagus nerves**, and **thoracic duct** pass through the mediastinum as they course between the abdomen and neck.
-- The **phrenic nerves**, which originate in the neck, also pass through the mediastinum to penetrate and supply the diaphragm.
-- Other structures such as the **trachea**, **thoracic aorta**, and **superior vena cava** course within the mediastinum en route to and from major visceral organs in the thorax.
+- 範圍：前到胸骨、後到胸椎、上到胸廓上口、下到橫膈
+- 以 **sternal angle ↔ T4/T5 椎間盤** 的水平面分成**上縱膈**和**下縱膈**
+- 下縱膈再分成三部分：
+  - **Anterior**：胸骨和心包之間
+  - **Middle**：**心包＋心臟**
+  - **Posterior**：心包和胸椎之間
 
----
+## 胸膜腔
 
-## Component Parts
+- 整個胸膜腔襯著一層 mesothelium（**pleura**）；肺在發育時從縱膈往外長進胸膜腔，所以肺表面也被胸膜包住
+- **Parietal pleura** 襯在胸壁內面；**visceral pleura** 從肺根反折包住肺表面；兩層之間只有潛在空間
+- **Lung root**：氣管、肺血管、淋巴和神經，把肺連到縱膈
 
-### Thoracic Wall
+> **臨床重點**：肺沒有填滿整個胸膜腔，留下 **recesses** 讓呼吸時肺有擴張的空間；最大、臨床上最重要的是 **costodiaphragmatic recess**（胸壁和橫膈之間）→ 少量肋膜積液會先積在這裡（CXR 上 costophrenic angle 變鈍），也是**胸腔穿刺**的位置。
 
-The thoracic wall consists of skeletal elements and muscles (Fig. 3.1):
+## 和其他區域的連接
 
-- **Posteriorly**: twelve thoracic **vertebrae** and their intervening **intervertebral discs**
-- **Laterally**: **ribs** (twelve on each side) and three layers of flat muscles spanning the **intercostal spaces**
-- **Anteriorly**: the **sternum** — consisting of the **manubrium of sternum**, **body of sternum**, and **xiphoid process**
+### 頸部
+- 胸膜頂高出第 1 肋和肋軟骨約 **2–3 cm**；兩側胸膜頂之間是氣管（前）和食道（後），大血管和神經在它們的前方和兩側
 
-> **臨床重點**：The **manubrium of sternum**, angled posteriorly on the body of sternum at the **manubriosternal joint**, forms the **sternal angle**, which is a major surface landmark used by clinicians in performing physical examinations of the thorax.
+### 上肢：Axillary inlet
+- 三角形的開口：前方鎖骨、後方肩胛骨上緣、內側第 1 肋外緣；頂點朝外，是 coracoid process 的內緣
+- 鎖骨下血管**跨過第 1 肋**；brachial plexus 近端也從這裡進入上肢
 
-The anterior (distal) end of each rib is composed of **costal cartilage**, which contributes to the mobility and elasticity of the wall.
+### 腹部
+- 構造要嘛穿過橫膈，要嘛從橫膈後方通過（見上方橫膈表）
 
-All ribs articulate with thoracic vertebrae posteriorly. Most ribs (from **rib II** to **rib IX**) have three articulations with the vertebral column. The **head of each rib** articulates with the **body of its own vertebra** and with the **body of the vertebra above** (Fig. 3.2). As these ribs curve posteriorly, each also articulates with the **transverse process of its vertebra**.
+### 乳房
+- 位於胸前 pectoral region，由腺體、淺筋膜和皮膚組成
 
-Anteriorly, the costal cartilages of **ribs I to VII** articulate with the **sternum**. The costal cartilages of **ribs VIII to X** articulate with the inferior margins of the costal cartilages above them. **Ribs XI and XII** are called **floating ribs** because they do not articulate with other ribs, costal cartilages, or the sternum. Their costal cartilages are small, only covering their tips.
+| 項目 | 內側 | 外側 |
+|------|------|------|
+| 血管 | **Internal thoracic a./v.** 的穿通支（主要是第 2–4 肋間） | 腋部血管 |
+| 淋巴 | **Parasternal nodes** | **Axillary nodes**（大部分淋巴往這裡） |
+| 神經 | 第 **4–6** 肋間神經的 lateral 和 anterior branches |
 
-The skeletal framework of the thoracic wall provides extensive attachment sites for muscles of the neck, abdomen, back, and upper limbs. A number of these muscles attach to ribs and function as accessory respiratory muscles; some of them also stabilize the position of the first and last ribs.
+## 關鍵平面：T4/T5（sternal angle）
 
-### Superior Thoracic Aperture
+> **記憶點**：Sternal angle 平面通過的構造
+> - 前方：**第 2 肋軟骨**接胸骨處 → 從這裡往下數肋骨（第 1 肋被鎖骨蓋住摸不到）
+> - 上縱膈和下縱膈的分界；心包的上界
+> - **主動脈弓**的起點和終點
+> - **SVC** 穿過心包、進入心臟的位置
+> - **Trachea 分叉**（carina）成左右主支氣管
+> - **Pulmonary trunk** 的上界
 
-Completely surrounded by skeletal elements, the **superior thoracic aperture** consists of:
+## 左到右的靜脈分流
 
-- the **body of vertebra TI** posteriorly
-- the **medial margin of rib I** on each side laterally
-- the **manubrium** anteriorly
+- 右心房和上、下腔靜脈都在身體右側 → 左半身的靜脈血都要**跨過中線**
 
-The superior margin of the manubrium is in approximately the same horizontal plane as the **intervertebral disc between vertebrae TII and TIII**.
-
-The first ribs slope inferiorly from their posterior articulation with **vertebra TI** to their anterior attachment to the **manubrium**. Consequently, the plane of the **superior thoracic aperture** is at an oblique angle, facing somewhat anteriorly.
-
-At the **superior thoracic aperture**, the superior aspects of the pleural cavities, which surround the lungs, lie on either side of the entrance to the mediastinum (Fig. 3.3). Structures that pass between the upper limb and thorax pass over **rib I** and the superior part of the pleural cavity as they enter and leave the mediastinum. Structures that pass between the neck and head and the thorax pass more vertically through the **superior thoracic aperture**.
-
-### Inferior Thoracic Aperture
-
-The **inferior thoracic aperture** is large and expandable. Bone, cartilage, and ligaments form its margin (Fig. 3.4A). The **inferior thoracic aperture** is closed by the **diaphragm**, and structures passing between the abdomen and thorax pierce or pass posteriorly to the diaphragm.
-
-**Skeletal elements** of the inferior thoracic aperture are:
-
-- the **body of vertebra TXII** posteriorly
-- **rib XII** and the distal end of **rib XI** posterolaterally
-- the distal cartilaginous ends of **ribs VII to X**, which unite to form the **costal margin** anterolaterally
-- the **xiphoid process** anteriorly
-
-The joint between the costal margin and sternum lies roughly in the same horizontal plane as the **intervertebral disc between vertebrae TIX and TX**. The posterior margin of the inferior thoracic aperture is inferior to the anterior margin. When viewed anteriorly, the inferior thoracic aperture is tilted superiorly.
-
-### Diaphragm
-
-The musculotendinous **diaphragm** seals the inferior thoracic aperture (Fig. 3.4B).
-
-Generally, muscle fibers of the diaphragm arise radially from the margins of the **inferior thoracic aperture** and converge into a large **central tendon**. Because of the oblique angle of the inferior thoracic aperture, the posterior attachment of the diaphragm is inferior to the anterior attachment.
-
-The diaphragm is not flat; rather, it "balloons" superiorly, on both the right and left sides, to form **domes**. The **right dome** is higher than the left, reaching as far as **rib V**. As the diaphragm contracts, the height of the domes decreases and the volume of the thorax increases.
-
-> **臨床重點**：The **esophagus** and **inferior vena cava** penetrate the diaphragm; the **aorta** passes posterior to the diaphragm.
-
-### Mediastinum
-
-The **mediastinum** is a thick midline partition that extends from the **sternum** anteriorly to the **thoracic vertebrae** posteriorly, and from the **superior thoracic aperture** to the **inferior thoracic aperture**.
-
-A horizontal plane passing through the **sternal angle** and the **intervertebral disc between vertebrae TIV and TV** separates the mediastinum into **superior** and **inferior** parts (Fig. 3.5). The inferior part is further subdivided by the **pericardium**, which encloses the pericardial cavity surrounding the heart. The **pericardium** and **heart** constitute the **middle mediastinum**.
-
-- The **anterior mediastinum** lies between the sternum and the pericardium
-- The **posterior mediastinum** lies between the pericardium and thoracic vertebrae
-
-### Pleural Cavities
-
-The two **pleural cavities** are situated on either side of the mediastinum (Fig. 3.6).
-
-Each pleural cavity is completely lined by a mesothelial membrane called the **pleura**. During development, the **lungs** grow out of the mediastinum, becoming surrounded by the pleural cavities. As a result, the outer surface of each organ is covered by pleura.
-
-Each lung remains attached to the mediastinum by a **root** formed by the airway, pulmonary blood vessels, lymphatic tissues, and nerves.
-
-- The pleura lining the walls of the cavity is the **parietal pleura**
-- The pleura reflected from the mediastinum at the roots and onto the surfaces of the lungs is the **visceral pleura**
-
-Only a potential space normally exists between the **visceral pleura** covering lung and the **parietal pleura** lining the wall of the thoracic cavity.
-
-> **臨床重點**：The lung does not completely fill the potential space of the pleural cavity, resulting in **recesses**, which do not contain lung and are important for accommodating changes in lung volume during breathing. The **costodiaphragmatic recess**, which is the largest and clinically most important recess, lies inferiorly between the thoracic wall and diaphragm.
+| 分流靜脈 | 路徑 |
+|---------|------|
+| **Left brachiocephalic v.** | 從 manubrium 正後方跨過中線，把左側頭頸、左上肢、部分左胸壁的血液帶到 SVC |
+| **Hemiazygos、accessory hemiazygos v.** | 收集左胸壁後外側的血液，從胸椎椎體**前方**跨過中線 → 匯入右側的 **azygos v.** → SVC |
 
 ---
-
-## Relationship to Other Regions
-
-### Neck
-
-The **superior thoracic aperture** opens directly into the root of the neck (Fig. 3.7). The superior aspect of each pleural cavity extends approximately 2–3 cm above **rib I** and the costal cartilage into the neck. Between these pleural extensions, major visceral structures pass between the neck and superior mediastinum. In the midline, the **trachea** lies immediately anterior to the **esophagus**. Major blood vessels and nerves pass in and out of the thorax at the **superior thoracic aperture** anteriorly and laterally to these structures.
-
-### Upper Limb
-
-An **axillary inlet**, or gateway to the upper limb, lies on each side of the **superior thoracic aperture**. These two axillary inlets and the **superior thoracic aperture** communicate superiorly with the root of the neck (Fig. 3.7).
-
-Each axillary inlet is formed by:
-
-- the **superior margin of the scapula** posteriorly
-- the **clavicle** anteriorly
-- the **lateral margin of rib I** medially
-
-The apex of each triangular inlet is directed laterally and is formed by the **medial margin of the coracoid process**, which extends anteriorly from the superior margin of the scapula. The base of the axillary inlet's triangular opening is the lateral margin of **rib I**.
-
-Large blood vessels passing between the axillary inlet and **superior thoracic aperture** do so by passing over **rib I**. Proximal parts of the **brachial plexus** also pass between the neck and upper limb by passing through the axillary inlet.
-
-### Abdomen
-
-The **diaphragm** separates the thorax from the abdomen. Structures that pass between the thorax and abdomen either penetrate the diaphragm or pass posteriorly to it (Fig. 3.8):
-
-> **臨床重點**：
-> - The **inferior vena cava** pierces the **central tendon of the diaphragm** to enter the right side of the mediastinum near vertebral level **TVIII**
-> - The **esophagus** penetrates the muscular part of the diaphragm to leave the mediastinum and enter the abdomen just to the left of the midline at vertebral level **TX**
-> - The **aorta** passes posteriorly to the diaphragm at the midline at vertebral level **TXII**
-> - Numerous other structures that pass between the thorax and abdomen pass through or posterior to the diaphragm
-
-### Breast
-
-The **breasts**, consisting of secretory glands, superficial fascia, and overlying skin, are in the pectoral region on each side of the anterior thoracic wall (Fig. 3.9).
-
-**Vessels, lymphatics, and nerves** associated with the breast are as follows:
-
-- **Branches from the internal thoracic arteries and veins** perforate the anterior chest wall on each side of the sternum to supply anterior aspects of the thoracic wall. Those branches associated mainly with the **second to fourth intercostal spaces** also supply the anteromedial parts of each breast.
-- **Lymphatic vessels** from the medial part of the breast accompany the perforating arteries and drain into the **parasternal nodes** on the deep surface of the thoracic wall.
-- Vessels and lymphatics associated with lateral parts of the breast emerge from or drain into the **axillary region** of the upper limb.
-- **Lateral and anterior branches of the fourth to sixth intercostal nerves** carry general sensation from the skin of the breast.
-
----
-
-## Key Features
-
-### Vertebral Level TIV/V
-
-When working with patients, physicians use **vertebral levels** to determine the position of important anatomical structures within body regions.
-
-The horizontal plane passing through the disc that separates **thoracic vertebrae TIV and TV** is one of the most significant planes in the body (Fig. 3.10) because it:
-
-> **臨床重點**：
-> - Passes through the **sternal angle** anteriorly, marking the position of the anterior articulation of the **costal cartilage of rib II** with the **sternum**. The sternal angle is used to find the position of **rib II** as a reference for counting ribs (because of the overlying clavicle, **rib I** is not palpable)
-> - Separates the **superior mediastinum** from the **inferior mediastinum** and marks the position of the superior limit of the **pericardium**
-> - Marks where the **arch of the aorta** begins and ends
-> - Passes through the site where the **superior vena cava** penetrates the pericardium to enter the heart
-> - Is the level at which the **trachea** bifurcates into **right and left main bronchi**
-> - Marks the superior limit of the **pulmonary trunk**
-
-### Venous Shunts from Left to Right
-
-The **right atrium** is the chamber of the heart that receives deoxygenated blood returning from the body. It lies on the right side of the midline, and the two major veins, the **superior** and **inferior venae cavae**, that drain into it are also located on the right side of the body. This means that, to get to the right side of the body, all blood coming from the left side has to cross the midline. This left-to-right shunting is carried out by a number of important and, in some cases, very large veins, several of which are in the thorax (Fig. 3.11).
-
-> **臨床重點**：
-> - In adults, the **left brachiocephalic vein** crosses the midline immediately posterior to the manubrium and delivers blood from the left side of the head and neck, the left upper limb, and part of the left thoracic wall into the **superior vena cava**
-> - The **hemiazygos** and **accessory hemiazygos veins** drain posterior and lateral parts of the left thoracic wall, pass immediately anterior to the bodies of thoracic vertebrae, and flow into the **azygos vein** on the right side, which ultimately connects with the **superior vena cava**
-
 
 ## Segmental Neurovascular Supply of Thoracic Wall
 
@@ -916,255 +841,124 @@ Intercostal muscles 由相關的 intercostal nerves 支配。作為一個整體�
 
 ---
 
-## Bronchial Tree（支氣管樹）
+## 臟層肋膜與肋膜隱窩（重點筆記）
 
+- **Visceral pleura** 緊貼肺表面，連肺裂的兩面都包住；在**肺門**和 parietal pleura 相連
+- 臟層肋膜只有內臟感覺纖維（跟著 bronchial vessels 走）→ **通常不會痛**；胸膜炎的疼痛來自 parietal pleura
 
+### Recesses
 
----
+| 隱窩 | 位置 | 重點 |
+|------|------|------|
+| **Costomediastinal** | 前方，costal 和 mediastinal pleura 之間 | **左側較大**（蓋在心臟前方） |
+| **Costodiaphragmatic** | 下方，costal 和 diaphragmatic pleura 之間 | 最大、臨床最重要；**用力吐氣後最深**，用力吸氣後最淺 |
 
-## Visceral Pleura（臟層肋膜）
+- 平靜呼吸時肺下緣和胸膜下緣的位置（**記「差兩根肋骨」**）：
 
-The visceral pleura is continuous with the parietal pleura at the **hilum of each lung**, where structures enter and leave the organ. The visceral pleura is firmly attached to the surface of the lung, including both opposed surfaces of the fissures that divide the lungs into lobes.
+| 位置 | 肺下緣 | 胸膜下緣 |
+|------|--------|---------|
+| Midclavicular line | 第 **6** 肋 | 第 **8** 肋 |
+| Midaxillary line | 第 **8** 肋 | 第 **10** 肋 |
+| 脊椎旁 | **T10** | **T12** |
 
-Although the visceral pleura is innervated by visceral afferent nerves that accompany bronchial vessels, pain is generally not elicited from this tissue.
+- 兩條線之間就是 costodiaphragmatic recess；液體容易積在這裡，也可以從這裡抽出來
 
----
-
-## Pleural Recesses（肋膜隱窩）
-
-The lungs do not completely fill the anterior or posterior inferior regions of the pleural cavities (Fig. 3.38). This results in recesses in which two layers of parietal pleura become opposed. Expansion of the lungs into these spaces usually occurs only during forced inspiration; the recesses also provide potential spaces in which fluids can collect and from which fluids can be aspirated.
-
-### Costomediastinal Recesses（肋骨縱隔隱窩）
-
-Anteriorly, a costomediastinal recess occurs on each side where **costal pleura** is opposed to **mediastinal pleura**. The largest is on the left side in the region overlying the **heart**.
-
-### Costodiaphragmatic Recesses（肋骨橫膈隱窩）
-
-The largest and clinically most important recesses are the costodiaphragmatic recesses, which occur in each pleural cavity between the **costal pleura** and **diaphragmatic pleura**. The costodiaphragmatic recesses are the regions between the inferior margin of the lungs and inferior margin of the pleural cavities. They are deepest after forced expiration and shallowest after forced inspiration.
-
-During quiet respiration, the inferior margin of the lung crosses **rib VI** in the midclavicular line and **rib VIII** in the midaxillary line, and then courses somewhat horizontally to reach the vertebral column at vertebral level TX. Thus, from the midclavicular line and around the thoracic wall to the vertebral column, the inferior margin of the lung can be approximated by a line running between rib VI, rib VIII, and vertebra TX. The inferior margin of the pleural cavity at the same points is rib VIII, rib X, and vertebra TXII. The costodiaphragmatic recess is the region between the two margins.
-
-During expiration, the inferior margin of the lung rises and the costodiaphragmatic recess becomes larger.
-
-> **臨床重點：肋膜積液（Pleural Effusion）**
-> 肋膜積液是指過多液體堆積於肋膜腔內。隨著液體增加，下方肺組織受到壓迫，肺容積可能塌陷。確診肋膜積液後，通常會抽吸液體以確定病因，可能原因包括：感染、惡性腫瘤、心臟衰竭、肝臟疾病及肺栓塞。
-
-> **臨床重點：氣胸（Pneumothorax）**
-> 氣胸是指氣體或空氣積聚於肋膜腔。當空氣進入肋膜腔時，肺組織彈性導致肺臟在胸腔內塌陷，影響肺功能。有時肋膜腔內氣體堆積過多，會將縱隔推向對側，進而壓迫另一側肺臟，稱為**張力性氣胸（Tension Pneumothorax）**，需要緊急處理。
-> 大多數氣胸為自發性（無明確病因或肺部疾病）。氣胸也可能因創傷、發炎、吸菸或其他潛在肺部疾病引起。症狀取決於漏氣程度及氣體累積速度，包括疼痛、呼吸困難，嚴重時甚至心肺衰竭。
+> **臨床重點**
+> - **Pleural effusion**：液體積在胸膜腔，壓迫下方的肺；抽出來分析可以找病因（感染、惡性腫瘤、心衰竭、肝病、肺栓塞）。胸腔穿刺在**腋中線第 8–9 肋間以下、肋骨上緣**進針（避開肋骨下緣的神經血管束）
+> - **Pneumothorax**：空氣進入胸膜腔 → 肺因彈性回縮而塌陷；大多是自發性，也可能來自外傷、發炎、吸菸或肺部疾病。**張力性氣胸**會把縱膈推向對側、壓迫對側肺和大靜脈 → 要緊急減壓
 
 ---
 
-## Lungs（肺臟）
+## 肺臟（重點筆記）
 
-The two lungs are organs of respiration and lie on either side of the **mediastinum** surrounded by the right and left pleural cavities. Air enters and leaves the lungs via main bronchi, which are branches of the **trachea**.
+- 兩肺位於縱膈兩側，各自被胸膜腔包住；空氣經主支氣管進出
+- **Pulmonary a.** 把右心室的缺氧血送到肺；**pulmonary v.** 把含氧血送回**左心房**
+- 心臟偏左 → **右肺比左肺略大**
 
-The **pulmonary arteries** deliver deoxygenated blood to the lungs from the **right ventricle** of the heart. Oxygenated blood returns to the **left atrium** via the **pulmonary veins**.
+### 形態
 
-The right lung is normally a little larger than the left lung because the middle mediastinum, containing the heart, bulges more to the left than to the right.
+- 半錐形：**base**（坐在橫膈上）、**apex**（高出第 1 肋，伸進頸根部）
+- 兩個面：**costal surface**（貼著肋骨）、**mediastinal surface**（含逗號形的**肺門**）
+- 三個緣：inferior border、anterior border（都很銳利）、posterior border（圓鈍）
+- 鄰近構造會在肺表面壓出痕跡（心臟、大血管壓在內側面，肋骨壓在肋骨面）→ 一邊的腫瘤可能影響另一邊的構造
 
-### Morphology（形態學）
-Each lung has a half-cone shape, with a **base**, **apex**, two **surfaces**, and three **borders** (Fig. 3.39):
+### 肺根與肺門
 
-- **Base（肺底）**: sits on the **diaphragm**.
-- **Apex（肺尖）**: projects above rib I and into the root of the neck.
-- **Costal surface（肋骨面）**: lies immediately adjacent to the ribs and intercostal spaces of the thoracic wall.
-- **Mediastinal surface（縱隔面）**: lies against the mediastinum anteriorly and the vertebral column posteriorly and contains the comma-shaped **hilum of the lung**, through which structures enter and leave.
-- **Inferior border（下緣）**: sharp; separates the base from the costal surface.
-- **Anterior border（前緣）** and **posterior border（後緣）**: separate the costal surface from the medial surface. The posterior border is smooth and rounded, unlike the sharp anterior and inferior borders.
+- **肺根**：連接肺和縱膈的一束構造，外面包著一圈 mediastinal pleura；這圈胸膜在肺內側面圍出的區域就是**肺門**
+- **Pulmonary ligament**：從肺根往下垂的雙層胸膜皺褶，固定下葉，呼吸時讓肺根有上下移動的空間
+- **Vagus n. 在肺根後方、phrenic n. 在肺根前方**
+- 肺門內容物：1 條 pulmonary a.、2 條 pulmonary vv.、主支氣管、bronchial vessels、神經、淋巴
 
-The lungs lie directly adjacent to, and are indented by, structures contained in the overlying area. The heart and major vessels form bulges in the mediastinum that indent the medial surfaces of the lung; the ribs indent the costal surfaces. Pathology, such as tumors, or abnormalities in one structure can affect the related structure.
+| 排列 | 右肺門 | 左肺門 |
+|------|--------|--------|
+| 最上方 | **上葉支氣管**（eparterial bronchus，在肺動脈上方） | **肺動脈** |
+| 一般規律 | 動脈在上、靜脈在下、支氣管偏後 | 同左 |
 
----
+> **記憶點**：右上葉支氣管在肺根就分出來，而且位於肺動脈上方；左側的上葉支氣管則是進入肺內才分出。
 
-## Root and Hilum（肺根與肺門）
+### 右肺 vs 左肺
 
-The root of each lung is a short tubular collection of structures that together attach the lung to structures in the mediastinum (Fig. 3.40). It is covered by a sleeve of mediastinal pleura that reflects onto the surface of the lung as **visceral pleura**. The region outlined by this pleural reflection on the medial surface of the lung is the **hilum**, where structures enter and leave.
+| | 右肺 | 左肺 |
+|---|---|---|
+| 分葉 | **3 葉**（上、中、下） | **2 葉**（上、下） |
+| 肺裂 | Oblique ＋ **horizontal** fissure | 只有 oblique fissure（稍微更斜） |
+| Oblique fissure 體表位置 | 後方約 **T4** 棘突 → 往外穿過第 5 肋間 → 往前沿著**第 6 肋** | 後方約 **T3–T4** 之間，之後走法相同 |
+| Horizontal fissure | 從胸骨沿著**第 4 肋間**往外，到第 5 肋和 oblique fissure 交會 | — |
+| 特殊構造 | — | **Cardiac notch**、**lingula**（上葉前下方的舌狀延伸） |
+| 內側面鄰接 | 心臟、**SVC、IVC、azygos v.**、食道 | 心臟、**主動脈弓、降主動脈**、食道 |
+| 肺尖上方 | 右 subclavian a./v. 跨過 | 左 subclavian a./v. 跨過 |
 
-A thin blade-like fold of pleura projects inferiorly from the root of the lung and extends from the hilum to the mediastinum. This structure is the **pulmonary ligament**. It may stabilize the position of the inferior lobe and may also accommodate the down-and-up translocation of structures in the root during breathing.
+- 各葉的位置：上葉在前上方（肺尖伸到頸根）；右中葉在前下外側；**下葉主要在後下方** → 聽診下葉要從**背後**聽，聽中葉要從前胸下方聽
 
-In the mediastinum, the **vagus nerves** pass immediately posterior to the roots of the lungs, while the **phrenic nerves** pass immediately anterior to them.
+### 氣管與支氣管樹
 
-Within each root and located in the hilum are:
+- **Trachea**：從 **C6** 到 **T4/T5** 分叉；靠 **C 形軟骨環**撐開（開口朝後），後壁主要是平滑肌
+- **Carina**：最下面一個氣管環，在中線往後突出，位於兩條主支氣管之間
+- **右主支氣管較粗、較短、較垂直** → **異物較容易掉進右側**（尤其是右下葉）
 
-- a **pulmonary artery**
-- two **pulmonary veins**
-- a **main bronchus**
-- **bronchial vessels**
-- **nerves**
-- **lymphatics**
+### 支氣管肺段（Bronchopulmonary segments）
 
-Generally, the pulmonary artery is superior at the hilum, the pulmonary veins are inferior, and the bronchi are somewhat posterior in position.
+- 定義：由一條 **segmental（tertiary）bronchus** 和伴行的肺動脈分支供應的肺區
+- 分支層級：main bronchus → **lobar（secondary）bronchi** → **segmental（tertiary）bronchi** → 多次分支 → **bronchioles**（已經沒有軟骨）
+- 每一段呈不規則錐形：尖端在 segmental bronchus 起點，底部朝向肺表面；**肺靜脈的分支走在肺段之間**
+- 是肺最小的**功能獨立單位** → 可以單獨切除（segmentectomy）而不影響鄰近肺段
+- 每側肺有 **10 段**（左肺有些段會融合）
 
-On the right side, the lobar bronchus to the superior lobe branches from the main bronchus in the root, unlike on the left where it branches within the lung itself, and is superior to the pulmonary artery.
+| 葉 | 右肺 | 左肺 |
+|----|------|------|
+| 上葉 | S1 apical、S2 posterior、S3 anterior | **S1+2 apicoposterior**、S3 anterior |
+| 中葉／舌葉 | S4 lateral、S5 medial | S4 superior lingular、S5 inferior lingular |
+| 下葉 | S6 superior、S7 medial basal、S8 anterior basal、S9 lateral basal、S10 posterior basal | S6 superior、S7＋8（anteromedial basal，常融合）、S9 lateral basal、S10 posterior basal |
 
----
+> **臨床重點**：平躺時吸入性肺炎好發於**右下葉 S6（superior segment）**和右上葉 S2（posterior segment）。
 
-## Right Lung（右肺）
+### 肺動脈與肺靜脈
 
-The right lung has **three lobes** and **two fissures** (Fig. 3.41A). Normally, the lobes are freely movable against each other because they are separated, almost to the hilum, by invaginations of visceral pleura. These invaginations form the fissures:
+- Pulmonary trunk 在 **T4/T5 稍下方、中線偏左**分叉，位於氣管分叉的左前下方
 
-- The **oblique fissure** separates the **inferior lobe** (lower lobe) from the **superior lobe** and the **middle lobe** of the right lung.
-- The **horizontal fissure** separates the **superior lobe** (upper lobe) from the **middle lobe**.
+| | 右肺動脈 | 左肺動脈 |
+|---|---|---|
+| 長度 | **較長**，水平橫越縱膈 | **較短** |
+| 位置關係 | 在氣管分叉和右主支氣管**前方**；在升主動脈、**SVC**、右上肺靜脈**後方** | 在**降主動脈前方**、左上肺靜脈後方 |
+| 分支 | 在肺根先分一大支到上葉 → 進入肺門後再分一條回返支到上葉 → 再分到中葉和下葉 | 經過肺根和肺門後，在肺內分支 |
 
-The approximate position of the oblique fissure on a patient, in quiet respiration, can be marked by a curved line on the thoracic wall that begins roughly at the spinous process of the vertebra **TIV** level of the spine, crosses the fifth interspace laterally, and then follows the contour of **rib VI** anteriorly.
+- **肺靜脈每側上、下兩條**（共 4 條），從肺門出來後直接進入**左心房**
 
-The horizontal fissure follows the fourth intercostal space from the sternum until it meets the oblique fissure as it crosses **rib V**.
+### 支氣管動靜脈（營養血管）
 
-The orientations of the oblique and horizontal fissures determine where clinicians should listen for lung sounds from each lobe.
+- 供應支氣管壁、腺體、大血管壁和臟層肋膜；在肺內和肺動靜脈互相連通
+- **右側 1 條** bronchial a.：通常來自**右第 3 posterior intercostal a.**
+- **左側 2 條**：直接從胸主動脈前面分出（上面那條約在 T5）
+- 動脈走在支氣管的**後表面**
+- 靜脈回流：pulmonary veins／左心房，或右側的 **azygos v.**、左側的 superior intercostal v.／hemiazygos v.
 
-The largest surface of the superior lobe is in contact with the upper part of the anterolateral wall and the apex of this lobe projects into the root of the neck. The surface of the middle lobe lies mainly adjacent to the lower anterior and lateral wall. The costal surface of the inferior lobe is in contact with the posterior and inferior walls.
+### 神經與淋巴
 
-The medial surface of the right lung lies adjacent to a number of important structures in the mediastinum and the root of the neck (Fig. 3.41B). These include the:
-
-- **heart**
-- **inferior vena cava**
-- **superior vena cava**
-- **azygos vein**
-- **esophagus**
-
-The **right subclavian artery** and **vein** arch over and are related to the superior lobe of the right lung as they pass over the dome of the cervical pleura and into the axilla.
-
----
-
-## Left Lung（左肺）
-
-The left lung is smaller than the right lung and has **two lobes** separated by an **oblique fissure** (Fig. 3.42A). The oblique fissure of the left lung is slightly more oblique than the corresponding fissure of the right lung.
-
-During quiet respiration, the approximate position of the left oblique fissure can be marked by a curved line on the thoracic wall that begins between the spinous processes of vertebrae **TIII and TIV**, crosses the fifth interspace laterally, and follows the contour of **rib VI** anteriorly.
-
-The inferior portion of the medial surface of the left lung, unlike the right lung, is notched because of the heart's projection into the left pleural cavity from the middle mediastinum.
-
-From the anterior border of the lower part of the superior lobe a tongue-like extension (the **lingula of the left lung**) projects over the heart bulge.
-
-The medial surface of the left lung lies adjacent to a number of important structures in the mediastinum and root of the neck (Fig. 3.42B). These include the:
-
-- **heart**
-- **aortic arch**
-- **thoracic aorta**
-- **esophagus**
-
-The **left subclavian artery** and **vein** arch over and are related to the superior lobe of the left lung as they pass over the dome of the cervical pleura and into the axilla.
+- **Anterior 和 posterior pulmonary plexus**（後方的比較大），位於氣管分叉和主支氣管的前後；纖維來自**交感幹**和 **vagus n.**，沿著氣道和血管分布
+  - **Vagus（副交感）→ 支氣管收縮**；**交感 → 支氣管擴張**（β2 agonist 的作用基礎）
+- 淋巴：淺層（胸膜下）和深層淋巴都流到 **tracheobronchial nodes**（在支氣管根部和氣管兩側），一路從肺內經過肺門、肺根延伸到後縱膈
 
 ---
-
-## Bronchial Tree（支氣管樹）
-
-The **trachea** is a flexible tube that extends from vertebral level **CVI** in the lower neck to vertebral level **TIV/V** in the mediastinum where it bifurcates into a right and a left main bronchus (Fig. 3.43). The trachea is held open by C-shaped transverse cartilage rings embedded in its wall—the open part of the C facing posteriorly. The lowest tracheal ring has a hook-shaped structure, the **carina**, that projects backwards in the midline between the origins of the two main bronchi. The posterior wall of the trachea is composed mainly of smooth muscle.
-
-Each main bronchus enters the root of a lung and passes through the hilum into the lung itself. The **right main bronchus** is wider and takes a more vertical course through the root and hilum than the left main bronchus. Therefore, inhaled foreign bodies tend to lodge more frequently on the right side than on the left.
-
----
-
-## Bronchopulmonary Segments（支氣管肺段）
-
-A **bronchopulmonary segment** is the area of lung supplied by a segmental bronchus and its accompanying pulmonary artery branch.
-
-The main bronchus divides within the lung into **lobar bronchi** (secondary bronchi), each of which supplies a lobe. On the right side, the lobar bronchus to the superior lobe originates within the root of the lung.
-
-Tributaries of the pulmonary vein tend to pass intersegmentally between and around the margins of segments.
-
-Each bronchopulmonary segment is shaped like an irregular cone, with the apex at the origin of the segmental bronchus and the base projected peripherally onto the surface of the lung.
-
-The lobar bronchi further divide into **segmental bronchi** (tertiary bronchi), which supply bronchopulmonary segments. Within each bronchopulmonary segment, the segmental bronchi give rise to multiple generations of divisions and, ultimately, to **bronchioles**, which further subdivide and supply the respiratory surfaces. The walls of the bronchi are held open by discontinuous elongated plates of cartilage, but these are not present in bronchioles.
-
-A bronchopulmonary segment is the smallest functionally independent region of a lung and the smallest area of lung that can be isolated and removed without affecting adjacent regions.
-
-There are **ten bronchopulmonary segments** in each lung (Fig. 3.44); some of them fuse in the left lung.
-
-### Right Lung Bronchopulmonary Segments
-
-| Segment | Name |
-|---------|------|
-| S I | **Apical segment** (superior lobe) |
-| S II | **Posterior segment** (superior lobe) |
-| S III | **Anterior segment** (superior lobe) |
-| S IV | **Medial segment** (middle lobe) |
-| S V | **Lateral segment** (middle lobe) |
-| S VI | **Superior segment** (inferior lobe) |
-| S VII | **Medial basal segment** (inferior lobe) |
-| S VIII | **Anterior basal segment** (inferior lobe) |
-| S IX | **Lateral basal segment** (inferior lobe) |
-| S X | **Posterior basal segment** (inferior lobe) |
-
-### Left Lung Bronchopulmonary Segments
-
-| Segment | Name |
-|---------|------|
-| S I & II | **Apicoposterior segment** (superior lobe) |
-| S III | **Anterior segment** (superior lobe) |
-| S IV | **Superior lingular segment** |
-| S V | **Inferior lingular segment** |
-| S VI | **Superior segment** (inferior lobe) |
-| S VII | **Medial basal segment** (inferior lobe) |
-| S VIII | **Anterior basal segment** (inferior lobe) |
-| S IX | **Lateral basal segment** (inferior lobe) |
-| S X | **Posterior basal segment** (inferior lobe) |
-
----
-
-## Pulmonary Arteries（肺動脈）
-
-The right and left **pulmonary arteries** originate from the **pulmonary trunk** and carry deoxygenated blood to the lungs from the **right ventricle** of the heart (Fig. 3.45).
-
-The bifurcation of the pulmonary trunk occurs to the left of the midline just inferior to vertebral level **TIV/V**, and anteroinferiorly to the left of the bifurcation of the trachea.
-
-### Right Pulmonary Artery（右肺動脈）
-
-The right pulmonary artery is longer than the left and passes horizontally across the mediastinum. It passes:
-
-- anteriorly and slightly inferiorly to the tracheal bifurcation and anteriorly to the right main bronchus
-- posteriorly to the ascending aorta, **superior vena cava**, and upper **right pulmonary vein**
-
-The right pulmonary artery enters the root of the lung and gives off a large branch to the **superior lobe** of the lung. The main vessel continues through the hilum of the lung, gives off a second (recurrent) branch to the superior lobe, and then divides to supply the **middle** and **inferior lobes**.
-
-### Left Pulmonary Artery（左肺動脈）
-
-The left pulmonary artery is shorter than the right and lies anterior to the **descending aorta** and posterior to the **superior pulmonary vein**. It passes through the root and hilum and branches within the lung.
-
----
-
-## Pulmonary Veins（肺靜脈）
-
-On each side a **superior pulmonary vein** and an **inferior pulmonary vein** carry oxygenated blood from the lungs back to the heart (Fig. 3.45). The veins begin at the hilum of the lung, pass through the root of the lung, and immediately drain into the **left atrium**.
-
----
-
-## Bronchial Arteries and Veins（支氣管動靜脈）
-
-The **bronchial arteries** (Fig. 3.45) and veins constitute the "nutritive" vascular system of the pulmonary tissues (bronchial walls and glands, walls of large vessels, and visceral pleura). They interconnect within the lung with branches of the pulmonary arteries and veins.
-
-The bronchial arteries originate from the **thoracic aorta** or one of its branches:
-
-- A single **right bronchial artery** normally arises from the **third posterior intercostal artery** (but occasionally, it originates from the upper left bronchial artery).
-- Two **left bronchial arteries** arise directly from the anterior surface of the thoracic aorta—the **superior left bronchial artery** arises at vertebral level **TV**, and the inferior one inferior to the left bronchus.
-
-The bronchial arteries run on the posterior surfaces of the bronchi and ramify in the lungs to supply pulmonary tissues.
-
-The bronchial veins drain into:
-
-- either the pulmonary veins or the left atrium
-- into the **azygos vein** on the right or into the **superior intercostal vein** or **hemiazygos vein** on the left
-
----
-
-## Innervation（神經支配）
-
-Structures of the lung, and the visceral pleura, are supplied by visceral afferents and efferents distributed through the **anterior pulmonary plexus** and **posterior pulmonary plexus** (Fig. 3.46). These interconnected plexuses lie anteriorly and posteriorly to the tracheal bifurcation and main bronchi. The anterior plexus is much smaller than the posterior plexus.
-
-Branches of these plexuses, which ultimately originate from the **sympathetic trunks** and **vagus nerves**, are distributed along branches of the airway and vessels.
-
-**Visceral efferents:**
-
-- The **vagus nerves** constrict the bronchioles.
-- The **sympathetic system** dilates the bronchioles.
-
----
-
-## Lymphatic Drainage（淋巴引流）
-
-Superficial (subpleural) and deep lymphatics of the lung drain into lymph nodes called **tracheobronchial nodes** around the roots of lobar and main bronchi and along the sides of the trachea (Fig. 3.47). As a group, these lymph nodes extend from within the lung, through the hilum and root, and into the posterior mediastinum.
-
 
 ## Coronary Vessels
 

@@ -92,276 +92,112 @@ Maxilla 的 **posterior surface** 構成 infratemporal fossa 的前壁（圖 8.1
 | Tensor tympani | 鼓膜張肌 |
 | Stapedius | 鐙骨肌 |
 
-## Regional Anatomy: Temporal and Infratemporal Fossae
+## 骨性地標（Regional Anatomy）
+
+### Zygomatic Bone（顴骨）
+- 形成臉頰的突起，有三個突起：maxillary process 接上頜骨、frontal process 接額骨、temporal process 和顳骨的 zygomatic process 組成 **zygomatic arch**
+- 孔洞：**zygomaticofacial foramen**（外側面）、**zygomaticotemporal foramen**（顳窩面），都是 V2 的 zygomatic n. 分支通過
+- 往後的薄骨板同時構成眼眶外側壁和顳窩前壁
+
+### Ramus of Mandible（下頜枝）
+- 外側面：附著 **masseter**；後緣和下緣交會成 **angle**，上緣是 **mandibular notch**
+- **Coronoid process**：附著 temporalis
+- **Condylar process**：head 參與 TMJ；neck 前方的 **pterygoid fovea** 附著 lateral pterygoid
+- 內側面（就是顳下窩外側壁）：
+  - **Mandibular foramen** → 通往 mandibular canal，inferior alveolar n./vessels 經此進入
+  - **Lingula** 附著 sphenomandibular ligament
+  - **Mylohyoid groove** 走 nerve to mylohyoid
+  - 下後方的粗糙面附著 medial pterygoid
+
+## 顳顎關節（TMJ）
+
+- 滑液關節：mandible head ↔ temporal bone 的 **mandibular fossa ＋ articular tubercle**
+- 特殊之處：關節面覆蓋 **fibrocartilage**（不是 hyaline）；**articular disc** 把關節腔分成上下兩部分
+
+| 關節腔 | 主要動作 |
+|--------|---------|
+| 下腔 | 樞紐運動：depression / elevation |
+| 上腔 | 滑動：protrusion（滑到 articular tubercle）／ retraction |
+
+- 張大口需要 depression ＋ protrusion 同時進行
+- 關節囊纖維層附著：前方 articular tubercle、兩側 fossa 邊緣、後方 tympanosquamous suture、下方 mandible neck；disc 周邊和關節囊相連
+
+### 囊外韌帶
+
+| 韌帶 | 走向 |
+|------|------|
+| **Lateral** | Articular tubercle → mandible neck（緊貼關節囊外側） |
+| **Sphenomandibular** | Spine of sphenoid → lingula（在關節內側） |
+| **Stylomandibular** | Styloid process → mandible 後緣與 angle |
+
+> **臨床重點**
+> - **TMJ 脫位**：condyle 滑到 articular tubercle 前方卡住，無法自行閉口
+> - **Inferior alveolar nerve block**：注射點在 mandibular foramen 附近，sphenomandibular ligament 和 lingula 是重要的鄰近地標
+
+## 下頜運動
+
+| 動作 | 主要肌肉 |
+|------|---------|
+| **Depression**（張口） | Digastric、geniohyoid、mylohyoid（加上重力）；lateral pterygoid 協助把 condyle 往前帶 |
+| **Elevation**（閉口，力量最大） | **Temporalis、masseter、medial pterygoid** |
+| **Protrusion** | **Lateral pterygoid** 為主，medial pterygoid 協助 |
+| **Retraction** | Temporalis 後部纖維、masseter 深部、digastric、geniohyoid |
+| **左右磨動** | 單側 medial ＋ lateral pterygoid 收縮 → 下巴偏向**對側**；兩側交替收縮就是咀嚼 |
+
+- 除了 geniohyoid（**C1**）之外，所有移動 TMJ 的肌肉都由 **V3** 支配
+
+> **臨床重點**：單側 V3 運動支受損 → 張口時下巴偏向**患側**（健側 lateral pterygoid 把下巴推過去）。
+
+## 顳窩（Temporal Fossa）
+
+- 邊界：上界是 temporal lines；外側是 **temporal fascia**（附著在 superior temporal line 和 zygomatic arch）；前方是顴骨和額骨（和眼眶相隔）；下界外側是 zygomatic arch、內側是 sphenoid 的 **infratemporal crest**
+- 往下和顳下窩相通
+- 內容物：**temporalis**；**zygomaticotemporal n.（V2）** 穿出支配太陽穴皮膚
+
+### Temporalis
+- 扇形，起於顳窩骨面（到 inferior temporal line）和 temporal fascia，肌腱從 zygomatic arch 內側穿過，止於 **coronoid process** 和 ramus 前緣（幾乎到最後一顆臼齒）
+- 前部纖維垂直 → elevation；後部纖維水平 → retraction；也參與左右磨動
+- 神經：**deep temporal nn.**（V3 anterior trunk，通常兩條，繞過 infratemporal crest）
+- 血管：deep temporal aa.（maxillary a.）＋ **middle temporal a.**（superficial temporal a. 的分支，在 zygomatic arch 根部穿過 fascia），兩者互相吻合
+
+## 顳下窩（Infratemporal Fossa）
+
+| 邊界 | 組成 | 開口／孔洞 |
+|------|------|-----------|
+| 頂 | Sphenoid greater wing、temporal bone 下表面 | **Foramen ovale、foramen spinosum**、petrotympanic fissure；外側往上通顳窩 |
+| 外側 | Ramus 內側面 | Mandibular foramen |
+| 內側 | Lateral pterygoid plate、pharynx、tensor / levator veli palatini | **Pterygomaxillary fissure**（通往翼顎窩） |
+| 前 | Maxilla 後表面 | Alveolar foramina；上方是 **inferior orbital fissure**（通往眼眶） |
+| 後下 | 開放 | 通往頸部 |
+
+- 內容物：sphenomandibular ligament、medial / lateral pterygoid、**maxillary a.**、**V3**、chorda tympani（VII）、lesser petrosal n.（IX）、**pterygoid venous plexus**
+
+> **臨床重點**：上頜後牙的齒源性感染可以經顳下窩擴散到翼顎窩、眼眶，甚至顱內。
+
+## 咀嚼肌（Muscles of Mastication）
+
+| 肌肉 | 起點 | 止點 | 神經（V3） | 作用 |
+|------|------|------|-----------|------|
+| **Masseter** | 淺層：zygomatic arch 前部、maxillary process；深層：arch 內側面與下緣後部 | Ramus 外側面、angle 到 coronoid | Masseteric n.（穿過 mandibular notch） | Elevation |
+| **Temporalis** | 顳窩、temporal fascia | Coronoid、ramus 前緣 | Deep temporal nn. | Elevation、retraction |
+| **Medial pterygoid** | 深頭：lateral plate 內側面＋palatine 的 pyramidal process；淺頭：maxillary tuberosity | Angle 附近的 ramus 內側面 | Nerve to medial pterygoid | Elevation、協助 protrusion、左右磨動 |
+| **Lateral pterygoid** | 上頭：顳下窩頂；下頭：lateral plate **外側面** | **Pterygoid fovea**、TMJ 關節囊與 disc | Nerve to lateral pterygoid（或經 buccal n.） | **Protrusion**（唯一的主要前推肌）、左右磨動 |
+
+- 記憶點：medial pterygoid 纖維**近乎垂直**（和 masseter 一起從內外兩側把 ramus 吊起來）；lateral pterygoid 纖維**水平**（往前拉 disc 和 condyle）
+- Masseter 的血液供應來自 maxillary a. 的 masseteric a.
+
+## 下頜神經（Mandibular Nerve [V3]）總覽
+
+- 三叉神經最大的分支，是 V 唯一**感覺＋運動混合**的分支（V1、V2 只有感覺）
+- 感覺纖維來自 trigeminal ganglion；運動根在 ganglion 內側，兩者都經 **foramen ovale** 出顱，在顳下窩會合
+- 所有分支都在顳下窩分出
+- 感覺範圍：下顎牙齒與牙齦、**舌前 2/3（一般感覺）**、口底、下唇、太陽穴與下臉皮膚、部分硬腦膜
+- 運動：咀嚼肌、**tensor tympani**、**tensor veli palatini**（還有 mylohyoid、二腹肌前腹）
+
+> **臨床重點**：V3 感覺區麻木（例如腫瘤侵犯 foramen ovale 附近）是有定位價值的徵象；trigeminal neuralgia 最常出現在 V2、V3 分布區。
 
 ---
 
-## Zygomatic Bone
-
-The **zygomatic bone** is a quadrangular-shaped bone that forms the palpable bony prominence of the cheek:
-
-- A **maxillary process** extends anteromedially to articulate with the **zygomatic process of the maxilla**.
-- A **frontal process** extends superiorly to articulate with the **zygomatic process of the frontal bone**.
-- A **temporal process** extends posteriorly to articulate with the **zygomatic process of the temporal bone** to complete the **zygomatic arch**.
-
-A small **zygomaticofacial foramen** on the lateral surface of the **zygomatic bone** transmits the **zygomaticofacial nerve** and vessels onto the cheek.
-
-A thin plate of bone extends posteromedially from the frontal process and contributes to the **lateral wall of the orbit** on one side and the **anterior wall of the temporal fossa** on the other. A **zygomaticotemporal foramen** on the temporal fossa surface of the plate where it attaches to the frontal process is for the **zygomaticotemporal nerve**.
-
----
-
-## Ramus of Mandible
-
-The **ramus of the mandible** is quadrangular in shape and has **medial** and **lateral surfaces** and **condylar** and **coronoid processes** (Fig. 8.133).
-
-The **lateral surface** of the ramus of the mandible is generally smooth except for the presence of a few obliquely oriented ridges. Most of the lateral surface provides attachment for the **masseter muscle**.
-
-The **posterior** and **inferior borders** of the ramus intersect to form the **angle of the mandible**, while the **superior border** is notched to form the **mandibular notch**. The **anterior border** is sharp and is continuous below with the **oblique line** on the body of the mandible.
-
-The **coronoid process** extends superiorly from the junction of the anterior and superior borders of the ramus. It is a flat, triangular process that provides attachment for the **temporalis muscle**.
-
-The **condylar process** extends superiorly from the posterior and superior borders of the ramus. It consists of:
-
-- the **head of the mandible** (condyle), which is expanded medially and participates in forming the **temporomandibular joint**; and
-- the **neck of the mandible**, which bears a shallow depression (the **pterygoid fovea**) on its anterior surface for attachment of the **lateral pterygoid muscle**.
-
-> **臨床重點**：TMJ disorder、顎關節脫位或下顎骨骨折時，特別是**condylar process**和**neck of mandible**區域受損，臨床上需評估咬合關係及下顎運動功能。
-
-The **medial surface** of the ramus of the mandible is the lateral wall of the **infratemporal fossa**. Its most distinctive feature is the **mandibular foramen**, which is the superior opening of the **mandibular canal**. The **inferior alveolar nerve** and vessels pass through this foramen.
-
-Immediately anterosuperior to the **mandibular foramen** is a triangular elevation (the **lingula**) for attachment of the **mandibular end of the sphenomandibular ligament**.
-
-An elongate groove (the **mylohyoid groove**) extends anteroinferiorly from the mandibular foramen. The **nerve to the mylohyoid** is in this groove.
-
-Posteroinferior to the **mylohyoid groove** and **mandibular foramen**, the medial surface of the ramus of the mandible is roughened for attachment of the **medial pterygoid muscle**.
-
----
-
-## Temporomandibular Joints (TMJ)
-
-The **temporomandibular joints**, one on each side, allow opening and closing of the mouth and complex chewing or side-to-side movements of the lower jaw.
-
-Each joint is synovial and is formed between the **head of the mandible** and the **articular fossa** (mandibular fossa) and **articular tubercle** of the **temporal bone** (Fig. 8.134A).
-
-Unlike most other synovial joints where the articular surfaces of the bones are covered by a layer of **hyaline cartilage**, those of the temporomandibular joint are covered by **fibrocartilage**. In addition, the joint is completely divided by a **fibrous articular disc** into two parts:
-
-- The **lower part** of the joint allows mainly the hinge-like **depression** and **elevation** of the mandible.
-- The **upper part** of the joint allows the head of the mandible to translocate forward (**protrusion**) onto the articular tubercle and backward (**retraction**) into the mandibular fossa.
-
-Opening the mouth involves both **depression** and **protrusion** (Fig. 8.134B). The forward or protrusive movement allows greater depression of the mandible by preventing backward movement of the angle of the mandible into structures in the neck.
-
-> **臨床重點**：TMJ 脫位時，下顎頭向前滑至**articular tubercle**前方，無法自行復位，俗稱「下巴脫臼」。
-
----
-
-### Joint Capsule
-
-The synovial membrane of the joint capsule lines all nonarticular surfaces of the upper and lower compartments of the joint and is attached to the margins of the **articular disc**.
-
-The **fibrous membrane** of the joint capsule encloses the temporomandibular joint complex and is attached:
-
-- above along the **anterior margin of the articular tubercle**,
-- laterally and medially along the margins of the **articular fossa**,
-- posteriorly to the region of the **tympanosquamous suture**, and
-- below around the upper part of the **neck of the mandible**.
-
-The **articular disc** attaches around its periphery to the inner aspect of the fibrous membrane.
-
----
-
-### Extracapsular Ligaments
-
-Three extracapsular ligaments are associated with the temporomandibular joint — the **lateral**, **sphenomandibular**, and **stylomandibular ligaments** (Fig. 8.135):
-
-- The **lateral ligament** is closest to the joint, just lateral to the capsule, and runs diagonally backward from the margin of the **articular tubercle** to the **neck of the mandible**.
-- The **sphenomandibular ligament** is medial to the temporomandibular joint, runs from the **spine of the sphenoid bone** at the base of the skull to the **lingula** on the medial side of the ramus of the mandible.
-- The **stylomandibular ligament** passes from the **styloid process** of the temporal bone to the **posterior margin and angle of the mandible**.
-
-> **臨床重點**：**Sphenomandibular ligament** 位於 **foramen ovale** 附近，臨床上在進行牙科局部麻醉時（如 **inferior alveolar nerve block**），針頭位置過深可能觸及此韌帶或鄰近結構。
-
----
-
-## Movements of the Mandible
-
-A chewing or grinding motion occurs when the movements at the temporomandibular joint on one side are coordinated with a reciprocal set of movements at the joint on the other side. Movements of the mandible include **depression**, **elevation**, **protrusion**, and **retraction** (Fig. 8.136):
-
-- **Depression** is generated by the **digastric**, **geniohyoid**, and **mylohyoid muscles** on both sides, is normally assisted by gravity, and, because it involves forward movement of the head of the mandible onto the **articular tubercle**, the **lateral pterygoid muscles** are also involved.
-- **Elevation** is a very powerful movement generated by the **temporalis**, **masseter**, and **medial pterygoid muscles** and also involves movement of the head of the mandible into the **mandibular fossa**.
-- **Protraction** is mainly achieved by the **lateral pterygoid muscle**, with some assistance by the **medial pterygoid**.
-- **Retraction** is carried out by the **geniohyoid** and **digastric muscles**, and by the posterior and deep fibers of the **temporalis** and **masseter muscles**, respectively.
-
-> **臨床重點**：單側 **lateral pterygoid** 麻痹時，下顎會偏向患側（因健側肌肉收縮）。臨床上用於評估腦神經 V3（**mandibular nerve**）功能。
-
-Except for the **geniohyoid muscle**, which is innervated by the **C1 spinal nerve**, all muscles that move the temporomandibular joints are innervated by the **mandibular nerve [V3]** by branches that originate in the infratemporal fossa.
-
----
-
-## Masseter Muscle
-
-The **masseter muscle** is a powerful muscle of mastication that **elevates the mandible** (Fig. 8.137 and Table 8.11). It overlies the **lateral surface of the ramus of the mandible**.
-
-The masseter muscle is quadrangular in shape and is anchored above to the **zygomatic arch** and below to most of the **lateral surface of the ramus of the mandible**.
-
-The more **superficial part** of the masseter originates from the **maxillary process of the zygomatic bone** and the anterior two-thirds of the **zygomatic process of the maxilla**. It inserts into the **angle of the mandible** and related posterior part of the lateral surface of the ramus of the mandible.
-
-The **deep part** of the masseter originates from the **medial aspect of the zygomatic arch** and the posterior part of its inferior margin and inserts into the central and upper part of the **ramus of the mandible** as high as the **coronoid process**.
-
-The masseter is innervated by the **masseteric nerve** from the **mandibular nerve [V3]** and supplied with blood by the **masseteric artery** from the **maxillary artery**.
-
-The masseteric nerve and artery originate in the **infratemporal fossa** and pass laterally over the margin of the **mandibular notch** to enter the deep surface of the masseter muscle.
-
-> **臨床重點**：**Masseter muscle** 肥大可能導致下顎角過度突出，影響面部輪廓。臨床上咬肌厚度的超聲測量也被用於評估營養狀態。
-
----
-
-## Temporal Fossa
-
-The **temporal fossa** is a narrow fan-shaped space that covers the lateral surface of the skull (Fig. 8.138A):
-
-- Its **upper margin** is defined by a pair of **temporal lines** that arch across the skull from the **zygomatic process of the frontal bone** to the **supramastoid crest of the temporal bone**.
-- It is **limited laterally** by the **temporal fascia**, which is a tough, fan-shaped aponeurosis overlying the **temporalis muscle** and attached by its outer margin to the **superior temporal line** and by its inferior margin to the **zygomatic arch**.
-- **Anteriorly**, it is limited by the **posterior surface of the frontal process of the zygomatic bone** and the **posterior surface of the zygomatic process of the frontal bone**, which separate the temporal fossa behind from the **orbit** in front.
-- Its **inferior margin** is marked by the **zygomatic arch** laterally and by the **infratemporal crest of the greater wing of the sphenoid** medially (Fig. 8.138B)—between these two features, the floor of the temporal fossa is open medially to the **infratemporal fossa** and laterally to the region containing the **masseter muscle**.
-
-### Contents
-
-The major structure in the temporal fossa is the **temporalis muscle**.
-
-Also passing through the fossa is the **zygomaticotemporal branch of the maxillary nerve [V2]**, which enters the region through the **zygomaticotemporal foramen** on the temporal fossa surface of the **zygomatic bone**.
-
----
-
-## Temporalis Muscle
-
-The **temporalis muscle** is a large, fan-shaped muscle that fills much of the temporal fossa (Fig. 8.139). It originates from the bony surfaces of the fossa superiorly to the **inferior temporal line** and is attached laterally to the surface of the **temporal fascia**. The more **anterior fibers** are oriented **vertically** while the more **posterior fibers** are oriented **horizontally**. The fibers converge inferiorly to form a tendon, which passes between the **zygomatic arch** and the **infratemporal crest of the greater wing of the sphenoid** to insert on the **coronoid process of the mandible**.
-
-The **temporalis muscle** attaches down the **anterior surface of the coronoid process** and along the related margin of the **ramus of the mandible**, almost to the last molar tooth.
-
-The **temporalis** is a powerful **elevator of the mandible**. Because this movement involves posterior translocation of the **head of the mandible** from the **articular tubercle of the temporal bone** and back into the **mandibular fossa**, the temporalis also **retracts the mandible** or pulls it posteriorly. In addition, the temporalis participates in **side-to-side movements** of the mandible.
-
-The temporalis is innervated by **deep temporal nerves** that originate from the **mandibular nerve [V3]** in the infratemporal fossa and then pass into the temporal fossa.
-
-Blood supply of the temporalis is by **deep temporal arteries**, which travel with the nerves, and the **middle temporal artery**, which penetrates the **temporal fascia** at the posterior end of the **zygomatic arch**.
-
----
-
-### Deep Temporal Nerves
-
-The **deep temporal nerves**, usually two in number, originate from the **anterior trunk of the mandibular nerve [V3]** in the infratemporal fossa (Fig. 8.140). They pass superiorly and around the **infratemporal crest of the greater wing of the sphenoid** to enter the temporal fossa deep to the **temporalis muscle**, and supply the temporalis muscle.
-
----
-
-### Zygomaticotemporal Nerve
-
-The **zygomaticotemporal nerve** is a branch of the **zygomatic nerve** (see Fig. 8.84, p. 933). The zygomatic nerve is a branch of the **maxillary nerve [V2]**, which originates in the **pterygopalatine fossa** and passes into the orbit.
-
-The zygomaticotemporal nerve enters the temporal fossa through one or more small foramina on the temporal fossa surface of the **zygomatic bone**.
-
-Branches of the zygomaticotemporal nerve pass superiorly between the bone and the **temporalis muscle** to penetrate the **temporal fascia** and supply the skin of the temple (Fig. 8.140).
-
----
-
-### Deep Temporal Arteries
-
-Normally two in number, these vessels originate from the **maxillary artery** in the infratemporal fossa and travel with the **deep temporal nerves** around the **infratemporal crest of the greater wing of the sphenoid** to supply the **temporalis muscle** (Fig. 8.140). They anastomose with branches of the **middle temporal artery**.
-
----
-
-### Middle Temporal Artery
-
-The **middle temporal artery** originates from the **superficial temporal artery** just superior to the root of the **zygomatic arch** between this structure and the external ear (Fig. 8.140). It penetrates the **temporalis fascia**, passes under the margin of the **temporalis muscle**, and travels superiorly on the deep surface of the temporalis muscle.
-
-The middle temporal artery supplies the **temporalis** and anastomoses with branches of the **deep temporal arteries**.
-
----
-
-## Infratemporal Fossa
-
-The wedge-shaped **infratemporal fossa** is inferior to the temporal fossa and between the **ramus of the mandible** laterally and the **wall of the pharynx** medially. It has a roof, a lateral wall, and a medial wall, and is open to the neck posteroinferiorly (Fig. 8.141):
-
-- The **roof** is formed by the **inferior surfaces of the greater wing of the sphenoid** and the **temporal bone**, contains the **foramen spinosum**, **foramen ovale**, and the **petrotympanic fissure**, and lateral to the **infratemporal crest of the greater wing of the sphenoid**, is open superiorly to the **temporal fossa**.
-- The **lateral wall** is the **medial surface of the ramus of the mandible**, which contains the opening to the **mandibular canal**.
-- The **medial wall** is formed anteriorly by the **lateral plate of the pterygoid process** and more posteriorly by the **pharynx** and by two muscles of the soft palate (**tensor veli palatini** and **levator veli palatini muscles**), and contains the **pterygomaxillary fissure** anteriorly, which allows structures to pass between the **infratemporal** and **pterygopalatine fossae**.
-- The **anterior wall** is formed by part of the **posterior surface of the maxilla** and contains the **alveolar foramen**, and the upper part opens as the **inferior orbital fissure** into the **orbit**.
-
-> **臨床重點**：**Infratemporal fossa** 是頭頸部感染擴散的重要通道。牙源性感染（尤其是上顎後方牙齒）可循此路徑擴散至 **pterygopalatine fossa**，甚至顱內。
-
-### Contents
-
-Major contents of the infratemporal fossa include the **sphenomandibular ligament**, **medial** and **lateral pterygoid muscles** (Table 8.11), the **maxillary artery**, the **mandibular nerve [V3]**, branches of the **facial nerve [VII]** and the **glossopharyngeal nerve [IX]**, and the **pterygoid plexus of veins**.
-
----
-
-### Sphenomandibular Ligament
-
-The **sphenomandibular ligament** is an extracapsular ligament of the temporomandibular joint. It is attached superiorly to the **spine of the sphenoid bone** and expands inferiorly to attach to the **lingula of the mandible** and the **posterior margin of the mandibular foramen** (Fig. 8.142).
-
----
-
-### Medial Pterygoid
-
-The **medial pterygoid muscle** is quadrangular in shape and has **deep** and **superficial heads** (Fig. 8.142):
-
-- The **deep head** is attached above to the **medial surface of the lateral plate of the pterygoid process** and the associated surface of the **pyramidal process of the palatine bone**, and descends obliquely downward, medial to the **sphenomandibular ligament**, to attach to the roughened medial surface of the **ramus of the mandible** near the **angle of the mandible**.
-- The **superficial head** originates from the **tuberosity of the maxilla** and adjacent **pyramidal process of the palatine bone** and joins with the deep head to insert on the mandible.
-
-The **medial pterygoid** mainly **elevates the mandible**. Because it passes obliquely backward to insert into the mandible, it also assists the **lateral pterygoid muscle** in protruding the lower jaw.
-
-The medial pterygoid is innervated by the **nerve to the medial pterygoid** from the **mandibular nerve [V3]**.
-
----
-
-### Lateral Pterygoid
-
-The **lateral pterygoid** is a thick triangular muscle and like the medial pterygoid muscle has **two heads** (Fig. 8.143):
-
-- The **upper head** originates from the **roof of the infratemporal fossa** (inferior surface of the **greater wing of the sphenoid** and the **infratemporal crest**) lateral to the **foramen ovale** and **foramen spinosum**.
-- The **lower head** is larger than the upper head and originates from the **lateral surface of the lateral plate of the pterygoid process**, and the inferior part insinuates itself between the cranial attachments of the two heads of the medial pterygoid.
-
-The fibers from both heads of the **lateral pterygoid muscle** converge to insert into the **pterygoid fovea of the neck of the mandible** and into the **capsule of the temporomandibular joint** in the region where the capsule is attached internally to the **articular disc**.
-
-Unlike the **medial pterygoid muscle** whose fibers tend to be oriented vertically, those of the **lateral pterygoid** are oriented almost **horizontally**. As a result, when the lateral pterygoid contracts it pulls the **articular disc** and **head of the mandible** forward onto the **articular tubercle** and is therefore the **major protruder of the lower jaw**.
-
-The lateral pterygoid is innervated by the **nerve to the lateral pterygoid** from the **mandibular nerve [V3]**.
-
-When the **lateral and medial pterygoids** contract on only one side, the chin moves to the **opposite side**. When opposite movements at the two temporomandibular joints are coordinated, a chewing movement results.
-
-> **臨床重點**：單側顏面神經麻痺（**facial nerve [VII]** 損傷）時，由於對側 **lateral pterygoid** 功能不受影響，下顎可能偏向健側。**Lateral pterygoid** 功能測試要求患者向前推下巴時可觸及其收縮。
-
----
-
-## Mandibular Nerve [V3]
-
-The **mandibular nerve [V3]** is the largest of the three divisions of the **trigeminal nerve [V]**.
-
-Unlike the **ophthalmic [V1]** and **maxillary [V2] nerves**, which are purely sensory, the **mandibular nerve [V3]** is both **motor** and **sensory**.
-
-In addition to carrying general sensation from the **teeth and gingivae of the mandible**, the **anterior two-thirds of the tongue**, mucosa on the **floor of the oral cavity**, the **lower lip**, skin over the **temple and lower face**, and part of the **cranial dura mater**, the **mandibular nerve [V3]** also carries **motor innervation** to most of the muscles that move the mandible, one of the muscles (**tensor tympani**) in the middle ear, and one of the muscles of the soft palate (**tensor veli palatini**).
-
-All branches of the **mandibular nerve [V3]** originate in the **infratemporal fossa**.
-
-Like the **ophthalmic [V1]** and **maxillary [V2] nerves**, the sensory part of the **mandibular nerve [V3]** originates from the **trigeminal ganglion** in the **middle cranial fossa** (Fig. 8.144):
-
-- The sensory part of the **mandibular nerve [V3]** drops vertically through the **foramen ovale** and enters the infratemporal fossa between the **tensor veli palatini muscle** and the **upper head of the lateral pterygoid muscle**.
-- The small **motor root** of the trigeminal nerve [V] passes medial to the trigeminal ganglion in the cranial cavity, then passes through the **foramen ovale** and immediately joins the sensory part in the infratemporal fossa.
-
-> **臨床重點**：**Mandibular nerve [V3]** 是三叉神經最大的分支，同時具感覺與運動功能。臨床上 **V3** 感覺區域的感覺減退或消失（如皰疹後神經痛、腫瘤侵犯）是重要的定位徵象。三叉神經痛（trigeminal neuralgia）好發於 V2 及 V3 分支分布區。
-
----
-
-## Muscles of Mastication (Table 8.11)
-
-| Muscle | Origin | Insertion | Innervation | Function |
-|---|---|---|---|---|
-| **Masseter** | **Zygomatic arch** and **maxillary process of the zygomatic bone** | **Lateral surface of ramus of mandible** | **Masseteric nerve** from the anterior trunk of the **mandibular nerve [V3]** | **Elevation of mandible** |
-| **Temporalis** | **Bone of temporal fossa** and **temporal fascia** | **Coronoid process of mandible** and anterior margin of ramus of mandible almost to last molar tooth | **Deep temporal nerves** from the anterior trunk of the **mandibular nerve [V3]** | **Elevation and retraction of mandible** |
-| **Medial pterygoid** | Deep head—**medial surface of lateral plate of pterygoid process** and **pyramidal process of palatine bone**; Superficial head—**tuberosity of maxilla** and **pyramidal process of palatine bone** | **Medial surface of mandible** near angle | **Nerve to medial pterygoid** from the **mandibular nerve [V3]** | **Elevation and side-to-side movements of the mandible** |
-| **Lateral pterygoid** | Upper head—**roof of infratemporal fossa**; Lower head—**lateral surface of lateral plate of pterygoid process** | **Capsule of temporomandibular joint** in the region of attachment to the **articular disc** and to the **pterygoid fovea on the neck of mandible** | **Nerve to lateral pterygoid** directly from the anterior trunk of the **mandibular nerve [V3]** or from the **buccal branch** | **Protrusion and side-to-side movements of the mandible** |
-
-
-
-## Temporal and Infratemporal Fossae（顳窩與顳下窩）
----
 
 ## Mandibular Nerve [V3] — 整體概述
 
@@ -586,223 +422,88 @@ Tympanic nerve 重新進入顳骨，通過位於 jugular foramen 與 carotid can
 
 ---
 
-## Pterygopalatine Fossa（翼顎窩）
+## 翼顎窩：通道與內容物
 
-### Regional Anatomy — Pterygopalatine Fossa
+- 位於 maxilla 後方、pterygoid process 前方的小空間，是 **V2、maxillary a. 第三段和副交感神經節**的轉運站
+- **Pterygoid canal**：水平穿過 pterygoid process 根部，前端開口在翼顎窩，後端經 foramen lacerum 的軟骨通往顱中窩（緊鄰 ICA 進入顱腔處）
 
-The **maxillary nerve [V₂]** passes through the most lateral and superior of these—the **foramen rotundum**—which communicates posteriorly with the **middle cranial fossa** (Fig. 8.150B).
+### 七個通道
 
-The **greater petrosal nerve** from the **facial nerve [VII]** and sympathetic fibers from the **internal carotid plexus** join to form the **nerve of the pterygoid canal** that passes forward into the pterygopalatine fossa through the more medial and inferior foramen—the anterior opening of the pterygoid canal.
+| 通往 | 通道 | 位置 |
+|------|------|------|
+| 顱中窩 | **Foramen rotundum**（V2）、**pterygoid canal** | 後壁 |
+| 鼻咽 | Palatovaginal canal | 後壁 |
+| 口腔（硬腭） | **Palatine canal** → greater / lesser palatine foramina | 往下 |
+| 鼻腔 | **Sphenopalatine foramen** | 內側壁 |
+| 顳下窩 | **Pterygomaxillary fissure** | 外側 |
+| 眼眶 | **Inferior orbital fissure** | 前壁上方 |
 
-### Pterygoid Canal（翼管）
+### 內容物
+- **V2**、maxillary a. 終段，以及伴行的靜脈和淋巴
+- **Nerve of pterygoid canal**：
+  - 副交感節前纖維：greater petrosal n.（VII）
+  - 交感節後纖維：deep petrosal n.
+  - 副交感纖維在 **pterygopalatine ganglion** 換神經元，之後和交感纖維一起搭 V2 的分支出去
 
-The **pterygoid canal** (Fig. 8.150A) is a bony canal running horizontally through the root of the **pterygoid process** of the **sphenoid bone**. It opens anteriorly into the **pterygopalatine fossa**. Posteriorly it continues through the cartilage filling the **foramen lacerum** and opens into the **middle cranial fossa** just anteroinferior to the **internal carotid artery** as the vessel enters the cranial cavity through the **carotid canal** (Fig. 8.150B).
+> **臨床重點**：翼顎窩同時連通眼眶、鼻腔、口腔、顱中窩和顳下窩，這裡的腫瘤或感染可以一次波及好幾個區域（例如 juvenile nasopharyngeal angiofibroma 會往這裡長）。
 
-> **臨床重點**：翼管是翼顎窩與顱中窩之間的重要通道。臨床上，鼻內鏡手術中若損傷此區域，可能影響翼管神經，導致面部感覺異常或腺體分泌障礙。
+## 上頜神經（Maxillary Nerve [V2]）
 
----
+- **純感覺**；從 trigeminal ganglion 經 **foramen rotundum** 進入翼顎窩，之後經 inferior orbital fissure 往前延續成 **infra-orbital n.**
+- 在翼顎窩直接分出：zygomatic n.、posterior superior alveolar n.、兩條通過神經節的 ganglionic branches
+- 從神經節出來的分支（感覺＋副交感＋交感混合）：orbital、palatine、nasal、pharyngeal branches
 
-## Gateways（通道）
+| 分支 | 路徑 | 支配 |
+|------|------|------|
+| Orbital branches | Inferior orbital fissure | 眼眶壁、sphenoid / ethmoid sinus |
+| **Greater palatine n.** | Palatine canal → greater palatine foramen | 硬腭黏膜與腺體、腭側牙齦（往前到門齒附近）；途中分出 posterior inferior nasal nn.（鼻腔外側壁） |
+| **Lesser palatine n.** | Lesser palatine foramen | 軟腭 |
+| Nasal nn.（約 7 條） | Sphenopalatine foramen | 鼻腔外側壁與鼻中隔 |
+| **Nasopalatine n.** | 沿鼻中隔往前下 → incisive canal | 門齒後方的腭黏膜與牙齦 |
+| Pharyngeal n. | Palatovaginal canal | 鼻咽黏膜 |
+| **Zygomatic n.** | Inferior orbital fissure → 眼眶外側壁 | 分成 zygomaticotemporal（太陽穴皮膚）和 zygomaticofacial（顴部皮膚）；**帶著淚腺的自主神經纖維** |
+| **Posterior superior alveolar n.** | Pterygomaxillary fissure → maxilla 後方的 alveolar foramen | 上臼齒、頰側牙齦、上頜竇 |
+| **Infra-orbital n.** | Inferior orbital fissure → infra-orbital groove / canal → infra-orbital foramen | 在管內分出 middle / anterior superior alveolar nn.（上前牙、上頜竇、鼻底）；出孔後分成 nasal、palpebral（下眼瞼）、superior labial（臉頰、上唇） |
 
-Seven foramina and fissures provide apertures through which structures enter and leave the **pterygopalatine fossa** (Fig. 8.151):
+- 上排牙齒由 posterior / middle / anterior superior alveolar nn. 共同組成的 **superior dental plexus** 支配
 
-- The **foramen rotundum** and **pterygoid canal** communicate with the **middle cranial fossa** and open onto the posterior wall.
-- A small **palatovaginal canal** opens onto the posterior wall and leads to the **nasopharynx**.
-- The **palatine canal** leads to the roof of the **oral cavity (hard palate)** and opens inferiorly.
-- The **sphenopalatine foramen** opens onto the lateral wall of the **nasal cavity** and is in the medial wall.
-- The lateral aspect of the **pterygopalatine fossa** is continuous with the **infratemporal fossa** via a large gap (the **pterygomaxillary fissure**) between the posterior surface of the maxilla and pterygoid process of the sphenoid bone.
-- The superior aspect of the anterior wall of the fossa opens into the floor of the **orbit** via the **inferior orbital fissure**.
+> **臨床重點**
+> - **Infra-orbital nerve block** 用於上前牙和中臉部的手術；眼眶底骨折（blow-out）常造成眶下區麻木
+> - **Greater palatine nerve block** 常用於硬腭和後牙腭側的處置
 
----
+## 翼管神經與翼顎神經節
 
-## Contents（內容物）
+| 成分 | 來源 | 纖維 | 目的 |
+|------|------|------|------|
+| **Greater petrosal n.** | VII 的 **geniculate ganglion** → 顳骨岩部前表面 → 從 ICA 下方經過 → foramen lacerum 上方 | 副交感**節前** | 口裂以上的腺體：**淚腺**、鼻腔黏液腺、上半口腔的唾液腺（腭腺） |
+| **Deep petrosal n.** | Superior cervical ganglion（節前來自 **T1**）→ internal carotid plexus | 交感**節後** | 主要支配血管 |
 
-The **maxillary nerve [V₂]** and terminal part of the **maxillary artery** enter and branch within the pterygopalatine fossa. In addition, the **nerve of the pterygoid canal** enters the fossa carrying:
+- 兩者會合成 **nerve of pterygoid canal** → 穿過 foramen lacerum 軟骨 → pterygoid canal → 翼顎窩
+- **Pterygopalatine ganglion** 是頭部四個副交感神經節中最大的；換元後的纖維由 V2 的分支帶出去
 
-- preganglionic parasympathetic fibers from the **greater petrosal** branch of the **facial nerve [VII]**
-- postganglionic sympathetic fibers from the **deep petrosal** branch of the **carotid plexus**
+### 淚腺的支配路徑（必考）
 
-The preganglionic parasympathetic fibers synapse in the **pterygopalatine ganglion** and both the sympathetic and postganglionic parasympathetic fibers pass with branches of the **maxillary nerve [V₂]** out of the fossa and into adjacent regions.
+VII（superior salivatory nucleus）→ greater petrosal n. → nerve of pterygoid canal → **pterygopalatine ganglion**（換元）→ V2 → zygomatic n. → zygomaticotemporal branch → 在眼眶外側壁跳到 **lacrimal n.（V1）** → **淚腺**
 
-In addition to nerves and arteries, **veins** and **lymphatics** also pass through the pterygopalatine fossa.
+> **臨床重點**：這條路徑上任何一處（VII 出腦幹到 geniculate ganglion 這段、greater petrosal n.、神經節）受損都會造成**乾眼**，嚴重時角膜受損甚至失明。VII 若在 geniculate ganglion **遠端**受損，淚液分泌通常正常 → 可用來定位病灶。
 
-> **臨床重點**：翼顎窩是顱外神經血管進入顱內及面部各區域的樞紐。臨床上，翼顎窩病變（如腫瘤或感染）可同時影響眼眶、鼻腔、口腔及顱底結構。
+## 上頜動脈第三段（翼顎窩段）
 
----
+- Maxillary a.（ECA 的分支）從 mandible neck 附近起始，往前穿過顳下窩，經 **pterygomaxillary fissure** 進入翼顎窩；第三段位於神經節前方，分支和 V2 的分支伴行
+- 整體供應範圍：大部分鼻腔、口腔頂、**所有上排牙齒**，也參與鼻竇、口咽、眼眶底的血液供應
 
-## Maxillary Nerve [V₂]（上頜神經）
+| 分支 | 路徑 | 供應 |
+|------|------|------|
+| Posterior superior alveolar a. | 和同名神經一起進入 maxilla | 上臼齒與小臼齒、牙齦、上頜竇 |
+| **Infra-orbital a.** | Inferior orbital fissure → 眶下溝／管 → 眶下孔 | 眼眶底（inferior rectus、inferior oblique、淚囊）；anterior superior alveolar aa.（門齒、犬齒、上頜竇）；臉部 |
+| **Greater palatine a.** | Palatine canal | Lesser palatine branch 供應軟腭；主幹經 greater palatine foramen 往前供應硬腭，再經 **incisive canal** 往上供應鼻中隔前部 |
+| Pharyngeal branch | Palatovaginal canal | 鼻腔頂後部、sphenoid sinus、耳咽管 |
+| **Sphenopalatine a.**（終末支） | Sphenopalatine foramen | Posterior lateral nasal aa.（鼻腔外側壁、鼻竇）；posterior septal branches（鼻中隔，最大一支在前方和 greater palatine a. 吻合） |
+| Artery of pterygoid canal | 往後進入 pterygoid canal | 鼻咽黏膜 |
 
-The **maxillary nerve [V₂]** is purely sensory. It originates from the **trigeminal ganglion** in the cranial cavity, exits the **middle cranial fossa**, and enters the **pterygopalatine fossa** through the **foramen rotundum** (Fig. 8.152). It passes anteriorly through the fossa and exits as the **infra-orbital nerve** through the **inferior orbital fissure**.
+> **臨床重點**：**Sphenopalatine a.** 是**後鼻出血**的主要來源，內視鏡下結紮或電燒是頑固性鼻出血的處置方式；前鼻出血則多來自鼻中隔前下方的 Kiesselbach's plexus。
 
-While passing through the **pterygopalatine fossa**, the maxillary nerve [V₂] gives rise to the **zygomatic nerve**, the **posterior superior alveolar nerve**, and two **ganglionic branches** (Fig. 8.152). The two ganglionic branches originate from its inferior surface and pass through the **pterygopalatine ganglion**.
+## 靜脈
 
-Postganglionic parasympathetic fibers, arising in the **pterygopalatine ganglion**, join the general sensory branches of the maxillary nerve [V₂] in the pterygopalatine ganglion, as do postganglionic sympathetic fibers from the carotid plexus. The three types of fibers leave the ganglion as **orbital**, **palatine**, **nasal**, and **pharyngeal branches**.
-
-### Branches（分支）
-
-#### Orbital Branches（眼眶支）
-
-The orbital branches are small and pass through the **inferior orbital fissure** to contribute to the supply of the **orbital wall** and of the **sphenoidal** and **ethmoidal sinuses**.
-
-#### Greater and Lesser Palatine Nerves（腭大神經與腭小神經）
-
-The **greater** and **lesser palatine nerves** (Fig. 8.152) pass inferiorly from the pterygopalatine ganglion, enter and pass through the **palatine canal**, and enter the oral surface of the palate through the **greater** and **lesser palatine foramina**.
-
-The **greater palatine nerve** passes forward on the roof of the oral cavity to innervate **mucosa** and **glands** of the **hard palate** and the adjacent **gingiva**, almost as far forward as the incisor teeth.
-
-In the **palatine canal**, the greater palatine nerve gives origin to **posterior inferior nasal nerves**, which pass medially through small foramina in the perpendicular plate of the palatine bone and contribute to the innervation of the **lateral nasal wall**.
-
-After passing through the **lesser palatine foramen**, the **lesser palatine nerve** passes posteriorly to supply the **soft palate**.
-
-> **臨床重點**：腭大神經阻滯麻醉常用於上頜骨手術。注射部位若偏離，可因神經分布重疊而效果不佳，亦可能影響腭部腺體分泌。
-
-#### Nasal Nerves（鼻神經）
-
-The **nasal nerves** (Fig. 8.152), approximately seven in number, pass medially through the **sphenopalatine foramen** to enter the **nasal cavity**. Most pass anteriorly to supply the **lateral wall** of the nasal cavity, while others pass across the roof to supply the **medial wall**.
-
-One of the nerves passing across the roof to supply the **medial wall** of the nasal cavity (the **nasopalatine nerve**) is the largest of the nasal nerves and passes anteriorly down the **nasal septum**, through the **incisive canal** and **fossa** in the hard palate to enter the roof of the oral cavity and supply **mucosa**, **gingiva**, and **glands** adjacent to the incisor teeth.
-
-#### Pharyngeal Nerve（咽神經）
-
-The **pharyngeal nerve** (Fig. 8.152) passes posteriorly from the pterygopalatine ganglion, and leaves the fossa through the **palatovaginal canal**, which it then exits to supply the **mucosa** and **glands** of the **nasopharynx**.
-
-#### Zygomatic Nerve（顴神經）
-
-The **zygomatic nerve** (Fig. 8.152) originates directly from the maxillary nerve [V₂] in the pterygopalatine fossa, which it leaves to enter the **orbit** through the **inferior orbital fissure**. It passes forward on the **lateral orbital wall** and divides into:
-
-- **zygomaticotemporal branch** — continues forward at the base of the lateral orbital wall, passes through a small bony canal in the **zygomatic bone** to enter the **temporal fossa** through a small foramen in the lateral orbital margin on the posterior surface of the frontal process of the zygomatic bone, and passes superficially to supply skin over the **temple**.
-- **zygomaticofacial branch** — also passes forward at the base of the lateral orbital wall and leaves through a small bony canal, in the orbital margin, which opens via multiple small foramina on the anterolateral surface of the **zygomatic bone**, and its branches supply the adjacent **skin**.
-
-#### Posterior Superior Alveolar Nerve（後上牙槽神經）
-
-The **posterior superior alveolar nerve** (Fig. 8.152) originates from the maxillary nerve [V₂] in the pterygopalatine fossa and passes laterally out of the fossa through the **pterygomaxillary fissure** to enter the **infratemporal fossa**. It continues laterally and inferiorly to enter the posterior surface of the **maxilla** through a small alveolar foramen approximately midway between the last molar tooth and the **inferior orbital fissure**. It then passes inferiorly just deep to the **mucosa of the maxillary sinus** to join the **superior dental plexus**.
-
-The posterior superior alveolar nerve supplies the **molar teeth** and adjacent **buccal gingivae**, and contributes to the supply of the **maxillary sinus**.
-
-#### Infra-orbital Nerve（眶下神經）
-
-The **infra-orbital nerve** (Fig. 8.152) is the anterior continuation of the maxillary nerve [V₂] that leaves the pterygopalatine fossa through the **inferior orbital fissure**. It lies first in the **infra-orbital groove** in the floor of the **orbit** and then continues forward in the **infra-orbital canal**.
-
-While in the infra-orbital groove and canal, the infra-orbital nerve gives origin to **middle** and **anterior superior alveolar nerves**, respectively, which ultimately join the **superior alveolar plexus** to supply the upper teeth:
-
-- The **middle superior alveolar nerve** also supplies the **maxillary sinus**.
-- The **anterior superior alveolar nerve** also gives origin to a small nasal branch, which passes medially through the lateral wall of the **nasal cavity** to supply parts of the areas of the **nasal floor** and walls.
-
-The infra-orbital nerve exits the **infra-orbital canal** through the **infra-orbital foramen** inferior to the orbital margin and divides into **nasal**, **palpebral**, and **superior labial branches**:
-
-- **Nasal branches** — supply skin over the lateral aspect of the **external nose** and part of the **nasal septum**.
-- **Palpebral branches** — supply skin of the **lower eyelid**.
-- **Superior labial branches** — supply skin over the **cheek** and **upper lip**, and the related **oral mucosa**.
-
-> **臨床重點**：眶下神經是上頜神經的手術標誌。臨床上，眶下孔注射麻醉常用於上頜前部牙齒及面部手術。損傷後可導致面部感覺減退及角膜反射異常。
-
----
-
-## Nerve of the Pterygoid Canal & Pterygopalatine Ganglion（翼管神經與翼顎窩神經節）
-
-The **nerve of the pterygoid canal** (Fig. 8.153) is formed in the **middle cranial fossa** by the union of:
-
-- the **greater petrosal nerve** (a branch of the **facial nerve [VII]**)
-- the **deep petrosal nerve** (a branch of the **internal carotid plexus**)
-
-The nerve of the pterygoid canal passes into the pterygopalatine fossa and joins the **pterygopalatine ganglion**. It carries mainly preganglionic parasympathetic and postganglionic sympathetic fibers.
-
-### Greater Petrosal Nerve（岩大神經）
-
-The **greater petrosal nerve**, which originates from the **geniculate ganglion** of the facial nerve [VII] in the **temporal bone**, exits the temporal bone through a small canal that opens via a fissure onto the anterior surface of the **petrous part of the temporal bone**. It passes anteromedially along the posterior margin of the **middle cranial fossa** and then under the **internal carotid artery** to reach the superior surface of the cartilage filling the **foramen lacerum**.
-
-As the greater petrosal nerve passes under the **internal carotid artery**, it is joined by the **deep petrosal nerve** to form the **nerve of the pterygoid canal**.
-
-The greater petrosal nerve carries parasympathetic innervation to all glands above the oral fissure, including:
-
-- **lacrimal gland**
-- mucous glands in the **nasal cavity**
-- salivary glands in the **upper half** of the oral cavity
-
-> **臨床重點**：岩大神經攜帶副交感神經至淚腺。臨床上，面神經 [VII] 膝狀神經節以上的病變可導致乾眼症，嚴重時可造成角膜損傷及視力喪失。
-
-### Deep Petrosal Nerve（岩深神經）
-
-The **deep petrosal nerve** is formed by postganglionic sympathetic fibers that originate in the **superior cervical sympathetic ganglion** in the neck and leave the ganglion as the **internal carotid nerve**.
-
-Preganglionic fibers that synapse in the ganglion are from the **T₁ spinal nerve**.
-
-The internal carotid nerve forms the **internal carotid plexus** around the internal carotid artery as it passes through the skull and into the cranial cavity. Some fibers from the internal carotid plexus converge to form the **deep petrosal nerve**, which leaves the internal carotid plexus in the **middle cranial fossa** and joins the greater petrosal branch of the facial nerve [VII].
-
-The deep petrosal nerve carries postganglionic sympathetic fibers destined mainly for **blood vessels**.
-
-### Pterygopalatine Ganglion（翼顎窩神經節）
-
-The **nerve of the pterygoid canal** enters the superior surface of the cartilage that fills the **foramen lacerum** and passes anteriorly through the cartilage to enter the **pterygoid canal** in the root of the **pterygoid process** of the sphenoid bone. It passes through the canal and into the **pterygopalatine fossa** where it joins the pterygopalatine ganglion formed around the branches of the **maxillary nerve [V₂]** (Fig. 8.153).
-
-The **pterygopalatine ganglion** is the largest of the four parasympathetic ganglia in the head and is formed by the cell bodies of the postganglionic neurons associated with preganglionic parasympathetic fibers of the facial nerve [VII] carried by the greater petrosal nerve and the nerve of the pterygoid canal.
-
-The postganglionic parasympathetic fibers that originate in the **pterygopalatine ganglion**, together with postganglionic sympathetic fibers passing through the ganglion, join fibers from the **ganglionic branches** of the maxillary nerve [V₂] to form **orbital**, **palatine**, **nasal**, and **pharyngeal branches**, which leave the ganglion.
-
-Other postganglionic parasympathetic and sympathetic fibers pass superiorly through the **ganglionic branches** of the maxillary nerve [V₂] to enter the main trunk of the maxillary nerve and be distributed with the **zygomatic**, **posterior superior alveolar**, and **infra-orbital nerves**. Of these, the postganglionic parasympathetic and sympathetic fibers that pass into the **orbit** with the **zygomatic nerve** are particularly important because they ultimately innervate the **lacrimal gland**.
-
-### Innervation of the Lacrimal Gland（淚腺神經支配）
-
-Approximately midway along the orbital wall, the postganglionic parasympathetic and sympathetic fibers leave the **zygomaticotemporal branch** of the **zygomatic nerve** and form a special autonomic nerve, which travels up the **lateral orbital wall** to join the **lacrimal nerve** (Fig. 8.153; also see Fig. 8.84).
-
-The **lacrimal nerve** is a major general sensory branch of the **ophthalmic nerve [V₁]**, which passes forward in the orbit at the margin between the **lateral wall** and **roof**.
-
-The postganglionic parasympathetic and sympathetic fibers pass with the **lacrimal nerve** to the **lacrimal gland**.
-
-> **臨床重點**：任何損傷副交感神經纖維路徑的病變（從腦幹以面神經 [VII] 離開腦部，最終隨眼神經 [V₁] 分支到達淚腺）都會導致「乾眼症」，嚴重時可導致受影響眼睛的視力喪失。
-
----
-
-## Maxillary Artery（上頜動脈）
-
-The **maxillary artery** is a major branch of the **external carotid artery** in the neck. It originates adjacent to the neck of the **mandible**, passes forward through the **infratemporal fossa**, and then enters the **pterygopalatine fossa** through the **pterygomaxillary fissure** (Fig. 8.154).
-
-The part of the maxillary artery in the **pterygopalatine fossa** (the third part) is anterior to the **pterygopalatine ganglion** and gives origin to branches that accompany branches of the **maxillary nerve [V₂]** and the **pterygopalatine ganglion**.
-
-Branches of the maxillary artery include the **posterior superior alveolar**, **infra-orbital**, **greater palatine**, **pharyngeal**, and **sphenopalatine arteries**, and the **artery of the pterygoid canal** (Fig. 8.154). Collectively, these branches supply much of the **nasal cavity**, the roof of the **oral cavity**, and all **upper teeth**. In addition, they contribute to the blood supply of the **sinuses**, **oropharynx**, and floor of the **orbit**.
-
-### Branches（分支）
-
-#### Posterior Superior Alveolar Artery（後上牙槽動脈）
-
-The **posterior superior alveolar artery** (Fig. 8.154) originates from the maxillary artery as it passes through the **pterygomaxillary fissure**. It meets the posterior superior alveolar nerve, accompanies it through the alveolar foramen on the infratemporal surface of the **maxilla**, and supplies the **molar** and **premolar teeth**, adjacent **gingiva**, and the **maxillary sinus**.
-
-#### Infra-orbital Artery（眶下動脈）
-
-The **infra-orbital artery** (Fig. 8.154) passes forward with the infra-orbital nerve and leaves the pterygopalatine fossa through the **inferior orbital fissure**. With the infra-orbital nerve, it lies in the **infra-orbital groove** and **infra-orbital canal**, and emerges through the **infra-orbital foramen** to supply parts of the face.
-
-Within the **infra-orbital canal**, the infra-orbital artery gives origin to:
-
-- branches that contribute to the blood supply of structures near the floor of the **orbit** — the **inferior rectus** and **inferior oblique muscles**, and the **lacrimal sac**
-- **anterior superior alveolar arteries** (Fig. 8.154), which supply the **incisor** and **canine teeth** and the **maxillary sinus**
-
-#### Greater Palatine Artery（腭大動脈）
-
-The **greater palatine artery** (Fig. 8.154) passes inferiorly with the palatine nerves into the **palatine canal**. It gives origin to a **lesser palatine branch** (Fig. 8.154), which passes through the **lesser palatine foramen** to supply the **soft palate**, and then continues through the **greater palatine foramen** to supply the **hard palate**. The latter vessel passes forward on the inferior surface of the palate to enter the **incisive fossa** and pass superiorly through the **incisive canal** to supply the anterior aspect of the **septal wall** of the nasal cavity.
-
-#### Pharyngeal Branch（咽支）
-
-The **pharyngeal branch** (Fig. 8.154) of the maxillary artery travels posteriorly and leaves the pterygopalatine fossa through the **palatovaginal canal** with the pharyngeal nerve. It supplies the posterior aspect of the **roof of the nasal cavity**, the **sphenoidal sinus**, and the **pharyngotympanic tube**.
-
-#### Sphenopalatine Artery（蝶顎動脈）
-
-The **sphenopalatine artery** (Fig. 8.154) is the terminal branch of the maxillary artery. It leaves the pterygopalatine fossa medially through the **sphenopalatine foramen** and accompanies the nasal nerves, giving off:
-
-- **posterior lateral nasal arteries**, which supply the **lateral wall** of the nasal cavity and contribute to the supply of the **paranasal sinuses**
-- **posterior septal branches**, which travel medially across the roof to supply the **nasal septum** — the largest of these branches passes anteriorly down the septum to anastomose with the end of the **greater palatine artery**
-
-#### Artery of Pterygoid Canal（翼管動脈）
-
-The **artery of the pterygoid canal** passes posteriorly into the **pterygoid canal**. It supplies surrounding tissues and terminates, after passing inferiorly through cartilage filling the **foramen lacerum**, in the **mucosa of the nasopharynx**.
-
-> **臨床重點**：蝶顎動脈是鼻出血最常見的出血來源之一。鼻內鏡手術中，若需要控制鼻出血，常需阻斷此血管。
-
----
-
-## Veins（靜脈）
-
-Veins that drain areas supplied by branches of the terminal part of the **maxillary artery** generally travel with these branches back into the **pterygopalatine fossa**.
-
-The veins coalesce in the pterygopalatine fossa and then pass laterally through the **pterygomaxillary fissure** to join the **pterygoid plexus of veins** in the **infratemporal fossa** (Fig. 8.155).
-
-The **infra-orbital vein**, which drains the inferior aspect of the **orbit**, may pass directly into the **infratemporal fossa** through the lateral aspect of the **inferior orbital fissure**, so bypassing the pterygopalatine fossa.
+- 大多跟著動脈回到翼顎窩，經 pterygomaxillary fissure 匯入顳下窩的 **pterygoid plexus**
+- **Infra-orbital v.** 可以不經過翼顎窩，直接從 inferior orbital fissure 外側進入顳下窩
