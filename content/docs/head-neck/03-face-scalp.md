@@ -169,7 +169,7 @@ weight: 3
 
 #### Corrugator Supercilii（皺眉肌）
 
-> **臨床重點**：此肌是**眉間皺紋（glabellar lines）**形成的解剖學基礎，botox 注射常用於改善皺眉紋。
+> **臨床重點**：此肌是<strong>眉間皺紋（glabellar lines）</strong>形成的解剖學基礎，botox 注射常用於改善皺眉紋。
 
 **解剖結構**：
 - 起點：**眉弓內側端**
@@ -278,7 +278,7 @@ weight: 3
 
 ##### Zygomaticus Major & Minor（顴大肌、顴小肌）
 
-> **臨床重點**：顴肌是**微笑（smile）**的主要肌肉，顴大肌提供主要提升力。
+> **臨床重點**：顴肌是<strong>微笑（smile）</strong>的主要肌肉，顴大肌提供主要提升力。
 
 | 肌肉 | 起點 | 止點 |
 |------|------|------|
@@ -289,7 +289,7 @@ weight: 3
 
 ##### Levator Labii Superioris（提上唇肌）
 
-> **臨床重點**：此肌深度決定**鼻唇溝（nasolabial furrow）**形態，整形外科重要參考。
+> **臨床重點**：此肌深度決定<strong>鼻唇溝（nasolabial furrow）</strong>形態，整形外科重要參考。
 
 - 起點：上頜骨（眶下孔上方）
 - 止點：上唇外側半的皮膚

@@ -231,7 +231,7 @@ weight: 4
 
 > **臨床重點**：小腸腸繫膜的近端附著處從 **suspensory muscle of duodenum**（十二指腸懸韌帶，又稱 **ligament of Treitz**）開始，此結構決定了 **duodenojejunal junction**（十二指腸空腸交界處）的位置。小腸腸繫膜的終點位於右腰部的 **ileocecal junction**（迴腸盲腸交界處）。這條長軸的固定線可防止腸道意外扭轉。
 >
-> 若十二指腸空腸曲或盲腸未能到達正常位置，小腸腸繫膜的起源點會縮短，使小腸得以繞著**上腸繫膜動脈（superior mesenteric artery）**的軸線扭轉。腸道的扭轉稱為 **volvulus**（腸扭結），可能導致血流減少甚至組織梗塞。
+> 若十二指腸空腸曲或盲腸未能到達正常位置，小腸腸繫膜的起源點會縮短，使小腸得以繞著<strong>上腸繫膜動脈（superior mesenteric artery）</strong>的軸線扭轉。腸道的扭轉稱為 **volvulus**（腸扭結），可能導致血流減少甚至組織梗塞。
 >
 > 有些患者的盲腸位於中腹部。從盲腸及右側結腸會形成一系列腹膜褶皺（**Ladd's bands**），延伸至肝臟右下方並壓迫十二指腸。此時可能同時發生小腸扭結與十二指腸阻塞，可能需要緊急手術切斷這些黏連帶。
 
@@ -288,15 +288,15 @@ weight: 4
 ---
 
 ## Liver（肝臟）
-**肝臟**是人體最大的內臟器官，主要位於**右季肋區（right hypochondrium）**與**上腹部區（epigastric region）**，並延伸至左季肋區（圖 4.92）。
+**肝臟**是人體最大的內臟器官，主要位於<strong>右季肋區（right hypochondrium）</strong>與**上腹部區（epigastric region）**，並延伸至左季肋區（圖 4.92）。
 
-肝臟的** surfaces（表面）**包括：
+肝臟的<strong>surfaces（表面）</strong>包括：
 
 - **Diaphragmatic surface**（膈面）：朝向前、上、後方向；
 - **Visceral surface**（臟面）：朝向下方向（圖 4.93）。
 
 ### Diaphragmatic Surface（膈面）
-肝臟的膈面光滑呈圓頂狀，位於**橫膈（diaphragm）**下方（圖 4.94）。與其相關的結構包括**subphrenic recess**（膈下間隙）與**hepatorenal recess**（肝腎隱窩）（圖 4.93）：
+肝臟的膈面光滑呈圓頂狀，位於<strong>橫膈（diaphragm）</strong>下方（圖 4.94）。與其相關的結構包括**subphrenic recess**（膈下間隙）與**hepatorenal recess**（肝腎隱窩）（圖 4.93）：
 
 > **臨床重點**：
 > - **Subphrenic recess**（膈下間隙）分隔肝臟膈面與橫膈，被**falciform ligament**（鐮狀韌帶）分為左右兩側。鐮狀韌帶是胚胎時期腹側腸繫膜的衍生物。
@@ -336,7 +336,7 @@ weight: 4
 - **Quadrate lobe**（方葉）在肝臟臟面可見，左側以**ligamentum teres 溝**為界，右側以**膽囊窩**為界。功能上與左葉相關。
 - **Caudate lobe**（尾狀葉）在肝臟臟面可見，左側以**ligamentum venosum 溝**為界，右側以下腔靜脈溝為界。功能上獨立於左右兩葉。
 
-肝臟的**arterial supply（動脈供應）**包括：
+肝臟的<strong>arterial supply（動脈供應）</strong>包括：
 
 - **Right hepatic artery**（右肝動脈）——來自**proper hepatic artery**（肝固有動脈），為**common hepatic artery**（肝總動脈）的分支（起源於**celiac trunk**，腹腔幹）；
 - **Left hepatic artery**（左肝動脈）——同樣來自肝固有動脈，肝總動脈的分支。
@@ -348,7 +348,7 @@ weight: 4
 - **Body of gallbladder**（膽囊體）：位於窩中的主要部分，可能與橫結腸及十二指腸上部相鄰；
 - **Neck of gallbladder**（膽囊頸）：狹窄的部分，黏膜褶皺形成**spiral fold**（螺旋瓣）。
 
-> **臨床重點**：膽囊的**arterial supply（動脈供應）**為**cystic artery**（膽囊動脈），來自右肝動脈（肝固有動脈的分支）（圖 4.97）。
+> **臨床重點**：膽囊的<strong>arterial supply（動脈供應）</strong>為**cystic artery**（膽囊動脈），來自右肝動脈（肝固有動脈的分支）（圖 4.97）。
 >
 > 膽囊接收、濃縮並儲存肝臟產生的膽汁。
 
@@ -373,7 +373,7 @@ weight: 4
 > **臨床重點**：主胰管與副胰管通常相互連通。這兩條胰管的存在反映了胰臟胚胎時期從**foregut**（前腸）的背側與腹側芽體發育而來。
 
 ### Arterial Supply to the Pancreas（胰臟的動脈供應）
-胰臟的**arterial supply（動脈供應）**包括（圖 4.101）：
+胰臟的<strong>arterial supply（動脈供應）</strong>包括（圖 4.101）：
 
 - **Gastroduodenal artery**（胃十二指腸動脈）——來自**common hepatic artery**（肝總動脈），為**celiac trunk**（腹腔幹）的分支
 - **Anterior superior pancreaticoduodenal artery**（胰十二指腸上前動脈）——來自胃十二指腸動脈
@@ -507,7 +507,7 @@ weight: 4
 肝臟將脂溶性轉為水溶性膽紅素的複雜生化反應受以下因素影響：
 
 - 肝臟發炎（如**肝炎**、**慢性肝病**如**肝硬化**）
-- 中毒（如** acetaminophen 過量**）
+- 中毒（如**acetaminophen 過量**）
 
 #### Posthepatic Jaundice（肝後性黃疸）
 
@@ -678,7 +678,7 @@ weight: 4
 
 **形成：** 由**脾靜脈 (Splenic Vein)** 與**上腸繫膜靜脈 (Superior Mesenteric Vein)** 在**胰臟頸部 (Neck of Pancreas)** 後方會合形成，約在**第二腰椎 (LII)** 高度。
 
-**行徑：** 門靜脈朝肝臟方向上升時，經過**十二指腸上部 (Superior Part of Duodenum)** 後方，進入**小網膜（hepatoduodenal ligament）**的游離右緣。在通過這段時，位於**網膜孔 (Omental Foramen)** 前方，**膽管 (Bile Duct)** 稍偏右側，**肝固有動脈 (Hepatic Artery Proper)** 稍偏左側。
+**行徑：** 門靜脈朝肝臟方向上升時，經過**十二指腸上部 (Superior Part of Duodenum)** 後方，進入<strong>小網膜（hepatoduodenal ligament）</strong>的游離右緣。在通過這段時，位於**網膜孔 (Omental Foramen)** 前方，**膽管 (Bile Duct)** 稍偏右側，**肝固有動脈 (Hepatic Artery Proper)** 稍偏左側。
 
 **入肝後分支：** 接近肝臟時，門靜脈分為**左、右分支**進入肝臟實質。
 
@@ -1350,25 +1350,25 @@ Enteric system 調節與協調多項胃腸道活動，包括：
 
 ## Suprarenal Glands（腎上腺）
 
-**Suprarenal glands（腎上腺）**位於各側**腎臟的上極**（superior pole）（圖 4.150）。由外層的**cortex（皮質）**及內層的**medulla（髓質）**組成。右側腎上腺呈**金字塔形**，左側呈**新月形**，且左側較大。
+<strong>Suprarenal glands（腎上腺）</strong>位於各側**腎臟的上極**（superior pole）（圖 4.150）。由外層的<strong>cortex（皮質）</strong>及內層的<strong>medulla（髓質）</strong>組成。右側腎上腺呈**金字塔形**，左側呈**新月形**，且左側較大。
 
 **前方關係：**
 - **右側腎上腺**前方為**肝臟右葉**及**下腔靜脈（Inferior Vena Cava, IVC）**
 - **左側腎上腺**前方為**胃、胰臟**，有時為**脾臟**
 
-**後方關係：** 兩側腎上腺後方均為**橫膈（diaphragm）**的部分。
+**後方關係：** 兩側腎上腺後方均為<strong>橫膈（diaphragm）</strong>的部分。
 
-**包覆：** 腎上腺被**perinephric fat（腎周脂肪）**包圍，封閉於**renal fascia（腎筋膜）**內，薄隔膜將腺體與相連的腎臟分開。
+**包覆：** 腎上腺被<strong>perinephric fat（腎周脂肪）</strong>包圍，封閉於<strong>renal fascia（腎筋膜）</strong>內，薄隔膜將腺體與相連的腎臟分開。
 
 ### Suprarenal Vasculature（腎上腺血管）
 
 腎上腺的**血液供應**豐富，來自三個主要來源（圖 4.150）：
 
-- **Superior suprarenal arteries（腎上腺上動脈）：** 雙側**inferior phrenic arteries（膈下動脈）**從腹主動脈上行至橫膈的途中，發出多條分支供應腎上腺。
+- **Superior suprarenal arteries（腎上腺上動脈）：** 雙側<strong>inferior phrenic arteries（膈下動脈）</strong>從腹主動脈上行至橫膈的途中，發出多條分支供應腎上腺。
 - **Middle suprarenal artery（腎上腺中動脈）：** 通常直接起源於**腹主動脈（Abdominal Aorta）**。
-- **Inferior suprarenal arteries（腎上腺下動脈）：** 由**腎動脈（Renal Arteries）**發出，上行供應腎上腺。
+- **Inferior suprarenal arteries（腎上腺下動脈）：** 由<strong>腎動脈（Renal Arteries）</strong>發出，上行供應腎上腺。
 
-**靜脈引流**與豐富的動脈供應不同，通常各有一條**單一靜脈**從**hilus（門部）**離開：
+**靜脈引流**與豐富的動脈供應不同，通常各有一條**單一靜脈**從<strong>hilus（門部）</strong>離開：
 - **右側：** 右腎上腺靜脈短，幾乎立即注入**下腔靜脈（IVC）**
 - **左側：** 左腎上腺靜脈向下注入**左側腎靜脈（Left Renal Vein）**
 
@@ -1380,10 +1380,10 @@ Enteric system 調節與協調多項胃腸道活動，包括：
 
 **Abdominal Aorta** 起點為橫膈的**aortic hiatus**，位於**胸椎 TXII** 高度的中線結構（圖 4.151）。沿**腰椎 LI 至 LIV** 椎體前面下行，終點約在**腰椎 LIV** 高度偏左側中線。在此分為**右、左 common iliac arteries（總髂動脈）**。此分叉點大約在臍下 2.5 公分，或與髂骨嵴最高點連線同一高度。
 
-在腹主動脈下行過程中，其前方有**prevertebral plexus（椎前神經叢）**及神經節覆蓋。此外還有其他相關結構：
+在腹主動脈下行過程中，其前方有<strong>prevertebral plexus（椎前神經叢）</strong>及神經節覆蓋。此外還有其他相關結構：
 
 - 前方有**胰臟、脾靜脈、左側腎靜脈、十二指腸下部**
-- 後方有多條**腰靜脈（lumbar veins）**橫過，注入下腔靜脈
+- 後方有多條<strong>腰靜脈（lumbar veins）</strong>橫過，注入下腔靜脈
 - 右側為**cisterna chyli（乳糜池）、胸管、奇靜脈、右側橫膈腳（crus）、下腔靜脈**
 - 左側為**左側橫膈腳**
 
@@ -1410,7 +1410,7 @@ Enteric system 調節與協調多項胃腸道活動，包括：
 
 #### Lumbar Arteries（腰動脈）
 
-通常有**四對腰動脈**起源於腹主動脈後表面（圖 4.151）。它們向外後行於腰椎椎體上，繼續向外經交感幹後方及相鄰腰椎橫突之間，最後到達腹壁。此後的分支模式與**後肋間動脈（posterior intercostal artery）**相似，包括供應**脊髓**的**節段分支（segmental branches）**。
+通常有**四對腰動脈**起源於腹主動脈後表面（圖 4.151）。它們向外後行於腰椎椎體上，繼續向外經交感幹後方及相鄰腰椎橫突之間，最後到達腹壁。此後的分支模式與<strong>後肋間動脈（posterior intercostal artery）</strong>相似，包括供應**脊髓**的**節段分支（segmental branches）**。
 
 #### Median Sacral Artery（骶正中動脈）
 
@@ -1418,13 +1418,13 @@ Enteric system 調節與協調多項胃腸道活動，包括：
 
 ### Abdominal Aortic Stent Graft（腹主動脈支架移植）
 
-> **臨床重點**：**腹主動脈瘤（Abdominal aortic aneurysm）**是主動脈的擴張，好發於**腎下區域（infrarenal region）**。隨著主動脈擴張，破裂風險增加；一般認為當瘤體達到 **5.5 公分** 以上時，手術可顯著惠及患者。
+> **臨床重點**：<strong>腹主動脈瘤（Abdominal aortic aneurysm）</strong>是主動脈的擴張，好發於**腎下區域（infrarenal region）**。隨著主動脈擴張，破裂風險增加；一般認為當瘤體達到 **5.5 公分** 以上時，手術可顯著惠及患者。
 >
 > 隨著人口老化，腹主動脈瘤的數量持續增加。影像檢查的廣泛使用也使許多無症狀患者被確診。
 >
 > 傳統治療採用**開放式手術**，需從胸骨劍突至恥骨聯合大切口，切除瘤體並縫合管狀人工血管移植。患者術後恢復需數日至數週，多需入住加護病房。
 >
-> **血管內移植（Endovascular graft）**是新發展的手術方式。技術包括：在腹股溝韌帶下方切開**股動脈（femoral artery）**，將附有金屬支架的壓縮移植體經導管由股動脈送入腹主動脈。在 X 光導引下打開移植體，襯托主動脈內壁。分支延伸至總髂血管。這種**分叉型管狀裝置**可有效隔絕腹主動脈瘤。
+> <strong>血管內移植（Endovascular graft）</strong>是新發展的手術方式。技術包括：在腹股溝韌帶下方切開**股動脈（femoral artery）**，將附有金屬支架的壓縮移植體經導管由股動脈送入腹主動脈。在 X 光導引下打開移植體，襯托主動脈內壁。分支延伸至總髂血管。這種**分叉型管狀裝置**可有效隔絕腹主動脈瘤。
 >
 > 此裝置並非所有患者都適用。使用此裝置的患者無需進入加護病房，許多患者在 **24 至 48 小時內**即可出院，且可用於不適合開放手術的患者。
 
@@ -1432,7 +1432,7 @@ Enteric system 調節與協調多項胃腸道活動，包括：
 
 ### Inferior Vena Cava（下腔靜脈）
 
-**Inferior Vena Cava（IVC）** 收集橫膈以下所有結構的血液，送回**心臟右心房（right atrium）**。由兩條**common iliac veins（總髂靜脈）**在**腰椎 LV** 高度、右側中線處會合而成（圖 4.153）。上行通過後腹壁，於椎柱前方、緊鄰腹主動脈右側（圖 4.153），繼續上行，穿透橫膈中心腱，於**胸椎 TVIII** 高度離開腹腔。
+**Inferior Vena Cava（IVC）** 收集橫膈以下所有結構的血液，送回**心臟右心房（right atrium）**。由兩條<strong>common iliac veins（總髂靜脈）</strong>在**腰椎 LV** 高度、右側中線處會合而成（圖 4.153）。上行通過後腹壁，於椎柱前方、緊鄰腹主動脈右側（圖 4.153），繼續上行，穿透橫膈中心腱，於**胸椎 TVIII** 高度離開腹腔。
 
 在其行進途中，前方橫過的結構包括：**右總髂動脈、腸繫膜根部、右睪丸/卵巢動脈、十二指腸下部、胰臟頭部、十二指腸上部、膽管、門靜脈、肝臟**（肝臟可重疊或完全包繞下腔靜脈）。
 
@@ -1446,7 +1446,7 @@ Enteric system 調節與協調多項胃腸道活動，包括：
 - **Inferior phrenic veins（膈下靜脈）**
 - **Hepatic veins（肝靜脈）**
 
-> **臨床重點**：**胃腸道（消化道）、脾臟、胰臟或膽囊**的腹部部分**沒有靜脈支流**直接注入 IVC，因為這些結構的靜脈是**肝門靜脈系統（portal venous system）**的組成部分，需先經過肝臟。
+> **臨床重點**：**胃腸道（消化道）、脾臟、胰臟或膽囊**的腹部部分**沒有靜脈支流**直接注入 IVC，因為這些結構的靜脈是<strong>肝門靜脈系統（portal venous system）</strong>的組成部分，需先經過肝臟。
 
 #### Lumbar Veins（腰靜脈）
 
@@ -1456,13 +1456,13 @@ Enteric system 調節與協調多項胃腸道活動，包括：
 - **第三、四腰靜脈**通常直接注入**下腔靜脈**
 - **第一、二腰靜脈**可能注入**ascending lumbar veins（腰升靜脈）**
 
-**Ascending lumbar veins** 是長的**吻合靜脈通道**，連接 common iliac、iliolumbar 及腰靜脈與胸部的**azygos（奇靜脈）**及**hemi-azygos（半奇靜脈）**（圖 4.154）。
+**Ascending lumbar veins** 是長的**吻合靜脈通道**，連接 common iliac、iliolumbar 及腰靜脈與胸部的<strong>azygos（奇靜脈）</strong>及**hemi-azygos（半奇靜脈）**（圖 4.154）。
 
 > **臨床重點**：當**下腔靜脈阻塞**時，**腰升靜脈**成為上身與下身之間重要的**側支通路（collateral channels）**。
 
 ### Inferior Vena Cava Filter（下腔靜脈過濾器）
 
-> **臨床重點**：**深層靜脈血栓（Deep vein thrombosis, DVT）**是一種潛在致命的疾病，其特徵是在腿部深層靜脈及骨盆腔靜脈中形成血塊（血栓）。Virchow 提出血栓形成的原因包括：**血流減少、血液成分異常、血管壁異常**。常見危險因子包括：住院及手術、口服避孕藥、吸菸及航空旅行。其他因子包括凝血異常（如**蛋白 S 及蛋白 C 缺乏**）。
+> **臨床重點**：<strong>深層靜脈血栓（Deep vein thrombosis, DVT）</strong>是一種潛在致命的疾病，其特徵是在腿部深層靜脈及骨盆腔靜脈中形成血塊（血栓）。Virchow 提出血栓形成的原因包括：**血流減少、血液成分異常、血管壁異常**。常見危險因子包括：住院及手術、口服避孕藥、吸菸及航空旅行。其他因子包括凝血異常（如**蛋白 S 及蛋白 C 缺乏**）。
 >
 > DVT 的診斷可能困難，症狀包括腿部腫脹、小腿疼痛不適，也可能無症狀僅為偶然發現。
 >
@@ -1487,11 +1487,11 @@ Enteric system 調節與協調多項胃腸道活動，包括：
 - **Pre-aortic nodes（主動脈前淋巴結）：** 位於腹主動脈前方
 - **Lateral aortic/Lumbar nodes（主動脈側/腰淋巴結，para-aortic nodes）：** 位於腹主動脈兩側
 
-**Lateral aortic/Lumbar lymph nodes（para-aortic nodes）**接收來自**體壁、腎臟、腎上腺、睪丸或卵巢**的淋巴。
+<strong>Lateral aortic/Lumbar lymph nodes（para-aortic nodes）</strong>接收來自**體壁、腎臟、腎上腺、睪丸或卵巢**的淋巴。
 
 **Pre-aortic nodes** 圍繞腹主動脈的三個前方分支排列，分為**celiac nodes（腹腔淋巴結）、superior mesenteric nodes（腸系膜上淋巴結）、inferior mesenteric nodes（腸系膜下淋巴結）**，接收由同名動脈供應器官的淋巴。
 
-最後，**lateral aortic/lumbar nodes** 形成**右、左腰幹（lumbar trunks）**，而 **pre-aortic nodes** 形成**腸幹（intestinal trunk）**（圖 4.155）。這些淋巴幹會合形成**淋巴叢**，有時呈囊狀擴張（**cisterna chyli，乳糜池**）。此淋巴叢位於腹主動脈右側後方、L1 及 L2 椎體前方，為**胸管（thoracic duct）**的起點。
+最後，**lateral aortic/lumbar nodes** 形成**右、左腰幹（lumbar trunks）**，而 **pre-aortic nodes** 形成**腸幹（intestinal trunk）**（圖 4.155）。這些淋巴幹會合形成**淋巴叢**，有時呈囊狀擴張（**cisterna chyli，乳糜池**）。此淋巴叢位於腹主動脈右側後方、L1 及 L2 椎體前方，為<strong>胸管（thoracic duct）</strong>的起點。
 
 #### Lymphatic Drainage（淋巴引流）
 
@@ -1515,7 +1515,7 @@ Enteric system 調節與協調多項胃腸道活動，包括：
 >
 > 一般而言，淋巴引流遵循可預測的路徑；然而在疾病存在時，會出現替代的引流路徑。
 >
-> **後腹膜淋巴結腫大**的原因包括：成人中，巨大的淋巴結腫大是**淋巴瘤（lymphoma）**的特徵；較小的淋巴結腫大見於感染及**惡性腫瘤轉移**（如大腸癌）。
+> **後腹膜淋巴結腫大**的原因包括：成人中，巨大的淋巴結腫大是<strong>淋巴瘤（lymphoma）</strong>的特徵；較小的淋巴結腫大見於感染及**惡性腫瘤轉移**（如大腸癌）。
 >
 > **後腹膜淋巴結切除術**的手術入路：沿鎖骨中線做側旁正中切口，切開腹壁三層（external oblique、internal oblique、transversus abdominis），切開 transversalis fascia。可見壁層腹膜（parietal peritoneum），但不入腹，而是將壁層腹膜輕推向中線，移動腹腔內容物，清楚顯露後腹膜結構。左側可輕易看到 para-aortic 淋巴結群、腹主動脈及腎臟。右側需牽開下腔靜脈才能看到右側 para-aortic 淋巴結鏈。
 >
@@ -1525,13 +1525,13 @@ Enteric system 調節與協調多項胃腸道活動，包括：
 
 ## Nervous System in the Posterior Abdominal Region（後腹壁的神經系統）
 
-後腹壁含有多個重要的神經系統組成，包括：**交感幹（Sympathetic trunks）**及相關的**內臟神經（splanchnic nerves）**、與腹主動脈相關的**神經叢及神經節**，以及**腰神經叢（lumbar plexus）**。
+後腹壁含有多個重要的神經系統組成，包括：<strong>交感幹（Sympathetic trunks）</strong>及相關的**內臟神經（splanchnic nerves）**、與腹主動脈相關的**神經叢及神經節**，以及**腰神經叢（lumbar plexus）**。
 
 ### Sympathetic Trunks and Splanchnic Nerves（交感幹與內臟神經）
 
-**交感幹**穿過後腹壁，沿腰椎椎體前外側前行，經**骶岬（sacral promontory）**進入骨盆腔（圖 4.156）。沿其行進途中，可見小的突起——這些是神經元細胞體的聚集，主要是**節後神經元細胞體**，位於中樞神經系統外部，為**交感椎旁神經節（sympathetic paravertebral ganglia）**。後腹壁的交感幹通常有**四個神經節**。
+**交感幹**穿過後腹壁，沿腰椎椎體前外側前行，經<strong>骶岬（sacral promontory）</strong>進入骨盆腔（圖 4.156）。沿其行進途中，可見小的突起——這些是神經元細胞體的聚集，主要是**節後神經元細胞體**，位於中樞神經系統外部，為**交感椎旁神經節（sympathetic paravertebral ganglia）**。後腹壁的交感幹通常有**四個神經節**。
 
-後腹壁交感幹還有**腰內臟神經（lumbar splanchnic nerves）**相伴（圖 4.156）。這些神經從交感幹傳至腹主動脈相關的神經叢及神經節。通常有**2–4 條腰內臟神經**，攜帶**節前交感纖維**及**內臟感覺纖維**。
+後腹壁交感幹還有<strong>腰內臟神經（lumbar splanchnic nerves）</strong>相伴（圖 4.156）。這些神經從交感幹傳至腹主動脈相關的神經叢及神經節。通常有**2–4 條腰內臟神經**，攜帶**節前交感纖維**及**內臟感覺纖維**。
 
 > **Key Structures:**
 > - **Sympathetic trunks（交感幹）** — 沿腰椎椎體前外側
@@ -1657,6 +1657,297 @@ Enteric system 調節與協調多項胃腸道活動，包括：
 | **L5** | 左右 common iliac vv. 匯合成 **IVC** |
 
 > **臨床重點**：判讀 CTA／MRA 和規劃腹主動脈瘤修補時，這些高度是基本座標；腎動脈在 L2，腎下型 AAA 的近端頸部就在它下方。
+
+## 腹部表面解剖（補充：象限、九分區、腎與脾）
+
+### 四象限（正中矢狀面＋經肚臍的水平面）
+
+| 象限 | 主要器官 |
+|------|---------|
+| 右上（RUQ） | 肝、膽囊 |
+| 左上（LUQ） | 胃、脾 |
+| 右下（RLQ） | 盲腸、闌尾 |
+| 左下（LLQ） | 降結腸末端、乙狀結腸 |
+
+> **臨床重點**
+> - 肝大部分藏在右側橫膈頂和下胸壁後方；請病人**深吸氣**時，肝下緣會往下滑過放在右肋緣下的手指
+> - **McBurney's point**：右 ASIS 到肚臍連線的**外 1/3** 處（從 ASIS 往肚臍量 1/3）→ 闌尾的體表投影
+
+### 九分區與轉移痛
+
+- 兩條 midclavicular 矢狀面＋**subcostal plane**、**intertubercular plane** → 九區：中間三區是 epigastric、umbilical、pubic；兩側各三區是 hypochondrium、flank、groin
+
+| 區域 | 疼痛來源 |
+|------|---------|
+| **Epigastric** | 前腸（胃、十二指腸、肝、胰） |
+| **Umbilical** | 中腸（小腸、盲腸、闌尾） |
+| **Pubic** | 後腸（降結腸、乙狀結腸、直腸） |
+
+### 腎臟與脾臟的體表位置
+
+- **腎臟**：在背部中線兩側，和下肋骨相鄰
+  - 左腎較高，上極到**第 11 肋**；右腎上極只到**第 12 肋**
+  - 下極約在 **L3/L4 椎間盤**；腎門和輸尿管起點約在 **L1**
+  - 輸尿管沿著下腰椎**橫突尖端前方**垂直往下進入骨盆
+- **脾臟**：在左側背部的**第 9–11 肋**之間，沿著**第 10 肋**的走向，從左腎上極延伸到腋中線稍後方
+
+> **臨床重點**：**左下肋骨骨折**要高度懷疑**脾臟**（以及左腎）損傷 → 安排超音波或 CT。
+
+---
+
+## 臨床案例（重點筆記）
+
+### Case 1：外傷性橫膈破裂
+
+- 情境：上腹痛被當成胃食道逆流治療，CXR 意外發現**左側橫膈有隆起**和陳舊肋骨骨折；追問病史，多年前機車事故後做過剖腹手術
+- 當年是**脾臟破裂**做了脾臟切除，但沒發現**左側橫膈**的小破口 → 腸子慢慢經破口進入胸腔
+- 重點：嚴重鈍傷合併**左下肋骨骨折** → 想到脾臟和左側橫膈損傷；陳舊的小破口若沒有症狀，預後通常不錯
+
+### Case 2：腹壁靜脈曲張的兩種方向
+
+| | 病人 1 | 病人 2 |
+|---|---|---|
+| 表現 | 靜脈**從肚臍往外放射** | 靜脈從**鼠蹊部往上**流到胸部（caudocranial） |
+| 診斷 | **Caput medusae** → **門脈高壓**（肝硬化） | **IVC 慢性血栓** |
+| 機轉 | 已經閉鎖的 umbilical vein 周圍小靜脈擴張 → 經肚臍形成 **portosystemic anastomosis** | 下肢和骨盆的血回不了 IVC → 走 **superficial inferior epigastric v.** → 和 superior／deep epigastric 系統吻合 → **internal thoracic v.** → brachiocephalic v. → **SVC** |
+
+> **臨床重點**：觀察腹壁靜脈的**血流方向**可以分辨門脈高壓和 IVC 阻塞。
+
+### Case 3：肝硬化合併腹水的肝臟切片
+
+- 經皮肝切片在這類病人有兩大風險：
+  1. **凝血功能差**（肝臟製造的凝血因子不足）→ 容易出血
+  2. **腹水**：平常切片後讓病人壓著切片處躺，肝臟被壓在腹壁上可以止血；有腹水時肝臟浮在腹水中壓不住，血會流進腹水
+- 解法：**Transjugular liver biopsy**
+  - 路徑：右 IJV → 右 brachiocephalic v. → SVC → 沿著右心房後壁 → IVC 上端 → **right hepatic v.** → 經肝靜脈壁取肝組織
+  - 只要針沒有穿出肝包膜，出血會流進肝靜脈、回到循環，不會積在腹腔
+
+### Case 4：Hodgkin lymphoma（和睪丸腫瘤的鑑別）
+
+- 情境：年輕男性，上腹部腫塊＋單側陰囊腫大
+- 首先想到**睪丸癌**合併主動脈旁淋巴結轉移：睪丸癌是 **25–34 歲男性最常見的腫瘤**；危險因子是家族史和**隱睪**
+- 胚胎學關鍵：睪丸原本在上腹部**腎血管附近**發育，出生前經 inguinal canal 下降到陰囊，並把血管、神經、**淋巴**一起帶下來 → 睪丸的淋巴引流到 **lateral aortic（para-aortic）nodes**，而不是鼠蹊部淋巴結
+- CT 看到主動脈旁淋巴結腫大，**但 iliac 淋巴結也腫大** → 睪丸癌很少這樣
+- 陰囊：**透光試驗陽性**，超音波兩側睪丸正常、右側睪丸周圍積液 → **hydrocele**，不是腫瘤
+
+> **臨床重點**：陰囊腫塊的第一步是確定**解剖來源**：來自睪丸本身 → 一定要排除睪丸癌；來自副睪（epididymal cyst）、積液（hydrocele）、疝氣 → 都不是惡性。
+
+- 懷疑淋巴瘤 → **CT 導引後方切片**：病人趴著，從**左側**進針（IVC 在右側，從右邊要穿過 IVC 和主動脈之間很困難）；在 **quadratus lumborum 外緣**局部麻醉，約 45° 進入後腹腔到左側主動脈旁淋巴結
+- 診斷 Hodgkin lymphoma，化療後完全緩解
+
+### Case 5：Indirect inguinal hernia
+
+- 情境：右側陰囊約 3 cm 的軟塊
+- 理學檢查重點：
+  - 摸不到腫塊上緣（**"can't get above it"**）→ 從腹腔延伸下來
+  - 睪丸和腫塊可以分開摸
+  - **透光試驗陰性**（不是積液）
+  - 站立咳嗽時有 **cough impulse**
+  - 可以推回 inguinal canal，放手後又掉回陰囊
+
+| | Indirect | Direct |
+|---|---|---|
+| 路徑 | **Deep ring** → 整條 inguinal canal → superficial ring → 沿精索進入陰囊 | 直接頂穿 **inguinal canal 後壁**，不走整條 canal；夠大時也可能經 superficial ring 到陰囊 |
+| 和 inferior epigastric vessels 的關係 | 外側 | 內側（Hesselbach's triangle） |
+
+- 疝氣囊在 **pubic tubercle 的上內側**（femoral hernia 則在外下方）
+
+### Case 6：輸尿管結石
+
+- 情境：年輕男性，左下腹到鼠蹊部的劇痛，往後放射到左腰；尿液潛血陽性
+- **痛的來源是輸尿管被撐大**；結石阻塞讓輸尿管擴張，蠕動波疊加上去 → **一陣一陣加劇又緩解**（renal colic）
+- **轉移痛**：輸尿管的內臟感覺纖維進入 **L1–L2** → 痛轉移到 L1–L2 的皮節（鼠蹊部、腰部）
+- 影像：
+  - 傳統用 X 光（約 **90% 腎結石不透光**）
+  - 超音波看腎盂腎盞擴張，以及 UPJ／UVJ 的結石，也可以看膀胱輸尿管開口附近的腫瘤
+  - IVU 評估上泌尿道、精確定位
+  - CT 同時看腎臟、輸尿管、膀胱和其他病變
+- 如果痛在右側 → 一定要排除**闌尾炎**（CT 可以區分）
+
+### Case 7：術後腹腔膿瘍
+
+- 情境：闌尾穿孔手術後第 7 天，**右肩痛**＋**swinging fever**
+- 腸道手術都可能讓糞便菌叢污染腹腔 → 術後形成膿瘍
+- 平躺時腹腔最低的位置 → 膿瘍最常出現的地方：
+  - **Hepatorenal recess（Morison's pouch）**
+  - 骨盆（女性是 **recto-uterine pouch／pouch of Douglas**）
+- **右肩痛**：橫膈下面的壁層腹膜由 **phrenic n.（C3–C5）** 傳導 → 痛轉移到同節支配的**肩膀**皮膚
+- CXR：**右側橫膈升高**（膿從 hepatorenal recess 沿肝臟外前方繞到肝上方，形成 **subphrenic abscess**）
+- 超音波：探頭放在**第 11–12 肋間**（腋中線）→ 這裡已低於肺下緣（腋中線約第 8 肋），但仍可能在胸膜反折範圍內（後方可達 T12），音波穿過胸膜和橫膈看到下方的膿瘍
+- 引流：**不要經肋間**（會穿過胸膜腔，把腹腔的膿帶進胸腔 → **empyema**）；改在 CT 導引下從**肋下**放引流管
+
+### Case 8：腹會陰切除術後的造口出血
+
+- 情境：低位直腸癌做 **abdominoperineal resection（APR）**＋左下腹永久性**結腸造口**；多年後酗酒造成肝硬化，造口周圍靜脈曲張大出血
+- **為什麼要做造口**：腫瘤太靠近肛緣 → 必須切除**肛門括約肌**才能確保切緣乾淨 → 沒有括約肌就不能接回肛門（會失禁）→ 把**乙狀結腸**斷端拉出前腹壁縫合，接集便袋
+- 大腸直腸癌：多從良性**息肉**惡性變化而來；沿腸壁上下延伸幾公分 → 轉移到局部和區域淋巴結 → **pre-aortic nodes** → 最後到 thoracic duct
+- **造口周圍靜脈曲張**：門脈高壓時，造口處的腸黏膜（門脈系統）和腹壁（體循環）之間形成 **portosystemic collaterals**
+- 處置：緊急 **TIPS**（經頸靜脈在肝內建立 **portal v. → hepatic v.** 的分流）→ 降低門脈壓、止血
+- 多數病人在癌症治癒後都能適應造口生活
+
+---
+
+## Case 8 (續)
+
+**Pelvic 神經損傷與門脈高壓**
+
+此患者的 **pelvic nerves** 受到損傷。廣泛性骨盆手術剝離損傷了支配陰莖勃起所需的 **pelvic parasympathetic nerve supply**。不幸的是，這點並未充分告知患者，某種程度上導致了其婚姻關係的破裂。任何骨盆內的廣泛性手術都可能損傷支配陰莖或陰蒂的神經，進而影響**sexual function**。
+
+> **臨床重點**：骨盆手術前應充分告知患者可能出現性功能障礙的風險，特別是涉及直腸、子宮或膀胱根除術時。
+
+此患者同時有**stomatal varices** 出血問題。由於患者出現嚴重的酗酒問題，肝臟發展為**肝硬化 (cirrhosis)**，正常肝臟結構受損。這導致了**門靜脈 (portal vein)** 的壓力升高，形成**門脈高壓 (portal hypertension)**。
+
+在門脈高壓患者中，門靜脈系統與體循環靜脈之間會形成細小的**吻合血管 (anastomoses)**。這些**門體循環吻合 (portosystemic anastomoses)** 通常影響不大；然而，在**胃食道接合處 (gastroesophageal junction)**，它們位於**黏膜下層 (submucosal)** 及**黏膜層 (mucosal)** 位置，容易受到創傷。即使是輕微的外傷也可能導致大出血，甚至因失血過多而死亡。這些**靜脈曲張 (varices)** 需要緊急處理，包括注射**硬化劑 (sclerosant substances)**、**結紮術 (banding)** 甚至**手術結紮 (surgical ligation)**。
+
+> **臨床重點**：肝硬化合併門脈高壓患者出現嘔血或黑便時，應高度懷疑胃食道靜脈曲張破裂出血，需立即搶救。
+
+幸運的是，其他大多數門體循環吻合的臨床意義相對較小。在**結腸造口 (colostomy)** 患者中，來自大腸靜脈（門靜脈系統引流）與腹壁前側皮膚靜脈（體循環靜脈）之間可能形成細小靜脈。若這些靜脈因門脈高壓而擴大，在糞便通過**colostomy** 時容易受到創傷，若受損則可能導致大出血。
+
+### 門脈壓力降低術
+
+為了降低此患者的門靜脈壓力，醫師考慮了多種手術方式，包括將門靜脈側壁縫合至**下腔靜脈 (inferior vena cava)**（**門腔靜脈分流術 (portacaval shunt)**）以及將**脾靜脈 (splenic vein)** 縫合至**腎靜脈 (renal vein)**（**脾腎靜脈分流術 (splenorenal shunt)**）。然而，這些手術需要大型腹部切口且極為複雜。作為替代方案，決定採用**經頸靜脈肝內門體循環分流術 (transjugular intrahepatic portosystemic shunt, TIPS)**。
+
+**經頸靜脈肝內門體循環分流術**是一項相對新穎的技術，可在局部麻醉下進行。採用右側**頸內靜脈 (internal jugular vein)** 途徑，將長針經由頸內靜脈、上腔靜脈 (superior vena cava)、右心房 (right atrium) 進入下腔靜脈。接著進行**右肝靜脈 (right hepatic vein)** 插管，並使用特殊導絲將針穿過肝實質，直接進入**門靜脈右支 (right branch of the portal vein)**。沿導絲送入小球囊，穿過肝實質後充氣擴張。移除球囊後，在肝臟內放置**金屬支架 (metallic stent)**（柔性金屬管）以維持通道暢通。此時，血液可自由從門靜脈流入右肝靜脈，形成門體循環分流。
+
+> **臨床重點**：TIPS 術後需定期追蹤肝功能及分流通暢度，並注意可能併發的肝性腦病變。
+
+此手術後，患者的門靜脈系統壓力降低至與體循環靜脈壓力相近，減少了**portosystemic anastomoses**（即結腸造口處）出血的風險。
+
+---
+
+## Case 9
+
+## Carcinoma of the Head of the Pancreas（胰頭癌）
+一位52歲女性因持續疲倦及嘔吐就診。醫師檢查發現，與先前就診時相比，患者體重明顯下降，並出現**黃疸 (jaundice)**。腹部觸診時，在右季肋部肝緣下方可觸及一個邊界清楚、直徑約10公分的圓形腫塊（圖4.176）。
+
+**臨床診斷：胰頭癌**
+
+> **臨床重點**：僅憑三個臨床徵象（體重下降、黃疸、可觸及的膽囊）即可作出胰頭癌的臨床診斷，對於有經驗的臨床醫師而言是可能的。
+
+### 阻塞發生在遠端膽管
+
+**圖 4.176** 胰頭腫瘤。軸向電腦斷層影像。
+
+當患者出現黃疸時，原因包括：紅血球過度分解（**肝前性黃疸 (prehepatic jaundice)**）、肝臟衰竭（**肝性黃疸 (hepatic jaundice)**）以及**肝後性原因**，後者包括膽道系統任一部位的阻塞。
+
+患者右季肋部的腫塊位於肝臟下方可觸及——這是**膽囊 (gallbladder)**。健康人的膽囊是不可觸及的。**膽囊擴大**表示**膽囊管 (cystic duct)** 或膽囊管匯入處以下的膽管（即**膽總管 (bile duct)**）發生阻塞。
+
+> **臨床重點**：臨床上可觸及的膽囊幾乎總是病理性擴大的表現，常見於膽總管結石或胰頭癌引起的膽道阻塞。
+
+### 嘔吐與腫瘤位置的關係
+
+嘔吐和體重減輕（**惡病質 (cachexia)**）在惡性腫瘤患者中並不少見。**胰頭 (head of pancreas)** 位於**十二指腸 (duodenum)** 曲內，主要緊鄰**十二指腸降部 (descending part of the duodenum)**。胰頭的任何腫塊都可能增大並包繞或侵犯十二指腸。不幸的是，此患者的腫瘤確實發生了這種情況，造成幾乎完全的腸道阻塞。進一步詢問患者後發現，她每餐飯後不久就會嘔吐未消化的食物。
+
+### CT（掃描顯示的進一步併發症）
+胰頭及胰頸區域有複雜的解剖結構，可能受到惡性疾病的侵犯。CT 掃描確認胰頭處有腫塊，侵犯了**十二指腸降部**。腫塊延伸至**胰頸 (neck of pancreas)**，阻塞了**膽總管**和**胰管 (pancreatic duct)**。在後方，腫瘤直接侵犯了**脾靜脈 (splenic vein)** 和**腸繫膜上靜脈 (superior mesenteric vein)** 匯合成的**門靜脈 (portal venous confluence)**，形成了一系列**胃靜脈曲張 (gastric varices)**、**脾靜脈曲張 (splenic varices)** 和**小腸靜脈曲張 (small bowel varices)**。
+
+此患者接受了緩解性化學治療，但在7個月後去世。
+
+---
+
+## Case 10
+
+## Caval Obstruction（下腔靜脈阻塞）
+一位62歲男性因雙腿腫脹及大型左側**精索靜脈曲張 (varicocele)**（左側睪丸周圍及左側**蔓狀靜脈叢 (pampiniform plexus)** 靜脈擴大紆曲）至急診就診。
+
+該患者已知患有**左側腎細胞癌 (left renal cell carcinoma)**，預定於隔週進行手術治療。
+
+> **臨床重點**：腎細胞癌的生物學行為具有特徵性，了解其生長模式對於解釋臨床症狀至關重要。
+
+從解剖學角度，可以通過了解腫瘤的生物學特性，將所有發現與腎細胞癌聯繫起來。
+
+**腎細胞癌**傾向於穩定且可預測地生長。通常，當腫瘤小於3至4公分時，仍局限於腎臟內。較大的腫瘤則可能長入**腎靜脈 (renal vein)**、**下腔靜脈**甚至**右心房 (right atrium)**，並可穿過心臟進入**肺動脈 (pulmonary artery)**。
+
+### 腫瘤長入腎靜脈
+
+隨著腫瘤長入腎靜脈，它阻斷了所有引流至腎靜脈的分支靜脈，其中最大的是**左睪丸靜脈 (left testicular vein)**。左睪丸靜脈的阻塞導致左側睪丸周圍靜脈擴張（形成**精索靜脈曲張**）。
+
+### 腿部腫脹的原因
+
+雙腿腫脹是由**下腔靜脈阻塞**所致。腫瘤沿腎靜脈生長，進入下腔靜脈向心臟方向延伸。腎腫瘤可能快速生長；此案例中，腫瘤迅速長入下腔靜脈並造成阻塞。這增加了下肢靜脈的壓力，導致腫脹及腳踝**凹陷性水腫 (pitting edema)**。
+
+> **臨床重點**：此患者在手術中不幸死亡。腫瘤組織的「舌狀」延伸長入了下腔靜脈。手術時，初始剝離將腎臟從血管蒂游離，但一大塊腫瘤組織在下腔靜脈內脫落。腫瘤栓子通過右心房和右心室，阻塞了肺動脈。術中無法清除，患者最終死亡。
+
+---
+
+## Case 11
+
+## Diverticular Disease（憩室疾病）
+一位65歲男性商人因嚴重的下腹部疼痛至急診就診，疼痛主要位於中線及左側。他同時有疼痛放射至左側腰背部，並注意到排尿時有排氣和糞便殘渣。
+
+對其腹部和骨盆進行了CT掃描（圖4.177）。
+
+CT掃描顯示左側**髂窩 (iliac fossa)** 有液體聚積（可能為**骨盆腔膿瘍 (pelvic abscess)**）。與此液體聚積相關的是**乙狀結腸 (sigmoid colon)** 腸壁明顯增厚，以及遍佈乙狀結腸的多發小**憩室 (diverticula)**。膀胱內有氣體。左側**輸尿管 (ureter)** 及左側**腎盞系統 (pelvicalyceal system)** 發現阻塞。
+
+> **臨床重點**：排氣和糞便殘渣隨尿液排出（**氣尿 (pneumaturia)** 和**糞尿 (fecaluria)**）是腸道與膀胱之間形成異常連通（**瘻管 (fistula)**）的特徵性表現，常見於憩室炎併發膀胱侵犯。
+
+### 緊急手術
+
+患者接受了緊急手術。外科醫師通過正中切口進入腹腔時，發現左側髂窩的組織顯著發炎。外科醫師用手游離**乙狀結腸**，進入一個腔隙，CT所示的膿瘍處有「呼嘯」狀膿液湧出。膿液被沖洗並引流。**乙狀結腸**明顯增厚發炎，黏連於**膀胱頂部 (dome of the bladder)**。細心手指剝離後發現**膀胱頂部有一小穿孔**，允許糞便物質和氣體進入膀胱，產生了患者的**氣尿**和**糞尿**症狀。進行了**乙狀結腸切除術 (sigmoid colectomy)**。直腸殘端被縫合封閉，**降結腸 (descending colon)** 通過腹壁前側引出形成**結腸造口 (colostomy)**。膀胱留置導尿管，**膀胱頂部的小孔被縫合封閉**。
+
+患者在加護病房經歷了艱難的術後恢復過程，持續發燒並敗血症。結腸造口功能良好。
+
+超聲波檢查顯示左腎持續擴張，患者接受了**腎造口術 (nephrostomy)**。在超聲波引導下，將引流導管通過左側**腎皮質 (renal cortex)** 置入**腎盂 (renal pelvis)**。最初從腎臟引流出大量膿液；然而24小時後，尿液自由流出。
+
+> **臨床重點**：左側遠端輸尿管周圍的炎症可能是造成阻塞的原因。也可能發生了小的**輸尿管穿孔 (ureteric perforation)**，使得細菌進入泌尿系統。
+
+患者恢復順利，腎功能恢復正常後出院。
+
+數週後門診回診時，患者不願繼續使用結腸造口袋。經討論後，手術計劃「重新接通」患者。
+
+手術中，游離了**結腸造口**並識別出直腸殘端。然而，腸道兩端之間有明顯距離。為了能夠縫合腸道，將**降結腸**從後腹壁游離。進行了**腸道吻合術 (anastomosis)**，患者一週後出院，目前情況良好。
+
+---
+
+## Case 12
+
+## Endoleak after Endovascular Repair of Abdominal Aortic Aneurysm（腹主動脈瘤血管內修復後的內漏）
+一位72歲男性因**腹主動脈瘤 (abdominal aortic aneurysm)**（腎下腹主動脈擴張）被送至急診。**主動脈瘤**直徑達10公分，經與患者討論後安排修復手術。
+
+**腹主動脈瘤的治療**多年來一直是手術方法，切除擴張的主動脈並植入**人工血管移植片 (graft)**。現代的替代方案是從血管內放置移植片襯附於瘤壁（**血管內動脈瘤修復術 (endovascular aneurysm repair)**）。此技術中，外科醫師游離**股總動脈 (femoral artery)** 並做一小切口。移植片被壓縮在**導管 (catheter)** 內，導管經股動脈、髂動脈系統進入遠端腹主動脈。移植片可在主動脈內釋放，有效地襯附主動脈壁，防止主動脈瘤進一步擴張。
+
+> **臨床重點**：血管內修復術後仍需定期影像追蹤，以早期發現內漏或其他併發症。
+
+偶爾，襯附後的動脈瘤在植入血管內移植片後可能繼續增大，需要找出原因。
+
+超聲波都卜勒檢查和CT掃描顯示，在血管內襯附物與**主動脈瘤壁**之間有血流存在。
+
+### 出血的可能來源
+
+移植片通常起始於**腎動脈 (renal arteries)** 水平以下，分為兩支延伸至**髂總動脈 (common iliac arteries)**。主動脈瘤可能繼續從移植片與瘤壁之間的任何血管獲得血液供應。這些血管包括**腰動脈 (lumbar arteries)** 和**下腸繫膜動脈 (inferior mesenteric artery)**。有趣的是，血液通常從腹主動脈流入下腸繫膜動脈和腰動脈；然而，當移植片植入後血流動力學發生變化，血液可能通過這些分支以相反方向流動，導致主動脈瘤增大。
+
+血液流動是從**腸繫膜上動脈 (superior mesenteric artery)** 進入**主動脈瘤囊 (aneurysm sac)**。
+
+在移植片水平以上，**腸繫膜上動脈**正常起源。從**右結腸動態 (right colic artery)** 和**中結腸動態 (middle colic artery)** 分支發出的結腸邊緣分支，於**脾曲 (splenic flexure)** 區域與**下腸繫膜動態**的邊緣分支吻合（可形成增粗的**Drummond 邊緣動態 (marginal artery of Drummond)**）。在這種情況下，血液逆流進入下腸繫膜動態，充盈主動脈瘤囊，使其保持壓力並繼續擴大。
+
+> **臨床重點**：腸繫膜上動脈與下腸繫膜動態之間的側枝循環在這種情況下成為了持續灌注主動脈瘤囊的途徑。
+
+**腹腔鏡下結紮下腸繫膜動態**後，主動脈瘤停止擴大。在接下來的6個月中，主動脈瘤收縮。患者目前健康良好，腹股溝有兩個小疤痕。
+
+---
+
+## Case 13
+
+## Metastatic Lesions in the Liver（肝臟轉移性病灶）
+一位44歲女性因腳趾發現**黑色素瘤 (melanoma)**，接受了系列檢查。
+
+**黑色素瘤**（正式名稱為**惡性黑色素瘤 (malignant melanoma)**）是一種侵襲性強的皮膚癌，可轉移至淋巴結和體內多個器官。其惡性潛能取決於細胞結構和**皮膚穿透深度**。
+
+患者足部發生了惡性黑色素瘤，轉移至**腹股溝淋巴結 (lymph nodes of the groin)**。進行了**腹股溝淋巴結切除術 (inguinal lymph node resection)**；然而，後續影像檢查發現患者肝臟右葉有兩個轉移性病灶。
+
+外科醫師和內科醫師考慮了切除這些病灶的可能性。
+
+CT掃描顯示病灶位於**肝臟第V和第VI段**（圖4.178）。
+
+> **臨床重點**：肝臟的分段解剖對於制定切除手術計畫至關重要。 Couinaud 分段法是臨床上最常用的肝臟功能分區方法。
+
+手術包括識別**門靜脈 (portal vein)** 和**左右肝管 (hepatic ducts)** 匯合處。將肝臟沿**肝中靜脈 (middle hepatic vein)** 的想像主平面分開。結紮主肝管和膽管分支，成功進行了**右肝切除術 (right hepatectomy)**。
+
+殘留的肝段包括**肝左葉**。
+
+患者接受了**第V、VI、VII、VIII段**的手術切除。殘留的肝段包括IVa、IVb、I、II和III段。重要的是要記住，**肝臟葉 (lobes)** 與肝臟體積並不完全對應。**肝左葉**僅包含第II和III段。**肝右葉**包含第IV、V、VI、VII和VIII段。因此，在規劃手術分段切除時，橫截面影像至關重要。
+
+**圖 4.178** 靜脈注射顯影劑後的電腦斷層掃描軸向影像，顯示兩個轉移灶位於肝臟右葉。左葉清晰。較大的轉移灶位於肝中靜脈右側，該靜脈位於分開肝臟左右側的主平面上。
 
 ---
 

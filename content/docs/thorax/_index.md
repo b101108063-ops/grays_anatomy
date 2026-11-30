@@ -765,11 +765,11 @@ Intercostal muscles 由相關的 intercostal nerves 支配。作為一個整體�
 
 前後維度的變化來自於肋骨的抬升和下降。
 
-由於大多數肋骨的前端低於後端，當肋骨抬升時，它們將 **sternum**（胸骨）向上並向前推動。同時，**sternum** 體部與**manubrium**（胸骨柄）之間的角度可能變得稍微不那麼尖銳。當肋骨下降時，**sternum** 向後並向下移動。這種**"pump handle" movement**（泵柄式運動）改變了胸腔前後方向的維度。
+由於大多數肋骨的前端低於後端，當肋骨抬升時，它們將 **sternum**（胸骨）向上並向前推動。同時，**sternum** 體部與**manubrium**（胸骨柄）之間的角度可能變得稍微不那麼尖銳。當肋骨下降時，**sternum** 向後並向下移動。這種<strong>"pump handle" movement</strong>（泵柄式運動）改變了胸腔前後方向的維度。
 
 ### Lateral Dimensions（左右側向維度）
 
-不僅肋骨前端低於後端，骨幹的中段也往往低於兩端。當骨幹抬升時，其中段向外側移動。這種**"bucket handle" movement**（提桶式運動）增加了胸腔左右側向的維度。
+不僅肋骨前端低於後端，骨幹的中段也往往低於兩端。當骨幹抬升時，其中段向外側移動。這種<strong>"bucket handle" movement</strong>（提桶式運動）增加了胸腔左右側向的維度。
 
 任何附著於肋骨的肌肉都可能移動一根肋骨相對於另一根，因此可作為**accessory respiratory muscles**（輔助呼吸肌）。頸部和腹部的肌肉可以固定或改變上、下肋骨的位置。
 
@@ -925,7 +925,7 @@ Intercostal muscles 由相關的 intercostal nerves 支配。作為一個整體�
 | 中葉／舌葉 | S4 lateral、S5 medial | S4 superior lingular、S5 inferior lingular |
 | 下葉 | S6 superior、S7 medial basal、S8 anterior basal、S9 lateral basal、S10 posterior basal | S6 superior、S7＋8（anteromedial basal，常融合）、S9 lateral basal、S10 posterior basal |
 
-> **臨床重點**：平躺時吸入性肺炎好發於**右下葉 S6（superior segment）**和右上葉 S2（posterior segment）。
+> **臨床重點**：平躺時吸入性肺炎好發於<strong>右下葉 S6（superior segment）</strong>和右上葉 S2（posterior segment）。
 
 ### 肺動脈與肺靜脈
 
@@ -1002,7 +1002,7 @@ Intercostal muscles 由相關的 intercostal nerves 支配。作為一個整體�
 **Coronary sinus**
 - 位於心臟後面的 **coronary sulcus**（左心房與左心室之間）
 - 收集幾乎所有心臟靜脈血液
-- 注入 **right atrium**（開口在 **IVC 開口**和**右房室口（tricuspid valve）**之間）
+- 注入 **right atrium**（開口在 **IVC 開口**和<strong>右房室口（tricuspid valve）</strong>之間）
 
 > **臨床重點**：冠狀竇血栓或阻塞可能導致靜脈回流受阻，進而影響心臟功能。在特定心律不整手術中，醫師可能會針對冠狀竇進行電生理檢查或消融治療。
 
@@ -1010,7 +1010,7 @@ Intercostal muscles 由相關的 intercostal nerves 支配。作為一個整體�
 
 ## Cardiac Innervation
 
-心臟接受豐富的神經支配，這些神經主要來自**交感神經幹（sympathetic trunks）**與**迷走神經（vagus nerve, CN X）**。
+心臟接受豐富的神經支配，這些神經主要來自<strong>交感神經幹（sympathetic trunks）</strong>與**迷走神經（vagus nerve, CN X）**。
 
 ### Sympathetic Innervation
 
@@ -1029,7 +1029,7 @@ Intercostal muscles 由相關的 intercostal nerves 支配。作為一個整體�
 
 ### Parasympathetic Innervation (Vagus Nerve)
 
-**副交感神經**主要經由**迷走神經（vagus nerve, CN X）**支配心臟：
+**副交感神經**主要經由<strong>迷走神經（vagus nerve, CN X）</strong>支配心臟：
 - **Right vagus nerve** → 主要支配 **SA node**
 - **Left vagus nerve** → 主要支配 **AV node**
 
@@ -1041,10 +1041,10 @@ Intercostal muscles 由相關的 intercostal nerves 支配。作為一個整體�
 
 ### Cardiac Plexus
 
-心臟神經叢（**cardiac plexus**）位於**主動脈弓（arch of aorta）**下方，由交感與副交感纖維共同組成，分為：
+心臟神經叢（**cardiac plexus**）位於<strong>主動脈弓（arch of aorta）</strong>下方，由交感與副交感纖維共同組成，分為：
 
 - **Superficial cardiac plexus**：位於**主動脈弓下方**、主動脈弓與 **pulmonary trunk** 之間
-- **Deep cardiac plexus**：位於**氣管叉（carina）**前方，主動脈弓後方
+- **Deep cardiac plexus**：位於<strong>氣管叉（carina）</strong>前方，主動脈弓後方
 
 這些神經叢的纖維沿著**冠狀血管**分布至心房與心室。
 
@@ -1184,7 +1184,7 @@ Intercostal muscles 由相關的 intercostal nerves 支配。作為一個整體�
 
 上腔靜脈進入右心房的後上方，下腔靜脈和冠狀竇則進入右心房的後下方。
 
-血液從右心房通過**右房室口（right atrioventricular orifice）**進入右心室。該開口面向前內側，在心室收縮時由**三尖瓣（tricuspid valve）**關閉。
+血液從右心房通過<strong>右房室口（right atrioventricular orifice）</strong>進入右心室。該開口面向前內側，在心室收縮時由<strong>三尖瓣（tricuspid valve）</strong>關閉。
 
 ### 右心房內部結構
 
@@ -1192,10 +1192,10 @@ Intercostal muscles 由相關的 intercostal nerves 支配。作為一個整體�
 
 **腔靜脈竇（Sinus of venae cavae）**：位於界嵴之後，胚胎學上源自靜脈竇的右角。此部分右心房壁薄而光滑，兩條腔靜脈皆注入此處。
 
-**心房本身（Atrium proper）**：位於界嵴之前，包括右心耳，胚胎學上源自原始心房。壁內覆蓋稱為**梳狀肌（musculi pectinati）**的嵴狀結構，從界嵴呈扇形展開如「梳齒」。這些嵴也見於右心耳——右心耳是覆蓋升主動脈的耳狀錐形肌肉囊。
+**心房本身（Atrium proper）**：位於界嵴之前，包括右心耳，胚胎學上源自原始心房。壁內覆蓋稱為<strong>梳狀肌（musculi pectinati）</strong>的嵴狀結構，從界嵴呈扇形展開如「梳齒」。這些嵴也見於右心耳——右心耳是覆蓋升主動脈的耳狀錐形肌肉囊。
 
 ### Opening of Coronary Sinus（冠狀竇開口）
-冠狀竇接受大多數心臟靜脈的血液，其開口位於下腔靜脈開口的內側。相關組織有小皺襞，源自胚胎靜脈竇瓣（分別為**冠狀竇瓣**和**下腔靜脈瓣**）。在胚胎發育中，下腔靜脈瓣有助於將含氧血通過**卵圓孔（foramen ovale）**導入左心房。
+冠狀竇接受大多數心臟靜脈的血液，其開口位於下腔靜脈開口的內側。相關組織有小皺襞，源自胚胎靜脈竇瓣（分別為**冠狀竇瓣**和**下腔靜脈瓣**）。在胚胎發育中，下腔靜脈瓣有助於將含氧血通過<strong>卵圓孔（foramen ovale）</strong>導入左心房。
 
 ### Interatrial Septum（房間隔）
 分隔左右心房的**房間隔**向前向右傾斜，因為左心房位於右心房的後方及左側。間隔上可見一明顯凹陷，即**卵圓窩（fossa ovalis）**（橢圓窩），其邊緣為**卵圓窩緣（limbus fossa ovalis）**。
@@ -1221,12 +1221,12 @@ Intercostal muscles 由相關的 intercostal nerves 支配。作為一個整體�
 - **後乳頭肌（Posterior papillary muscle）**：可為一個、兩個或三個結構，部分腱索直接源於心室壁。
 - **隔側乳頭肌（Septal papillary muscle）**：最不恆定，常較小或缺如，腱索直接從隔壁發出。
 
-**隔緣肉柱（Septomarginal trabecula / moderator band）**：連接室間隔下部與前乳頭肌基底，攜帶**房室束右支（right bundle of the atrioventricular bundle）**至右心室前壁。
+**隔緣肉柱（Septomarginal trabecula / moderator band）**：連接室間隔下部與前乳頭肌基底，攜帶<strong>房室束右支（right bundle of the atrioventricular bundle）</strong>至右心室前壁。
 
 ---
 
 ## Tricuspid Valve（三尖瓣）
-右心室收縮時，**三尖瓣（right atrioventricular valve）**關閉右心室開口。三尖瓣通常由三個尖瓣/小葉組成（圖 3.64）。每個小葉的底部固定於環繞房室口的纖維環，維持開口的形狀。小葉基部相連處稱為**連合（commissures）**。
+右心室收縮時，<strong>三尖瓣（right atrioventricular valve）</strong>關閉右心室開口。三尖瓣通常由三個尖瓣/小葉組成（圖 3.64）。每個小葉的底部固定於環繞房室口的纖維環，維持開口的形狀。小葉基部相連處稱為**連合（commissures）**。
 
 三個小葉分別命名為**前側、隔側、後側小葉**，根據其在右心室內的相對位置。遊離緣通過腱索與乳頭肌尖端相連。
 
@@ -1235,7 +1235,7 @@ Intercostal muscles 由相關的 intercostal nerves 支配。作為一個整體�
 ---
 
 ## Pulmonary Valve（肺動脈瓣）
-漏斗部頂端、右心室流出道通往肺幹的開口，由**肺動脈瓣（pulmonary valve）**關閉（圖 3.64）。肺動脈瓣由三個半月瓣組成，遊離緣向上突入肺幹管腔。每個小葉的遊離上緣有中部增厚的**小結節（nodule of semilunar cusp）**及薄的側部**弧緣（lunule）**（圖 3.65）。
+漏斗部頂端、右心室流出道通往肺幹的開口，由<strong>肺動脈瓣（pulmonary valve）</strong>關閉（圖 3.64）。肺動脈瓣由三個半月瓣組成，遊離緣向上突入肺幹管腔。每個小葉的遊離上緣有中部增厚的<strong>小結節（nodule of semilunar cusp）</strong>及薄的側部**弧緣（lunule）**（圖 3.65）。
 
 三個小葉分別命名為**左、右、前半月瓣**，在心室流出道旋轉完成前的胚胎位置命名。每個小葉形成囊狀竇（圖 3.65）——肺幹起始部的壁性膨大。心室收縮後，血液反彈充盈肺竇，將小葉壓閉，防止肺幹血液回流右心室。
 
@@ -1262,7 +1262,7 @@ Intercostal muscles 由相關的 intercostal nerves 支配。作為一個整體�
 
 左心室的肉柱比右心室的更為細緻，但形態類似（圖 3.67）。同樣可見乳頭肌與腱索，結構與前述右心室相同。左心室通常有兩個乳頭肌——**前、後乳頭肌**——比右心室的更大。
 
-在解剖位置上，左心室略位於右心室後方。因此**室間隔（interventricular septum）**構成左心室的前壁及部分右側壁。室間隔分為兩部分：
+在解剖位置上，左心室略位於右心室後方。因此<strong>室間隔（interventricular septum）</strong>構成左心室的前壁及部分右側壁。室間隔分為兩部分：
 
 - **肌肉部（Muscular part）**：厚，構成間隔的主要部分；
 - **膜部（Membranous part）**：薄，位於間隔上部。
@@ -1273,12 +1273,12 @@ Intercostal muscles 由相關的 intercostal nerves 支配。作為一個整體�
 
 ## 僧帽瓣/二尖瓣（Mitral Valve）
 
-左心室開口在左心室上部的後右側，由**僧帽瓣/二尖瓣（mitral valve / left atrioventricular valve）**在心室收縮時關閉。該瓣膜因有兩個尖瓣而得名**二尖瓣（bicuspid valve）**，分為**前側、後側小葉**（圖 3.67）。小葉底部固定於開口周圍的纖維環，小葉基部於連合處相互延續。乳頭肌與腱索的協調作用與右心室所述相同。
+左心室開口在左心室上部的後右側，由<strong>僧帽瓣/二尖瓣（mitral valve / left atrioventricular valve）</strong>在心室收縮時關閉。該瓣膜因有兩個尖瓣而得名**二尖瓣（bicuspid valve）**，分為**前側、後側小葉**（圖 3.67）。小葉底部固定於開口周圍的纖維環，小葉基部於連合處相互延續。乳頭肌與腱索的協調作用與右心室所述相同。
 
 ---
 
 ## Aortic Valve（主動脈瓣）
-左心室流出道（主動脈前庭）向上與升主動脈延續。血液從左心室進入主動脈的開口由**主動脈瓣（aortic valve）**關閉。結構與肺動脈瓣相似，由三個半月瓣組成，遊離緣向上突入升主動脈管腔（圖 3.68）。
+左心室流出道（主動脈前庭）向上與升主動脈延續。血液從左心室進入主動脈的開口由<strong>主動脈瓣（aortic valve）</strong>關閉。結構與肺動脈瓣相似，由三個半月瓣組成，遊離緣向上突入升主動脈管腔（圖 3.68）。
 
 半月瓣與升主動脈壁之間為囊狀竇——**右、左、後主動脈竇**。右、左冠狀動脈分別源自右、左主動脈竇，因此後主動脈竇/瓣有時被稱為**無冠竇/瓣（noncoronary sinus/cusp）**。
 
@@ -1313,12 +1313,12 @@ Intercostal muscles 由相關的 intercostal nerves 支配。作為一個整體�
 
 心臟骨骼有助於維持周圍開口的完整性，並為瓣膜小葉提供附著點。同時也分隔心房與心室的肌肉組織——心房肌源於環的上緣，心室肌源於環的下緣。
 
-> **臨床重點**：心臟骨骼也是電絕緣層，將心房與心室的肌肉電性隔離。穿過纖維環的**房室束（atrioventricular bundle）**是心房與心室肌肉之間唯一的電連接。
+> **臨床重點**：心臟骨骼也是電絕緣層，將心房與心室的肌肉電性隔離。穿過纖維環的<strong>房室束（atrioventricular bundle）</strong>是心房與心室肌肉之間唯一的電連接。
 
 ---
 
 ## Coronary Vasculature（冠狀血管）
-兩條冠狀動脈起源於升主動脈起始部的主動脈竇，供應心肌及心臟其他組織。它們在**冠狀溝（coronary sulcus）**中環繞心臟行走，邊緣支及室間支位於室間溝中，向心尖匯聚（圖 3.70）。
+兩條冠狀動脈起源於升主動脈起始部的主動脈竇，供應心肌及心臟其他組織。它們在<strong>冠狀溝（coronary sulcus）</strong>中環繞心臟行走，邊緣支及室間支位於室間溝中，向心尖匯聚（圖 3.70）。
 
 靜脈血通過心臟靜脈回流，大部分注入位於心臟後表面、左心房與左心室之間冠狀溝內的**冠狀竇（coronary sinus）**。冠狀竇注入右心房，開口位於下腔靜脈開口與右房室口之間。
 
@@ -1419,7 +1419,7 @@ Intercostal muscles 由相關的 intercostal nerves 支配。作為一個整體�
 
 > **臨床重點**：冠狀動脈疾病
 >
-> 主要冠狀動脈的阻塞（通常由**粥狀硬化〔Atherosclerosis〕**引起）導致心肌區域的氧合不足及細胞死亡（圖 3.73）。病情的嚴重程度與以下因素相關：
+> 主要冠狀動脈的阻塞（通常由<strong>粥狀硬化〔Atherosclerosis〕</strong>引起）導致心肌區域的氧合不足及細胞死亡（圖 3.73）。病情的嚴重程度與以下因素相關：
 > - 涉及的血管大小與位置
 > - 阻塞是否完全
 > - 是否有側支血管為該區域提供來自其他血管的灌流
@@ -1442,7 +1442,7 @@ Intercostal muscles 由相關的 intercostal nerves 支配。作為一個整體�
 >
 > 若冠狀動脈疾病範圍過廣，無法以經皮介入治療處理，則可能需要手術進行**冠狀動脈繞道移植術（Coronary Artery Bypass Grafting）**。
 >
-> 取下下肢的**大隱靜脈（Great saphenous vein）**作為移植血管，將其分成數段，用於繞過冠狀動脈的阻塞區段。**內胸動脈**與**橈動脈**也可作為移植血管使用。
+> 取下下肢的<strong>大隱靜脈（Great saphenous vein）</strong>作為移植血管，將其分成數段，用於繞過冠狀動脈的阻塞區段。**內胸動脈**與**橈動脈**也可作為移植血管使用。
 
 ---
 
@@ -1470,7 +1470,7 @@ Intercostal muscles 由相關的 intercostal nerves 支配。作為一個整體�
 >
 > 房間隔的缺陷使血液從壓力較高的心腔流向另一側。通常是**含氧血**從左心房（高壓）穿過 ASD 流入右心房（低壓）。
 >
-> 多數 ASD 患者無症狀，但部分案例需要手術關閉或使用**血管內裝置（Endovascular devices）**封堵。長期過多血流進入右心房可能導致：
+> 多數 ASD 患者無症狀，但部分案例需要手術關閉或使用<strong>血管內裝置（Endovascular devices）</strong>封堵。長期過多血流進入右心房可能導致：
 > - 右心房與右心室肥大
 > - 肺幹擴大
 > - **肺動脈高血壓（Pulmonary arterial hypertension）**
@@ -1489,7 +1489,7 @@ Intercostal muscles 由相關的 intercostal nerves 支配。作為一個整體�
 
 > **臨床重點**：開放性動脈導管（PDA）
 >
-> **動脈導管（Ductus arteriosus）**連接肺動脈左支與主動脈弓的下表面。若出生時未能關閉，高壓的**主動脈弓含氧血**會進入低壓的**肺動脈左支**，導致肺高血壓。這稱為**Patent（或Persistent）Ductus Arteriosus（PDA）**。
+> <strong>動脈導管（Ductus arteriosus）</strong>連接肺動脈左支與主動脈弓的下表面。若出生時未能關閉，高壓的**主動脈弓含氧血**會進入低壓的**肺動脈左支**，導致肺高血壓。這稱為**Patent（或Persistent）Ductus Arteriosus（PDA）**。
 
 ### Shunt Patterns（ 分流模式 ）
 

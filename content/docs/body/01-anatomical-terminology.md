@@ -72,7 +72,7 @@ weight: 1
 ### 2.2 特殊平面
 
 - **正中矢狀面（Median Sagittal Plane）**：特殊的矢狀面，通過身體正中線，將身體分為左右對稱的兩半
-- ** parasagittal plane（旁矢狀面）**：平行於正中矢狀面但不通過正中線
+- **parasagittal plane（旁矢狀面）**：平行於正中矢狀面但不通過正中線
 
 > **臨床應用（Clinical Correlation）**
 >

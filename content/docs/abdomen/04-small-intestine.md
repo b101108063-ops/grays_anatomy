@@ -76,9 +76,9 @@ weight: 4
 
 ### 空腸與迴腸的動脈
 
-- SMA在腸系膜根部發出**空腸動脈（Jejunal A.）**與**迴腸動脈（Ileal A.）**
+- SMA在腸系膜根部發出<strong>空腸動脈（Jejunal A.）</strong>與**迴腸動脈（Ileal A.）**
 - 各動脈之間形成**動脈弓（Arcades）**
-- 從最後一級弓發出**直動脈（Vasa Rectae）**進入腸壁
+- 從最後一級弓發出<strong>直動脈（Vasa Rectae）</strong>進入腸壁
 
 ### 十二指腸的血液供應
 

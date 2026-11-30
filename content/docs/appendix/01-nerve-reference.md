@@ -53,14 +53,14 @@ weight: 1
 
 > **臨床應用**
 > **腕管症候群（Carpal Tunnel Syndrome）**
-> - 病因：**正中神經（Median Nerve）**在腕管內受壓
+> - 病因：<strong>正中神經（Median Nerve）</strong>在腕管內受壓
 > - 好發：重複性手腕動作（電腦工作者、裝配線工人）
 > - 表現：拇指、食指、中指放射性疼痛夜間加重、**魚際肌萎縮**
 > - 檢查：Phalen test、Tinel's sign
 
 > **臨床應用**
 > **肘隧道症候群（Cubital Tunnel Syndrome）**
-> - 病因：**尺神經（Ulnar Nerve）**在肘部受壓（尺神經溝處）
+> - 病因：<strong>尺神經（Ulnar Nerve）</strong>在肘部受壓（尺神經溝處）
 > - 表現：小指、無名指感覺異常、手內肌萎縮、**爪形手**
 > - 誘因：肘關節長時間屈曲（如電話使用）
 

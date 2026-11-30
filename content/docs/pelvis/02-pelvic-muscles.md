@@ -5,10 +5,10 @@ weight: 2
 
 ## 本章重點
 
-- **髖關節外旋肌群（Hip Lateral Rotators）**共 6 塊，均穿過髖關節後方，可外旋髖關節
-- **骨盆底肌肉（Pelvic Floor Muscles）**主要由**提肛肌（Levator Ani）**與**尾骨肌（Coccygeus）**構成
-- **提肛肌（Levator Ani）**分為**髂尾肌（iliococcygeus）**、**恥尾肌（pubococcygeus）**、**恥骨直腸肌（puborectalis）**
-- **恥骨直腸肌（puborectalis）**維持**肛門直腸角（anorectal angle）**，對肛門自制至關重要
+- <strong>髖關節外旋肌群（Hip Lateral Rotators）</strong>共 6 塊，均穿過髖關節後方，可外旋髖關節
+- <strong>骨盆底肌肉（Pelvic Floor Muscles）</strong>主要由<strong>提肛肌（Levator Ani）</strong>與<strong>尾骨肌（Coccygeus）</strong>構成
+- <strong>提肛肌（Levator Ani）</strong>分為**髂尾肌（iliococcygeus）**、**恥尾肌（pubococcygeus）**、**恥骨直腸肌（puborectalis）**
+- <strong>恥骨直腸肌（puborectalis）</strong>維持**肛門直腸角（anorectal angle）**，對肛門自制至關重要
 - **骨盆底肌肉**功能：支撐骨盆臟器、維持腹內壓、協助分娩
 
 ---
@@ -26,7 +26,7 @@ weight: 2
 | **閉孔外肌** | Obturator Externus | 閉孔膜外面 | 轉子窩（trochanteric fossa） | **外旋**髖關節 |
 | **股方肌** | Quadratus Femoris | 坐骨結節 | 轉子間嵴（intertrochanteric crest） | **外旋**髖關節 |
 
-> **臨床重點**：梨狀肌（Piriformis）是外旋肌群中最重要的一塊，且其下方有**坐骨神經（sciatic nerve）**通過。梨狀肌症候群（Piriformis Syndrome）可壓迫坐骨神經，導致類似坐骨神經痛（sciatica）的症狀。
+> **臨床重點**：梨狀肌（Piriformis）是外旋肌群中最重要的一塊，且其下方有<strong>坐骨神經（sciatic nerve）</strong>通過。梨狀肌症候群（Piriformis Syndrome）可壓迫坐骨神經，導致類似坐骨神經痛（sciatica）的症狀。
 
 ### 外旋肌群的功能整合
 
@@ -57,7 +57,7 @@ weight: 2
 恥骨直腸肌形成一個「**U 形吊帶**」懸掛於肛門直腸連接處前方：
 
 - 維持 **肛門直腸角**（正常約 **90°**）
-- **肛門自制（anal continence）**的關鍵結構
+- <strong>肛門自制（anal continence）</strong>的關鍵結構
 - 若損傷 → **糞便失禁（fecal incontinence）**
 
 > **肛門直腸角（Anorectal Angle）**：直腸與肛管之間的角度，由恥骨直腸肌張力維持。角度越小（越接近 90°），肛門自制能力越強。
@@ -106,7 +106,7 @@ weight: 2
 
 ### 🚨 骨盆底肌肉損傷與分娩
 
-分娩過程中，胎兒通過產道可能造成骨盆底肌肉的**撕裂傷（laceration）**或**過度伸展**：
+分娩過程中，胎兒通過產道可能造成骨盆底肌肉的<strong>撕裂傷（laceration）</strong>或**過度伸展**：
 
 - **III 度以上會陰撕裂（Perineal Laceration）**：涉及肛門括約肌（IV 度再加上直腸黏膜）
 - **肛門括約肌損傷（OASIS - Obstetric Anal Sphincter Injuries）**：需手術修復

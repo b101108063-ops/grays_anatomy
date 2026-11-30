@@ -571,11 +571,11 @@ Upper 與 lower eyelids 為前方結構，閉合時保護眼球表面。瞼裂�
 
 **上直肌（Superior Rectus）**
 - 收縮時使眼球**上提（elevation）**、**內收（adduction）**、並**內旋（internal rotation）**（圖 8.94A）。
-- 由**動眼神經 [III]** 的**上支（superior branch）**支配。
+- 由**動眼神經 [III]** 的<strong>上支（superior branch）</strong>支配。
 
 **下直肌（Inferior Rectus）**
 - 收縮時使眼球**下壓（depression）**、**內收（adduction）**、並**外旋（external rotation）**（圖 8.94A）。
-- 由**動眼神經 [III]** 的**下支（inferior branch）**支配。
+- 由**動眼神經 [III]** 的<strong>下支（inferior branch）</strong>支配。
 
 #### 臨床測試方法
 
@@ -588,13 +588,13 @@ Upper 與 lower eyelids 為前方結構，閉合時保護眼球表面。瞼裂�
 ### 內直肌（Medial Rectus）與外直肌（Lateral Rectus）
 
 **內直肌（Medial Rectus）**
-- 起點：**總腱環（common tendinous ring）**內側、視神經管（optic canal）內下方（圖 8.93）。
-- 作用：**內收（adduction）**眼球。
+- 起點：<strong>總腱環（common tendinous ring）</strong>內側、視神經管（optic canal）內下方（圖 8.93）。
+- 作用：<strong>內收（adduction）</strong>眼球。
 - 支配：**動眼神經 [III]** 下支。
 
 **外直肌（Lateral Rectus）**
-- 起點：**總腱環（common tendinous ring）**外側，跨過**眶上裂（superior orbital fissure）**（圖 8.93）。
-- 作用：**外展（abduction）**眼球。
+- 起點：<strong>總腱環（common tendinous ring）</strong>外側，跨過**眶上裂（superior orbital fissure）**（圖 8.93）。
+- 作用：<strong>外展（abduction）</strong>眼球。
 - 支配：**外展神經 [VI]**。
 
 #### 臨床測試方法
@@ -651,9 +651,9 @@ Upper 與 lower eyelids 為前方結構，閉合時保護眼球表面。瞼裂�
 > **臨床重點**：眼球檢查包括視覺能力評估、眼球外肌及其功能檢查，以及可能影響眼球之疾病的診斷（無論是眼球局部病變或全身性疾病的一部分）。
 
 檢查項目包括：
-- **視力（visual acuity）**、**散光（astigmatism）**、**視野（visual fields）**及**色彩辨識（color interpretation）**（排除色盲）
-- **視網膜（retina）**、**視神經（optic nerve）**與眼球軸線的對齊關係
-- **水晶體（lens）**與**角膜（cornea）**
+- **視力（visual acuity）**、**散光（astigmatism）**、<strong>視野（visual fields）</strong>及**色彩辨識（color interpretation）**（排除色盲）
+- **視網膜（retina）**、<strong>視神經（optic nerve）</strong>與眼球軸線的對齊關係
+- <strong>水晶體（lens）</strong>與**角膜（cornea）**
 
 #### 眼球外肌的神經支配
 
@@ -669,7 +669,7 @@ Upper 與 lower eyelids 為前方結構，閉合時保護眼球表面。瞼裂�
 
 ### 臨床重點：全身性疾病對眼球的影響
 
-> **臨床重點**：眼球可能受到全身性疾病的影響。**糖尿病（diabetes mellitus）**典型地影響眼球，可導致**白內障（cataracts）**、**黃斑病變（macular disease）**及**視網膜出血（retinal hemorrhage）**，均會損害視力。
+> **臨床重點**：眼球可能受到全身性疾病的影響。<strong>糖尿病（diabetes mellitus）</strong>典型地影響眼球，可導致**白內障（cataracts）**、<strong>黃斑病變（macular disease）</strong>及**視網膜出血（retinal hemorrhage）**，均會損害視力。
 
 偶爾可見單側眼球外肌麻痺，其原因包括：
 - **腦幹損傷**
@@ -687,7 +687,7 @@ Upper 與 lower eyelids 為前方結構，閉合時保護眼球表面。瞼裂�
 >
 > - **動眼神經 [III]** 支配**提上瞼肌（levator palpebrae superioris）**，若受損，會導致上眼瞼無法上提，產生**眼瞼下垂（ptosis）**。動眼神經 [III] 損傷通常由嚴重頭部外傷引起。
 >
-> - **交感神經纖維**支配**上瞼板肌（superior tarsal muscle）**，若喪失交感神經支配，會造成持續性部分眼瞼下垂。任何沿交感神經幹的病灶都可能引起此症狀。臨床上應始終懷疑**肺尖惡性腫瘤（apical pulmonary malignancy）**，因為眼瞼下垂可能是**霍納氏症候群（Horner's syndrome）**的一部分（見第 931 頁臨床專欄）。
+> - **交感神經纖維**支配**上瞼板肌（superior tarsal muscle）**，若喪失交感神經支配，會造成持續性部分眼瞼下垂。任何沿交感神經幹的病灶都可能引起此症狀。臨床上應始終懷疑**肺尖惡性腫瘤（apical pulmonary malignancy）**，因為眼瞼下垂可能是<strong>霍納氏症候群（Horner's syndrome）</strong>的一部分（見第 931 頁臨床專欄）。
 
 ---
 
@@ -696,8 +696,8 @@ Upper 與 lower eyelids 為前方結構，閉合時保護眼球表面。瞼裂�
 眼眶結構（包括眼球）的血供主要來自**眼動脈（ophthalmic artery）**（圖 8.95）。
 
 **眼動脈（Ophthalmic Artery）**
-- 起源：**頸內動脈（internal carotid artery）**離開海綿竇（cavernous sinus）後隨即發出的分枝。
-- 行經：隨**視神經（optic nerve）**穿過**視神經管（optic canal）**進入眼眶。
+- 起源：<strong>頸內動脈（internal carotid artery）</strong>離開海綿竇（cavernous sinus）後隨即發出的分枝。
+- 行經：隨<strong>視神經（optic nerve）</strong>穿過<strong>視神經管（optic canal）</strong>進入眼眶。
 - 最初位於視神經下方與外側，前行越過視神經上方，最終位於眼眶內側。
 
 眼動脈在眼眶內發出以下分支：
@@ -718,12 +718,12 @@ Upper 與 lower eyelids 為前方結構，閉合時保護眼球表面。瞼裂�
 ---
 
 #### Veins（靜脈）
-眼眶有兩條靜脈通道：**眼眶上靜脈（superior ophthalmic vein）**與**眼眶下靜脈（inferior ophthalmic vein）**（圖 8.96）。
+眼眶有兩條靜脈通道：<strong>眼眶上靜脈（superior ophthalmic vein）</strong>與**眼眶下靜脈（inferior ophthalmic vein）**（圖 8.96）。
 
 **眼眶上靜脈（Superior Ophthalmic Vein）**
 - **起點**：眼眶前方，由眶上靜脈（supra-orbital vein）與眼角靜脈（angular vein）的連接靜脈匯合而成。
 - **行經**：越過眼眶上部，接收眼動脈分支的伴行靜脈及眼球後部靜脈引流。
-- **出口**：經**眶上裂（superior orbital fissure）**離開眼眶，注入**海綿竇（cavernous sinus）**。
+- **出口**：經<strong>眶上裂（superior orbital fissure）</strong>離開眼眶，注入**海綿竇（cavernous sinus）**。
 
 **眼眶下靜脈（Inferior Ophthalmic Vein）**
 - **起點**：眼眶前方，比上靜脈細小。
@@ -744,13 +744,13 @@ Upper 與 lower eyelids 為前方結構，閉合時保護眼球表面。瞼裂�
 
 #### 視神經 [II]（Optic Nerve）
 
-視神經 [II] 並非真正的腦神經，而是大腦的延伸結構，攜帶來自眼球**視網膜（retina）**的傳入纖維至視覺中樞。
+視神經 [II] 並非真正的腦神經，而是大腦的延伸結構，攜帶來自眼球<strong>視網膜（retina）</strong>的傳入纖維至視覺中樞。
 
 視神經被**顱腦膜（cranial meninges）**（包括**蛛網膜下腔（subarachnoid space）**）所包繞，該腔隙向前延伸至眼球。
 
 因此，任何顱內壓力升高都會導致視神經周圍蛛網膜下腔壓力增加，可能阻礙視網膜靜脈回流，造成**視乳頭水腫（papilledema）**，可用眼底鏡檢查視網膜時發現。
 
-視神經經**視神經管（optic canal）**離開眼眶，伴行於**眼動脈**。
+視神經經<strong>視神經管（optic canal）</strong>離開眼眶，伴行於**眼動脈**。
 
 ---
 
@@ -766,7 +766,7 @@ Upper 與 lower eyelids 為前方結構，閉合時保護眼球表面。瞼裂�
  2. 下降支配**下直肌**
  3. 沿眼眶底壁前行支配**下斜肌**（圖 8.98）
 
-第三支下降時發出**睫狀神經節支**，為睫狀神經節的**副交感根**，攜帶節前副交感纖維（在睫狀神經節換元），節後纖維經**短睫狀神經（short ciliary nerves）**分佈至眼球，支配**瞳孔括約肌（sphincter pupillae）**與**睫狀肌（ciliary muscles）**。
+第三支下降時發出**睫狀神經節支**，為睫狀神經節的**副交感根**，攜帶節前副交感纖維（在睫狀神經節換元），節後纖維經<strong>短睫狀神經（short ciliary nerves）</strong>分佈至眼球，支配<strong>瞳孔括約肌（sphincter pupillae）</strong>與**睫狀肌（ciliary muscles）**。
 
 ---
 
@@ -791,7 +791,7 @@ Upper 與 lower eyelids 為前方結構，閉合時保護眼球表面。瞼裂�
 ---
 
 #### Postganglionic Sympathetic Fibers（節後交感纖維）
-節前交感纖維起於胸椎上段（主要 T₁），經白交通支進入交感幹，上行至**上頸神經節（superior cervical ganglion）**換元。
+節前交感纖維起於胸椎上段（主要 T₁），經白交通支進入交感幹，上行至<strong>上頸神經節（superior cervical ganglion）</strong>換元。
 
 節後交感纖維沿**頸內動脈**及其分支分佈。進入眼眶的節後交感纖維隨**眼動脈**進入眼眶後，分佈至眼球的方式有：
 
@@ -808,7 +808,7 @@ Upper 與 lower eyelids 為前方結構，閉合時保護眼球表面。瞼裂�
 
 眼神經 [V₁] 離開三叉神經節後，前行於海綿竇外側壁（位於滑車神經 [IV] 與動眼神經 [III] 下方）。
 
-進入眼眶前分為三支：**鼻睫狀神經（nasociliary nerve）**、**淚腺神經（lacrimal nerve）**與**額神經（frontal nerve）**（圖 8.100）。
+進入眼眶前分為三支：**鼻睫狀神經（nasociliary nerve）**、<strong>淚腺神經（lacrimal nerve）</strong>與**額神經（frontal nerve）**（圖 8.100）。
 
 此三支經眶上裂進入眼眶，其中額神經與淚腺神經在總腱環外側，鼻睫狀神經在總腱環內側（圖 8.97）。
 
@@ -816,7 +816,7 @@ Upper 與 lower eyelids 為前方結構，閉合時保護眼球表面。瞼裂�
 
 - 眼神經 [V₁] 三支中最小者。
 - 前行於**外直肌**上緣（圖 8.101）。
-- 接收來自**顴顳神經（zygomaticotemporal nerve）**的分支（攜帶供應淚腺的副交感與交感節後纖維）。
+- 接收來自<strong>顴顳神經（zygomaticotemporal nerve）</strong>的分支（攜帶供應淚腺的副交感與交感節後纖維）。
 - 到達眼眶前外側後，供應**淚腺**、**結膜**及**上眼瞼外側**。
 
 ##### 額神經（Frontal Nerve）

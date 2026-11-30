@@ -5,7 +5,7 @@ weight: 2
 
 ## 本章重點
 
-- ✅ 椎間盤由**纖維環（Annulus Fibrosus）**和**髓核（Nucleus Pulposus）**組成
+- ✅ 椎間盤由<strong>纖維環（Annulus Fibrosus）</strong>和<strong>髓核（Nucleus Pulposus）</strong>組成
 - ✅ 椎間盤佔脊椎總長約 1/4，年輕時水分含量可達 90%
 - ✅ 主要功能：吸收震動、分散壓力、維持活動度
 - ✅ 椎間盤突出好發於 L4-L5、L5-S1，壓迫神經根引起坐骨神經痛

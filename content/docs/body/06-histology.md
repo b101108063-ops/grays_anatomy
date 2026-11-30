@@ -13,7 +13,7 @@ weight: 6
 
 ## 概述
 
-**組織學（Histology）**是研究人體顯微結構的科學，是解剖學、病理學和臨床醫學的重要基礎。本章將介紹人體的四大基本組織：**上皮組織（Epithelium）**、**結締組織（Connective Tissue）**、**肌肉組織（Muscle Tissue）**和**神經組織（Nervous Tissue）**，並說明其顯微特徵和功能。
+<strong>組織學（Histology）</strong>是研究人體顯微結構的科學，是解剖學、病理學和臨床醫學的重要基礎。本章將介紹人體的四大基本組織：**上皮組織（Epithelium）**、**結締組織（Connective Tissue）**、<strong>肌肉組織（Muscle Tissue）</strong>和**神經組織（Nervous Tissue）**，並說明其顯微特徵和功能。
 
 ---
 
@@ -78,9 +78,9 @@ weight: 6
 > - **鱗狀細胞癌**：源於複層鱗狀上皮，如皮膚鱗癌、子宮頸鱗癌
 > - **腺癌**：源於腺上皮，如大腸腺癌、胃腺癌
 >
-> **基底膜（Basement Membrane）**的臨床意義：
+> <strong>基底膜（Basement Membrane）</strong>的臨床意義：
 > - 基底膜是上皮細胞和結締組織之間的界線
-> - 惡性腫瘤的**侵襲（Invasion）**是指癌細胞突破基底膜
+> - 惡性腫瘤的<strong>侵襲（Invasion）</strong>是指癌細胞突破基底膜
 > - 病理切片中基底膜完整性是判斷惡性程度的重要指標
 > - **上皮下沈積（Subepithelial Deposition）**：免疫複合體沉積於腎絲球基底膜，導致腎小球腎炎
 
@@ -136,7 +136,7 @@ weight: 6
 
 #### 哈佛系統（Haversian System）
 
-骨組織的基本功能單位是**哈佛系統（Haversian System）**或**骨單位（Osteon）**：
+骨組織的基本功能單位是<strong>哈佛系統（Haversian System）</strong>或**骨單位（Osteon）**：
 
 | 結構 | 說明 |
 |------|------|
@@ -245,7 +245,7 @@ weight: 6
 
 ### 4.1 神經組織的組成
 
-神經組織由**神經元（Neuron）**和**神經膠質細胞（Neuroglial Cells）**組成：
+神經組織由<strong>神經元（Neuron）</strong>和<strong>神經膠質細胞（Neuroglial Cells）</strong>組成：
 
 | 組成 | 英文 | 功能 |
 |------|------|------|
@@ -386,7 +386,7 @@ weight: 6
 | **病理診斷** | 顯微鏡下評估組織切片，診斷疾病 |
 | **腫瘤分類** | 根據組織來源和細胞特徵分類 |
 | **法醫學** | 死亡原因的組織學證據 |
-| ** Forensic Pathology** | 組織學變化推斷死亡時間 |
+| **Forensic Pathology** | 組織學變化推斷死亡時間 |
 | **研究** | 了解正常和疾病狀態的細胞機制 |
 
 > **學習要點**

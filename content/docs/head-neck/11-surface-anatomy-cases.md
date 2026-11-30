@@ -143,7 +143,7 @@ summary: "體表定位、脈搏點、8 個臨床案例"
 
 ### 診斷
 
-臨床診斷為**多結節性甲狀腺腫（multinodular goiter）**合併**甲狀腺功能減退（hypothyroidism）**。
+臨床診斷為<strong>多結節性甲狀腺腫（multinodular goiter）</strong>合併**甲狀腺功能減退（hypothyroidism）**。
 
 ### 病理生理
 
@@ -165,7 +165,7 @@ summary: "體表定位、脈搏點、8 個臨床案例"
 
 ### 甲狀旁腺損傷
 
-甲狀腺切除術後，患者抱怨手腳及口周圍刺痛，並出現**腕足痙攣（carpopedal spasm）**。這些是**手足抽搐（tetany）**的典型症狀，由低血鈣引起。
+甲狀腺切除術後，患者抱怨手腳及口周圍刺痛，並出現**腕足痙攣（carpopedal spasm）**。這些是<strong>手足抽搐（tetany）</strong>的典型症狀，由低血鈣引起。
 
 > **臨床重點**：低血鈣的原因為術後保留的四顆甲狀旁腺受到創傷與挫傷。移除如此大的甲狀腺無可避免地對周圍組織造成創傷，導致甲狀旁腺功能障礙。
 
@@ -181,7 +181,7 @@ summary: "體表定位、脈搏點、8 個臨床案例"
 
 ### 病史
 
-甲狀腺切除術後，患者出現**手腳痙攣（carpopedal spasm）**及**口腔面部刺痛（orofacial tingling）**。這些症狀起因於術中不慎移除副甲狀腺組織，導致**副甲狀腺素（parathyroid hormone, PTH）**分泌迅速下降，進而造成周邊神經興奮性增加。
+甲狀腺切除術後，患者出現<strong>手腳痙攣（carpopedal spasm）</strong>及**口腔面部刺痛（orofacial tingling）**。這些症狀起因於術中不慎移除副甲狀腺組織，導致<strong>副甲狀腺素（parathyroid hormone, PTH）</strong>分泌迅速下降，進而造成周邊神經興奮性增加。
 
 ### 身體檢查
 
@@ -190,8 +190,8 @@ summary: "體表定位、脈搏點、8 個臨床案例"
 
 ### 後續處置
 
-- 給予**甲狀腺素（thyroxine）**口服補充——甲狀腺切除術後之必要治療。
-- 患者反應聲音沙啞（hoarse voice），病因為**喉返神經（recurrent laryngeal nerve）**受損。
+- 給予<strong>甲狀腺素（thyroxine）</strong>口服補充——甲狀腺切除術後之必要治療。
+- 患者反應聲音沙啞（hoarse voice），病因為<strong>喉返神經（recurrent laryngeal nerve）</strong>受損。
 
 > **臨床重點**：喉返神經走於甲狀腺附近，困難手術中易受損，導致單側聲帶痙攣而產生沙啞嗓音。
 
@@ -207,7 +207,7 @@ summary: "體表定位、脈搏點、8 個臨床案例"
 
 確立為**腮腺管結石**。
 
-唾液腺結石並不少見，**下頜下腺（submandibular gland）**較**腮腺（parotid gland）**更易形成結石，因為唾液較黏稠且導管由口腔底向上行走距離較長。然而腮腺導管結石仍會發生，且多數發生於口腔衛生及黏膜良好的患者。
+唾液腺結石並不少見，<strong>下頜下腺（submandibular gland）</strong>較<strong>腮腺（parotid gland）</strong>更易形成結石，因為唾液較黏稠且導管由口腔底向上行走距離較長。然而腮腺導管結石仍會發生，且多數發生於口腔衛生及黏膜良好的患者。
 
 ### 超音波檢查
 
@@ -227,7 +227,7 @@ summary: "體表定位、脈搏點、8 個臨床案例"
 
 - **腮腺內，顏面神經 [VII] 分為五個終末分支**。
 - 手術需極度精細地將腮腺組織從顏面神經分支上剝離，慢性發炎改變使過程更加困難。
-- 術後康復良好，右側顏面有輕度癱瘓，但**舌尖前三分之二之味覺完好**（味覺纖維經由**鼓索神經（chorda tympani）**行走，該神經在腮腺前就已加入舌神經，故腮腺內損傷不影響味覺）。
+- 術後康復良好，右側顏面有輕度癱瘓，但**舌尖前三分之二之味覺完好**（味覺纖維經由<strong>鼓索神經（chorda tympani）</strong>行走，該神經在腮腺前就已加入舌神經，故腮腺內損傷不影響味覺）。
 - 一週內癱瘓改善，推測為神經術中拉傷（neurapraxia）所致。
 
 > **臨床重點**：腮腺手術最大風險為顏面神經 [VII] 損傷，導致術側顏面運動功能障礙。味覺（由鼓索神經支配）因神經於腮腺前已離開主幹，故不受影響。
@@ -248,7 +248,7 @@ summary: "體表定位、脈搏點、8 個臨床案例"
 
 ### 病理生理
 
-**翼點區域骨折極度危險**。**腦膜中動脈（middle meningeal artery）**行走於此結構深層，極易因該區域顱骨損傷而遭撕裂及破壞。本案即為腦膜中動脈撕裂導致大量硬膜外血塊形成。
+**翼點區域骨折極度危險**。<strong>腦膜中動脈（middle meningeal artery）</strong>行走於此結構深層，極易因該區域顱骨損傷而遭撕裂及破壞。本案即為腦膜中動脈撕裂導致大量硬膜外血塊形成。
 
 ### 顱內壓變化
 
@@ -259,7 +259,7 @@ summary: "體表定位、脈搏點、8 個臨床案例"
 
 ### 治療
 
-緊急手術：於血腫周圍放置**顱骨鑽孔（burr holes）**引流，結紮腦膜中動脈分支。術後於加護病房觀察數日，復原順利。
+緊急手術：於血腫周圍放置<strong>顱骨鑽孔（burr holes）</strong>引流，結紮腦膜中動脈分支。術後於加護病房觀察數日，復原順利。
 
 > **臨床重點**：翼點骨折可能撕裂腦膜中動脈，造成硬膜外血腫。臨床上若頭部外傷後出現「清醒-嗜睡-昏迷」演變，需高度懷疑。CT 掃描所見透鏡狀高密度影像為典型表現。
 
@@ -278,8 +278,8 @@ summary: "體表定位、脈搏點、8 個臨床案例"
 
 ### 病因學
 
-- 85% 腦中風起因於**腦梗塞（cerebral infarction）**，多數為**栓塞（embolization）**所致。
-- 多數栓子起源於**頸總動脈分叉處（carotid bifurcation）**及其附近形成之粥狀硬化斑塊。
+- 85% 腦中風起因於**腦梗塞（cerebral infarction）**，多數為<strong>栓塞（embolization）</strong>所致。
+- 多數栓子起源於<strong>頸總動脈分叉處（carotid bifurcation）</strong>及其附近形成之粥狀硬化斑塊。
 - 栓子組成：血小板聚集物、膽固醇及粥狀硬化碎屑。
 - 栓子亦可源自心臟（心臟腫瘤或心肌梗塞後）。
 
@@ -289,7 +289,7 @@ summary: "體表定位、脈搏點、8 個臨床案例"
 - 右側身體運動皮質代表區位於左側**中央前回（precentral gyrus）**。
 
 ### Duplex Doppler（超音波檢查）
-- 左側**頸內動脈（internal carotid artery）**顯著狹窄（約 **90%**），可見粥狀硬化斑塊形成及該區域異常血流。
+- 左側<strong>頸內動脈（internal carotid artery）</strong>顯著狹窄（約 **90%**），可見粥狀硬化斑塊形成及該區域異常血流。
 
 ### 治療
 
@@ -298,8 +298,8 @@ summary: "體表定位、脈搏點、8 個臨床案例"
 ### 手術步驟
 
 - 全身麻醉下，於左側頸部做弧形切口。
-- 暴露**總頸動脈（common carotid artery）**、**頸外動脈（external carotid artery）**及**頸內動脈（internal carotid artery）**。
-- 阻斷所有血管，於總頸動脈至頸內動脈間放置**分流管（shunt）**以維持術中腦部血流。
+- 暴露**總頸動脈（common carotid artery）**、<strong>頸外動脈（external carotid artery）</strong>及**頸內動脈（internal carotid artery）**。
+- 阻斷所有血管，於總頸動脈至頸內動脈間放置<strong>分流管（shunt）</strong>以維持術中腦部血流。
 - 切開頸內動脈，完整切除斑塊。
 
 ### 術後併發症
@@ -322,7 +322,7 @@ summary: "體表定位、脈搏點、8 個臨床案例"
 
 ### 病史
 
-33 歲健康女性，主訴**複視（double vision）**及右眼後疼痛。理學檢查發現右側瞳孔放大、輕度眼瞼下垂（ptosis），眼球向下向外偏斜，瞳孔反射消失。
+33 歲健康女性，主訴<strong>複視（double vision）</strong>及右眼後疼痛。理學檢查發現右側瞳孔放大、輕度眼瞼下垂（ptosis），眼球向下向外偏斜，瞳孔反射消失。
 
 ### 診斷
 
@@ -331,19 +331,19 @@ summary: "體表定位、脈搏點、8 個臨床案例"
 ### 第三對腦神經之解剖
 
 - **動眼神經 [III]** 為眼球及眼外肌之主要運動神經。
-- 起源於**中腦（midbrain）**，穿過硬腦膜後行走於**海綿竇（cavernous sinus）**外側壁。
-- 經**眶上裂（superior orbital fissure）**進入眼眶，於此分為上下兩支。
+- 起源於**中腦（midbrain）**，穿過硬腦膜後行走於<strong>海綿竇（cavernous sinus）</strong>外側壁。
+- 經<strong>眶上裂（superior orbital fissure）</strong>進入眼眶，於此分為上下兩支。
 
 ### 病灶定位分析
 
-- **視丘下核（oculomotor nerve nucleus）**病變：典型表現為瞳孔不受影響且無疼痛。
+- <strong>視丘下核（oculomotor nerve nucleus）</strong>病變：典型表現為瞳孔不受影響且無疼痛。
 - **Edinger-Westphal 核**發出的副交感纖維通過**睫狀神經節（ciliary ganglion）**，支配瞳孔反射。
 - 本案瞳孔反射及視力均受影響且有疼痛，病變應位於**動眼神經路徑上**，而非核性損傷。
 - 糖尿病及血管疾病可造成單純性動眼神經 [III] 損傷，但**不伴疼痛**。
 
 ### 病因
 
-**後交通動脈瘤（Posterior communicating artery aneurysm）**為第三對腦神經癱瘓常見原因之一。該動脈與神經平行行走於腦幹前表面，動脈瘤直接壓迫神經外側，優先影響**副交感纖維**，導致瞳孔功能障礙較運動功能障礙更為顯著。
+<strong>後交通動脈瘤（Posterior communicating artery aneurysm）</strong>為第三對腦神經癱瘓常見原因之一。該動脈與神經平行行走於腦幹前表面，動脈瘤直接壓迫神經外側，優先影響**副交感纖維**，導致瞳孔功能障礙較運動功能障礙更為顯著。
 
 ### 影像確診
 
@@ -359,7 +359,7 @@ summary: "體表定位、脈搏點、8 個臨床案例"
 
 ### 病史
 
-10 歲男孩，因**鼻出血（epistaxis）**就診。出血與挖鼻習慣有關，兩次出血量大至需住院及鼻腔填塞。
+10 歲男孩，因<strong>鼻出血（epistaxis）</strong>就診。出血與挖鼻習慣有關，兩次出血量大至需住院及鼻腔填塞。
 
 ### 理學檢查
 
@@ -372,16 +372,16 @@ summary: "體表定位、脈搏點、8 個臨床案例"
 
 ### 治療
 
-- 標準治療：局部麻醉後以**硝酸銀（silver nitrate）**燒灼該區域明顯靜脈。
+- 標準治療：局部麻醉後以<strong>硝酸銀（silver nitrate）</strong>燒灼該區域明顯靜脈。
 - 不幸者：治療後次日因打架再次嚴重出血。
 
 ### 血液供應
 
 Kiesselbach's area 不僅有豐富靜脈叢，**動脈供血**亦相當可觀：
 
-- **篩前後動脈（anterior and posterior ethmoidal arteries）**之鼻中隔分支
-- **顎大動脈（greater palatine artery）**分支
-- **上唇動脈（superior labial artery）**之鼻中隔分支輔助
+- <strong>篩前後動脈（anterior and posterior ethmoidal arteries）</strong>之鼻中隔分支
+- <strong>顎大動脈（greater palatine artery）</strong>分支
+- <strong>上唇動脈（superior labial artery）</strong>之鼻中隔分支輔助
 
 ### 進階治療選項
 
@@ -403,7 +403,7 @@ Kiesselbach's area 不僅有豐富靜脈叢，**動脈供血**亦相當可觀：
 ### 理學檢查
 
 - 僅單一平面之複視。
-- 囑患者向上看時，右眼內收時無法向上轉動（**上斜（superior oblique）**功能異常特定表現）。
+- 囑患者向上看時，右眼內收時無法向上轉動（<strong>上斜（superior oblique）</strong>功能異常特定表現）。
 - 其他眼外肌（外直肌[VI]、上斜肌[IV]、其餘眼外肌[III]）功能正常。
 
 ### CT（掃描）
@@ -411,7 +411,7 @@ Kiesselbach's area 不僅有豐富靜脈叢，**動脈供血**亦相當可觀：
 
 ### 病理機制
 
-- 骨折碎片連同**下斜肌（inferior oblique muscle）**一同向下位移。
+- 骨折碎片連同<strong>下斜肌（inferior oblique muscle）</strong>一同向下位移。
 - 產生**束縛效應（tethering effect）**：當患者向上注視時，左眼可正常上轉，右眼因下斜肌被束縛而無法上轉。
 
 ### 治療
@@ -426,22 +426,22 @@ Kiesselbach's area 不僅有豐富靜脈叢，**動脈供血**亦相當可觀：
 
 ### 病史
 
-30 歲女性，因**閉經（amenorrhea）**及**溢乳（galactorrhea）**就診。患者未懷孕。
+30 歲女性，因<strong>閉經（amenorrhea）</strong>及<strong>溢乳（galactorrhea）</strong>就診。患者未懷孕。
 
 ### 檢驗結果
 
-- **血清泌乳素（prolactin）**顯著升高。
+- <strong>血清泌乳素（prolactin）</strong>顯著升高。
 - 視野檢查發現雙眼**顳側偏盲（bitemporal hemianopia）**（雙側對稱，視野外側減少）。
 
 ### 視覺路徑分析
 
 - 顳側視野資訊投射至雙眼視網膜內側。
-- 視網膜內側之視覺纖維穿越**視交叉（optic chiasm）**中線至對側。
+- 視網膜內側之視覺纖維穿越<strong>視交叉（optic chiasm）</strong>中線至對側。
 
 ### 病灶定位
 
-- 任何**視交叉（optic chiasm）**中斷皆產生**雙顳側偏盲（bitemporal hemianopia）**。
-- 患者有**泌乳素過多（ prolactinoma）**且有視交叉功能障礙，最可能診斷為**腦下垂體腫瘤（pituitary tumor）**向外生長（exophytic）壓迫視交叉。
+- 任何<strong>視交叉（optic chiasm）</strong>中斷皆產生**雙顳側偏盲（bitemporal hemianopia）**。
+- 患者有<strong>泌乳素過多（ prolactinoma）</strong>且有視交叉功能障礙，最可能診斷為<strong>腦下垂體腫瘤（pituitary tumor）</strong>向外生長（exophytic）壓迫視交叉。
 
 ### 影像確診
 

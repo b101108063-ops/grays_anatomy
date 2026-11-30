@@ -269,7 +269,7 @@ weight: 2
 
 ##### 硬膜下腔 (Subdural space)
 
-解剖上，嚴格意義的**subdural space** 並不存在。創傷後血液聚集於此區域（**硬膜下血腫 subdural hematoma**）代表**硬腦膜邊界細胞層 (dural border cell layer)**的分離。
+解剖上，嚴格意義的**subdural space** 並不存在。創傷後血液聚集於此區域（**硬膜下血腫 subdural hematoma**）代表<strong>硬腦膜邊界細胞層 (dural border cell layer)</strong>的分離。
 
 > **臨床重點**：**硬膜下血腫**多因大腦靜脈穿越硬腦膜進入靜脈竇時撕裂所致。
 
@@ -425,11 +425,11 @@ CSF 經**蛛網膜絨毛 (arachnoid villi)** 回流至靜脈系統。這些絨�
 
 ### Brain and Its Blood Supply（腦部血液供應）
 #### Venous Drainage（靜脈引流）
-腦部的靜脈引流始於內部的毛細血管網絡，逐步匯集為較大的**大腦靜脈（cerebral veins）**、**小腦靜脈（cerebellar veins）**及**腦幹靜脈（veins draining the brainstem）**，最終注入**硬腦膜靜脈竇（dural venous sinuses）**。
+腦部的靜脈引流始於內部的毛細血管網絡，逐步匯集為較大的**大腦靜脈（cerebral veins）**、<strong>小腦靜脈（cerebellar veins）</strong>及**腦幹靜脈（veins draining the brainstem）**，最終注入**硬腦膜靜脈竇（dural venous sinuses）**。
 
 硬腦膜靜脈竇是襯有內皮的腔隙，位於硬腦膜（dura mater）的外層骨膜層與內層腦膜層之間，最終通往**內頸靜脈（internal jugular veins）**。
 
-此外，**板障靜脈（diploic veins）**亦注入硬腦膜靜脈竇，這些靜脈行走於顱腔頂部骨質之內板與外板之間；還有**導靜脈（emissary veins）**，自顱外向顱內的硬腦膜靜脈竇引流（圖 8.43）。
+此外，<strong>板障靜脈（diploic veins）</strong>亦注入硬腦膜靜脈竇，這些靜脈行走於顱腔頂部骨質之內板與外板之間；還有**導靜脈（emissary veins）**，自顱外向顱內的硬腦膜靜脈竇引流（圖 8.43）。
 
 > **臨床重點**：導靜脈在臨床上相當重要，因為它們缺乏瓣膜，可以作為感染從顱外進入顱內的途徑。
 
@@ -459,25 +459,25 @@ CSF 經**蛛網膜絨毛 (arachnoid villi)** 回流至靜脈系統。這些絨�
 ---
 
 #### Superior Sagittal Sinus（上矢狀竇）
-上矢狀竇位於**大腦鐮（falx cerebri）**上緣（圖 8.44）。前方始於**盲孔（foramen cecum）**，可接收來自鼻腔的小導靜脈；後方終於竇匯，通常向右彎曲注入右橫竇。
+上矢狀竇位於<strong>大腦鐮（falx cerebri）</strong>上緣（圖 8.44）。前方始於**盲孔（foramen cecum）**，可接收來自鼻腔的小導靜脈；後方終於竇匯，通常向右彎曲注入右橫竇。
 
 上矢狀竇與其側支（外側窩）交通，內含大量**蛛網膜顆粒（arachnoid granulations）**。
 
-通常接收來自大腦半球上表面的**大腦靜脈（cerebral veins）**、**板障靜脈（diploic veins）**、**導靜脈（emissary veins）**及**鐮靜脈（veins from the falx cerebri）**。
+通常接收來自大腦半球上表面的**大腦靜脈（cerebral veins）**、**板障靜脈（diploic veins）**、<strong>導靜脈（emissary veins）</strong>及**鐮靜脈（veins from the falx cerebri）**。
 
 ---
 
 #### Inferior Sagittal and Straight Sinuses（下矢狀竇與直竇）
-**下矢狀竇**位於大腦鐮下緣（圖 8.44），接收少數大腦靜脈及鐮靜脈，於小腦幕前緣與**大腦大靜脈（great cerebral vein）**會合，共同形成**直竇**（圖 8.44）。
+**下矢狀竇**位於大腦鐮下緣（圖 8.44），接收少數大腦靜脈及鐮靜脈，於小腦幕前緣與<strong>大腦大靜脈（great cerebral vein）</strong>會合，共同形成**直竇**（圖 8.44）。
 
 直竇沿大腦鐮與小腦幕交界處向後走行，終於竇匯，通常向左彎曲注入左橫竇。
 
-直竇通常接收：下矢狀竇、大腦靜脈（來自大腦半球後部）、**大腦大靜脈（deep areas of cerebral hemispheres）**、**小腦上靜脈（superior cerebellar veins）**及鐮靜脈。
+直竇通常接收：下矢狀竇、大腦靜脈（來自大腦半球後部）、**大腦大靜脈（deep areas of cerebral hemispheres）**、<strong>小腦上靜脈（superior cerebellar veins）</strong>及鐮靜脈。
 
 ---
 
 #### Confluence, Transverse, and Sigmoid Sinuses（竇匯、橫竇與乙狀竇）
-上矢狀竇、直竇及位於小腦鐮內的**枕竇（occipital sinus）**均注入**竇匯（confluence of sinuses）**，竇匯是內枕粗隆處的擴張空間，由左右橫竇引流（圖 8.44）。
+上矢狀竇、直竇及位於小腦鐮內的<strong>枕竇（occipital sinus）</strong>均注入**竇匯（confluence of sinuses）**，竇匯是內枕粗隆處的擴張空間，由左右橫竇引流（圖 8.44）。
 
 成對的橫竇自竇匯水平延伸，此處小腦幕附著於顱腔側壁及後壁。
 
@@ -488,9 +488,9 @@ CSF 經**蛛網膜絨毛 (arachnoid villi)** 回流至靜脈系統。這些絨�
 ---
 
 #### Cavernous Sinuses（海綿竇）
-成對的**海綿竇（cavernous sinuses）**位於蝶骨體外側面、鞍膈兩側（圖 8.45），因其交通位置及通過其中的結構而具有重要的臨床意義。
+成對的<strong>海綿竇（cavernous sinuses）</strong>位於蝶骨體外側面、鞍膈兩側（圖 8.45），因其交通位置及通過其中的結構而具有重要的臨床意義。
 
-海綿竇不僅接收大腦靜脈的血液，亦接收來自眼眶的**眼靜脈（ophthalmic veins）**及來自顳下窩**翼顎靜脈叢（pterygoid plexus of veins）**的導靜脈。這些交通提供了感染從顱外途徑進入顱內的路徑。此外，由於結構通過海綿竇且位於竇壁中，這些結構易因炎症而受損。
+海綿竇不僅接收大腦靜脈的血液，亦接收來自眼眶的<strong>眼靜脈（ophthalmic veins）</strong>及來自顳下窩<strong>翼顎靜脈叢（pterygoid plexus of veins）</strong>的導靜脈。這些交通提供了感染從顱外途徑進入顱內的路徑。此外，由於結構通過海綿竇且位於竇壁中，這些結構易因炎症而受損。
 
 ##### 通過海綿竇的結構
 
@@ -506,21 +506,21 @@ CSF 經**蛛網膜絨毛 (arachnoid villi)** 回流至靜脈系統。這些絨�
 
 連接左右海綿竇的是鞍膈前後兩側的**間海綿竇（intercavernous sinuses）**（圖 8.44）。
 
-**蝶骨頂竇（sphenoparietal sinuses）**引流至各海綿竇前端，位於蝶骨小翼下面，接收板障靜脈及腦膜靜脈的血液。
+<strong>蝶骨頂竇（sphenoparietal sinuses）</strong>引流至各海綿竇前端，位於蝶骨小翼下面，接收板障靜脈及腦膜靜脈的血液。
 
 ---
 
 #### Superior and Inferior Petrosal Sinuses（岩上竇與岩下竇）
-**岩上竇（superior petrosal sinuses）**引流海綿竇至橫竇。每條岩上竇始於海綿竇後端，沿顳骨岩部上緣向外後走行，連接橫竇（圖 8.44）。岩上竇亦接收大腦及小腦靜脈。
+<strong>岩上竇（superior petrosal sinuses）</strong>引流海綿竇至橫竇。每條岩上竇始於海綿竇後端，沿顳骨岩部上緣向外後走行，連接橫竇（圖 8.44）。岩上竇亦接收大腦及小腦靜脈。
 
-**岩下竇（inferior petrosal sinuses）**亦始於海綿竇後端，兩側性，走行於顳骨岩部與枕骨基部之間的溝中，終於內頸靜脈。協助引流海綿竇，亦接收小腦靜脈及來自內耳與腦幹的靜脈。
+<strong>岩下竇（inferior petrosal sinuses）</strong>亦始於海綿竇後端，兩側性，走行於顳骨岩部與枕骨基部之間的溝中，終於內頸靜脈。協助引流海綿竇，亦接收小腦靜脈及來自內耳與腦幹的靜脈。
 
-**基底竇（basilar sinuses）**連接兩側岩下竇並與椎靜脈叢交通，位於斜坡、蝶骨鞍膈後方（圖 8.44）。
+<strong>基底竇（basilar sinuses）</strong>連接兩側岩下竇並與椎靜脈叢交通，位於斜坡、蝶骨鞍膈後方（圖 8.44）。
 
 ---
 
 ### Cranial Nerves（顱神經）
-十二對顱神經是周圍神經系統（PNS）的一部分，經由顱腔的孔洞或裂隙通過。除**副神經（accessory nerve）[XI]**外，所有顱神經均起源於腦。
+十二對顱神經是周圍神經系統（PNS）的一部分，經由顱腔的孔洞或裂隙通過。除<strong>副神經（accessory nerve）[XI]</strong>外，所有顱神經均起源於腦。
 
 特殊感覺成分與聽覺、視覺、嗅覺、平衡及味覺相關。
 
@@ -551,7 +551,7 @@ CSF 經**蛛網膜絨毛 (arachnoid villi)** 回流至靜脈系統。這些絨�
 
 ### In the Clinic（臨床重點）
 #### Endarterectomy（內膜切除術）
-**內膜切除術（endarterectomy）**是一種移除血管內粥狀硬化斑塊的手術。
+<strong>內膜切除術（endarterectomy）</strong>是一種移除血管內粥狀硬化斑塊的手術。
 
 粥狀硬化斑塊位於血管內皮下層，由含脂質的巨噬細胞及膽固醇碎屑組成。斑塊最終會堆積纖維結締組織並鈣化。斑塊常見於血管分叉處，限制血流，並可能栓塞至遠端器官。
 
@@ -560,11 +560,11 @@ CSF 經**蛛網膜絨毛 (arachnoid villi)** 回流至靜脈系統。這些絨�
 ---
 
 #### Intracerebral Aneurysms（顱內動脈瘤）
-腦動脈瘤起源於**大腦動脈環（Willis 環）**及其周圍的血管。好發部位包括：**前交通動脈**、**後交通動脈**、**大腦中動脈分支**、**基底動脈末端**（圖 8.41）及**後下小腦動脈**。
+腦動脈瘤起源於<strong>大腦動脈環（Willis 環）</strong>及其周圍的血管。好發部位包括：**前交通動脈**、**後交通動脈**、**大腦中動脈分支**、**基底動脈末端**（圖 8.41）及**後下小腦動脈**。
 
 隨著動脈瘤增大，破裂風險顯著增加。患者通常不自覺有任何異常。破裂時，患者會抱怨突然發作的「雷擊般」頭痛，伴隨頸部僵硬及嘔吐。部分患者會死亡，許多患者則能送達醫院並確診。
 
-> **臨床重點**：CT 掃描顯示**蛛網膜下腔（subarachnoid space）**內有血液，可能合併顱內出血。進一步處置包括腦血管造影，以確定動脈瘤的位置、大小及來源。
+> **臨床重點**：CT 掃描顯示<strong>蛛網膜下腔（subarachnoid space）</strong>內有血液，可能合併顱內出血。進一步處置包括腦血管造影，以確定動脈瘤的位置、大小及來源。
 
 通常患者需接受複雜手術以夾閉動脈瘤頸部。近年來，放射介入治療已取代部分特定部位動脈瘤的傳統處理。治療包括穿刺股動脈，將長導管經主動脈送入頸動脈循環，再進入腦循環。導管尖端置於動脈瘤內，填塞細微線圈（圖 8.42），封閉破裂處。
 
@@ -585,7 +585,7 @@ CSF 經**蛛網膜絨毛 (arachnoid villi)** 回流至靜脈系統。這些絨�
 #### Types of Intracranial Hemorrhage（顱內出血的類型）
 ##### 硬膜外出血（Extradural Hemorrhage）
 
-**硬膜外出血**（圖 8.47）由動脈損傷引起，通常因**腦膜中動脈（middle meningeal artery）**分支撕裂所致，好發於**翼點（pterion）**區域。血液積聚於硬腦膜骨膜層與顱骨之間，在動脈壓力下慢慢擴展。
+**硬膜外出血**（圖 8.47）由動脈損傷引起，通常因<strong>腦膜中動脈（middle meningeal artery）</strong>分支撕裂所致，好發於<strong>翼點（pterion）</strong>區域。血液積聚於硬腦膜骨膜層與顱骨之間，在動脈壓力下慢慢擴展。
 
 典型病史：頭部受擊（常見於運動），短暫意識喪失，受傷後患者恢復意識並有一段清醒期（lucid interval），數小時後迅速出現嗜睡及意識喪失，可能導致死亡。
 
@@ -715,13 +715,13 @@ Glasgow 昏迷量表於 1974 年提出，現已廣泛被全世界接受。總分
 - 分布於鼻黏膜的感受器，扮演週邊突起（peripheral processes）的角色
 - 中樞突起（central processes）將資訊傳回腦部
 
-感受器分布於鼻腔頂部及上方區域。神經叢集為小型神經束後，穿過**篩骨篩板（cribriform plate of ethmoid bone）**進入顱腔（圖 8.50），並終止於**嗅球（olfactory bulbs）**中的二級神經元（圖 8.51）。
+感受器分布於鼻腔頂部及上方區域。神經叢集為小型神經束後，穿過<strong>篩骨篩板（cribriform plate of ethmoid bone）</strong>進入顱腔（圖 8.50），並終止於<strong>嗅球（olfactory bulbs）</strong>中的二級神經元（圖 8.51）。
 
 ---
 
 ### Optic Nerve [II]
 
-**Optic nerve [II]** 攜帶特殊傳入纖維（SA），負責傳遞視覺資訊。這些纖維將視網膜中光受器的資訊傳至腦部的視覺系統其他組成。神經元突起離開視網膜後匯集成束，經由**視神經（optic nerves）**傳送至腦部。視神經經由**視神經管（optic canals）**進入顱腔（圖 8.50）。
+**Optic nerve [II]** 攜帶特殊傳入纖維（SA），負責傳遞視覺資訊。這些纖維將視網膜中光受器的資訊傳至腦部的視覺系統其他組成。神經元突起離開視網膜後匯集成束，經由<strong>視神經（optic nerves）</strong>傳送至腦部。視神經經由<strong>視神經管（optic canals）</strong>進入顱腔（圖 8.50）。
 
 ---
 
@@ -732,7 +732,7 @@ Glasgow 昏迷量表於 1974 年提出，現已廣泛被全世界接受。總分
 - **一般軀體傳出纖維（GSE）**：支配大多數眼外肌（extra-ocular muscles）
 - **一般內臟傳出纖維（GVE）**：為周邊神經系統自發神經部的副交感部分
 
-**Oculomotor nerve [III]** 起於腦幹前表面，介於中腦與橋腦之間（圖 8.51）。其進入小腦天幕游離緣前緣，沿著海綿竇（cavernous sinus）側壁前行（圖 8.50、8.51；另見圖 8.45），並經由**上眶裂（superior orbital fissure）**離開顱腔。
+**Oculomotor nerve [III]** 起於腦幹前表面，介於中腦與橋腦之間（圖 8.51）。其進入小腦天幕游離緣前緣，沿著海綿竇（cavernous sinus）側壁前行（圖 8.50、8.51；另見圖 8.45），並經由<strong>上眶裂（superior orbital fissure）</strong>離開顱腔。
 
 在眼眶內，**GSE 纖維**支配：
 - **Levator palpebrae superioris（上瞼提肌）**
@@ -741,7 +741,7 @@ Glasgow 昏迷量表於 1974 年提出，現已廣泛被全世界接受。總分
 - **Medial rectus（內直肌）**
 - **Inferior oblique（下斜肌）**
 
-**GVE 纖維**為節前副交感纖維，於**睫狀神經節（ciliary ganglion）**換元，最終支配：
+**GVE 纖維**為節前副交感纖維，於<strong>睫狀神經節（ciliary ganglion）</strong>換元，最終支配：
 - **Sphincter pupillae muscle（瞳孔括約肌）**：負責瞳孔收縮
 - **Ciliary muscles（睫狀肌）**：負責水晶體調節以看清近物
 
@@ -751,7 +751,7 @@ Glasgow 昏迷量表於 1974 年提出，現已廣泛被全世界接受。總分
 > - 瞳孔反射消失
 > - 眼球向下向外偏移（「down and out」位置）
 >
-> 常見原因包括後交通動脈（posterior communicating artery）、大腦後動脈（posterior cerebral artery）或小腦上動脈（superior cerebellar artery）來的**動靜脈瘤（aneurysm）**壓迫。
+> 常見原因包括後交通動脈（posterior communicating artery）、大腦後動脈（posterior cerebral artery）或小腦上動脈（superior cerebellar artery）來的<strong>動靜脈瘤（aneurysm）</strong>壓迫。
 
 ---
 
@@ -767,7 +767,7 @@ Glasgow 昏迷量表於 1974 年提出，現已廣泛被全世界接受。總分
 
 ### Trigeminal Nerve [V]
 
-**Trigeminal nerve [V]** 是頭部主要的一般感覺神經，同時支配移動下頜的肌肉。其攜帶**一般軀體傳入纖維（GSA）**及**鰓傳出纖維（BE）**：
+**Trigeminal nerve [V]** 是頭部主要的一般感覺神經，同時支配移動下頜的肌肉。其攜帶<strong>一般軀體傳入纖維（GSA）</strong>及**鰓傳出纖維（BE）**：
 
 - **GSA 纖維**：提供來自面部、前半部頭蓋骨的感覺輸入；口腔及鼻腔黏膜、副鼻竇、鼻咽、部分耳朵及外耳道、部分鼓膜、眼眶內容物及結膜，以及前顱窩和中顱窩的硬腦膜的感覺輸入
 - **BE 纖維**：支配咀嚼肌、**tensor tympani（鼓膜張肌）**、**tensor veli palatini（腭帆張肌）**、**mylohyoid（下頜舌骨肌）**，以及**digastric muscle（前腹）**（二腹肌）
@@ -792,13 +792,13 @@ Glasgow 昏迷量表於 1974 年提出，現已廣泛被全世界接受。總分
 
 #### Maxillary Nerve [V2]
 
-**Maxillary nerve [V2]** 位於**Ophthalmic nerve [V1]** 下方，沿著海綿竇側壁硬腦膜向前行進（見圖 8.45），經由**圓孔（foramen rotundum）**離開顱腔（圖 8.50），進入翼腭窩（pterygopalatine fossa）。
+**Maxillary nerve [V2]** 位於**Ophthalmic nerve [V1]** 下方，沿著海綿竇側壁硬腦膜向前行進（見圖 8.45），經由<strong>圓孔（foramen rotundum）</strong>離開顱腔（圖 8.50），進入翼腭窩（pterygopalatine fossa）。
 
 **Maxillary nerve [V2]** 接收來自中顱窩硬腦膜、鼻咽、顎、鼻腔、上頜牙齒、上頜竇、鼻側皮膚、下瞼、臉頰及上唇的感覺分支。
 
 #### Mandibular Nerve [V3]
 
-**Mandibular nerve [V3]** 從三叉神經節下緣離開，經由**卵圓孔（foramen ovale）**離開顱腔（圖 8.50）。
+**Mandibular nerve [V3]** 從三叉神經節下緣離開，經由<strong>卵圓孔（foramen ovale）</strong>離開顱腔（圖 8.50）。
 
 三叉神經的**運動根**也穿過卵圓孔，在顱外與 **Mandibular nerve [V3]** 的感覺成分會合。因此 **Mandibular nerve [V3]** 是三叉神經中唯一含有運動成分的分支。
 
@@ -844,11 +844,11 @@ Glasgow 昏迷量表於 1974 年提出，現已廣泛被全世界接受。總分
 - **中間神經**含有味覺 SA 纖維、副交感 GVE 纖維及 GSA 纖維
 - **運動根**較大，含有 BE 纖維
 
-運動根及感覺根穿越後顱窩，經由**內耳道（internal acoustic meatus）**離開顱腔（圖 8.50）。進入顳骨岩部的面神經管後，兩根會合形成 **Facial nerve [VII]**。在此處附近，神經形成**膝狀神經節（geniculate ganglion）**，功用相似於含有感覺神經元細胞體的脊髓神經節。
+運動根及感覺根穿越後顱窩，經由<strong>內耳道（internal acoustic meatus）</strong>離開顱腔（圖 8.50）。進入顳骨岩部的面神經管後，兩根會合形成 **Facial nerve [VII]**。在此處附近，神經形成**膝狀神經節（geniculate ganglion）**，功用相似於含有感覺神經元細胞體的脊髓神經節。
 
 在膝狀神經節，**Facial nerve [VII]** 轉向並發出**大巖神經（greater petrosal nerve）**，主要攜帶節前副交感（GVE）纖維（表 8.6）。
 
-**Facial nerve [VII]** 繼續沿骨性管道走行，發出**鐙骨肌神經（nerve to stapedius）**及**鼓索（chorda tympani）**，然後經由**莖乳突孔（stylomastoid foramen）**離開顱骨。
+**Facial nerve [VII]** 繼續沿骨性管道走行，發出<strong>鐙骨肌神經（nerve to stapedius）</strong>及**鼓索（chorda tympani）**，然後經由<strong>莖乳突孔（stylomastoid foramen）</strong>離開顱骨。
 
 **鼓索**攜帶舌前三分之二的味覺（SA）纖維，以及預定在頜下神經節換元的節前副交感（GVE）纖維（表 8.6）。
 
@@ -899,7 +899,7 @@ Glasgow 昏迷量表於 1974 年提出，現已廣泛被全世界接受。總分
 
 從 **Glossopharyngeal nerve [IX]**（在頸靜脈孔內或孔外附近）分出的**鼓室神經（tympanic nerve）**，重新進入顳骨，進入中耳腔，參與鼓室叢（tympanic plexus）的形成。在中耳腔內，其提供至黏膜、耳咽管及乳突氣房的感覺神經支配。
 
-鼓室神經也貢獻 **GVE 纖維**，這些纖維從鼓室叢經**小巖神經（lesser petrosal nerve）**離開。小巖神經穿出顳骨，進入中顱窩，經由**卵圓孔**下降，攜帶節前副交感纖維至**耳神經節（otic ganglion）**（表 8.6）。
+鼓室神經也貢獻 **GVE 纖維**，這些纖維從鼓室叢經<strong>小巖神經（lesser petrosal nerve）</strong>離開。小巖神經穿出顳骨，進入中顱窩，經由**卵圓孔**下降，攜帶節前副交感纖維至**耳神經節（otic ganglion）**（表 8.6）。
 
 > **臨床重點**：**Glossopharyngeal nerve [IX]** 病變導致：
 > - 舌後三分之一味覺喪失
@@ -917,7 +917,7 @@ Glasgow 昏迷量表於 1974 年提出，現已廣泛被全世界接受。總分
 - **GVE 纖維**：為周邊神經系統副交感部的一部分，刺激前腸和中腸的咽、喉、胸腔臟器及腹部臟器的平滑肌及腺體
 - **BE 纖維**：支配一條舌肌（**palatoglossus**）、軟顎肌（除 **tensor veli palatini** 外）、咽肌（除 **stylopharyngeus** 外）及喉肌
 
-**Vagus nerve** 起於延髓前外側表面的數條根絲（位於形成 **Glossopharyngeal nerve [IX]** 的根絲下方）（圖 8.51）。根絲穿越後顱窩，進入**頸靜脈孔**（圖 8.50）。在此孔內並離開之前，根絲會合形成 **Vagus nerve [X]**。在頸靜脈孔內或孔外附近有兩個神經節，**上神經節（jugular）**及**下神經節（nodose）**，含有 **Vagus nerve [X]** 感覺神經元的細胞體。
+**Vagus nerve** 起於延髓前外側表面的數條根絲（位於形成 **Glossopharyngeal nerve [IX]** 的根絲下方）（圖 8.51）。根絲穿越後顱窩，進入**頸靜脈孔**（圖 8.50）。在此孔內並離開之前，根絲會合形成 **Vagus nerve [X]**。在頸靜脈孔內或孔外附近有兩個神經節，<strong>上神經節（jugular）</strong>及**下神經節（nodose）**，含有 **Vagus nerve [X]** 感覺神經元的細胞體。
 
 > **臨床重點**：**Vagus nerve [X]** 病變導致：
 > - 軟顎偏移，懸雍垂偏向健側
@@ -927,9 +927,9 @@ Glasgow 昏迷量表於 1974 年提出，現已廣泛被全世界接受。總分
 
 ### Accessory Nerve [XI]
 
-**Accessory nerve [XI]** 為顱神經之一，攜帶 **GSE 纖維**支配**胸鎖乳突肌（sternocleidomastoid）**及**斜方肌（trapezius）**。這是一條獨特的顱神經，因為其根起源於上位五節頸髓的運動神經元。
+**Accessory nerve [XI]** 為顱神經之一，攜帶 **GSE 纖維**支配<strong>胸鎖乳突肌（sternocleidomastoid）</strong>及**斜方肌（trapezius）**。這是一條獨特的顱神經，因為其根起源於上位五節頸髓的運動神經元。
 
-這些纖維離開脊髓外側面，會合向上進入，經由**枕骨大孔（foramen magnum）**進入顱腔（圖 8.51）。**Accessory nerve [XI]** 繼續穿越後顱窩，經由**頸靜脈孔**離開（圖 8.50），然後在頸部下降，從深面支配胸鎖乳突肌及斜方肌。
+這些纖維離開脊髓外側面，會合向上進入，經由<strong>枕骨大孔（foramen magnum）</strong>進入顱腔（圖 8.51）。**Accessory nerve [XI]** 繼續穿越後顱窩，經由**頸靜脈孔**離開（圖 8.50），然後在頸部下降，從深面支配胸鎖乳突肌及斜方肌。
 
 #### Cranial Root of Accessory Nerve
 
@@ -941,7 +941,7 @@ Glasgow 昏迷量表於 1974 年提出，現已廣泛被全世界接受。總分
 
 ### Hypoglossal Nerve [XII]
 
-**Hypoglossal nerve [XII]** 攜帶 **GSE 纖維**支配所有舌內肌及大多數舌外肌。其起源於延髓前面的數條根絲（圖 8.51），橫向穿越後顱窩，經由**舌下神經管（hypoglossal canal）**離開（圖 8.50）。此神經支配：
+**Hypoglossal nerve [XII]** 攜帶 **GSE 纖維**支配所有舌內肌及大多數舌外肌。其起源於延髓前面的數條根絲（圖 8.51），橫向穿越後顱窩，經由<strong>舌下神經管（hypoglossal canal）</strong>離開（圖 8.50）。此神經支配：
 
 - **Hyoglossus（舌骨舌肌）**
 - **Styloglossus（莖突舌肌）**
@@ -1009,7 +1009,7 @@ Glasgow 昏迷量表於 1974 年提出，現已廣泛被全世界接受。總分
 - **Special sensory**：嗅覺（smell）
 
 #### Optic Nerve [II]
-> **臨床重點**：視神經受壓迫可導致**乳頭水腫（papilledema）**或**視野缺損**。
+> **臨床重點**：視神經受壓迫可導致<strong>乳頭水腫（papilledema）</strong>或**視野缺損**。
 
 - **Special sensory**：視覺（vision）
 

@@ -6,12 +6,12 @@ weight: 5
 ## 本章重點
 
 - 會陰以**恥骨聯合、坐恥支、坐骨結節、骶結節韌帶、尾骨**為界（菱形）
-- 會陰分為**尿生殖三角（Urogenital Triangle）**與**肛門三角（Anal Triangle）**
+- 會陰分為<strong>尿生殖三角（Urogenital Triangle）</strong>與**肛門三角（Anal Triangle）**
 - **肛門三角**含肛門口、肛門外括約肌、**坐骨直腸窩（ischiorectal fossa）**
-- **尿生殖三角**分為**會陰淺隙（Superficial Perineal Pouch）**與**會陰深隙（Deep Perineal Pouch）**
+- **尿生殖三角**分為<strong>會陰淺隙（Superficial Perineal Pouch）</strong>與**會陰深隙（Deep Perineal Pouch）**
 - **會陰淺隙**含**球海綿體肌（bulbospongiosus）**、**坐骨海綿體肌（ischiocavernosus）**、**會陰淺橫肌**
-- **會陰深隙**含**泌尿生殖膈（urogenital diaphragm）**與**外尿道括約肌（urethral sphincter）**
-- **陰部內動脈（internal pudendal artery）**與**陰部神經（pudendal nerve, S2-S4）**支配會陰
+- **會陰深隙**含<strong>泌尿生殖膈（urogenital diaphragm）</strong>與**外尿道括約肌（urethral sphincter）**
+- <strong>陰部內動脈（internal pudendal artery）</strong>與<strong>陰部神經（pudendal nerve, S2-S4）</strong>支配會陰
 
 ---
 
@@ -29,7 +29,7 @@ weight: 5
 
 ### 會陰的兩區劃分
 
-會陰被一條想像的**經結節連線（intertubercular line）**分為兩個三角：
+會陰被一條想像的<strong>經結節連線（intertubercular line）</strong>分為兩個三角：
 
 | 區域 | 範圍 | 包含結構 |
 |------|------|----------|
@@ -52,7 +52,7 @@ weight: 5
 |------|------|
 | **類型** | 橫紋肌（隨意肌） |
 | **位置** | 環繞肛門管下段 |
-| **神經支配** | **陰部神經（pudendal nerve, S2-S4）**的**肛門下神經（inferior anal nerve）** |
+| **神經支配** | <strong>陰部神經（pudendal nerve, S2-S4）</strong>的**肛門下神經（inferior anal nerve）** |
 | **功能** | 隨意控制肛門關閉 |
 
 ### 坐骨直腸窩（Ischiorectal Fossa）
@@ -64,19 +64,19 @@ weight: 5
 | **內容物** | 脂肪組織（潤滑與緩衝）、**陰部內動脈/靜脈**、**陰部神經**（Alcock's 管內） |
 | **臨床意義** | 感染可擴散至對側（馬蹄形膿腫 horseshoe abscess） |
 
-> **Alcock's 管（Alcock's Canal / Pudendal Canal）**：**陰部內動脈**與**陰部神經**通過的筋膜管，位於**閉孔內肌（obturator internus）**筋膜上。
+> **Alcock's 管（Alcock's Canal / Pudendal Canal）**：**陰部內動脈**與**陰部神經**通過的筋膜管，位於<strong>閉孔內肌（obturator internus）</strong>筋膜上。
 
 ---
 
 ## 尿生殖三角（Urogenital Triangle）
 
-尿生殖三角的解剖結構可分為**會陰淺隙**與**會陰深隙**，兩者以**泌尿生殖膈（urogenital diaphragm）**分隔。
+尿生殖三角的解剖結構可分為**會陰淺隙**與**會陰深隙**，兩者以<strong>泌尿生殖膈（urogenital diaphragm）</strong>分隔。
 
 ### 會陰淺隙（Superficial Perineal Pouch）
 
 | 項目 | 說明 |
 |------|------|
-| **位置** | 介於**泌尿生殖膈（下層）**與**會陰淺筋膜（Colles' fascia）**之間 |
+| **位置** | 介於<strong>泌尿生殖膈（下層）</strong>與<strong>會陰淺筋膜（Colles' fascia）</strong>之間 |
 | **底/下界** | **會陰淺筋膜（Colles' fascia）**（ Scarpa's fascia 的延續） |
 | **側壁** | 恥骨下支、坐骨支內面 |
 | **完整性** | 為一封閉空間（男性：兩側相連；女性：尿道/陰道通過其中） |
@@ -100,7 +100,7 @@ weight: 5
 
 | 項目 | 說明 |
 |------|------|
-| **位置** | 介於**泌尿生殖膈（上層）**與**泌尿生殖膈（下層/會陰膜）**之間 |
+| **位置** | 介於<strong>泌尿生殖膈（上層）</strong>與<strong>泌尿生殖膈（下層/會陰膜）</strong>之間 |
 | **上界** | **尿生殖膈上層（superior fascia of urogenital diaphragm）** |
 | **下界** | **會陰膜（perineal membrane）** = 尿生殖膈下層 |
 
@@ -178,7 +178,7 @@ weight: 5
 | **IV 度** | 肛門括約肌撕裂 + 肛門直腸黏膜 |
 | **OASIS** | Obstetric Anal Sphincter Injuries = III 度 + IV 度 |
 
-> **預防**：**會陰切開術（episiotomy）**可選擇性擴大出口，但常規使用仍有爭議。
+> **預防**：<strong>會陰切開術（episiotomy）</strong>可選擇性擴大出口，但常規使用仍有爭議。
 
 ### 🚨 肛門括約肌修復術（Anal Sphincter Repair）
 
@@ -188,7 +188,7 @@ weight: 5
 
 ### 🚨 前庭大囊腫（Bartholin's Cyst）
 
-- **病因**：**前庭大腺（Bartholin's gland）**出口阻塞
+- **病因**：<strong>前庭大腺（Bartholin's gland）</strong>出口阻塞
 - **位置**：陰道口兩側（後方）
 - **處理**：囊腫引流、造口術（marsupialization）；必要時切除腺體
 
