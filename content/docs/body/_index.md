@@ -157,7 +157,7 @@ X 光技術的改良，可從 X 光管產生連續 X 射線束，並收集在輸
 
 MRI 也可用於評估血管內的血流，並產生周邊與腦循環的複雜血管造影。
 
-> **臨床重點**：體內有<strong>心臟節律器（pacemaker）</strong>或某些<strong>金屬植入物（metal implants）</strong>的患者，通常不適合接受 MRI。體內有彈片或眼眶有金屬異物時也需特別注意。進行 MRI 前務必仔細篩檢患者。
+> **臨床重點**：體內有<strong>心臟節律器（pacemaker）</strong>或某些<strong>金屬植入物（metal implants）</strong>的患者，傳統上不適合接受 MRI（現在不少裝置是 **MR-conditional**，需依型號與條件確認）。體內有彈片或眼眶有金屬異物時也需特別注意。進行 MRI 前務必仔細篩檢患者。
 
 ---
 
@@ -196,7 +196,7 @@ PET 已成為<strong>癌症偵測（detection of cancer）</strong>及評估其<
 
 傳統 X 光片無疑是醫院或基層診所最常取得的影像形式。在判讀之前，了解成像技術與標準拍攝視角很重要。
 
-在大多數情況下（胸腔 X 光除外），X 光管距離 X 光片 1 公尺。待檢部位（如手或腳）放在片子上。描述放射拍攝時的主體擺位時，距離 X 光管最近的部位稱為「**anterior（前側）**」，距離片子最近的稱為「**posterior（後側）**」。
+在大多數情況下（胸腔 X 光除外），X 光管距離 X 光片 1 公尺。待檢部位（如手或腳）放在片子上。投照方向是依 X 光**先進入**的那一面命名：例如 **PA**（posteroanterior）= 光束從背後進入、片子貼在胸前；**AP** 則相反。
 
 在觀片箱上觀看 X 光片時，患者的右側置於觀察者的左側；因此，觀察者是處於解剖學姿勢面向患者的方式來觀看 X 光片。
 
@@ -216,7 +216,7 @@ PET 已成為<strong>癌症偵測（detection of cancer）</strong>及評估其<
 
 #### Gastrointestinal Contrast Examinations（胃腸道對比檢查）
 
-口服高密度對比劑使**esophagus（食道）**、**stomach（胃）**、<strong>小腸（small bowel）</strong>及<strong>大腸（large bowel）</strong>顯影。如前所述（p. 6），腸道會注入空氣（或二氧化碳）以提供雙重對比檢查。在許多國家，內視鏡檢查已取代上腸胃道成像，但雙重對比鋇劑灌腸仍是<strong>大腸成像（imaging the large bowel）</strong>的主要方式。通常患者需要進行腸道準備，使用強效瀉藥排空腸道。檢查時將一根小管子放入直腸，讓鋇劑懸浮液流入大腸。患者進行一系列翻轉動作，使對比劑通過整個大腸。排出對比劑後，通過同一根管子注入空氣使大腸充氣。薄層鋇劑覆蓋正常黏膜，使黏膜細節可視化（見圖 1.4）。
+口服高密度對比劑使**esophagus（食道）**、**stomach（胃）**、<strong>小腸（small bowel）</strong>及<strong>大腸（large bowel）</strong>顯影。如前所述（p. 6），腸道會注入空氣（或二氧化碳）以提供雙重對比檢查。在許多國家，內視鏡檢查已取代上腸胃道成像，雙重對比鋇劑灌腸過去是<strong>大腸成像（imaging the large bowel）</strong>的主要方式，現在多已被大腸鏡和 **CT colonography** 取代。通常患者需要進行腸道準備，使用強效瀉藥排空腸道。檢查時將一根小管子放入直腸，讓鋇劑懸浮液流入大腸。患者進行一系列翻轉動作，使對比劑通過整個大腸。排出對比劑後，通過同一根管子注入空氣使大腸充氣。薄層鋇劑覆蓋正常黏膜，使黏膜細節可視化（見圖 1.4）。
 
 #### Urological Contrast Studies（泌尿系統對比檢查）
 
@@ -230,7 +230,7 @@ PET 已成為<strong>癌症偵測（detection of cancer）</strong>及評估其<
 
 **Computed tomography** 是較建議的術語，而非 computerized tomography，儘管醫師們有時會交替使用這兩個術語。
 
-CT 的一般原理在第 7 頁已有描述。學生了解影像的呈現方式很重要。大多數影像以<strong>軸面（axial plane）</strong>取得，判讀時觀察者是從身體下方往上看（相當於看患者的上面），而片子左側代表患者右側。
+CT 的一般原理在第 7 頁已有描述。學生了解影像的呈現方式很重要。大多數影像以<strong>軸面（axial plane）</strong>取得，判讀時就像站在患者**腳端往頭部看**，所以影像左側代表患者右側。
 
 
 ---
@@ -377,7 +377,7 @@ CT 掃描的最大優勢在於能夠擴展和壓縮灰階，以顯示**骨骼（
 
 ### In the Clinic — Avascular Necrosis
 
-> **臨床重點**：<strong>缺血性壞死（avascular necrosis）</strong>是因骨骼暫時或永久失去血液供應而導致的**細胞死亡（cellular death of bone）**。缺血性壞死可發生於多種醫學狀況，有些病因尚不明確。典型部位之一是老年患者的<strong>股骨頸（femoral neck）</strong>骨折——皮質骨髓血液供應連續性中斷，深層<strong>retinacular fibers（的支持帶纖維）</strong>血液供應喪失，使<strong>股骨頭（femoral head）</strong>實質上失去血液供應，隨後發生壞死並塌陷。這類患者需要以<strong>人工股骨頭（prosthesis）</strong>置換。
+> **臨床重點**：<strong>缺血性壞死（avascular necrosis）</strong>是因骨骼暫時或永久失去血液供應而導致的**細胞死亡（cellular death of bone）**。缺血性壞死可發生於多種醫學狀況，有些病因尚不明確。典型部位之一是老年患者的<strong>股骨頸（femoral neck）</strong>骨折——皮質骨髓血液供應連續性中斷，沿著 <strong>retinacular fibers（支持帶纖維）</strong>走的血管也被撕裂，使<strong>股骨頭（femoral head）</strong>實質上失去血液供應，隨後發生壞死並塌陷。這類患者需要以<strong>人工股骨頭（prosthesis）</strong>置換。
 
 ---
 
@@ -458,7 +458,7 @@ CT 掃描的最大優勢在於能夠擴展和壓縮灰階，以顯示**骨骼（
 
 
 ## Skeletal System（骨骼系統）
-### Solid Joints（軟骨性關節）
+### Solid Joints（固動關節）
 | 關節類型 | 結構特點 |
 |---|---|
 | **Sutures（縫合關節）** | 骨縫韌帶連接 |
@@ -469,7 +469,7 @@ CT 掃描的最大優勢在於能夠擴展和壓縮灰階，以顯示**骨骼（
 
 Synchondroses 發生於兩個骨發育中心之間以軟骨層分隔的部位，例如：發育中長骨的骨骺（growth plate）與骨幹之間的軟骨生長板。這些關節允許骨骼生長，最終會完全骨化。
 
-#### Symphyses（軟骨關節）
+#### Symphyses（聯合）
 
 Symphyses 發生於兩塊獨立骨骼以軟骨相互連接的部位。此類關節大多位於中線，包括兩塊**骨盆骨**之間的**恥骨聯合（pubic symphysis）**，以及相鄰**椎骨**之間的**椎間盤（intervertebral discs）**。
 
@@ -479,7 +479,7 @@ Symphyses 發生於兩塊獨立骨骼以軟骨相互連接的部位。此類關�
 >
 > 退化性關節疾病俗稱**骨關節炎（osteoarthritis / osteoarthrosis）**。此疾病與老化相關，但並非由老化所引起。典型變化包括軟骨內水分及蛋白聚糖含量減少，軟骨變得更脆弱、更易受機械性破壞。軟骨磨損後，底層骨頭出現裂縫並增厚。滑液可能被推入骨表面的小裂縫中，形成大囊腫。此外，會形成反應性關節旁骨質結節（**骨刺 osteophytes**）。
 >
-> 美國每年因骨關節炎就醫的比例高達四分之一，是重大健康問題。骨關節炎的病因尚不明確，但可繼發於其他關節疾病（如類風濕性關節炎、感染）。關節過度使用及異常應力（如運動員所承受者）常導致慢性關節炎易感性增加。
+> 骨關節炎是成人最常見的關節疾病之一，是重大健康問題。骨關節炎的病因尚不明確，但可繼發於其他關節疾病（如類風濕性關節炎、感染）。關節過度使用及異常應力（如運動員所承受者）常導致慢性關節炎易感性增加。
 >
 > 治療方式包括：體重控制、適當運動、消炎藥物治療，以及**關節置換術（joint replacement）**。
 
@@ -489,7 +489,7 @@ Symphyses 發生於兩塊獨立骨骼以軟骨相互連接的部位。此類關�
 >
 > 關節鏡是使用小型望遠鏡經皮膚小切口觀察關節內部的方法。可應用於大多數關節，最常見於**膝關節、肩關節、踝關節及髖關節**，亦可用於肘關節及腕關節。
 >
-> 關節鏡可讓外科醫師觀察關節內部結構，尤其在膝關節中，<strong>半月板（menisci）</strong>及<strong>韌帶（ligaments）</strong>清晰可見，並可透過額外穿刺切口使用特殊器械移除半月板或置換**前、後十字韌帶（cruciate ligaments）**。優點包括：切口小、恢復快、可快速回復正常活動，僅需輕度麻醉或區域麻醉。
+> 關節鏡可讓外科醫師觀察關節內部結構，尤其在膝關節中，<strong>半月板（menisci）</strong>及<strong>韌帶（ligaments）</strong>清晰可見，並可透過額外穿刺切口使用特殊器械移除半月板或重建**前、後十字韌帶（cruciate ligaments）**。優點包括：切口小、恢復快、可快速回復正常活動，僅需輕度麻醉或區域麻醉。
 
 ---
 
@@ -599,9 +599,9 @@ Symphyses 發生於兩塊獨立骨骼以軟骨相互連接的部位。此類關�
 ## Cardiovascular System（心血管系統）
 心血管系統由**心臟（heart）**（將血液泵送至全身）及**血管（blood vessels）**（封閉的管網絡，運輸血液）所組成。血管分為三類：
 
-- **Arteries（ arteries）**：將血液離開心臟運輸
+- **Arteries（動脈）**：將血液離開心臟運輸
 - **Veins（靜脈）**：將血液運回心臟
-- **Capillaries（毛細血管）**：連接 arteries 與 veins，是最小的血管，負責組織內氧氣、營養及廢物的交換
+- **Capillaries（毛細血管）**：連接動脈與靜脈，是最小的血管，負責組織內氧氣、營養及廢物的交換
 
 ### 血管壁結構
 
@@ -610,23 +610,23 @@ Symphyses 發生於兩塊獨立骨骼以軟骨相互連接的部位。此類關�
 | 膜層 | 名稱 | 結構特點 |
 |---|---|---|
 | 外膜 | **Tunica externa（adventitia）** | 外層結締組織層 |
-| 中膜 | **Tunica media** | 中層平滑肌層（中等及大 arteries 另含彈性纖維） |
+| 中膜 | **Tunica media** | 中層平滑肌層（中、大型動脈另含彈性纖維） |
 | 內膜 | **Tunica intima** | 內層內皮襯裡 |
 
 ### Arteries（分類）
-Arteries 依平滑肌及彈性纖維含量（決定 tunica media 厚度）、整體管徑大小及功能，可進一步分為三類：
+動脈依平滑肌及彈性纖維含量（決定 tunica media 厚度）、整體管徑大小及功能，可進一步分為三類：
 
-#### 大彈性 arteries（Large Elastic Arteries）
+#### 大型彈性動脈（Large Elastic Arteries）
 
-Tunica media 含大量彈性纖維，允許在心動週期中膨脹及回彈，有助於在心舒期維持穩定血流。例子包括：<strong>主動脈（aorta）、頭臂幹（brachiocephalic trunk）、左頸總artery（left common carotid artery）、左鎖骨下artery（left subclavian artery）</strong>及**肺幹（pulmonary trunk）**。
+Tunica media 含大量彈性纖維，允許在心動週期中膨脹及回彈，有助於在心舒期維持穩定血流。例子包括：<strong>主動脈（aorta）、頭臂幹（brachiocephalic trunk）、左頸總動脈（left common carotid artery）、左鎖骨下動脈（left subclavian artery）</strong>及**肺幹（pulmonary trunk）**。
 
-#### 中等肌肉性 arteries（Medium Muscular Arteries）
+#### 中型肌肉性動脈（Medium Muscular Arteries）
 
-Tunica media 主要由平滑肌纖維組成，可調節管徑並控制不同身體區域的血流量。例子包括大多數知名 arteries，如：**股artery（femoral artery）、腋artery（axillary artery）、橈artery（radial artery）**。
+Tunica media 主要由平滑肌纖維組成，可調節管徑並控制不同身體區域的血流量。例子包括大多數有名稱的動脈，如：**股動脈（femoral artery）、腋動脈（axillary artery）、橈動脈（radial artery）**。
 
-#### 小 arteries 及小 arterioles
+#### 小動脈及微動脈（small arteries and arterioles）
 
-控制毛細血管的充盈程度，並直接影響血管系統的 arterial 壓力。
+控制毛細血管的充盈程度，並直接影響動脈血壓。
 
 ### Veins（分類）
 Veins 同樣分為三類：
@@ -647,18 +647,18 @@ Tunica media 含些許平滑肌，但最厚的層次是 tunica externa。例子�
 
 - Veins 的管壁（尤其是 tunica media）較薄
 - Veins 的管腔直徑較大
-- 周邊區域常有多條靜脈（**venae comitantes**）與 arteries 緊密伴行
+- 周邊區域常有多條靜脈（**venae comitantes**）與動脈緊密伴行
 - Veins 常有**瓣膜（valves）**，尤其是在心臟水平以下的外周血管中，通常為成對的尖瓣，促進血液向心臟方向流動
 
 ---
 
 > **臨床重點：動脈粥狀硬化（Atherosclerosis）**
 >
-> 動脈粥狀硬化是一種影響 arteries 的疾病。 arteries 壁發生慢性發炎反應，膽固醇及脂肪蛋白質沉積，進一步可能導致繼發性鈣化，使血管直徑縮小，阻礙遠端血流。斑塊本身可能吸引血小板附著，若血小板「脫落」（栓塞）將在遠端造成危害。斑塊裂隙可能導致新形成血栓，阻塞血管。
+> 動脈粥狀硬化是一種影響動脈的疾病。動脈壁發生慢性發炎反應，膽固醇及脂肪蛋白質沉積，進一步可能導致繼發性鈣化，使血管直徑縮小，阻礙遠端血流。斑塊本身可能吸引血小板附著，若血小板「脫落」（栓塞）將在遠端造成危害。斑塊裂隙可能導致新形成血栓，阻塞血管。
 >
 > 粥狀硬化的重要性及影響取決於受影響的血管：
 >
-> - **頸artery**：小栓塞形成可導致**中風（stroke）**
+> - **頸動脈**：小栓塞形成可導致**中風（stroke）**
 > - **心臟**：斑塊裂隙可產生急性血栓，導致**心肌梗塞（myocardial infarction / heart attack）**
 > - **下肢**：慢性血管狹窄可限制患者行走能力，最終導致遠端缺血及腳趾壞疽
 
@@ -678,15 +678,15 @@ Tunica media 含些許平滑肌，但最厚的層次是 tunica externa。例子�
 
 > **臨床重點：吻合與側支循環（Anastomoses and Collateral Circulation）**
 >
-> 所有器官均需 arteries 供血及靜脈引流。多數器官內有多種灌註組織的方式，因此即使主要供血或引流血管阻塞，一系列較小的血管（側支血管）可持續供應及引流器官。
+> 所有器官均需動脈供血及靜脈引流。多數器官內有多種灌流組織的方式，因此即使主要供血或引流血管阻塞，一系列較小的血管（側支血管）可持續供應及引流器官。
 >
-> 某些情況下器官有多於一條血管灌註，例如手部由<strong>橈artery（radial artery）</strong>及<strong>尺artery（ulnar artery）</strong>共同供血，任一血管損失可能不產生任何灌注減少的症狀。
+> 某些情況下器官有多於一條血管灌流，例如手部由<strong>橈動脈（radial artery）</strong>及<strong>尺動脈（ulnar artery）</strong>共同供血，任一血管損失可能不產生任何灌注減少的症狀。
 >
 > 某些靜脈損失可產生顯著靜脈側支循環，有些靜脈側支可能變得容易出血。這在門靜脈血栓或阻塞的患者中是相當大的問題，此時腸道血液繞過肝臟經側支靜脈回到體循環。
 >
-> 器官相關的正常血管吻合很重要。某些器官如<strong>十二指腸（duodenum）</strong>有雙重血液供應，來自腹腔幹（celiac trunk）及上腸繫膜artery（superior mesenteric artery）的分支，任一血管受損時器官血液供應仍可維持。
+> 器官相關的正常血管吻合很重要。某些器官如<strong>十二指腸（duodenum）</strong>有雙重血液供應，來自腹腔幹（celiac trunk）及上腸繫膜動脈（superior mesenteric artery）的分支，任一血管受損時器官血液供應仍可維持。
 >
-> **腦部**有多條血管供應，以<strong>頸內artery（carotid arteries）</strong>及<strong>椎arteries（vertebral arteries）</strong>為主。腦內血管為終端arteries，側支循環差，因此任何阻塞都會造成長期腦部損傷。
+> **腦部**有多條血管供應，以<strong>頸動脈（carotid arteries）</strong>及<strong>椎動脈（vertebral arteries）</strong>為主。腦內血管多為終動脈（end arteries），側支循環差，因此任何阻塞都會造成長期腦部損傷。
 
 ---
 
@@ -728,7 +728,7 @@ Tunica media 含些許平滑肌，但最厚的層次是 tunica externa。例子�
 
 人體有多個區域與淋巴結群集或特定豐度相關（圖 1.30）。這些區域的淋巴結引流體表、消化系統或呼吸系統的淋巴，一點也不令人意外——這三個區域都是外來病原體入侵的高風險部位。
 
-淋巴結在**axilla**（腋窩）、**groin**（腹股溝）及**femoral region**（股區）和**neck**（頸部）特別豐富且可觸及。深層無法觸及的部位包括與胸椎氣管和支氣管相關的淋巴結，以及與腹主動脈及其分支相關的淋巴結。
+淋巴結在**axilla**（腋窩）、**groin**（腹股溝）及**femoral region**（股區）和**neck**（頸部）特別豐富且可觸及。深層無法觸及的部位包括與胸腔內氣管和支氣管相關的淋巴結，以及與腹主動脈及其分支相關的淋巴結。
 
 ### Lymphatic Trunks and Ducts
 
@@ -845,7 +845,7 @@ PNS 由所有位於 CNS 之外、連接 CNS 與身體的神經結構組成。該
 
 測試連續關節的運動有助於將病變定位至特定神經或脊髓的特定層級。例如：
 
-- 移動肩關節的肌肉主要由脊髓 CS 和 C6 層級的脊神經支配。
+- 移動肩關節的肌肉主要由脊髓 C5 和 C6 層級的脊神經支配。
 - 移動肘關節的肌肉主要由脊髓 C6 和 C7 層級的脊神經支配。
 - 手部肌肉主要由脊髓 C8 和 T1 層級的脊神經支配。
 
@@ -883,9 +883,9 @@ CNS 外部的內臟運動神經元細胞體常聚集形成離散的團塊，稱�
 內臟運動和感覺纖維並非在所有層級都進入和離開 CNS（圖 1.42）：
 
 - 在顱部區域，內臟成分與十二對顱神經中的四對相關（**CN III、VII、IX 和 X**）。
-- 在脊髓，內臟成分主要與脊髓 **T1 至 T12** 和 **S2 至 S4** 層級相關。
+- 在脊髓，內臟成分主要與脊髓 **T1 至 L2** 和 **S2 至 S4** 層級相關。
 
-與脊髓 T1 至 T12 層級相關的內臟運動成分稱為**交感神經**。在顱部和骶部區域——交感區域兩側——的內臟運動成分稱為**副交感神經**：
+與脊髓 T1 至 L2 層級相關的內臟運動成分稱為**交感神經**。在顱部和骶部區域——交感區域兩側——的內臟運動成分稱為**副交感神經**：
 
 - **交感神經系統**支配外周區域和內臟的結構。
 - **副交感神經系統**更侷限於僅支配內臟。
@@ -893,17 +893,17 @@ CNS 外部的內臟運動神經元細胞體常聚集形成離散的團塊，稱�
 
 ## Sympathetic System（交感神經系統）
 
-**Sympathetic system（交感神經系統）** 是自主神經系統（autonomic division of the PNS）的組成部分，於 **thoracolumbar regions**（胸腰區）離開脊髓，與 **spinal nerves T1 至 T12** 的軀體成分同行（圖 1.43）。在椎骨兩側，各有一條 **paravertebral sympathetic trunk**（椎旁交感神經幹），從顱底延伸至脊椎下方，兩條神經幹在尾骨前方會合於 **ganglion impar**（奇神經節）。
+**Sympathetic system（交感神經系統）** 是自主神經系統（autonomic division of the PNS）的組成部分，於 **thoracolumbar regions**（胸腰區）離開脊髓，與 **spinal nerves T1 至 L2** 的軀體成分同行（圖 1.43）。在椎骨兩側，各有一條 **paravertebral sympathetic trunk**（椎旁交感神經幹），從顱底延伸至脊椎下方，兩條神經幹在尾骨前方會合於 **ganglion impar**（奇神經節）。
 
 每條神經幹附著於脊神經的 **anterior rami**（前支），成為交感神經分布至周邊及所有臟器的途徑。
 
 ### 交感神經纖維路徑
 
-**Visceral motor preganglionic fibers**（臟器運動節前纖維）從 T1–T12 的脊髓前根離開，進入脊神經、通過前支進入交感神經幹。
+**Visceral motor preganglionic fibers**（臟器運動節前纖維）從 T1–L2 的脊髓前根離開，進入脊神經、通過前支進入交感神經幹。
 
 沿著交感神經幹有一系列**節段性排列的神經節**（ganglia），由節後神經元細胞體聚集而成，節前神經元在此與節後神經元形成突觸。
 
-- **White ramus communicans**（白交通支）：連接 T1–T12 的前支與交感神經幹或神經節，攜帶**節前交感纖維**，因其含髓鞘纖維而呈白色。
+- **White ramus communicans**（白交通支）：連接 T1–L2 的前支與交感神經幹或神經節，攜帶**節前交感纖維**，因其含髓鞘纖維而呈白色。
 - **Gray ramus communicans**（灰交通支）：連接交感神經幹與前支，含**節後交感纖維**，因節後纖維無髓鞘而呈灰色，位於白交通支內側。
 
 ### 交感神經的四條分布路徑
@@ -922,12 +922,12 @@ CNS 外部的內臟運動神經元細胞體常聚集形成離散的團塊，稱�
 
 節前交感纖維可**上行或下行**至其他脊椎層級，在與該脊神經相關的神經節內形成突觸（圖 1.45）。節後纖維經灰交通支離開，沿脊神經的後支和前支分布。
 
-上下行的纖維與所有神經節共同構成 **paravertebral sympathetic trunk**，使源於脊髓 T1–T12 小範圍的臟器運動纖維得以分布至所有脊神經所支配的周邊區域。
+上下行的纖維與所有神經節共同構成 **paravertebral sympathetic trunk**，使源於脊髓 T1–L2 小範圍的臟器運動纖維得以分布至所有脊神經所支配的周邊區域。
 
 > **臨床重點**：**白交通支只出現在 T1–L2**，而**灰交通支與所有脊神經相連**。此結構解釋了為何來自胸髓的交感纖維能影響頭頸部（經上行至 superior cervical ganglion 換元）。
 
-- **T1–T5** 纖維主要向上走行至頭部
-- **T5–T12** 纖維主要向下走行至腹部和盆腔
+- **T1–T5**：主要往上或在同層支配頭頸、上肢和胸部
+- **T5–L2**：主要往下支配腹部、盆腔和下肢
 
 進入頭部的交感纖維均源於 **T1**，經交感神經幹上行至**頸部最高神經節（superior cervical ganglion）** 換元，節後纖維沿血管行進至目標組織。
 
@@ -946,8 +946,8 @@ CNS 外部的內臟運動神經元細胞體常聚集形成離散的團塊，稱�
 節前交感纖維可**穿過**交感神經幹及椎旁神經節（不換元），與其他層級的類似纖維共同形成 **splanchnic nerves**（內臟神經）（圖 1.47）：
 
 - **Greater splanchnic nerve**（大內臟神經）— T5–T9
-- **Lesser splanchnic nerve**（小內臟神經）— T10–T11
-- **Least splanchnic nerve**（最內臟神經）— T12
+- **Lesser splanchnic nerve**（小內臟神經）— T9–T10（或 T10–T11）
+- **Least splanchnic nerve**（最小內臟神經）— T12
 - **Lumbar splanchnic nerves**（腰內臟神經）
 - **Sacral splanchnic nerves**（骶內臟神經）
 
@@ -1073,139 +1073,7 @@ III、VII、IX 的副交感纖維與四個獨立神經節連接，這些神經�
 **Key anatomical relationships（重要解剖關係）**：
 
 - **Ganglion impar**（奇神經節）：交感神經幹在尾骨前方會合處
-- **White ramus communicans**：僅 T1–T12；含節前（有髓鞘）交感纖維
+- **White ramus communicans**：僅 T1–L2；含節前（有髓鞘）交感纖維
 - **Gray ramus communicans**：所有脊神經；含節後（無髓鞘）交感纖維
 - **Splanchnic nerves**：穿過交感神經幹但不換元的節前纖維，分布至腹盆腔臟器及腎上腺
 - **Pelvic splanchnic nerves**：S2–S4，副交感，支配盆腔臟器及勃起組織
-
-
----
-
-## Body Summary（身體概要）
-
-### Conceptual Overview（概念總覽）
-
-#### General Description（一般描述）
-
-背部由身體的後側面組成，為軀幹提供肌肉骨骼軸向支撐。Bony elements 主要由 **vertebrae（脊椎骨）** 組成，但 also include：
-
-- **ribs（肋骨）** 的近端結構
-- **pelvic bones（骨盆骨）** 的上側部分
-- **skull（顱骨）** 的後基底部
-
-這些結構共同構成背部的骨骼框架（圖 2.1）。
-
-> **臨床重點**：背部的骨骼與肌肉結構相互連接，將 vertebrae 與 ribs、pelvis 和 skull 彼此連接。背部包含 **spinal cord（脊髓）** 及 **spinal nerves（脊神經）** 的近端部分，負責向身體各部位傳送與接收資訊。
-
----
-
-#### Functions（功能）
-
-##### Support（支撐功能）
-
-背部的骨骼與肌肉結構支援身體重量，將力量經由 **pelvis（骨盆）** 傳遞至下肢，並支撐頭部。**Vertebral column（脊柱）** 位於身體後側中線。從側面觀察可見多個曲度（圖 2.2）：
-
-- **Primary curvature（原發性曲度）**：脊柱的前凸曲度（concave anteriorly），反映胚胎原始形狀，在成人胸椎與薦椎區域仍保留。
-- **Secondary curvature（次發性曲度）**：後凸曲度（concave posteriorly），形成於頸椎與腰椎區域，使重心落在垂直線上，讓身體重量能以最少肌肉能量消耗維持直立雙足姿態。
-
-> **臨床重點**：隨著背部承受的應力從頸椎往腰椎方向增加，**lower back problems（下背問題）** 是常見的臨床病症。
-
-##### Movement（運動功能）
-
-背部肌肉分為外在肌群與內在肌群：
-
-- **Extrinsic muscles（外在肌）**：移動上肢與肋骨。
-- **Intrinsic muscles（內在肌）**：維持姿勢並移動 vertebral column；這些運動包括：
- - **Flexion（前屈）**：向前彎曲
- - **Extension（後伸）**
- - **Lateral flexion（側屈）**
- - **Rotation（旋轉）**（圖 2.3）
-
-> **臨床重點**：雖然任意兩個 vertebrae之間的運動幅度有限，但沿脊柱累積起來的效果相當可觀。胸椎區域的活動度與後伸幅度受限，相對於腰椎部分更為明顯。前側肌肉收縮時可使 vertebral column 前屈。
-
----
-
-## Clinical Terms（臨床術語）
-
-### PT Case Studies（物理治療案例研究）
-
-以下為常見的背部臨床病症：
-
-| 英文術語 | 繁體中文 |
-|---|---|
-| **Low back instability** | 下背不穩定 |
-| **Stenosis** | 椎管狹窄 |
-| **Herniated nucleus pulposus** | 椎間盤髓核突出 |
-| **Atlanto-occipital dysfunction** | 寰枕關節功能障礙 |
-| **Atlanto-axial dysfunction** | 寰樞關節功能障礙 |
-| **Mid-cervical dysfunction** | 中頸椎功能障礙 |
-| **Cauda equina syndrome** | 馬尾症候群 |
-| **Cervical degenerative joint disease** | 頸椎退化性關節疾病 |
-| **Cervical radiculopathy** | 頸椎神經根病變 |
-
-### Medical Clinical Case Studies（醫學臨床案例研究）
-
-| 英文術語 | 繁體中文 |
-|---|---|
-| **Ankylosing spondylitis** | 僵直性脊椎炎 |
-| **Atlas fracture** | 寰椎骨折 |
-| **Cervical facet syndrome** | 頸椎小面關節症候群 |
-| **Lumbar puncture** | 腰椎穿刺 |
-| **Spinal cord infarction** | 脊髓梗塞 |
-
-> **臨床重點**：這些臨床病症涉及 spinal cord、vertebral column 及周圍神經結構的各種病理變化，需要詳細的解剖學知識以進行準確診斷與治療。
-
----
-
-## Spinal Cord Section — Table of Contents（脊髓章節 — 目錄）
-
-本章節（Chapter 2）涵蓋以下主題：
-
-### Vasculature（血管分布）
-### Meninges（腦膜）
-### Arrangement of Structures in the Vertebral Canal（椎管內結構排列）
-### Spinal Nerves（脊神經）
-### Surface Anatomy（表面解剖）
-- **Back surface anatomy（背部表面解剖）**
-- **Absence of lateral curvatures（橫向曲度的缺失）**
-- **Primary and secondary curvatures in the sagittal plane（矢狀面上的原發性與次發性曲度）**
-- **Useful nonvertebral skeletal landmarks（非脊椎骨骼標誌）**
-- **How to identify specific vertebral spinous processes（如何辨識特定脊椎棘突）**
-- **Visualizing the inferior ends of the spinal cord and subarachnoid space（脊髓與蜘蛛網膜下腔下端的視覺化）**
-- **Identifying major muscles（主要肌肉的辨識）**
-### Clinical Cases（臨床案例）
----
-
-## Key Anatomical Terms（重要解剖術語對照）
-
-| 英文 | 繁體中文 |
-|---|---|
-| **Vertebrae** | 脊椎骨 |
-| **Vertebral column** | 脊柱 |
-| **Spinal cord** | 脊髓 |
-| **Spinal nerves** | 脊神經 |
-| **Pelvis** | 骨盆 |
-| **Ribs** | 肋骨 |
-| **Skull** | 顱骨 |
-| **Extrinsic muscles** | 外在肌 |
-| **Intrinsic muscles** | 內在肌 |
-| **Flexion** | 前屈 |
-| **Extension** | 後伸 |
-| **Lateral flexion** | 側屈 |
-| **Rotation** | 旋轉 |
-| **Primary curvature** | 原發性曲度 |
-| **Secondary curvature** | 次發性曲度 |
-| **Meninges** | 腦膜 |
-| **Subarachnoid space** | 蜘蛛網膜下腔 |
-| **Spinous processes** | 棘突 |
-| **Cauda equina** | 馬尾神經 |
-| **Nucleus pulposus** | 髓核 |
-| **Atlanto-occipital joint** | 寰枕關節 |
-| **Atlanto-axial joint** | 寰樞關節 |
-| **Facet joint** | 小面關節 |
-| **Radiculopathy** | 神經根病變 |
-
----
-
-*Source: Gray's Anatomy, Chapter 2 — Back*
-
