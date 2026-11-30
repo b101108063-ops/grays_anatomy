@@ -918,544 +918,142 @@ L 形腭骨對口腔頂部有貢獻的部分是**水平板（horizontal plate）
 > 3. **舌下神經 [XII]** 損傷的臨床徵象：伸舌時舌尖偏向**患側**（因對側 genioglossus 功能正常，持續將舌尖拉向患側）。
 > 4. **面神經 [VII] 貝爾氏麻痹** 影響 **buccinator**，導致咀嚼時食物堆積、吹口哨困難，以及患側嘴角下垂。
 
-### Tongue, Salivary Glands, and Palate
+### 舌、腭、唾液腺、牙齒（重點筆記）
+
+#### 舌外在肌補充
+
+| 肌肉 | 走向 | 作用 | 神經 |
+|------|------|------|------|
+| **Styloglossus** | Styloid process → 穿過口咽三角 → 舌側面（和 hyoglossus 交織） | 舌往後上拉 | XII |
+| **Palatoglossus** | Palatine aponeurosis 下面 → 舌側面 | 舌根上提、軟腭下壓、腭舌弓往中線靠 → 關閉 oropharyngeal isthmus | **X**（舌肌中唯一不是 XII 支配的） |
+
+#### 硬腭與軟腭
+
+- **硬腭**：前 3/4 是 maxilla 的 palatine process，後 1/4 是 palatine bone 的 horizontal plate；上面是鼻腔底，下面是口腔頂
+- 黏膜地標：palatine rugae（橫向皺褶）、palatine raphe（正中線）、**incisive papilla**（門齒後方，下面是 incisive fossa → nasopalatine block 的注射點）
+- **軟腭**：像活門一樣，下壓時關閉口咽峽，上提時隔開鼻咽和口咽；由四條肌肉加上 musculus uvulae 組成
+
+#### 軟腭肌肉
+
+| 肌肉 | 起止 | 神經 | 作用 |
+|------|------|------|------|
+| **Tensor veli palatini** | Scaphoid fossa、耳咽管、sphenoid spine → 肌腱**繞過 pterygoid hamulus** 轉 90° → 展開成 **palatine aponeurosis** | **V3**（經 nerve to medial pterygoid） | 繃緊軟腭；吞嚥／打哈欠時**打開耳咽管** |
+| **Levator veli palatini** | 顳骨岩部（carotid canal 前方）＋耳咽管 → aponeurosis 上面 | X（pharyngeal plexus） | **唯一能把軟腭上提到中立位以上**的肌肉 → 隔開鼻咽 |
+| **Palatopharyngeus** | Aponeurosis → 咽壁（縱走肌） | X | 軟腭下壓、腭咽弓往中線靠、吞嚥時上提咽部 |
+| **Palatoglossus** | Aponeurosis 下面 → 舌 | X | 見上表 |
+| **Musculus uvulae** | Posterior nasal spine → uvula | X | 上提並縮短懸雍垂，加厚軟腭中央 |
+
+- 記憶點：腭的肌肉除了 **tensor veli palatini（V3）** 以外，全部由 **X** 支配
+- **Palatine tonsil** 位於 palatoglossal arch（前）和 palatopharyngeal arch（後）之間
+
+> **臨床重點**：請病人發「啊」→ 正常時軟腭在中線對稱上提；單側 **X** 受損時，uvula 偏向**健側**（偏離病側）。
+
+#### 腭的血管、神經
+
+- 動脈（都來自 ECA）：**greater palatine a.**（maxillary a.，硬腭主要血管，往前從 incisive canal 進入鼻中隔）、lesser palatine a.（軟腭）、facial a. 的 ascending palatine a.、ascending pharyngeal a. 的 palatine branch
+- 靜脈 → pterygoid plexus、扁桃腺周圍靜脈網 → pharyngeal plexus／facial v.；淋巴 → deep cervical nodes
+- 神經（感覺都來自 **V2**，在翼顎窩分出）：
+  - **Greater palatine n.**：硬腭與腭側牙齦（往前到第一小臼齒）
+  - **Lesser palatine n.**：軟腭
+  - **Nasopalatine n.**：經 incisive canal，支配門齒和犬齒的腭側
+  - 搭便車的纖維：VII 的副交感（腺體）和**軟腭味覺**、交感（血管，源自 T1）
+
+#### 舌的血管
+
+- **Lingual a.**（ECA，在舌骨大角附近起始）：先往上彎再往前，走在 **hyoglossus 深面**，接著在 hyoglossus 和 genioglossus 之間到舌尖；也供應 sublingual gland 和口底
+- 靜脈：dorsal lingual v.（伴隨動脈）；**deep lingual v.**（舌下面看得到），往後走在 hyoglossus **表面**，和 XII 伴行 → 匯入 IJV
+
+> **記憶點**：在 hyoglossus 表面由上到下是 **lingual n.、submandibular duct、XII**（和 deep lingual v.）；**lingual a. 在 hyoglossus 深面**。
+
+#### 舌的神經支配
+
+| 部位 | 一般感覺 | 味覺 |
+|------|---------|------|
+| 前 2/3 | **V3**（lingual n.） | **VII**（chorda tympani，搭 lingual n.） |
+| 後 1/3（含 vallate papillae） | **IX** | **IX** |
+| 會厭附近的舌根 | X | X |
+
+- 運動：所有舌肌由 **XII** 支配，只有 palatoglossus 是 X
+- 路徑重點：
+  - **IX**：出 jugular foramen → 沿 stylopharyngeus → 穿過口咽三角 → 從腭扁桃腺下方進入舌後部
+  - **Lingual n.**：顳下窩 → 經口咽三角進入口底；在**第三大臼齒內側**緊貼牙齦下方（手指摸得到）→ 從 **submandibular duct 下方繞過**（先在外側、再到內側）→ 往上進入舌頭
+  - **XII**：出 hypoglossal canal → 在 mandible angle 下方往前轉，跨過 ECA 和 lingual a. 的彎曲 → 走在 hyoglossus 表面；搭便車的 **C1** 纖維分出 ansa cervicalis 上根、thyrohyoid branch、geniohyoid branch
+
+> **臨床重點**
+> - **XII** 受損 → 伸舌時舌尖偏向**患側**
+> - 拔除下顎智齒時容易傷到 **lingual n.** → 同側舌前 2/3 麻木、味覺異常
+
+#### 舌的淋巴（腫瘤轉移路徑）
+
+| 部位 | 引流 |
+|------|------|
+| 舌尖 | **Submental nodes** → jugulo-omohyoid node |
+| 前 2/3 外側 | **Submandibular nodes** → deep cervical；也可以直接到 deep cervical |
+| 後 1/3 | 直接到 **jugulodigastric node** |
+
+- 最後全部匯入沿著 IJV 的 deep cervical chain；舌中線附近的淋巴可能**兩側引流**
+
+#### 大唾液腺
+
+| 腺體 | 位置 | 導管開口 | 副交感 |
+|------|------|---------|--------|
+| **Parotid**（最大） | 口腔外，SCM 和 ramus 之間，上達外耳道和顴弓；蓋在 masseter 和二腹肌後腹上 | **Stensen's duct**：橫過 masseter 表面 → 穿過 **buccinator** → 開口在**上第二大臼齒**對面 | **IX** → lesser petrosal n. → **otic ganglion** → auriculotemporal n.（V3） |
+| **Submandibular** | 鉤狀：淺部在 mylohyoid **下方**（submandibular fossa），深部繞過 mylohyoid 後緣進入口底 | **Wharton's duct** → 舌繫帶旁的 **sublingual caruncle** | **VII** → chorda tympani → lingual n. → **submandibular ganglion** |
+| **Sublingual**（最小） | 口底，submandibular duct 外側，形成 sublingual fold | 多條小導管開在 sublingual fold 上；有時有一條大導管和 Wharton's duct 共同開口 | 同 submandibular |
+
+- **Parotid 內的構造**（由淺到深）：**VII 顱外段**、retromandibular v.、**ECA**
+- 血液：parotid 由 ECA 的分支供應，靜脈 → EJV；submandibular、sublingual 由 facial 和 lingual a. 供應
+- 淋巴：parotid → 腺體上／內的 parotid nodes → cervical nodes；submandibular、sublingual → submandibular nodes → jugulo-omohyoid node
+
+> **記憶點（腺體副交感的分界）**：**口裂以上**的腺體（淚腺、鼻腺、腭腺）走 **greater petrosal n.** → pterygopalatine ganglion；**口裂以下**的腺體（submandibular、sublingual、舌腺、下唇腺）走 **chorda tympani** → submandibular ganglion；**parotid** 例外，走 **IX** → otic ganglion。
+
+> **臨床重點**
+> - Parotid 腫瘤手術要保護 **VII**；腮腺惡性腫瘤可能出現顏面神經麻痺
+> - 唾液腺結石最常發生在 **submandibular duct**（Wharton's duct 長、往上走、分泌物較黏稠）
+> - Sjögren syndrome 同時影響淚腺與唾液腺 → 乾眼＋口乾
+
+#### 口裂、嘴唇與口咽峽
+
+- **嘴唇**：外層是皮膚，內層是口腔黏膜；交界處皮膚很薄、血管表淺 → **vermilion border**；上唇的 **philtrum** 由 medial nasal processes 融合形成（唇裂的胚胎學基礎）
+- 內含 **orbicularis oris**（括約肌）、labial glands（開口在口腔前庭）；唇繫帶把嘴唇連到牙齦
+- 調整口裂形狀的表情肌：buccinator、levator labii superioris、zygomaticus major / minor、levator / depressor anguli oris、depressor labii inferioris、platysma
+- **Oropharyngeal isthmus**（口腔 → 口咽的開口）：
+  - 邊界：兩側 palatoglossal arches、上方軟腭、下方舌的 sulcus terminalis
+  - 關閉方式：舌根上提＋軟腭下壓＋腭舌弓／腭咽弓往中線靠 → 可以把食物含在口中同時呼吸
+
+#### 牙齒
+
+- 恆牙 **32 顆**；每一側上下顎各有：2 門齒（切）、1 犬齒（最長，抓）、2 小臼齒（兩個牙尖，磨）、3 大臼齒（三根、3–5 個牙尖，磨）
+- 乳牙 **20 顆**（每一側：2 門齒、1 犬齒、2 臼齒），6 個月到 2 歲長出；約 6 歲開始換成恆牙，恆臼齒長在乳臼齒後方
+- 拔牙後齒槽骨會被吸收
+
+#### 牙齒與牙齦的血管
+
+| 對象 | 動脈 |
+|------|------|
+| 所有下排牙齒 | **Inferior alveolar a.**（maxillary a. 第一段）→ mandibular canal → 在第一小臼齒附近分成 incisive branch 和 **mental branch**（出 mental foramen 到下巴） |
+| 上排臼齒、小臼齒 | **Posterior superior alveolar a.** |
+| 上排門齒、犬齒 | **Anterior superior alveolar a.**（infra-orbital a. 在管內分出） |
+| 下排頰側牙齦 | Inferior alveolar a. |
+| 下排舌側牙齦 | Lingual a. |
+| 上排頰側牙齦 | Anterior / posterior superior alveolar a. |
+| 腭側牙齦 | Nasopalatine a.（門齒、犬齒）、greater palatine a.（小臼齒、大臼齒） |
+
+- 靜脈：主要匯入 **pterygoid plexus** → maxillary v. → retromandibular v. → 頸靜脈系統；前牙也可以經 mental foramen 到 facial v.
+- 淋巴：submandibular、submental、deep cervical nodes
+
+> **臨床重點**：pterygoid plexus 經顱底的 emissary veins 和 **cavernous sinus** 相通 → 牙源性感染可能經由這條路徑擴散到顱內（cavernous sinus thrombosis）。
+
+#### 牙齒與牙齦的神經（全部是 V 的分支）
+
+- **下排**：**Inferior alveolar n.**（V3）經 mandibular foramen 進入 mandibular canal → 直接分支支配後牙 → 在第一小臼齒附近分成：
+  - **Incisive branch**：第一小臼齒、犬齒、門齒和它們的頰側牙齦
+  - **Mental n.**：出 **mental foramen**，支配下巴和下唇皮膚
+- **上排**：anterior、middle、posterior superior alveolar nn.（V2），共同組成 superior dental plexus（詳見下一節和 10 翼顎窩頁）
+
+> **臨床重點**：**Inferior alveolar nerve block** 可以麻醉同側全部下排牙齒、下唇和下巴（因為 mental n. 是它的終末支）；舌側牙齦則要另外阻斷 lingual n.，lingual n. 通常也會一起被麻醉到。
 
 ---
-
-### Styloglossus Muscle
-
-The **styloglossus muscles** originate from the anterior surface of the **styloid processes** of the temporal bones. From here, each muscle passes inferiorly and medially through the gap (oropharyngeal triangle) between the **middle constrictor**, **superior constrictor**, and **mylohyoid** muscles to enter the lateral surface of the tongue where they blend with the superior margin of the **hyoglossus** and with the intrinsic muscles.
-
-**Styloglossus muscle** retracts the tongue and pulls the back of the tongue superiorly. They are innervated by the **hypoglossal nerves [XII]**.
-
-> **臨床重點**：Styloglossus 肌肉的收縮功能對於舌頭的後退及上提至關重要，常見於吞嚥及言語功能中。
-
----
-
-### Palatoglossus
-
-The **palatoglossus muscles** are muscles of the soft palate and the tongue. Each originates from the undersurface of the **palatine aponeurosis** and passes anteroinferiorly to the lateral side of the tongue.
-
-The palatoglossus muscles:
-- elevate the back of the tongue,
-- move the palatoglossal arches of mucosa toward the midline, and
-- depress the soft palate.
-
-These movements facilitate closing of the **oropharyngeal isthmus** and as a result separate the oral cavity from the oropharynx.
-
-> **臨床重點**：Unlike other muscles of the tongue, the palatoglossus is innervated by the **vagus nerves [X]**，而非 hypoglossal nerve [XII]，此為臨床上鑑別神經支配的重要參考。
-
----
-
-### Hard Palate
-
-The hard palate separates the oral cavity from the nasal cavities. It consists of a bony plate covered above and below by mucosa:
-- **Above**: covered by respiratory mucosa and forms the floor of the nasal cavities.
-- **Below**: covered by a tightly bound layer of oral mucosa and forms much of the roof of the oral cavity.
-
-The **palatine processes of the maxillae** form the anterior three-quarters of the hard palate. The **horizontal plates of the palatine bones** form the posterior one-quarter.
-
-The mucosa of the hard palate possesses numerous transverse **palatine rugae** and a median longitudinal **palatine raphe**, which ends anteriorly in a small oval elevation (**incisive papilla**).
-
-> **臨床重點**：Incisive papilla overlies the incisive fossa formed between the horizontal plates of the maxillae immediately behind the incisor teeth，常作為口腔檢查的重要參考標誌。
-
----
-
-### Soft Palate
-
-The soft palate continues posteriorly from the hard palate and acts as a valve that can be:
-- **depressed** to help close the oropharyngeal isthmus, and
-- **elevated** to separate the nasopharynx from the oropharynx.
-
-The soft palate is formed and moved by four muscles and is covered by mucosa that is continuous with the mucosa lining the pharynx and oral and nasal cavities.
-
-The small tear-shaped muscular projection that hangs from the posterior free margin of the soft palate is the **uvula**.
-
----
-
-### Vessels
-
-#### Arteries
-
-The major artery of the tongue is the **lingual artery**.
-
-On each side, the lingual artery originates from the **external carotid artery** in the neck adjacent to the tip of the greater horn of the **hyoid bone**. It forms an upward bend and then loops downward and forward to pass deep to the **hyoglossus muscle**, and accompanies the muscle through the aperture (oropharyngeal triangle) formed by the margins of the **mylohyoid**, **superior constrictor**, and **middle constrictor** muscles, and enters the floor of the oral cavity.
-
-The lingual artery then travels forward in the plane between the **hyoglossus** and **genioglossus** muscles to the apex of the tongue.
-
-In addition to the tongue, the lingual artery supplies the **sublingual gland**, gingiva, and oral mucosa in the floor of the oral cavity.
-
-#### Veins
-
-The tongue is drained by **dorsal lingual** and **deep lingual veins**.
-
-The deep lingual veins are visible through the mucosa on the undersurface of the tongue. They accompany the lingual arteries in anterior parts of the tongue, but become separated from the arteries posteriorly by the **hyoglossus muscles**. On each side, the deep lingual vein travels with the **hypoglossal nerve [XII]** on the external surface of the **hyoglossus muscle** and passes out of the floor of the oral cavity through the aperture formed by the margins of the **mylohyoid**, **superior constrictor**, and **middle constrictor** muscles. It joins the **internal jugular vein** in the neck.
-
-The dorsal lingual vein follows the lingual artery between the **hyoglossus** and **genioglossus** muscles and drains into the **internal jugular vein** in the neck.
-
----
-
-### Innervation
-
-Innervation of the tongue is complex and involves a number of nerves.
-
-#### Sensory Innervation
-
-| Region | Type | Nerve |
-|--------|------|-------|
-| **Anterior two-thirds (oral)** | General sensation | **Mandibular nerve [V₃]** via lingual nerve |
-| **Anterior two-thirds (oral)** | Special sensation (taste) | **Facial nerve [VII]** via chorda tympani |
-| **Posterior one-third (pharyngeal)** | General and special (taste) sensation | **Glossopharyngeal nerve [IX]** |
-
-#### Motor Innervation
-
-| Muscle | Nerve |
-|--------|-------|
-| **Intrinsic muscles** | **Hypoglossal nerve [XII]** |
-| **Genioglossus** | **Hypoglossal nerve [XII]** |
-| **Hyoglossus** | **Hypoglossal nerve [XII]** |
-| **Styloglossus** | **Hypoglossal nerve [XII]** |
-| **Palatoglossus** | **Vagus nerve [X]** |
-
----
-
-### Glossopharyngeal Nerve [IX]
-
-Taste (SA) and general sensation from the pharyngeal part of the tongue are carried by the **glossopharyngeal nerve [IX]**.
-
-The glossopharyngeal nerve [IX] leaves the skull through the **jugular foramen** and descends along the posterior surface of the **stylopharyngeus muscle**. It passes around the lateral surface of the stylopharyngeus and then slips through the posterior aspect of the gap (oropharyngeal triangle) between the **superior constrictor**, **middle constrictor**, and **mylohyoid** muscles. The nerve then passes forward on the oropharyngeal wall just below the inferior pole of the palatine tonsil and enters the pharyngeal part of the tongue deep to the **styloglossus** and **hyoglossus** muscles.
-
-In addition to taste and general sensation on the posterior one-third of the tongue, branches creep anterior to the terminal sulcus of the tongue to carry taste (SA) and general sensation from the **vallate papillae**.
-
----
-
-### Lingual Nerve
-
-General sensory innervation from the anterior two-thirds or oral part of the tongue is carried by the **lingual nerve**, which is a major branch of the **mandibular nerve [V₃]**.
-
-It originates in the infratemporal fossa and passes anteriorly into the floor of the oral cavity by passing through the gap (oropharyngeal triangle) between the **mylohyoid**, **superior constrictor**, and **middle constrictor** muscles.
-
-As it travels through the gap, it passes immediately inferior to the attachment of the superior constrictor to the mandible and continues forward on the medial surface of the mandible adjacent to the last molar tooth and deep to the gingiva. In this position, the nerve can be palpated against the bone by placing a finger into the oral cavity.
-
-The lingual nerve then continues anteromedially across the floor of the oral cavity, loops under the **submandibular duct**, and ascends into the tongue on the external and superior surface of the **hyoglossus muscle**.
-
-> **臨床重點**：In addition to general sensation from the oral part of the tongue, the lingual nerve also carries general sensation from the mucosa on the floor of the oral cavity and gingiva associated with the lower teeth。臨床上，lingual nerve 位於下頜第三大臼齒附近，牙科手術時需特別注意保護。
-
----
-
-### Facial Nerve [VII]
-
-Taste (SA) from the oral part of the tongue is carried into the central nervous system by the **facial nerve [VII]**.
-
-Special sensory (SA) fibers of the facial nerve [VII] leave the tongue and oral cavity as part of the lingual nerve. The fibers then enter the **chorda tympani nerve**, which is a branch of the facial nerve [VII] that joins the lingual nerve in the infratemporal fossa.
-
----
-
-### Hypoglossal Nerve [XII]
-
-All muscles of the tongue are innervated by the **hypoglossal nerve [XII]** except for the palatoglossus muscle, which is innervated by the **vagus nerve [X]**.
-
-The hypoglossal nerve [XII] leaves the skull through the **hypoglossal canal** and descends almost vertically in the neck to a level just below the angle of the mandible. Here it angles sharply forward around the sternocleidomastoid branch of the occipital artery, crosses the external carotid artery, and continues forward, crossing the loop of the lingual artery, to reach the external surface of the lower one-third of the **hyoglossus muscle**.
-
-The hypoglossal nerve [XII] follows the hyoglossus muscle through the gap (oropharyngeal triangle) between the **superior constrictor**, **middle constrictor**, and **mylohyoid** muscles to reach the tongue.
-
-In the upper neck, a branch from the anterior ramus of **C1** joins the hypoglossal nerve [XII]. Most of these C1 fibers leave the hypoglossal nerve [XII] as the **superior root of the ansa cervicalis**. Near the posterior border of the **hyoglossus muscle**, the remaining fibers leave the hypoglossal nerve [XII] and form two nerves:
-- the **thyrohyoid branch**, which remains in the neck to innervate the thyrohyoid muscle, and
-- the **branch to the geniohyoid**, which passes into the floor of the oral cavity to innervate the **geniohyoid**.
-
----
-
-### Lymphatics
-
-All lymphatic vessels from the tongue ultimately drain into the **deep cervical chain of nodes** along the internal jugular vein:
-
-- The **pharyngeal part** of the tongue drains through the pharyngeal wall directly into mainly the **jugulodigastric node** of the deep cervical chain.
-- The **oral part** of the tongue drains both directly into the deep cervical nodes, and indirectly into these nodes by passing first through the **mylohyoid muscle** and into **submental** and **submandibular nodes**.
-
-The submental nodes are inferior to the **mylohyoid muscles** and between the digastric muscles, while the submandibular nodes are below the floor of the oral cavity along the inner aspect of the inferior margins of the mandible.
-
-The **tip of the tongue** drains through the mylohyoid muscle into the submental nodes and then into mainly the **jugulo-omohyoid node** of the deep cervical chain.
-
----
-
-### Salivary Glands
-
-Salivary glands are glands that open or secrete into the oral cavity. Most are small glands in the submucosa or mucosa of the oral epithelium lining the tongue, palate, cheeks, and lips. In addition to these small glands are much larger glands, which include the paired **parotid**, **submandibular**, and **sublingual glands**.
-
----
-
-### Parotid Gland
-
-The **parotid gland** on each side is entirely outside the boundaries of the oral cavity in a shallow triangular-shaped trench formed by:
-- the **sternocleidomastoid muscle** behind,
-- the **ramus of the mandible** in front, and
-- superiorly, the base of the trench is formed by the **external acoustic meatus** and the posterior aspect of the **zygomatic arch**.
-
-The gland normally extends anteriorly over the **masseter muscle**, and inferiorly over the posterior belly of the **digastric muscle**.
-
-The **parotid duct** passes anteriorly across the external surface of the masseter muscle and then turns medially to penetrate the **buccinator muscle** of the cheek and open into the oral cavity adjacent to the crown of the second upper molar tooth.
-
-> **臨床重點**：The parotid gland encloses the **external carotid artery**, the **retromandibular vein**, and the origin of the extracranial part of the **facial nerve [VII]**，臨床上對於腮腺腫瘤手術時需特別注意保護這些重要結構。
-
----
-
-### Submandibular Glands
-
-The elongate **submandibular glands** are smaller than the parotid glands but larger than the sublingual glands. Each is hook shaped:
-- The larger arm of the hook is directed forward in the horizontal plane below the **mylohyoid muscle** and is therefore outside the boundaries of the oral cavity—this larger superficial part of the gland is directly against a shallow impression on the medial side of the mandible (submandibular fossa) inferior to the mylohyoid line.
-- The smaller arm of the hook (or deep part) of the gland loops around the posterior margin of the **mylohyoid muscle** to enter and lie within the floor of the oral cavity where it is lateral to the root of the tongue on the lateral surface of the **hyoglossus muscle**.
-
-The **submandibular duct** emerges from the medial side of the deep part of the gland in the oral cavity and passes forward to open on the summit of a small **sublingual caruncle** (papilla) beside the base of the frenulum of the tongue.
-
-> **臨床重點**：The lingual nerve loops under the submandibular duct, crossing first the lateral side and then the medial side of the duct, as the nerve descends anteromedially through the floor of the oral cavity and then ascends into the tongue。此解剖關係在口腔底手術中極為重要。
-
----
-
-### Sublingual Glands
-
-The **sublingual glands** are the smallest of the three major paired salivary glands. Each is almond shaped and is immediately lateral to the submandibular duct and associated lingual nerve in the floor of the oral cavity.
-
-Each sublingual gland lies directly against the medial surface of the mandible where it forms a shallow groove (**sublingual fossa**) superior to the anterior one-third of the mylohyoid line.
-
-The superior margin of the sublingual gland raises an elongate fold of mucosa (**sublingual fold**), which extends from the posterolateral aspect of the floor of the oral cavity to the sublingual papilla beside the base of the frenulum of the tongue at the midline anteriorly.
-
-The sublingual gland drains into the oral cavity via numerous small ducts (**minor sublingual ducts**), which open onto the crest of the sublingual fold. Occasionally, the more anterior part of the gland is drained by a duct (**major sublingual duct**) that opens together with the submandibular duct on the **sublingual caruncle**.
-
----
-
-### Vessels of Salivary Glands
-
-Vessels that supply the parotid gland originate from the **external carotid artery** and from its branches that are adjacent to the gland. The **submandibular** and **sublingual glands** are supplied by branches of the **facial** and **lingual arteries**.
-
-**Veins** from the parotid gland drain into the **external jugular vein**, and those from the submandibular and sublingual glands drain into **lingual** and **facial veins**.
-
-**Lymphatic vessels** from the parotid gland drain into nodes that are on or in the gland. These parotid nodes then drain into superficial and deep cervical nodes. Lymphatics from the submandibular and sublingual glands drain mainly into **submandibular nodes** and then into deep cervical nodes, particularly the **jugulo-omohyoid node**.
-
----
-
-### Innervation of Salivary Glands
-
-#### Parasympathetic Innervation
-
-Parasympathetic innervation to all salivary glands in the oral cavity is by branches of the **facial nerve [VII]**, which join branches of the **maxillary [V₂]** and **mandibular [V₃]** nerves to reach their target destinations.
-
-The parotid gland, which is entirely outside the oral cavity, receives its parasympathetic innervation from fibers that initially traveled in the **glossopharyngeal nerve [IX]**, which eventually joins a branch of the **mandibular nerve [V₃]** in the infratemporal fossa.
-
-> **臨床重點**：All glands **above** the level of the oral fissure, as well as all mucus glands in the nose and the lacrimal gland in the orbit, are innervated by parasympathetic fibers carried in the **greater petrosal branch** of the facial nerve [VII]。
-
-#### Greater Petrosal Nerve
-
-Preganglionic parasympathetic fibers carried in this nerve enter the **pterygopalatine fossa** and synapse with postganglionic parasympathetic fibers in the **pterygopalatine ganglion** formed around branches of the **maxillary nerve [V₂]**. Postganglionic parasympathetic fibers join general sensory branches of the maxillary nerve, such as the palatine nerves, destined for the roof of the oral cavity, to reach their target glands.
-
-#### Chorda Tympani
-
-All glands **below** the level of the oral fissure, which include those small glands in the floor of the oral cavity, in the lower lip, and in the tongue, and the larger **submandibular** and **sublingual glands**, are innervated by parasympathetic fibers carried in the **chorda tympani branch** of the facial nerve [VII].
-
-The chorda tympani joins the lingual branch of the **mandibular nerve [V₃]** in the infratemporal fossa and passes with it into the oral cavity. On the external surface of the **hyoglossus muscle**, preganglionic parasympathetic fibers leave the inferior aspect of the lingual nerve to synapse with postganglionic parasympathetic fibers in the **submandibular ganglion**, which appears to hang off the lingual nerve.
-
-Postganglionic parasympathetic fibers leave the ganglion and pass directly to the **submandibular** and **sublingual glands** while others hop back onto the lingual nerve and travel with branches of the lingual nerve to target glands.
-
-> **臨床重點**：臨床上，Sjögren 症候群等自體免疫疾病常影響淚腺及唾液腺的分泌功能，了解其神經支配有助於理解疾病表現。
-
----
-
-### Muscles of the Soft Palate
-
-| Muscle | Origin | Insertion | Innervation | Function |
-|--------|--------|-----------|-------------|----------|
-| **Tensor veli palatini** | Scaphoid fossa of sphenoid bone; fibrous part of pharyngotympanic tube; spine of sphenoid | Palatine aponeurosis | Mandibular nerve [V₃] via the branch to medial pterygoid muscle | Tenses the soft palate; opens the pharyngotympanic tube |
-| **Levator veli palatini** | Petrous part of temporal bone anterior to opening for carotid canal | Superior surface of palatine aponeurosis | Vagus nerve [X] via pharyngeal branch to pharyngeal plexus | Only muscle to elevate the soft palate above the neutral position |
-| **Palatopharyngeus** | Superior surface of palatine aponeurosis | Pharyngeal wall | Vagus nerve [X] via pharyngeal branch to pharyngeal plexus | Depresses soft palate |
-| **Palatoglossus** | Undersurface of palatine aponeurosis | Lateral side of tongue | Vagus nerve [X] | Elevates back of tongue; moves palatoglossal arches toward midline; depresses soft palate |
-| **Musculus uvulae** | — | — | — | — |
-
-> **臨床重點**：All muscles of the palate are innervated by the vagus nerve [X]，except for the **tensor veli palatini**, which is innervated by the **mandibular nerve [V₃]** (via the nerve to the medial pterygoid)。
-
----
-
-### Tensor Veli Palatini and Palatine Aponeurosis
-
-The tensor veli palatini muscle is composed of two parts—a vertical muscular part and a more horizontal fibrous part, which forms the **palatine aponeurosis**.
-
-The vertical part of the tensor veli palatini is thin and triangular in shape with its base attached to the skull and its apex pointed inferiorly. The base is attached along an oblique line that begins medially at the **scaphoid fossa** near the root of the **pterygoid process of the sphenoid bone** and continues laterally along the membranous part of the **pharyngotympanic tube** to the **spine of the sphenoid bone**.
-
-The tensor veli palatini descends vertically along the lateral surface of the medial plate of the **pterygoid process** and pharyngeal wall to the **pterygoid hamulus** where the fibers converge to form a small tendon.
-
-The tendon loops 90° medially around the pterygoid hamulus, penetrating the origin of the **buccinator muscle** as it does, and expands like a fan to form the fibrous horizontal part of the muscle. This fibrous part is continuous across the midline with its partner on the other side to form the **palatine aponeurosis**.
-
-The palatine aponeurosis is attached anteriorly to the margin of the hard palate, but is unattached posteriorly where it ends in a free margin.
-
-
-### Soft Palate Muscles, Palate Vessels & Nerves, Oral Cavity
-
----
-
-### Soft Palate Muscles
-
-#### Tensor Veli Palatini
-
-The **tensor veli palatini** is the major structural element of the **soft palate** to which the other muscles of the palate attach.
-
-The tensor veli palatini:
-
-- **tenses (makes firm) the soft palate** so that the other muscles attached to the palate can work more effectively, and
-- **opens the pharyngotympanic tube** when the palate moves during yawning and swallowing as a result of its attachment superiorly to the membranous part of the pharyngotympanic tube.
-
-> **臨床重點**：The tensor veli palatini is innervated by the **nerve to the medial pterygoid** from the **mandibular nerve [V₃]**.
-
----
-
-#### Levator Veli Palatini
-
-The **levator veli palatini** muscle originates from the base of the skull and descends to the upper surface of the **palatine aponeurosis**. On the skull, it originates from a roughened area on the **petrous part of the temporal bone** immediately anterior to the opening of the **carotid canal**. Some fibers also originate from adjacent parts of the **pharyngotympanic tube**.
-
-The levator veli palatini passes anteroinferiorly through fascia of the pharyngeal wall, passes medial to the **pharyngotympanic tube**, and inserts onto the **palatine aponeurosis**. Its fibers interlace at the midline with those of the levator veli palatini on the other side.
-
-Unlike the tensor veli palatini muscles, the levator veli palatini muscles do not pass around the **pterygoid hamulus**, but course directly from the base of the skull to the upper surface of the **palatine aponeurosis**. Therefore, they are the only muscles that can elevate the palate above the neutral position and close the **pharyngeal isthmus** between the **nasopharynx** and **oropharynx**.
-
-> **臨床重點**：The levator veli palatini is innervated by the **vagus nerve [X]** through the **pharyngeal branch to the pharyngeal plexus**. Clinically, the levator veli palatini can be tested by asking a patient to say "ah." If the muscle on each side is functioning normally, the palate elevates evenly in the midline. If one side is not functioning, the palate deviates away from the abnormal side.
-
----
-
-#### Palatopharyngeus
-
-The **palatopharyngeus** muscle originates from the superior surface of the **palatine aponeurosis** and passes posterolaterally over its margin to descend and become one of the **longitudinal muscles of the pharyngeal wall**. It is attached to the palatine aponeurosis by two flat lamellae separated by the **levator veli palatini** muscle. The more anterior and lateral of these two lamellae is attached to the posterior margin of the **hard palate** as well as to the **palatine aponeurosis**.
-
-The two palatopharyngeus muscles, one on each side, underlie the **palatopharyngeal arches** on the oropharyngeal wall. The palatopharyngeal arches lie posterior and medial to the **palatoglossal arches** when viewed anteriorly through the oral cavity.
-
-On each side, the **palatine tonsil** is between the palatopharyngeal and palatoglossal arches on the lateral oropharyngeal wall.
-
-The palatopharyngeus muscles:
-
-- **depress the palate** and move the palatopharyngeal arches toward the midline like curtains—both these actions help close the **oropharyngeal isthmus**; and
-- **elevate the pharynx** during swallowing.
-
-> **臨床重點**：The palatopharyngeus is innervated by the **vagus nerve [X]** through the **pharyngeal branch to the pharyngeal plexus**.
-
----
-
-#### Palatoglossus
-
-The **palatoglossus** muscle attaches to the inferior (oral) surface of the **palatine aponeurosis** and passes inferiorly and anteriorly into the lateral surface of the **tongue**.
-
-The palatoglossus muscle underlies a fold of mucosa that arches from the soft palate to the tongue. These **palatoglossal arches**, one on each side, are lateral and anterior to the palatopharyngeal arches and define the lateral margins of the **oropharyngeal isthmus**.
-
-> **臨床重點**：The **palatine tonsil** is between the palatoglossal and palatopharyngeal arches on the lateral oropharyngeal wall.
-
-The palatoglossus muscles:
-
-- **depress the palate**,
-- move the **palatoglossal arches** toward the midline like curtains, and
-- **elevate the back of the tongue**.
-
-These actions help close the **oropharyngeal isthmus**.
-
-> **臨床重點**：The palatoglossus is innervated by the **vagus nerve [X]** through the **pharyngeal branch to the pharyngeal plexus**.
-
----
-
-#### Musculus Uvulae
-
-The **musculus uvulae** originates from the **posterior nasal spine** on the posterior margin of the **hard palate** and passes directly posteriorly over the dorsal aspect of the **palatine aponeurosis** to insert into connective tissue underlying the mucosa of the **uvula**. It passes between the two lamellae of the **palatopharyngeus** superior to the attachment of the **levator veli palatini**. Along the midline, the musculus uvulae blends with its partner on the other side.
-
-The musculus uvulae:
-
-- **elevates and retracts the uvula**, and
-- **thickens the central part of the soft palate**, helping the **levator veli palatini** muscles close the **pharyngeal isthmus** between the **nasopharynx** and **oropharynx**.
-
-> **臨床重點**：The musculus uvulae is innervated by the **vagus nerve [X]** through the **pharyngeal branch to the pharyngeal plexus**.
-
----
-
-### Arteries of the Palate
-
-Arteries of the palate include:
-
-- **Greater palatine branch** of the **maxillary artery**
-- **Ascending palatine branch** of the **facial artery**
-- **Palatine branch** of the **ascending pharyngeal artery**
-
-The maxillary, facial, and ascending pharyngeal arteries are all branches that arise in the neck from the **external carotid artery**.
-
-#### Ascending Palatine Artery
-
-The ascending palatine artery of the **facial artery** ascends along the external surface of the pharynx. The palatine branch loops medially over the top of the **superior constrictor** muscle of the pharynx to penetrate the pharyngeal fascia with the **levator veli palatini** muscle and follow the levator veli palatini to the soft palate.
-
-The palatine branch of the **ascending pharyngeal artery** follows the same course as the palatine branch of the ascending palatine artery from the facial artery and may replace the vessel.
-
-#### Greater Palatine Artery
-
-The **greater palatine artery** originates from the **maxillary artery** in the **pterygopalatine fossa**. It descends into the **palatine canal** where it gives origin to a small **lesser palatine branch**, and then continues through the **greater palatine foramen** onto the inferior surface of the **hard palate**.
-
-The greater palatine artery passes forward on the hard palate and then leaves the palate superiorly through the **incisive canal** to enter the medial wall of the nasal cavity where it terminates. The greater palatine artery is the **major artery of the hard palate**. It also supplies **palatal gingiva**.
-
-The **lesser palatine branch** passes through the **lesser palatine foramen** just posterior to the greater palatine foramen, and contributes to the **vascular supply of the soft palate**.
-
----
-
-### Veins of the Palate
-
-Veins from the palate generally follow the arteries and ultimately drain into the **pterygoid plexus of veins** in the **infratemporal fossa**, or into a network of veins associated with the **palatine tonsil**, which drain into the **pharyngeal plexus of veins** or directly into the **facial vein**.
-
----
-
-### Lymphatics of the Palate
-
-Lymphatic vessels from the palate drain into **deep cervical nodes**.
-
----
-
-### Innervation of the Palate
-
-The palate is supplied by the:
-
-- **Greater palatine nerve**
-- **Lesser palatine nerve**
-- **Nasopalatine nerve**
-
-General sensory fibers carried in all these nerves originate in the **pterygopalatine fossa** from the **maxillary nerve [V₂]**.
-
-Parasympathetic (to glands) and **SA (taste on soft palate)** fibers from a branch of the **facial nerve [VII]** join the nerves in the pterygopalatine fossa, as do the sympathetics (mainly to blood vessels) ultimately derived from the **T₁ spinal cord level**.
-
-#### Greater and Lesser Palatine Nerves
-
-The greater and lesser palatine nerves descend through the **pterygopalatine fossa** and **palatine canal** to reach the palate:
-
-- The **greater palatine nerve** travels through the **greater palatine foramen** and turns anteriorly to supply the **hard palate** and **gingiva** as far as the first premolar.
-- The **lesser palatine nerve** passes posteromedially to supply the **soft palate**.
-
-#### Nasopalatine Nerve
-
-The **nasopalatine nerve** also originates in the **pterygopalatine fossa**, but passes medially into the nasal cavity. It continues medially over the roof of the nasal cavity to reach the medial wall, then anteriorly and obliquely down the wall to reach the **incisive canal** in the anterior floor, and descends through the incisive canal and fossa to reach the inferior surface of the **hard palate**.
-
-The nasopalatine nerve supplies **gingiva** and mucosa adjacent to the **incisors** and **canine**.
-
----
-
-### Oral Fissure and Lips
-
-The **oral fissure** is the slit-like opening between the lips that connects the **oral vestibule** to the outside. It can be opened and closed, and altered in shape by the movements of the **muscles of facial expression** associated with the lips and surrounding regions, and by movements of the **lower jaw (mandible)**.
-
-The lips are entirely composed of soft tissues. They are lined internally by **oral mucosa** and covered externally by **skin**. Externally, there is an area of transition from the thicker skin that covers the face to the thinner skin that overlies the margins of the lips and continues as oral mucosa onto the deep surfaces of the lips. Blood vessels are closer to the surface in areas where the skin is thin and as a consequence there is a **vermilion border** that covers the margins of the lips.
-
-The **upper lip** has a shallow vertical groove on its external surface (the **philtrum**) sandwiched between two elevated ridges of skin. The philtrum and ridges are formed embryologically by fusion of the **medial nasal processes**.
-
-On the inner surface of both lips, a fold of mucosa (the **median labial frenulum**) connects the lip to the adjacent gum.
-
-The lips enclose the **orbicularis oris muscle**, neurovascular tissues, and **labial glands**. The small pea-shaped labial glands are between the muscle tissue and the oral mucosa and open into the **oral vestibule**.
-
-A number of muscles of facial expression control the shape and size of the oral fissure. The most important of these is the **orbicularis oris muscle**, which encircles the orifice and acts as a **sphincter**. A number of other muscles of facial expression blend into the orbicularis oris or other tissues of the lips and open or adjust the contours of the oral fissure. These include the **buccinator**, **levator labii superioris**, **zygomaticus major and minor**, **levator anguli oris**, **depressor labii inferioris**, **depressor anguli oris**, and **platysma**.
-
----
-
-### Oropharyngeal Isthmus
-
-The **oropharyngeal isthmus** is the opening between the **oral cavity** and the **oropharynx**. It is formed:
-
-- **laterally** by the **palatoglossal arches**;
-- **superiorly** by the **soft palate**; and
-- **inferiorly** by the **sulcus terminalis of the tongue** that divides the oral surface of the tongue (anterior two-thirds) from the pharyngeal surface (posterior one-third).
-
-The oropharyngeal isthmus can be closed by:
-
-- elevation of the posterior aspect of the **tongue**,
-- depression of the **palate**, and
-- medial movement of the **palatoglossal arches** toward the midline.
-
-Medial movement of the **palatopharyngeal arches** medial and posterior to the palatoglossal arches is also involved in closing the oropharyngeal isthmus. By closing the oropharyngeal isthmus, food or liquid can be held in the oral cavity while breathing.
-
----
-
-### Teeth and Gingivae
-
-The **teeth** are attached to sockets (alveoli) in two elevated arches of bone on the **mandible** below and the **maxillae** above (alveolar arches). If the teeth are removed, the alveolar bone is resorbed and the arches disappear.
-
-The **gingivae (gums)** are specialized regions of the **oral mucosa** that surround the teeth and cover adjacent regions of the **alveolar bone**.
-
-In adults, there are **32 teeth**, 16 in the upper jaw and 16 in the lower jaw. On each side in both maxillary and mandibular arches are:
-
-- **Two incisor teeth** — the "front teeth," one root, chisel-shaped crown that "cuts."
-- **One canine tooth** — longest teeth, single pointed cusp, that "grasps."
-- **Two premolar teeth (bicuspids)** — two cusps (buccal and lingual/palatal), generally one root, that "grind."
-- **Three molar teeth** — three roots, crowns with three to five cusps, that "grind."
-
-#### Deciduous vs. Permanent Teeth
-
-Two successive sets of teeth develop in humans:
-
-- **Deciduous teeth ("baby" teeth)** — emerge from the gingivae at between six months and two years of age.
-- **Permanent teeth ("adult" teeth)** — begin to emerge and replace the deciduous teeth at around age six years, and can continue to emerge into adulthood.
-
-The 20 deciduous teeth consist of two incisor, one canine, and two molar teeth on each side of the upper and lower jaws. These teeth are replaced by the incisor, canine, and premolar teeth of the permanent teeth. The permanent molar teeth erupt posterior to the deciduous molars and require the jaws to elongate forward to accommodate them.
-
----
-
-### Vessels of the Teeth
-
-#### Arteries
-
-All teeth are supplied by vessels that branch either directly or indirectly from the **maxillary artery**.
-
-##### Inferior Alveolar Artery
-
-All lower teeth are supplied by the **inferior alveolar artery**, which originates from the **maxillary artery** in the **infratemporal fossa**. The vessel enters the **mandibular canal** of the mandible, passes anteriorly in bone supplying vessels to the more posterior teeth, and divides opposite the first premolar into **incisor** and **mental branches**.
-
-- The **mental branch** leaves the **mental foramen** to supply the chin.
-- The **incisor branch** continues in bone to supply the anterior teeth and adjacent structures.
-
-##### Anterior and Posterior Superior Alveolar Arteries
-
-All upper teeth are supplied by **anterior** and **posterior superior alveolar arteries**.
-
-- The **posterior superior alveolar artery** originates from the maxillary artery just after the maxillary artery enters the pterygopalatine fossa, leaves the fossa through the **pterygomaxillary fissure**, descends on the posterolateral surface of the maxilla, and enters small canals in the bone to supply the **molar and premolar teeth**.
-- The **anterior superior alveolar artery** originates from the **infra-orbital artery**, which arises from the maxillary artery in the **pterygopalatine fossa**. The infra-orbital artery leaves the pterygopalatine fossa through the **inferior orbital fissure** and enters the **infra-orbital groove and canal** in the floor of the orbit. The anterior superior alveolar artery originates from the infra-orbital artery in the infra-orbital canal and passes through bone to supply the **incisor and canine teeth**.
-
-#### Gingival Supply
-
-The gingivae are supplied by multiple vessels depending on which side of each tooth the gingiva is:
-
-- **Buccal gingiva of the lower teeth** — supplied by branches from the **inferior alveolar artery**.
-- **Lingual gingiva of the lower teeth** — supplied by branches from the **lingual artery of the tongue**.
-- **Buccal gingiva of the upper teeth** — supplied by branches of the **anterior and posterior superior alveolar arteries**.
-- **Palatal gingiva** — supplied by branches from the **nasopalatine** (incisor and canine teeth) and **greater palatine** (premolar and molar teeth) arteries.
-
-#### Veins
-
-Veins from the upper and lower teeth generally follow the arteries.
-
-- **Inferior alveolar veins** from the lower teeth drain mainly into the **pterygoid plexus of veins** in the infratemporal fossa, although some drainage from the anterior teeth may be via tributaries of the **facial vein**.
-- **Superior alveolar veins** from the upper teeth drain mainly into the **pterygoid plexus of veins**.
-
-The pterygoid plexus drains mainly into the **maxillary vein** and ultimately into the **retromandibular vein** and **jugular system of veins**. In addition, small communicating vessels pass superiorly from the plexus and pass through small **emissary foramina in the base of the skull** to connect with the **cavernous sinus** in the cranial cavity.
-
-> **臨床重點**：Infection originating in the teeth can track into the cranial cavity through these small emissary veins.
-
-Venous drainage from the teeth can also be via vessels that pass through the **mental foramen** to connect with the **facial vein**. Veins from the gingivae also follow the arteries and ultimately drain into the **facial vein** or into the **pterygoid plexus of veins**.
-
-#### Lymphatics
-
-Lymphatic vessels from the teeth and gingivae drain mainly into **submandibular**, **submental**, and **deep cervical nodes**.
-
----
-
-### Innervation of the Teeth and Gingivae
-
-All nerves that innervate the teeth and gingivae are branches of the **trigeminal nerve [V]**.
-
-#### Inferior Alveolar Nerve
-
-The lower teeth are all innervated by branches from the **inferior alveolar nerve**, which originates in the infratemporal fossa from the **mandibular nerve [V₃]**. The inferior alveolar nerve and its accompanying vessels enter the **mandibular foramen** on the medial surface of the **ramus of the mandible** and travel anteriorly through the bone in the **mandibular canal**. Branches to the back teeth originate directly from the inferior alveolar nerve.
-
-Adjacent to the first premolar tooth, the inferior alveolar nerve divides into **incisive** and **mental branches**:
-
-- The **incisive branch** innervates the first premolar, the canine, and the incisor teeth, together with the associated vestibular (buccal) gingiva.
-- The **mental nerve** exits the mandible through the **mental foramen** and innervates the **chin** and **lower lip**.
-
-#### Superior Alveolar Nerves
-
-The upper teeth are innervated by the **anterior, middle, and posterior superior alveolar nerves**.
-
-(Material continues — Segments 30+ will cover remaining superior alveolar nerve details and additional Oral Cavity structures.)
 
 ### 牙齒與口腔、頸部表面解剖、臨床案例
 
