@@ -963,222 +963,125 @@ The area enclosed by the boundaries of the pelvic outlet and below the pelvic fl
 
 ---
 
-## Urinary System — Pelvic Part
+## 泌尿系統：骨盆部分（重點筆記）
 
-### Ureters in the Pelvis
+- 包括輸尿管末段、膀胱、尿道近端
 
-The pelvic parts of the urinary system consist of the terminal parts of the **ureters**, the **bladder**, and the proximal part of the **urethra**.
+### 骨盆段輸尿管
 
-The ureters enter the pelvic cavity from the abdomen by passing through the **pelvic inlet**. On each side, the ureter crosses the pelvic inlet and enters the pelvic cavity in the area anterior to the bifurcation of the **common iliac artery**. From this point, it continues along the pelvic wall and floor to join the base of the bladder.
+- 在 **common iliac a. 分叉處前方**跨過骨盆入口 → 沿骨盆側壁和骨盆底往下 → 接到膀胱底
+- 在骨盆內被跨越：
+  - 男性：**ductus deferens** 從上方跨過
+  - 女性：**uterine a.** 從上方跨過（"**water under the bridge**"）
 
-In the pelvis, the ureter is crossed by:
+> **臨床重點**：子宮切除術或直腸癌手術時，輸尿管在 uterine a. 下方、子宮頸外側約 2 cm 處最容易被誤紮或誤切 → 術中一定要辨認並保護。
 
-- the **ductus deferens** in men, and
-- the **uterine artery** in women.
+### 膀胱
 
-> **臨床重點**：臨床上，輸尿管在骨盆腔的手術中容易被忽略，特別是在，子宮切除術或直腸癌手術中，必須小心辨識並保護輸尿管。
+- **骨盆內臟最前方**的器官；空的時候完全在骨盆內，脹滿時往上延伸進腹腔
+- 空膀胱呈倒下的三面錐體：
 
----
+| 部位 | 重點 |
+|------|------|
+| **Apex** | 朝向恥骨聯合上緣；**median umbilical ligament**（urachus 遺跡）從這裡沿前腹壁往上到肚臍 |
+| **Base**（後下方，倒三角形） | 上方兩角有**輸尿管**進入，下角接**尿道**；內面的平滑三角區 = **trigone** |
+| **Inferolateral surfaces** | 夾在 levator ani 和 obturator internus 之間 |
+| **Superior surface** | 空的時候稍微隆起，脹滿時往上鼓起 |
+| **Neck** | 尿道起點，最低、**最固定**的部分；由纖維肌束固定到恥骨後下方：女性叫 **pubovesical ligaments**，男性叫 **puboprostatic ligaments**（和攝護腺包膜融合） |
 
-### Bladder
+> **臨床重點**：兒童的膀胱位置比較高，出生時幾乎都在腹腔內，青春期後才降到成人的骨盆位置 → 小孩恥骨上穿刺比較容易。
 
-The bladder is the most anterior element of the pelvic viscera. Although it is entirely situated in the pelvic cavity when empty, it expands superiorly into the abdominal cavity when full.
+### 膀胱結石
 
-#### Bladder Shape and Surfaces
+- 腎臟的小結石掉進膀胱 → 不溶性鹽類繼續沉積長大；常合併**膀胱排空不良**（殘尿）→ 殘尿感染改變 pH → 更多鹽類析出
+- 小結石：經尿道器械移除；大結石：**恥骨上切口**、經腹膜外進入膀胱取出
 
-The empty bladder is shaped like a three-sided pyramid that has tipped over to lie on one of its margins. It has an **apex**, a **base**, a **superior surface**, and two **inferolateral surfaces**.
+### 膀胱癌
 
-- **Apex**: directed toward the top of the pubic symphysis; the **median umbilical ligament** (a remnant of the embryological urachus) continues from it superiorly up the anterior abdominal wall to the umbilicus.
-- **Base**: shaped like an inverted triangle and faces posteroinferiorly. The two **ureters** enter the bladder at each of the upper corners of the base, and the **urethra** drains inferiorly from the lower corner. The smooth triangular area between the openings of the ureters and urethra on the inside of the bladder is known as the **trigone**.
-- **Inferolateral surfaces**: cradled between the **levator ani muscles** of the pelvic diaphragm and the adjacent **obturator internus muscles** above the attachment of the pelvic diaphragm.
-- **Superior surface**: slightly domed when the bladder is empty; balloons upward as the bladder fills.
+- **泌尿道最常見的腫瘤**；好發於 60–70 多歲，年輕病人有增加的趨勢；病理多為 urothelial carcinoma
+- 約 **1/3 是多發性**；約 **2/3 是表淺性**，可以局部治療
+- 擴散：穿透膀胱壁侵犯直腸、子宮（女性）、骨盆側壁；男性常侵犯攝護腺；淋巴轉移到 **internal iliac nodes**；遠端轉移少見到肺
+- 治療：早期 → 局部切除保留膀胱（TURBT）；瀰漫性 → 膀胱內化療；廣泛性 → **radical cystectomy**（男性連攝護腺一起切除）
+- 大腫瘤可能壓迫輸尿管 → 水腎、腎衰竭
 
-#### Neck of the Bladder
+## 尿道
 
-The neck of the bladder surrounds the origin of the urethra at the point where the two inferolateral surfaces and the base intersect. The neck is the most inferior part of the bladder and also the most "fixed" part. It is anchored into position by a pair of tough **fibromuscular bands**, which connect the neck and pelvic part of the urethra to the posteroinferior aspect of each pubic bone.
+| | 女性 | 男性 |
+|---|---|---|
+| 長度 | 約 **4 cm**，稍微彎曲 | 約 **20 cm**，**兩個彎曲** |
+| 路徑 | 穿過骨盆底 → deep perineal pouch → perineal membrane → 開口在小陰唇之間的前庭（陰道開口前方）；下半段和陰道前壁緊貼 | 膀胱底 → 攝護腺 → deep perineal pouch → perineal membrane → 陰莖根部；出 deep pouch 後**往前彎**，陰莖疲軟時在根部和體部交界處再**往下彎**（勃起時這個彎曲消失） |
+| 附屬腺體 | **Skene's（paraurethral）glands**：開口在尿道外口兩側；是**攝護腺**的同源構造 | Bulbourethral glands 等 |
 
-- In **women**, these fibromuscular bands are termed **pubovesical ligaments**.
-- In **men**, the paired bands are known as **puboprostatic ligaments** because they blend with the fibrous capsule of the prostate.
+> **更正**：原文把 Skene's glands 寫成「前列腺素（prostaglandin）的同源結構」，應該是**前列腺（prostate）**的同源構造。
 
-> **臨床重點**：雖然膀胱在成人被視為骨盆腔器官，但在兒童時期位置較高。出生時膀胱幾乎完全位於腹腔，隨著年齡增長下降，直到青春期後才達到成人位置。
+### 男性尿道四段
 
----
+| 分段 | 長度／位置 | 重點 |
+|------|-----------|------|
+| **Preprostatic** | 約 1 cm，膀胱底到攝護腺 | **Internal urethral sphincter**（平滑肌）→ 射精時收縮，防止精液**逆流進膀胱** |
+| **Prostatic** | 3–4 cm，被攝護腺包住 | 後壁中線有 **urethral crest**，兩側凹陷是 **prostatic sinuses**（攝護腺導管開口）；crest 中段隆起成 **seminal colliculus（verumontanum）** → **TURP 的定位標誌**；colliculus 中央有 **prostatic utricle**（子宮的同源構造），兩側是 **ejaculatory ducts** 開口 → 泌尿道和生殖道在這裡會合 |
+| **Membranous** | 最窄，穿過 deep perineal pouch | 被 **external urethral sphincter**（骨骼肌）包住 |
+| **Spongy（penile）** | 最長，被 **corpus spongiosum** 包住 | 在陰莖根部膨大成 **bulb**（bulbourethral glands 開口在這裡），末端膨大成 **navicular fossa**；外口是矢狀裂縫 |
 
-#### Bladder Stones
+> **臨床重點**：男性導尿或膀胱鏡時要注意狹窄處（internal sphincter、membranous urethra、external urethral orifice）和兩個彎曲。
 
-In some patients, small calculi (stones) form in the kidneys. These may pass down the ureter, causing ureteric obstruction, and into the bladder, where insoluble salts further precipitate on these small calculi to form larger calculi. Often these patients develop (or may already have) problems with bladder emptying, which leaves residual urine in the bladder. This urine may become infected, which alters the pH of the urine, permitting further precipitation of insoluble salts.
+### 尿道相關的臨床
 
-If small enough, the stones may be removed via a transurethral route using specialized instruments. If the stones are too big, it may be necessary to make a suprapubic incision and enter the bladder retroperitoneally to remove them.
+- **膀胱炎**：女性尿道短 → 比男性更容易感染；大多口服抗生素就能痊癒。**一歲以下幼兒**的感染可能經輸尿管往上到腎臟，造成腎損傷甚至腎衰竭 → 要早期診斷治療
+- **男性導尿**：
+  - Deep perineal pouch 正下方的海綿體尿道（bulb 內）管壁薄、而且往上轉彎進入 deep pouch → **最容易被膀胱鏡或導尿管戳破**
+  - 膜部尿道往上走；攝護腺段稍微往前凹
+- **女性導尿**：尿道短而直 → 容易放，很少造成尿道損傷
+- 尿道狹窄或攝護腺肥大導致無法經尿道放管 → 超音波確認脹滿的膀胱 → 改放**恥骨上導管**
 
-> **臨床重點**：膀胱結石的形成與尿路阻塞、感染及尿液滯留密切相關。治療方式取決於結石大小：小結石可經尿道移除，大結石則需經恥骨上切口進行開放手術。
+### 恥骨上導尿（Suprapubic catheterization）
 
----
-
-#### Bladder Cancer
-
-Bladder cancer is the most common tumor of the urinary tract and is usually a disease of the sixth and seventh decades, although there is an increasing trend for younger patients to develop this disease.
-
-Approximately one-third of bladder tumors are multifocal; fortunately, two-thirds are superficial tumors and amenable to local treatment.
-
-Bladder tumors may spread through the bladder wall and invade local structures, including the **rectum**, **uterus** (in women), and lateral walls of the pelvic cavity. Prostatic involvement is not uncommon in male patients. The disease spreads via the **internal iliac lymph nodes**. Spread to distant metastatic sites rarely includes the lung.
-
-Treatment for early-stage tumors includes local resection with preservation of the bladder. Diffuse tumors may be treated with local chemotherapy; more extensive tumors may require radical surgical removal of the bladder and, in men, the prostate.
-
-Large bladder tumors may produce complications, including invasion and obstruction of the ureters. Ureteric obstruction can then obstruct the kidneys and induce kidney failure. Moreover, bladder tumors can invade other structures of the pelvic cavity.
-
-> **臨床重點**：膀胱癌最常見的病理類型為泌尿道上皮癌（urothelial carcinoma）。腫瘤分期決定治療策略：淺表性腫瘤可作局部切除，侵犯性腫瘤可能需要根除性膀胱切除術（radical cystectomy）。
-
----
-
-## Urethra
-
-The urethra begins at the base of the bladder and ends with an external opening in the perineum. The paths taken by the urethra differ significantly in women and men.
-
-### Urethra in Women
-
-In women, the **urethra** is short, being about 4 cm long. It travels a slightly curved course as it passes inferiorly through the pelvic floor into the perineum, where it passes through the **deep perineal pouch** and **perineal membrane** before opening in the vestibule that lies between the labia minora.
-
-The urethral opening is anterior to the vaginal opening in the vestibule. The inferior aspect of the urethra is bound to the anterior surface of the vagina. Two small **paraurethral mucous glands (Skene's glands)** are associated with the lower end of the urethra. Each drains via a duct that opens onto the lateral margin of the external urethral orifice.
-
-> **臨床重點**：女性尿道較短（約 4 公分），使得她們比男性更容易發生膀胱感染。**Skene's glands**（斯基恩腺）是尿道旁腺，為女性前列腺素（prostaglandin）的同源結構。
-
----
-
-### Urethra in Men
-
-In men, the urethra is long, about 20 cm, and bends twice along its course. Beginning at the base of the bladder and passing inferiorly through the **prostate**, it passes through the **deep perineal pouch** and **perineal membrane** and immediately enters the root of the penis. As the urethra exits the deep perineal pouch, it bends forward to course anteriorly in the root of the penis. When the penis is flaccid, the urethra makes another bend, this time inferiorly, when passing from the root to the body of the penis. During erection, the bend between the root and body of the penis disappears.
-
-The urethra in men is divided into four parts:
-
-#### 1. Preprostatic Part
-
-The **preprostatic part** of the urethra is about 1 cm long, extends from the base of the bladder to the prostate, and is associated with a circular cuff of smooth muscle fibers (the **internal urethral sphincter**). Contraction of this sphincter prevents retrograde movement of semen into the bladder during ejaculation.
-
-#### 2. Prostatic Part
-
-The **prostatic part** of the urethra is 3 to 4 cm long and is surrounded by the **prostate**. In this region, the lumen of the urethra is marked by a longitudinal midline fold of mucosa (the **urethral crest**). The depression on each side of the crest is the **prostatic sinus**; the ducts of the prostate empty into these two sinuses.
-
-Midway along its length, the urethral crest is enlarged to form a somewhat circular elevation (the **seminal colliculus**). In men, the seminal colliculus is used to determine the position of the prostate gland during transurethral resection of the prostate.
-
-A small blind-ended pouch—the **prostatic utricle** (thought to be the homologue of the uterus in women)—opens onto the center of the seminal colliculus. On each side of the prostatic utricle is the opening of the **ejaculatory duct**. Therefore the connection between the urinary and reproductive tracts in men occurs in the prostatic part of the urethra.
-
-#### 3. Membranous Part
-
-The **membranous part** of the urethra is narrow and passes through the **deep perineal pouch**. During its transit through this pouch, the urethra, in both men and women, is surrounded by skeletal muscle of the **external urethral sphincter**.
-
-#### 4. Spongy (Penile) Part
-
-The **spongy urethra** is surrounded by erectile tissue (the **corpus spongiosum**) of the penis. It is enlarged to form a **bulb** at the base of the penis and again at the end of the penis to form the **navicular fossa**. The two **bulbourethral glands** in the deep perineal pouch are part of the male reproductive system and open into the bulb of the spongy urethra. The external urethral orifice is the sagittal slit at the end of the penis.
-
-> **臨床重點**：臨床上，經尿道導尿或膀胱鏡檢查時必須注意男性尿道的三個狹窄處（internal urethral sphincter、membranous urethra 及 external urethral orifice）以及兩個彎曲（preprostatic curve 和 bend at the root-body junction of the penis）。
+- 膀胱是腹膜外器官，**脹滿時直接貼著前腹壁**（腹膜被往上推）
+- 超音波可以確認膀胱大小，並和其他腹部腫塊區分
+- 在**中線、恥骨聯合上方約 2 cm** 處，以帶針的細導管穿刺 → 直接進入膀胱，不會傷到其他構造
+- 好處：避開尿道操作，特別適合攝護腺肥大或尿道狹窄的男性
 
 ---
 
-### Clinical Correlations — Urethra
+## 男性生殖系統
 
-#### Bladder Infection (Cystitis)
+- 每側有 testis、epididymis、ductus deferens、ejaculatory duct；中線有尿道和陰莖
+- 附屬腺體：**prostate**（1 個）、**seminal vesicles**（1 對）、**bulbourethral glands**（1 對）
 
-The relatively short length of the urethra in women makes them more susceptible than men to bladder infection. The primary symptom of urinary tract infection in women is usually inflammation of the bladder (**cystitis**). The infection can be controlled in most instances by oral antibiotics and resolves without complication. In children under 1 year of age, infection from the bladder may spread via the ureters to the kidneys, where it can produce renal damage and ultimately lead to renal failure. Early diagnosis and treatment are necessary.
+### 睪丸
 
-> **臨床重點**：一歲以下幼童的膀胱炎可能經輸尿管逆行上升至腎臟，造成腎損傷甚至腎衰竭，需要早期診斷與治療。
+- 在**後腹壁高處**發育，出生前經 **inguinal canal** 下降到陰囊，並把血管、淋巴、神經和 ductus deferens 一起帶下來
+  - → 淋巴引流到 **lateral aortic（lumbar）和 pre-aortic nodes**，**不是**鼠蹊部或骨盆淋巴結
+- 睪丸包在從前腹壁延伸到陰囊的肌筋膜袋末端；**spermatic cord** 是連接陰囊和腹壁的管狀構造
+- **Tunica vaginalis**：包住睪丸前面和兩側的封閉腹膜囊（原本和腹腔相通，下降後連接處閉鎖）→ 閉鎖不全時形成 hydrocele 或 indirect hernia
+- 結構：外面是厚的 **tunica albuginea**；內部有 400–600 條 **seminiferous tubules**（製造精子）→ straight tubules → 位於 **mediastinum testis** 的 **rete testis** → 12–20 條 **efferent ductules** → epididymis
 
----
+### 睪丸腫瘤
 
-#### Urethral Catheterization
+- 只占男性惡性腫瘤的一小部分，但好發於**年輕人（20–40 歲）**；早期發現時多數可以手術加化療治癒
+- 觸診發現硬塊 → **超音波**診斷，同時評估局部範圍
+- 手術採 **inguinal approach（radical inguinal orchiectomy）**，**不從陰囊切開** → 避免把腫瘤細胞種到陰囊皮下（陰囊皮膚的淋巴引流到鼠蹊部，和睪丸不同）
 
-Urethral catheterization is often performed to drain urine from a patient's bladder when the patient is unable to micturate. When inserting urinary catheters, it is important to appreciate the gender anatomy of the patient.
+### 副睪（Epididymis）
 
-**In men:**
+- 沿著睪丸後外側
+- **Head**：efferent ductules 盤成一團，位於睪丸上極後方
+- **Body → tail**：一條長而盤繞的單一導管（真正的 epididymis），沿後外緣往下，到下極膨大成 tail，接著延續成 ductus deferens
+- 精子在這裡**獲得運動能力和受精能力**，並儲存到射精
 
-- The spongy urethra is surrounded by the erectile tissue of the bulb of the penis immediately inferior to the deep perineal pouch. The wall of this short segment of urethra is relatively thin and angles superiorly to pass through the deep perineal pouch; at this position the urethra is vulnerable to damage, notably during cystoscopy.
-- The membranous part of the urethra runs superiorly as it passes through the deep perineal pouch.
-- The prostatic part of the urethra takes a slight concave curve anteriorly as it passes through the prostate gland.
+### 輸精管（Ductus deferens）
 
-**In women**, it is much simpler to pass catheters and cystoscopes because the urethra is short and straight. Urine may therefore be readily drained from a distended bladder without significant concern for urethral rupture.
+- 厚壁肌肉管，從副睪尾部經 **spermatic cord** 往上，穿過 **inguinal canal**
+- 出 **deep inguinal ring** 後，繞過 **inferior epigastric a. 外側**往內 → 在骨盆入口跨過 external iliac a./v. → 在腹膜下沿骨盆側壁往內下 → 在膀胱後方**從上面跨過輸尿管** → 沿膀胱底、直腸前方往中線走
+- 在輸尿管和射精管之間膨大成 **ampulla**
+- 和 **seminal vesicle 的導管**會合成 **ejaculatory duct** → 穿過攝護腺後部 → 開口在 prostatic urethra
 
-Occasionally, it is impossible to pass any form of instrumentation through the urethra to drain the bladder, usually because there is a urethral stricture or prostatic enlargement. In such cases, an ultrasound of the lower abdomen will demonstrate a full bladder behind the anterior abdominal wall. A **suprapubic catheter** may be inserted into the bladder with minimal trauma through a small incision under local anesthetic.
-
-> **臨床重點**：當導尿管無法通過尿道時（如尿道狹窄或前列腺肥大），超聲波可確認膀胱脹大，**恥骨上導管（suprapubic catheter）**可經恥骨上方小切口安全置入膀胱引流。
-
----
-
-### Suprapubic Catheterization
-
-In certain instances it is necessary to catheterize the bladder through the anterior abdominal wall—for example, when the prostate is markedly enlarged and it is impossible to pass a urethral catheter, a suprapubic catheter may be placed.
-
-The bladder is a retroperitoneal structure and when full lies adjacent to the anterior abdominal wall. Ultrasound visualization of the bladder may be useful in assessing the size of this structure and, importantly, differentiating this structure from other potential abdominal masses.
-
-The procedure of suprapubic catheterization is straightforward and involves the passage of a small catheter on a needle in the midline approximately 2 cm above the pubic symphysis. The catheter passes easily into the bladder without compromise of other structures and permits free drainage.
-
-> **臨床重點**：恥骨上導管置入術的優點是可避免尿道操作，減少尿道損傷風險，特別適用於男性前列腺肥大或尿道狹窄病患。
-
----
-
-## Male Reproductive System — Overview
-
-The reproductive system in men has components in the abdomen, pelvis, and perineum. The major components are a **testis**, **epididymis**, **ductus deferens**, and **ejaculatory duct** on each side, and the **urethra** and **penis** in the midline. In addition, three types of accessory glands are associated with the system:
-
-- a single **prostate**,
-- a pair of **seminal vesicles**, and
-- a pair of **bulbourethral glands**.
-
-### Testes
-
-The testes originally develop high on the posterior abdominal wall and then descend, normally before birth, through the **inguinal canal** in the anterior abdominal wall and into the **scrotum** of the perineum. During descent, the testes carry their vessels, lymphatics, and nerves, as well as their principal drainage ducts, the **ductus deferens** (vas deferens) with them. The lymph drainage of the testes is therefore to the **lateral aortic** or **lumbar nodes** and preaortic nodes in the abdomen, and not to the inguinal or pelvic lymph nodes.
-
-Each ellipsoid-shaped testis is enclosed within the end of an elongated musculofascial pouch, which is continuous with the anterior abdominal wall and projects into the scrotum. The **spermatic cord** is the tube-shaped connection between the pouch in the scrotum and the abdominal wall.
-
-The sides and anterior aspect of the testis are covered by a closed sac of peritoneum (the **tunica vaginalis**), which originally connected to the abdominal cavity. Normally after testicular descent, the connection closes, leaving a fibrous remnant.
-
-Each testis is composed of **seminiferous tubules** and interstitial tissue surrounded by a thick connective tissue capsule (the **tunica albuginea**). Spermatozoa are produced by the seminiferous tubules. The 400 to 600 highly coiled seminiferous tubules are modified at each end to become straight tubules, which connect to a collecting chamber (the **rete testis**) in a thick, vertically oriented linear wedge of connective tissue (the **mediastinum testis**), projecting from the capsule into the posterior aspect of the gonad. Approximately 12 to 20 **efferent ductules** originate from the upper end of the rete testis, penetrate the capsule, and connect with the epididymis.
-
-> **臨床重點**：睪丸的淋巴引流至腹主動脈旁淋巴結和腰淋巴結，**而非**腹股溝或骨盆腔淋巴結。這對睪丸腫瘤的分期和治療有重要意義。
+> **臨床重點：Vasectomy**
+> - 輸精管壁很厚，在睪丸和 superficial inguinal ring 之間的精索中**很容易摸到**，而且只隔著皮膚和淺筋膜 → 可以簡單地分離並切斷
+> - 雙側切斷 → 不孕，是男性避孕的方法
+> - 術後殘留的精子還會存在一段時間，要等精液分析確認沒有精子才算有效
 
 ---
-
-#### Testicular Tumors
-
-Tumors of the testis account for a small percentage of malignancies in men. However, they generally occur in younger patients (between 20 and 40 years of age). When diagnosed at an early stage, most of these tumors are curable by surgery and chemotherapy.
-
-Early diagnosis of testicular tumor is extremely important. Abnormal lumps can be detected by palpation, and diagnosis can be made using ultrasound. Simple ultrasound scanning can reveal the extent of the local tumor, usually at an early stage.
-
-Surgical removal of the malignant testis is often carried out using an **inguinal approach**. The testis is not usually removed through a scrotal incision, because it is possible to spread tumor cells into the subcutaneous tissues of the scrotum, which has a different lymphatic drainage than the testis.
-
-> **臨床重點**：睪丸腫瘤的治療原則是**經腹股溝睪丸切除術**（radical inguinal orchiectomy），而非經陰囊切口，以避免腫瘤細胞擴散至陰囊皮下組織，進而改變淋巴引流路徑。
-
----
-
-### Epididymis
-
-The **epididymis** courses along the posterolateral side of the testis. It has two distinct components:
-
-- the **efferent ductules**, which form an enlarged coiled mass that sits on the posterior superior pole of the testis and forms the **head of the epididymis**; and
-- the **true epididymis**, which is a single, long coiled duct into which the efferent ductules all drain, and which continues inferiorly along the posterolateral margin of the testis as the **body of the epididymis** and enlarges to form the **tail of the epididymis** at the inferior pole of the testis.
-
-During passage through the epididymis, spermatozoa acquire the ability to move and fertilize an egg. The epididymis also stores spermatozoa until ejaculation. The end of the epididymis is continuous with the **ductus deferens**.
-
----
-
-### Ductus Deferens
-
-The **ductus deferens** (vas deferens) is a long muscular duct that transports spermatozoa from the tail of the epididymis in the scrotum to the **ejaculatory duct** in the pelvic cavity. It ascends in the scrotum as a component of the **spermatic cord** and passes through the **inguinal canal** in the anterior abdominal wall.
-
-After passing through the **deep inguinal ring**, the ductus deferens bends medially around the lateral side of the **inferior epigastric artery** and crosses the **external iliac artery** and the **external iliac vein** at the pelvic inlet to enter the pelvic cavity.
-
-The duct descends medially on the pelvic wall, deep to the peritoneum, and crosses the **ureter** posterior to the bladder. It continues inferomedially along the base of the bladder, anterior to the rectum, almost to the midline, where it is joined by the duct of the **seminal vesicle** to form the **ejaculatory duct**. The ejaculatory duct penetrates through the prostate gland to connect with the prostatic urethra.
-
-Between the ureter and ejaculatory duct, the ductus deferens expands to form the **ampulla of the ductus deferens**.
-
-> **臨床重點**：輸精管（Ductus deferens）在骨盆腔中位於腹膜下方，先橫過骼外血管，再於膀胱底與輸尿管交叉，最後與精囊管匯合成射精管。
-
----
-
-#### Vasectomy
-
-The ductus deferens transports spermatozoa from the tail of the epididymis in the scrotum to the ejaculatory duct in the pelvic cavity. Because it has a thick smooth muscle wall, it can be easily palpated in the spermatic cord between the testes and the **superficial inguinal ring**. Also, because it can be accessed through skin and superficial fascia, it is amenable to surgical dissection and surgical division. When this is carried out bilaterally (**vasectomy**), the patient is rendered sterile—this is a useful method for male contraception.
-
-> **臨床重點**：輸精管切除術（Vasectomy）是一種男性絕育手術，通過雙側切斷輸精管阻止精子輸出。術後仍需一段時間（及多次精液分析）才能確認避孕效果，因為殘餘精子可在術後數週內持續存在。
-
 
 ## Seminal Vesicle
 
