@@ -439,7 +439,7 @@ weight: 7
 鼻腔的神經與血管主要透過以下通道進出顱腔。
 
 #### Cribriform Plate（篩骨篩板）
-**篩骨篩板（cribriform plate）** 位於顱底，介於鼻腔與顔腔之間。**嗅神經（olfactory nerve [I]）** 的軸突穿過篩板的孔洞進入顱腔，於**嗅球（olfactory bulb）** 突觸。
+**篩骨篩板（cribriform plate）** 位於顱底，介於鼻腔與顱腔之間。**嗅神經（olfactory nerve [I]）** 的軸突穿過篩板的孔洞進入顱腔，於**嗅球（olfactory bulb）** 突觸。
 
 此外，篩板與周圍骨頭之間的小孔允許**前篩神經（anterior ethmoidal nerve）**——眼神經（ophthalmic nerve [V1]）的分支——及其伴隨血管從眼眶進入顱腔，再下行進入鼻腔。
 
