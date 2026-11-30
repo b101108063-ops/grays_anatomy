@@ -56,7 +56,7 @@ weight: 3
 |---|---|---|
 | 後方 | **T1** 椎體 | **T12** 椎體 |
 | 兩側 | 第 1 肋內緣 | 第 12 肋、第 11 肋末端、第 7–10 肋軟骨（**costal margin**） |
-| 前方 | **Manubrium**（上緣約在 T2/T3 椎間盤高度） | **Xiphoid**（xiphisternal joint 約在 T9/T10） |
+| 前方 | **Manubrium**（上緣約在 T2/T3 椎間盤高度） | **Xiphoid**（xiphisternal joint 約在 T9） |
 | 傾斜 | 往**前下**傾斜（第 1 肋從後往前往下斜） | 後緣比前緣低 |
 | 封閉 | 開放，通往頸部 | 由**橫膈**封住 |
 
@@ -95,7 +95,7 @@ weight: 3
 ## 和其他區域的連接
 
 ### 頸部
-- 胸膜頂高出第 1 肋和肋軟骨約 **2–3 cm**；兩側胸膜頂之間是氣管（前）和食道（後），大血管和神經在它們的前方和兩側
+- 胸膜頂可高出第 1 肋軟骨約 **3–4 cm**（但不超過第 1 肋頸）；兩側胸膜頂之間是氣管（前）和食道（後），大血管和神經在它們的前方和兩側
 
 ### 上肢：Axillary inlet
 - 三角形的開口：前方鎖骨、後方肩胛骨上緣、內側第 1 肋外緣；頂點朝外，是 coracoid process 的內緣
@@ -111,7 +111,7 @@ weight: 3
 |------|------|------|
 | 血管 | **Internal thoracic a./v.** 的穿通支（主要是第 2–4 肋間） | 腋部血管 |
 | 淋巴 | **Parasternal nodes** | **Axillary nodes**（大部分淋巴往這裡） |
-| 神經 | 第 **4–6** 肋間神經的 lateral 和 anterior branches |
+| 神經 | 第 **2–6** 肋間神經的 lateral 和 anterior cutaneous branches（乳頭：**T4**） |
 
 ## 關鍵平面：T4/T5（sternal angle）
 
@@ -143,7 +143,7 @@ weight: 3
 
 **Posterior intercostal vessels** 與 **anterior intercostal vessels** 從這些 artery 分支出 segmentally，並沿著各 rib 的下緣向外側行走（圖 3.12A）。與這些 vessel 伴行的是 **intercostal nerves**（thoracic spinal nerves 的 anterior rami），它們 innervate wall、相關的 parietal pleura 及 associated 皮膚。
 
-> **臨床重點**：在執行胸腔穿刺（chest tube placement）等操作時，必須考慮這些神經與血管相對於肋骨的位置，以避免損傷。
+> **臨床重點**：在執行胸腔穿刺或置放胸管（chest tube）等操作時，必須考慮這些神經與血管相對於肋骨的位置，以避免損傷。
 
 ### Dermatomes of the Thorax
 
@@ -159,7 +159,7 @@ T7 至 T12 的 dermatomes 沿著肋骨輪廓延伸到前腹壁（圖 3.12C）。
 
 ## Sympathetic System
 
-**交感神經系統**的所有節前神經纖維（preganglionic nerve fibers）均由 spinal cord 的 **spinal nerves T1 至 T12** 攜出（圖 3.13）。這意味著存在於體內任何部位的交感神經纖維，最終都作為這些 spinal nerves 的組成部分從脊髓發出。目的地為頭部的節前交感神經纖維由 spinal nerve T1 攜出。
+**交感神經系統**的所有節前神經纖維（preganglionic nerve fibers）均由 spinal cord 的 **spinal nerves T1 至 L2** 攜出（圖 3.13）。這意味著存在於體內任何部位的交感神經纖維，最終都作為這些 spinal nerves 的組成部分從脊髓發出。目的地為頭部的節前交感神經纖維由 spinal nerve T1 攜出。
 
 ---
 
@@ -374,16 +374,11 @@ Subclavius 和 pectoralis minor 都將肩部尖端向下拉。
 
 ---
 
-## Sternum（胸骨）
-
-
----
-
 ### In the Clinic — Rib Fractures
 
-> **臨床重點**：肋骨骨折是胸部創傷中最常見的損傷之一。由於胸壁的節段性設計，肋骨骨折可能伴隨 underlying 結構的損傷。第 1-3 肋受到鎖骨和肩部肌肉的保護，相對不易受傷；而第 9-12 肋（浮肋）因其游離性，骨折時常提示腹部臟器損傷的風險。
+> **臨床重點**：肋骨骨折是胸部創傷中最常見的損傷之一。由於胸壁的節段性設計，肋骨骨折可能伴隨 underlying 結構的損傷。第 1–3 肋受到鎖骨和肩部肌肉的保護，相對不易骨折（一旦骨折代表撞擊力量很大，要找血管和臂神經叢損傷）；下位肋骨（第 9–12 肋）骨折則要警覺**肝、脾、腎**損傷。
 >
-> 多發性肋骨骨折（flail chest）可導致胸壁不穩定，嚴重影響呼吸功能，需要積極的臨床處理。
+> **相鄰數根肋骨各斷兩處以上**會形成 flail chest（連枷胸），導致胸壁不穩定，嚴重影響呼吸功能，需要積極的臨床處理。
 
 
 ## Atypical Ribs（非典型肋骨）
@@ -560,7 +555,7 @@ Intercostal muscles 由相關的 intercostal nerves 支配。作為一個整體�
 
 ### Transversus Thoracis Muscles（胸橫肌）
 
-**Transversus thoracis muscles** 起源於 **xiphoid process**（劍突）的後側面、**sternum**（胸骨）體部的下側，以及下側真肋的相鄰 **costal cartilages**（肋軟骨）。這些肌肉向上並向外側延伸，附著於第III至第VI肋骨的下緣，主要功能是將這些結構向下拉。
+**Transversus thoracis muscles** 起源於 **xiphoid process**（劍突）的後側面、**sternum**（胸骨）體部的下側，以及下側真肋的相鄰 **costal cartilages**（肋軟骨）。這些肌肉向上並向外側延伸，附著於第 II 至第 VI 肋軟骨的下緣，主要功能是將這些結構向下拉。
 
 **Transversus thoracis muscles** 位於 **internal thoracic vessels**（胸廓內血管）的深層，並將這些血管固定於胸壁上。
 
@@ -826,7 +821,7 @@ Intercostal muscles 由相關的 intercostal nerves 支配。作為一個整體�
 
 - **上方**：肋膜腔可向上突出至第一肋軟骨上方約3-4公分，但不延伸至第I肋骨頸部上方。這是因為第I肋骨向下方傾斜至其與**manubrium**（胸骨柄）關節處。
 - **前方**：肋膜腔在胸骨上半部後方彼此靠近。然而，在胸骨下半部後方，左側的 **parietal pleura** 不如右側那樣靠近中線，因為包含**pericardium**（心包）和心臟的**middle mediastinum**（中縱隔）向左側突出。
-- **下方**：**Costal pleura** 在肋緣上方反折至 **diaphragm**。在**midclavicular line**（鎖骨中線），肋膜腔向下延伸至約第VIII肋骨；在**midaxillary line**（腋中線），延伸至第X肋骨。從此點向下，下緣大致水平走行，越過第XI和第XII肋骨到達**TVII**（第12胸椎）。從鎖骨中線到脊椎，肋膜下緣呈水平走行。
+- **下方**：**Costal pleura** 在肋緣上方反折至 **diaphragm**。在**midclavicular line**（鎖骨中線），肋膜腔向下延伸至約第VIII肋骨；在**midaxillary line**（腋中線），延伸至第X肋骨。從此點向下，下緣大致水平走行，越過第XI和第XII肋骨到達 **TXII**（第12胸椎）。
 
 ---
 
@@ -864,7 +859,7 @@ Intercostal muscles 由相關的 intercostal nerves 支配。作為一個整體�
 - 兩條線之間就是 costodiaphragmatic recess；液體容易積在這裡，也可以從這裡抽出來
 
 > **臨床重點**
-> - **Pleural effusion**：液體積在胸膜腔，壓迫下方的肺；抽出來分析可以找病因（感染、惡性腫瘤、心衰竭、肝病、肺栓塞）。胸腔穿刺在**腋中線第 8–9 肋間以下、肋骨上緣**進針（避開肋骨下緣的神經血管束）
+> - **Pleural effusion**：液體積在胸膜腔，壓迫下方的肺；抽出來分析可以找病因（感染、惡性腫瘤、心衰竭、肝病、肺栓塞）。胸腔穿刺通常在**腋中線到後腋線**、積液上緣往下 1–2 個肋間進針（一般**不低於第 9 肋間**，以免傷到肝、脾），沿**下一根肋骨的上緣**進針（避開肋骨下緣的神經血管束）
 > - **Pneumothorax**：空氣進入胸膜腔 → 肺因彈性回縮而塌陷；大多是自發性，也可能來自外傷、發炎、吸菸或肺部疾病。**張力性氣胸**會把縱膈推向對側、壓迫對側肺和大靜脈 → 要緊急減壓
 
 ---
@@ -964,7 +959,7 @@ Intercostal muscles 由相關的 intercostal nerves 支配。作為一個整體�
 
 ### Coronary Arteries
 
-**Right coronary artery (RCA)** 起源自 **aorta** 的主動脈竇（left coronary sinus 後方），行走於 **coronary sulcus** 與 **right atrium** 之間。其分支供應：
+**Right coronary artery (RCA)** 起源自 **aorta** 的 **right aortic sinus**，先從右心耳和 pulmonary trunk 之間往前，再沿右側 **coronary sulcus**（右心房與右心室之間）往下。其分支供應：
 - **Right atrium**
 - **Right ventricle**（大部分）
 - **Posterior 1/3 of interventricular septum**
@@ -976,7 +971,7 @@ Intercostal muscles 由相關的 intercostal nerves 支配。作為一個整體�
 - **Anterior interventricular branch (LAD)**：行走於 **anterior interventricular sulcus**，供應：
  - **Left ventricle**（大部分）
  - **Anterior 2/3 of interventricular septum**
- - **Bundle of His**
+ - **左、右束支（bundle branches）**
 
 - **Circumflex branch (LCx)**：行走於 **left coronary sulcus**，供應：
  - **Left atrium**
@@ -1005,9 +1000,9 @@ Intercostal muscles 由相關的 intercostal nerves 支配。作為一個整體�
 - 注入 **coronary sinus** 或直接注入 **right atrium**
 
 **Coronary sinus**
-- 位於 **left coronary sulcus**（心臟後方）
+- 位於心臟後面的 **coronary sulcus**（左心房與左心室之間）
 - 收集幾乎所有心臟靜脈血液
-- 注入 **right atrium**（於 **crista terminalis** 與 **tricuspid valve** 之間）
+- 注入 **right atrium**（開口在 **IVC 開口**和**右房室口（tricuspid valve）**之間）
 
 > **臨床重點**：冠狀竇血栓或阻塞可能導致靜脈回流受阻，進而影響心臟功能。在特定心律不整手術中，醫師可能會針對冠狀竇進行電生理檢查或消融治療。
 
@@ -1048,7 +1043,7 @@ Intercostal muscles 由相關的 intercostal nerves 支配。作為一個整體�
 
 心臟神經叢（**cardiac plexus**）位於**主動脈弓（arch of aorta）**下方，由交感與副交感纖維共同組成，分為：
 
-- **Superficial cardiac plexus**：位於**主動脈弓**前方，**brachiocephalic artery** 起點下方
+- **Superficial cardiac plexus**：位於**主動脈弓下方**、主動脈弓與 **pulmonary trunk** 之間
 - **Deep cardiac plexus**：位於**氣管叉（carina）**前方，主動脈弓後方
 
 這些神經叢的纖維沿著**冠狀血管**分布至心房與心室。
@@ -1057,9 +1052,9 @@ Intercostal muscles 由相關的 intercostal nerves 支配。作為一個整體�
 
 心臟的**感覺神經**（痛覺）主要由**交感神經**傳入：
 - 途徑：**T1–T4 spinal cord levels**
-- 皮節分布：**胸前壁**、**左臂內側**（沿 C8–T1）
+- 皮節分布：**胸前壁**、**左臂內側**（T1–T2）
 
-> **臨床重點**：心絞痛疼痛常放射至左臂、肩膀或頸部，這是因為這些區域共享相同的神經皮節（T1–T4）。當心肌缺氧時，疼痛訊號經交感神經傳至脊髓，進而被大腦詮釋為這些部位的疼痛。
+> **臨床重點**：心絞痛疼痛常放射至左臂、肩膀或頸部，胸壁和上臂內側和心臟同樣由 T1–T4 脊髓節段接收感覺，因此是典型的**牽涉痛（referred pain）**；頸部、下顎的放射痛則沒辦法單純用皮節解釋。當心肌缺氧時，疼痛訊號經交感神經傳至脊髓，進而被大腦詮釋為這些部位的疼痛。
 
 ---
 
@@ -1080,14 +1075,14 @@ Intercostal muscles 由相關的 intercostal nerves 支配。作為一個整體�
 - 彎曲向後上方
 - 跨越**左肺門（left hilum）** 與**氣管叉（carina）**
 - 三大分支：
- 1. **Brachiocephalic trunk（無名動派）**：分支至右側頭頸部與右臂
- 2. **Left common carotid artery（左總頸動派）**：供應左側頭頸部
- 3. **Left subclavian artery（左鎖骨下動派）**：供應左側上肢
+ 1. **Brachiocephalic trunk（無名動脈）**：分支至右側頭頸部與右臂
+ 2. **Left common carotid artery（左總頸動脈）**：供應左側頭頸部
+ 3. **Left subclavian artery（左鎖骨下動脈）**：供應左側上肢
 - 彎曲處下方有**肺總動脈（pulmonary trunk）** 交叉
 
-**Descending aorta（降主動派）**
+**Descending aorta（降主動脈）**
 - 穿過**主動脈裂孔（aortic hiatus）** 進入腹部
-- 分為**胸主動派（thoracic aorta）** 與**腹主動派（abdominal aorta）**
+- 分為**胸主動脈（thoracic aorta）** 與**腹主動脈（abdominal aorta）**
 
 > **臨床重點**：**主動脈夾層（Aortic dissection）** 是一種危及生命的急症，當血液進入主動脈壁的夾層時會分離血管壁。患者通常經歷突發性強烈胸痛或背痛，疼痛可延伸至頸部或腹部。**CT 血管造影（CTA）** 或**MRI** 可確診。**A型主動脈夾層**（涉及升主動脈）需要緊急手術治療；**B型**（僅涉及降主動脈）可藥物控制血壓。
 
@@ -1095,13 +1090,13 @@ Intercostal muscles 由相關的 intercostal nerves 支配。作為一個整體�
 
 **Pulmonary trunk** 起源自**右心室出口**，行走於**升主動脈**前方，長度約 4–5 cm。
 
-在**主動脈弓**下方分為左右**肺動派（pulmonary arteries）**：
+在**主動脈弓**下方分為左右**肺動脈（pulmonary arteries）**：
 - **Right pulmonary artery**：較長，水平走向，穿越**氣管叉**前方進入右肺門
 - **Left pulmonary artery**：較短，向後上方傾斜進入左肺門
 
-肺動派攜帶**缺氧血**至肺部進行氣體交換。
+肺動脈攜帶**缺氧血**至肺部進行氣體交換。
 
-> **臨床重點**：**肺栓塞（Pulmonary embolism）** 是指血塊（通常來自下肢深層靜脈）阻塞肺動派。突然的呼吸困難、胸痛、咳血是典型症狀。**CT 肺血管造影（CTPA）** 是常用診斷工具。
+> **臨床重點**：**肺栓塞（Pulmonary embolism）** 是指血塊（通常來自下肢深層靜脈）阻塞肺動脈。突然的呼吸困難、胸痛、咳血是典型症狀。**CT 肺血管造影（CTPA）** 是常用診斷工具。
 
 ### Pulmonary Veins
 
@@ -1129,7 +1124,7 @@ Intercostal muscles 由相關的 intercostal nerves 支配。作為一個整體�
 
 **重要分枝**：
 - **Azygos vein**（奇靜脈）：於 T4 高度注入 SVC
-- **Internal thoracic veins**
+- 小的縱膈、心包靜脈（**internal thoracic v.** 則注入 brachiocephalic v.，不直接進 SVC）
 
 > **臨床重點**：**上腔靜脈症候群（Superior vena cava syndrome）** 發生於 SVC 被腫瘤（如肺癌、淋巴瘤）壓迫或侵犯時。症狀包括面部與上肢水腫、頸部靜脈怒張、呼吸困難。該症候群通常是惡性腫瘤的表現。
 
@@ -1149,7 +1144,7 @@ Intercostal muscles 由相關的 intercostal nerves 支配。作為一個整體�
 
 **心包內部分**：
 - IVC 被 **serous pericardium** 包覆
-- 其入口位於**右心房**內側壁
+- 開口在**右心房**的下後方
 - 入口前方有**Eustachian valve**（胎兒時期重要，成人通常退化）
 
 > **臨床重點**：**下腔靜脈血栓** 可能源於下肢深層靜脈血栓（DVT）延伸，常見於脫水、長期臥床或惡性腫瘤患者。IVC 濾器可用於預防肺栓塞。
@@ -1189,15 +1184,15 @@ Intercostal muscles 由相關的 intercostal nerves 支配。作為一個整體�
 
 上腔靜脈進入右心房的後上方，下腔靜脈和冠狀竇則進入右心房的後下方。
 
-血液從右心房通過**右心室開口（right atrioventricular orifice）**進入右心室。該開口面向前內側，在心室收縮時由**三尖瓣（tricuspid valve）**關閉。
+血液從右心房通過**右房室口（right atrioventricular orifice）**進入右心室。該開口面向前內側，在心室收縮時由**三尖瓣（tricuspid valve）**關閉。
 
 ### 右心房內部結構
 
-右心房的內部可分為兩個連續空間。外部可見一條淺的垂直溝（**終溝 sulcus terminalis cordis**），從上腔靜脈開口右側延伸至下腔靜脈開口的右側。內部則由**竇房結（crista terminalis）**（圖 3.63）標示，這是一道光滑的肌肉嵴，起始於心房頂部、上腔靜脈開口的正前方，沿外側壁延伸至下腔靜脈的前唇。
+右心房的內部可分為兩個連續空間。外部可見一條淺的垂直溝（**終溝 sulcus terminalis cordis**），從上腔靜脈開口右側延伸至下腔靜脈開口的右側。內部則由**界嵴（crista terminalis）**（圖 3.63）標示，這是一道光滑的肌肉嵴，起始於心房頂部、上腔靜脈開口的正前方，沿外側壁延伸至下腔靜脈的前唇。
 
-**終竇（Sinus of venae cavae）**：位於竇房結之後，胚胎學上源自靜脈竇的右角。此部分右心房壁薄而光滑，兩條腔靜脈皆注入此處。
+**腔靜脈竇（Sinus of venae cavae）**：位於界嵴之後，胚胎學上源自靜脈竇的右角。此部分右心房壁薄而光滑，兩條腔靜脈皆注入此處。
 
-**心房本身（Atrium proper）**：位於竇房結之前，包括右心耳，胚胎學上源自原始心房。壁內覆蓋稱為**梳狀肌（musculi pectinati）**的嵴狀結構，從竇房結呈扇形展開如「梳齒」。這些嵴也見於右心耳——右心耳是覆蓋升主動脈的耳狀錐形肌肉囊。
+**心房本身（Atrium proper）**：位於界嵴之前，包括右心耳，胚胎學上源自原始心房。壁內覆蓋稱為**梳狀肌（musculi pectinati）**的嵴狀結構，從界嵴呈扇形展開如「梳齒」。這些嵴也見於右心耳——右心耳是覆蓋升主動脈的耳狀錐形肌肉囊。
 
 ### Opening of Coronary Sinus（冠狀竇開口）
 冠狀竇接受大多數心臟靜脈的血液，其開口位於下腔靜脈開口的內側。相關組織有小皺襞，源自胚胎靜脈竇瓣（分別為**冠狀竇瓣**和**下腔靜脈瓣**）。在胚胎發育中，下腔靜脈瓣有助於將含氧血通過**卵圓孔（foramen ovale）**導入左心房。
@@ -1240,7 +1235,7 @@ Intercostal muscles 由相關的 intercostal nerves 支配。作為一個整體�
 ---
 
 ## Pulmonary Valve（肺動脈瓣）
-漏斗部頂端、右心室流出道通往肺幹的開口，由**肺動脈瓣（pulmonary valve）**關閉（圖 3.64）。肺動脈瓣由三個半月瓣組成，遊離緣向上突入肺幹管腔。每個小葉的遊離上緣有中部增厚的**小結節（nodule of semilunar cusp）**及薄的側部**半月瓣小葉（lunule）**（圖 3.65）。
+漏斗部頂端、右心室流出道通往肺幹的開口，由**肺動脈瓣（pulmonary valve）**關閉（圖 3.64）。肺動脈瓣由三個半月瓣組成，遊離緣向上突入肺幹管腔。每個小葉的遊離上緣有中部增厚的**小結節（nodule of semilunar cusp）**及薄的側部**弧緣（lunule）**（圖 3.65）。
 
 三個小葉分別命名為**左、右、前半月瓣**，在心室流出道旋轉完成前的胚胎位置命名。每個小葉形成囊狀竇（圖 3.65）——肺幹起始部的壁性膨大。心室收縮後，血液反彈充盈肺竇，將小葉壓閉，防止肺幹血液回流右心室。
 
@@ -1285,7 +1280,7 @@ Intercostal muscles 由相關的 intercostal nerves 支配。作為一個整體�
 ## Aortic Valve（主動脈瓣）
 左心室流出道（主動脈前庭）向上與升主動脈延續。血液從左心室進入主動脈的開口由**主動脈瓣（aortic valve）**關閉。結構與肺動脈瓣相似，由三個半月瓣組成，遊離緣向上突入升主動脈管腔（圖 3.68）。
 
-半月瓣與升主脈壁之間為囊狀竇——**右、左、後主動脈竇**。右、左冠狀動脈分別源自右、左主動脈竇，因此後主動脈竇/瓣有時被稱為**無冠竇/瓣（noncoronary sinus/cusp）**。
+半月瓣與升主動脈壁之間為囊狀竇——**右、左、後主動脈竇**。右、左冠狀動脈分別源自右、左主動脈竇，因此後主動脈竇/瓣有時被稱為**無冠竇/瓣（noncoronary sinus/cusp）**。
 
 > **臨床重點**：主動脈瓣的功能與肺動脈瓣相同，但有一重要附加機制：心室收縮後血液反彈充盈主動脈竇時，會自動被擠入冠狀動脈，因為這些血管正起源於右、左主動脈竇。
 
@@ -1299,12 +1294,12 @@ Intercostal muscles 由相關的 intercostal nerves 支配。作為一個整體�
 >
 > **僧帽瓣疾病**：通常為狹窄與逆流的混合模式，常以其中一型為主。兩者皆導致瓣膜功能不良及心臟變化，包括：
 >
-> - 左心室肥大（肺狹窄患者此現象較輕）；
+> - 左心室肥大（單純**二尖瓣狹窄**則不會，因為左心室沒有過度負荷）；
 > - 肺靜脈壓力升高；
 > - 肺水腫；
 > - 左心房擴張/肥大。
 >
-> **主動脈瓣疾病**：不論主動狹窄或逆流，均可導致嚴重心衰竭。
+> **主動脈瓣疾病**：不論主動脈瓣狹窄或逆流，均可導致嚴重心衰竭。
 >
 > **右側心臟瓣膜疾病**（影響三尖瓣或肺動脈瓣）：最可能由感染引起，導致瓣膜功能障礙，造成右心房、右心室壓力異常，可能誘發心臟衰竭。
 
@@ -1325,10 +1320,10 @@ Intercostal muscles 由相關的 intercostal nerves 支配。作為一個整體�
 ## Coronary Vasculature（冠狀血管）
 兩條冠狀動脈起源於升主動脈起始部的主動脈竇，供應心肌及心臟其他組織。它們在**冠狀溝（coronary sulcus）**中環繞心臟行走，邊緣支及室間支位於室間溝中，向心尖匯聚（圖 3.70）。
 
-靜脈血通過心臟靜脈回流，大部分注入位於心臟後表面、左心房與左心室之間冠狀溝內的**冠狀竇（coronary sinus）**。冠狀竇注入右心房，位於下腔靜脈與右心室開口之間。
+靜脈血通過心臟靜脈回流，大部分注入位於心臟後表面、左心房與左心室之間冠狀溝內的**冠狀竇（coronary sinus）**。冠狀竇注入右心房，開口位於下腔靜脈開口與右房室口之間。
 
 ### Right Coronary Artery（右冠狀動脈）
-右冠狀動脈起源於升主動脈的**右主動脈竇**。向前行走後在冠狀溝中垂直下行，介於右心房與右心室之間（圖 3.71A）。到達心臟下緣（鈍緣）時轉向後，沿膈面及心底繼續在溝中行走。其分支包括：
+右冠狀動脈起源於升主動脈的**右主動脈竇**。向前行走後在冠狀溝中垂直下行，介於右心房與右心室之間（圖 3.71A）。到達心臟下緣（**銳緣，acute margin**）時轉向後，沿膈面及心底繼續在溝中行走。其分支包括：
 
 - **早期心房支**：介於右心耳與升主動脈之間的溝中行走，發出**竇房結支（sinu-atrial nodal branch）**（圖 3.71A），繞上腔靜脈後行走，供應竇房結；
 - **右緣支（Right marginal branch）**：當右冠狀動脈接近心臟下（銳）緣時發出，沿此邊緣向心尖行走（圖 3.71A,B）；
@@ -1388,7 +1383,6 @@ Intercostal muscles 由相關的 intercostal nerves 支配。作為一個整體�
  - **Posterior interventricular branch**——後室間支（亦稱 PDA, Posterior Descending Artery）
 
 - **Left coronary artery（LCA）**——左冠狀動脈
- - **Left auricle**——左心耳
  - **Circumflex branch**——迴旋支
  - **Left marginal branch**——左緣支
  - **Anterior interventricular branch**——前室間支（亦稱 LAD, Left Anterior Descending Artery）
