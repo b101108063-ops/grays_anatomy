@@ -82,7 +82,7 @@ weight: 3
 | **卵巢動脈（Ovarian Artery）** | 主動脈（腎動脈下方） | 右側 → **下腔靜脈（IVC）** |
 | | | 左側 → **左腎靜脈（Left Renal Vein）** |
 
-> **臨床意義**：左側卵巢靜脈回流至左腎靜脈，因此**左側卵巢靜脈曲張（left ovarian varicocele）**較少見，但若發生則可能與左腎靜脈受壓有關。
+> **臨床意義**：左側卵巢靜脈回流至左腎靜脈，直角匯入且可能被 SMA 和主動脈夾住（nutcracker），因此**左側卵巢靜脈曲張**較常見，是 pelvic congestion syndrome 的原因之一。
 
 ### 功能
 

@@ -4,7 +4,7 @@ weight: 2
 summary: "臂叢組成、主要神經分支"
 ---
 
-> - **臂叢（Brachial Plexus）**由**C5-T1**神經根組成（主要），另可接收**C4（健側）**及**T2（少見）**
+> - **臂叢（Brachial Plexus）**由**C5-T1**神經根組成（主要），另可接收 **C4**（prefixed plexus）或 **T2**（postfixed plexus）的纖維
 > - 構造順序：**根（Roots）→ 幹部（Trunks）→ 股（Divisions）→ 束（Cords）→ 枝（Branches）**
 > - 主要分支包括**肌皮神經、腋神經、橈神經、正中神經、尺神經**
 > - **Erb's麻痹**涉及C5-C6根，**Klumpke's麻痹**涉及C8-T1根

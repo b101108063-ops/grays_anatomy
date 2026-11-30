@@ -46,8 +46,8 @@ weight: 4
 
 | 肌肉 | 神經支配 | 主要作用 | 輔助作用 |
 |------|----------|----------|----------|
-| **上直肌**（Superior rectus） | III 動眼神經 | 內收、內旋 | 上提 |
-| **下直肌**（Inferior rectus） | III 動眼神經 | 內收、外旋 | 下壓 |
+| **上直肌**（Superior rectus） | III 動眼神經 | **上提** | 內收、內旋 |
+| **下直肌**（Inferior rectus） | III 動眼神經 | **下壓** | 內收、外旋 |
 | **內直肌**（Medial rectus） | III 動眼神經 | **內收** | — |
 | **外直肌**（Lateral rectus） | VI 外展神經 | **外展** | — |
 
@@ -55,8 +55,8 @@ weight: 4
 
 | 肌肉 | 神經支配 | 主要作用 | 輔助作用 |
 |------|----------|----------|----------|
-| **上斜肌**（Superior oblique） | IV 滑車神經 | **外旋** | 內收 |
-| **下斜肌**（Inferior oblique） | III 動眼神經 | **外旋** | 外展 |
+| **上斜肌**（Superior oblique） | IV 滑車神經 | **內旋** | 下壓、外展 |
+| **下斜肌**（Inferior oblique） | III 動眼神經 | **外旋** | 上提、外展 |
 
 ### 其他眼外肌
 
@@ -639,8 +639,8 @@ Upper 與 lower eyelids 為前方結構，閉合時保護眼球表面。瞼裂�
 |---|---|---|
 | **上直肌**（Superior rectus） | 上提、內收、內旋 | 向外側看並向上 |
 | **下直肌**（Inferior rectus） | 下壓、內收、外旋 | 向外側看並向下 |
-| **外直肌**（Lateral rectus） | 外展 | 向內側看 |
-| **內直肌**（Medial rectus） | 內收 | 向外側看 |
+| **外直肌**（Lateral rectus） | 外展 | 向外側看 |
+| **內直肌**（Medial rectus） | 內收 | 向內側看 |
 | **上斜肌**（Superior oblique） | 內旋、下壓（瞳孔向下向外） | 向內側看並向下 |
 | **下斜肌**（Inferior oblique） | 上提（瞳孔向上向外） | 向內側看並向上 |
 
