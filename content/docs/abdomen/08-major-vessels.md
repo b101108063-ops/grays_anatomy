@@ -6,7 +6,7 @@ weight: 8
 ## 本章重點
 
 > - **腹主動脈（Abdominal Aorta）** 的不成對內臟分支：腹腔幹、SMA、IMA
-> - **門靜脈（Portal Vein）** 系統引流全部非消化道（胃以下）的血液
+> - **門靜脈（Portal Vein）** 系統引流腹部消化道（食道下段到直腸上段）以及脾、胰、膽囊的血液
 > - **門靜脈高壓（Portal Hypertension）** 可導致食管靜脈曲張出血
 
 ---
@@ -69,7 +69,7 @@ weight: 8
             └── 胃網膜左動脈（Left Gastroepiploic A.）
 ```
 
-> [!IMPORTANT]- 腹腔幹的神經叢
+> **腹腔幹的神經叢**
 > 
 > 腹腔幹周圍有**腹腔叢（Celiac Plexus）**，是最大的內臟神經叢：
 > - 包含交感神經節前纖維與副交感神經迷走神經纖維
@@ -109,7 +109,7 @@ IMA在L3水平發出，約在腹主動脈分叉上方5-6公分處：
 | **乙狀結腸動脈（Sigmoid A.）** | 乙狀結腸 |
 | **直腸上動脈（Superior Rectal A.）** | 直腸上部 |
 
-> [!IMPORTANT]- 邊緣動脈與Riolan弓
+> **邊緣動脈與Riolan弓**
 > 
 > SMA與IMA通過**邊緣動脈（Marginal Artery）** 相連：
 > - 邊緣動脈沿結腸系膜緣行走
@@ -206,7 +206,7 @@ IMA在L3水平發出，約在腹主動脈分叉上方5-6公分處：
 
 ## 臨床應用
 
-> [!NOTE]+ 腹主動脈瘤（Abdominal Aortic Aneurysm, AAA）
+> **腹主動脈瘤（Abdominal Aortic Aneurysm, AAA）**
 > 
 > - **定義**：腹主動脈局部擴張 > 3.0 cm 或 > 正常直徑1.5倍
 > - **常見位置**：腎動脈下方（L2-L4水平）
@@ -218,7 +218,7 @@ IMA在L3水平發出，約在腹主動脈分叉上方5-6公分處：
 
 ---
 
-> [!NOTE]+ 急性腸系膜缺血（Acute Mesenteric Ischemia）
+> **急性腸系膜缺血（Acute Mesenteric Ischemia）**
 > 
 > - **原因**：
 >   - **SMA栓塞**（50%）：心房顫動、瓣膜疾病
@@ -229,7 +229,7 @@ IMA在L3水平發出，約在腹主動脈分叉上方5-6公分處：
 
 ---
 
-> [!NOTE]+ 門靜脈血栓（Portal Vein Thrombosis）
+> **門靜脈血栓（Portal Vein Thrombosis）**
 > 
 > - **原因**：肝硬化、胰臟炎、惡性腫瘤、血液凝固異常
 > - **表現**：腹痛、腹脹、腹水、消化道出血
@@ -238,7 +238,7 @@ IMA在L3水平發出，約在腹主動脈分叉上方5-6公分處：
 
 ---
 
-> [!NOTE]+ 肝門靜脈高壓的手術治療
+> **肝門靜脈高壓的手術治療**
 > 
 > - **門奇靜脈斷流術**：結紮食管胃底靜脈曲張（Prophylactic banding/套索）
 > - **分流術**：降低門靜脈壓力

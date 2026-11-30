@@ -46,7 +46,7 @@ weight: 6
 | **尾狀葉（Caudate Lobe）** | 肝臟後方 |
 | **方形葉（Quadrate Lobe）** | 肝臟下方 |
 
-> **注意**：解剖學上的左右葉是以**鏟狀韌帶**為界，但**功能學分葉**是以**肝門靜脈**為界。
+> **注意**：解剖學上的左右葉是以**鏟狀韌帶**為界，但**功能學分葉**是以 **Cantlie line**（膽囊窩到 IVC 的連線，也就是肝中靜脈所在的平面）為界。
 
 ### 功能分區（Couinaud 8段）
 
@@ -71,13 +71,13 @@ Couinaud分段法以肝門靜脈分支為基礎，將肝臟分為8個功能獨�
 
 | 結構 | 位置關係 |
 |------|----------|
-| **肝總動脈（Common Hepatic A.）** | 左側 |
+| **肝固有動脈（Proper Hepatic A.）** | 左側 |
 | **門靜脈（Portal V.）** | 中央 |
 | **肝總膽管（Common Hepatic Duct）** | 右側 |
 
-> [!IMPORTANT]- 肝門三聯管（Portal Triad）
+> **肝門三聯管（Portal Triad）**
 > 
-> 肝門處的肝總動脈、肝總膽管、門靜脈被結締組織包繞，稱為**肝門三聯管（Portal Triad）** 或**Glisson囊**。
+> 肝動脈分支、門靜脈分支、膽管三者一起走，稱為**門脈三聯（Portal Triad）**；它們進入肝臟時被延續自 **Glisson capsule**（肝臟纖維包膜）的結締組織包住。
 
 ---
 
@@ -96,9 +96,9 @@ Couinaud分段法以肝門靜脈分支為基礎，將肝臟分為8個功能獨�
 
 | 肝靜脈 | 引流區域 |
 |--------|----------|
-| **肝右靜脈（Right Hepatic V.）** | 右葉 |
-| **肝中靜脈（Middle Hepatic V.）** | 左葉、尾狀葉、方形葉 |
-| **肝左靜脈（Left Hepatic V.）** | 左葉 |
+| **肝右靜脈（Right Hepatic V.）** | 右後區（S6、S7），部分 S5、S8 |
+| **肝中靜脈（Middle Hepatic V.）** | 中央區（S4、S5、S8）；尾狀葉（S1）則直接經小靜脈注入 IVC |
+| **肝左靜脈（Left Hepatic V.）** | 左外區（S2、S3） |
 
 ---
 
@@ -111,7 +111,7 @@ Couinaud分段法以肝門靜脈分支為基礎，將肝臟分為8個功能獨�
 | **膽囊底** | Fundus | 膽囊的盲端，突出於肝臟下緣 |
 | **膽囊體** | Body | 膽囊主體 |
 | **膽囊頸** | Neck | 狹窄部分，鄰近Hartmann's pouch |
-| **膽囊管** | Cystic Duct | 連接膽囊與膽總管 |
+| **膽囊管** | Cystic Duct | 連接膽囊與肝總管，兩者匯合成膽總管 |
 
 ### Hartmann's Pouch
 
@@ -161,7 +161,7 @@ Vater壺腹（Major Duodenal Papilla）
 
 ## 臨床應用
 
-> [!NOTE]+ 膽結石（Gallstones / Cholelithiasis）
+> **膽結石（Gallstones / Cholelithiasis）**
 > 
 > - **分類**：
 >   - **膽固醇結石**（80%）：X光透射，與肥胖、女性、Forty's rule相關
@@ -172,7 +172,7 @@ Vater壺腹（Major Duodenal Papilla）
 
 ---
 
-> [!NOTE]+ 膽囊炎（Cholecystitis）
+> **膽囊炎（Cholecystitis）**
 > 
 > - **急性膽囊炎**：膽囊管梗阻＋膽囊壁發炎
 >   - **Murphy's Sign**：吸氣時按壓右上腹，患者因疼痛而屏氣
@@ -181,7 +181,7 @@ Vater壺腹（Major Duodenal Papilla）
 
 ---
 
-> [!NOTE]+ 膽總管結石（Choledocholithiasis）
+> **膽總管結石（Choledocholithiasis）**
 > 
 > - **症狀**：Charcot's Triad—
 >   - 黃疸（Jaundice）
@@ -193,7 +193,7 @@ Vater壺腹（Major Duodenal Papilla）
 
 ---
 
-> [!NOTE]+ 肝臟外科解剖
+> **肝臟外科解剖**
 > 
 > - **肝切除術**：根據Couinaud分段進行
 > - **肝門膽管癌（Klatskin Tumor）**：發生於肝門部膽管

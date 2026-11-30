@@ -5,7 +5,7 @@ weight: 1
 
 > **本章重點**
 >
-> - 顱骨由 **8 塊腦顱骨** 與 **15 塊面顱骨** 組成
+> - 顱骨由 **8 塊腦顱骨** 與 **14 塊面顱骨**（含下頜骨，共 22 塊） 組成
 > - 顱底內面分為 **顱前窩**、**顱中窩**、**顱後窩**，各有重要神經血管通過
 > - 顱腔內容物包括 **大腦（cerebrum）**、**小腦（cerebellum）**、**腦幹（brain stem）**
 > - 硬膜皺襞：**大腦鐮（falx cerebri）** 與 **小腦幕（tentorium cerebelli）**
@@ -17,7 +17,7 @@ weight: 1
 | 類型 | 數量 | 組成骨頭 |
 |------|------|----------|
 | **腦顱骨**（Neurocranium） | 8 塊 | 額骨（Frontal bone）、頂骨（Parietal bone, ×2）、顳骨（Temporal bone, ×2）、枕骨（Occipital bone）、蝶骨（Sphenoid bone）、篩骨（Ethmoid bone）、岩部（Petro us bone, ×2） |
-| **面顱骨**（Viscerocranium） | 15 塊 | 犁骨（Vomer）、下鼻甲骨（Inferior nasal concha, ×2）、淚骨（Lacrimal bone, ×2）、鼻骨（Nasal bone, ×2）、顴骨（Zygomatic bone, ×2）、上頜骨（Maxilla, ×2）、腭骨（Palatine bone, ×2）、下頜骨（Mandible）、舌骨（Hyoid bone） |
+| **面顱骨**（Viscerocranium） | 14 塊 | 犁骨（Vomer）、下鼻甲骨（Inferior nasal concha, ×2）、淚骨（Lacrimal bone, ×2）、鼻骨（Nasal bone, ×2）、顴骨（Zygomatic bone, ×2）、上頜骨（Maxilla, ×2）、腭骨（Palatine bone, ×2）、下頜骨（Mandible）、舌骨（Hyoid bone） |
 
 ## 顱底內面（Endocranial Base）
 
@@ -38,7 +38,7 @@ weight: 1
 | **圓孔**（Foramen rotundum） | **上頜神經**（V2） |
 | **卵圓孔**（Foramen ovale） | **下頜神經**（V3）、岩小神經（Lesser petrosal nerve） |
 | **棘孔**（Foramen spinosum） | **中腦膜動脈**（Middle meningeal artery） |
-| **破裂孔**（Foramen lacerum） | 內頸動脈（Internal carotid artery）通過 |
+| **破裂孔**（Foramen lacerum） | 生前由軟骨填滿；內頸動脈從它**上方**經過（不穿過），岩大神經與岩深神經在此會合 |
 
 ### 顱後窩（Posterior Cranial Fossa）
 

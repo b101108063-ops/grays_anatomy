@@ -30,8 +30,9 @@ weight: 5
 
 | 層次 | 名稱 | 說明 |
 |------|------|------|
-| 外層 | **壁層心包膜（Fibrous Pericardium）** | 堅韌的纖維層 |
-| 內層 | **臟層心包膜（Visceral Pericardium/Epicarium）** | 附著於心臟表面 |
+| 外層 | **纖維性心包膜（Fibrous Pericardium）** | 堅韌的纖維層 |
+| 中層 | **漿膜性心包膜壁層（Parietal Serous Pericardium）** | 貼在纖維性心包膜內面 |
+| 內層 | **漿膜性心包膜臟層（Visceral Pericardium / Epicardium）** | 附著於心臟表面 |
 | 腔隙 | **心包腔（Pericardial Cavity）** | 含少量漿液（約20-50ml） |
 
 ---
@@ -45,7 +46,7 @@ weight: 5
 | **冠狀溝（Coronary Sulcus）** | 心房與心室交界 | 含冠狀血管和脂肪 |
 | **前室間溝（Anterior Interventricular Sulcus）** | 左右心室前面 | 含左冠狀動脈前降支 |
 | **後室間溝（Posterior Interventricular Sulcus）** | 左右心室後面 | 含後降支動脈 |
-| **心尖（Appex）** | 左心室尖端 | 朝向左下前方 |
+| **心尖（Apex）** | 左心室尖端 | 朝向左下前方 |
 
 ### 心臟外形
 
@@ -87,7 +88,7 @@ weight: 5
 | 結構 | 說明 |
 |------|------|
 | **肺靜脈入口** | 4條肺靜脈匯入（左、右各2條） |
-| **左心耳（Left Atrial Appendage）** | 胚胎時期梳狀肌殘餘 |
+| **左心耳（Left Atrial Appendage）** | 原始心房的遺跡，內有梳狀肌；心房顫動時血栓好發處 |
 | **房間隔** | 與右心房相隔 |
 
 ### 左心室（Left Ventricle）
@@ -182,9 +183,9 @@ Purkinje纖維 (Purkinje Fibers)
 
 | 冠狀動脈 | 供應區域 | 缺血症狀 |
 |----------|----------|----------|
-| LAD | 前壁、室間隔 | 胸前導聯ST壓低 |
-| LCx | 側壁 | I, aVL導聯ST變化 |
-| RCA | 下壁、後壁 | II, III, aVF導聯ST變化 |
+| LAD | 前壁、室間隔 | 胸前導聯（V1–V4）ST 上升 |
+| LCx | 側壁 | I、aVL、V5–V6 ST 上升 |
+| RCA | 下壁、後壁 | II、III、aVF ST 上升 |
 
 ### 傳導系統障礙
 

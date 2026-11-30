@@ -108,7 +108,7 @@ weight: 2
 
 分娩過程中，胎兒通過產道可能造成骨盆底肌肉的**撕裂傷（laceration）**或**過度伸展**：
 
-- **II 度以上會陰撕裂（Perineal Laceration）**：涉及肛門括約肌
+- **III 度以上會陰撕裂（Perineal Laceration）**：涉及肛門括約肌（IV 度再加上直腸黏膜）
 - **肛門括約肌損傷（OASIS - Obstetric Anal Sphincter Injuries）**：需手術修復
 - **產後骨盆底功能障礙**：可能導致尿失禁或糞便失禁
 

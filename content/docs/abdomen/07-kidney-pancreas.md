@@ -70,7 +70,7 @@ weight: 7
 | **遠曲小管（Distal Convoluted Tubule）** | 鈉重吸收、甲狀旁腺激素調節 |
 | **集尿管（Collecting Duct）** | 抗利尿激素（ADH）作用下濃縮尿液 |
 
-> [!IMPORTANT]- 腎絲球過濾率（GFR）
+> **腎絲球過濾率（GFR）**
 > 
 > - 正常成人約**120-125 mL/min**（或180 L/day）
 > - 其中約99%被腎小管重吸收，最終僅約1-2 L/天成為尿液
@@ -156,7 +156,7 @@ weight: 7
 | 動脈 | 起源 | 分布 |
 |------|------|------|
 | **胰背動脈（Dorsal Pancreatic A.）** | 脾動脈 | 胰體、胰頸 |
-| **胰下動脈（Inferior Pancreatic A.）** | 腸繫膜上動脈 | 胰鉤突 |
+| **胰下動脈（Inferior Pancreatic A.）** | 胰背動脈（有時來自 SMA） | 胰體、胰尾下緣 |
 | **胰十二指腸上前動脈** | 胃十二指腸動脈 | 胰頭上部 |
 | **胰十二指腸上後動脈** | 胃十二指腸動脈 | 胰頭後部 |
 | **脾動脈分支** | 脾動脈 | 胰體、胰尾 |
@@ -165,7 +165,7 @@ weight: 7
 
 ## 臨床應用
 
-> [!NOTE]+ 腎結石（Renal Calculus / Nephrolithiasis）
+> **腎結石（Renal Calculus / Nephrolithiasis）**
 > 
 > - **分類**：
 >   - **草酸鈣結石**（75-80%）：X光不透射
@@ -176,18 +176,19 @@ weight: 7
 
 ---
 
-> [!NOTE]+ 急性胰臟炎（Acute Pancreatitis）
+> **急性胰臟炎（Acute Pancreatitis）**
 > 
 > - **常見原因**：膽結石（40%）、酒精（30%）
 > - **診斷標準**（Atlanta Classification）：
->   - 急性腹痛
+>   - 以下三項符合兩項：
+>   - 典型急性上腹痛
 >   - 血清澱粉酶/脂肪酶 > 正常上限3倍
 >   - 影像學特徵
 > - **嚴重形式**：壞死性胰臟炎、胰臟假性囊腫
 
 ---
 
-> [!NOTE]+ 胰島素瘤（Insulinoma）
+> **胰島素瘤（Insulinoma）**
 > 
 > - **特徵**：胰島β細胞腫瘤，分泌過多胰島素
 > - **Whipple三聯征**：
@@ -197,7 +198,7 @@ weight: 7
 
 ---
 
-> [!NOTE]+ 胰臟癌（Pancreatic Cancer）
+> **胰臟癌（Pancreatic Cancer）**
 > 
 > - **最常見類型**：胰管腺癌（ductal adenocarcinoma）
 > - **常見部位**：胰頭（60-70%）

@@ -39,7 +39,7 @@ weight: 1
 - **骶骨尖（sacral apex）**：與**尾骨（Coccyx）**形成 **sacrococcygeal joint**
 - **骶髂關節（sacroiliac joint）**：骶骨與髂骨之間的滑膜關節，活動度極小，卻承受巨大機械應力
 - **骶正中嵴（median sacral crest）**：骶椎棘突融合形成
-- **骶管（sacral canal）**：椎管延續，容納 **S2-S5** 脊神經根（馬尾 cauda equina）
+- **骶管（sacral canal）**：椎管延續，容納 **S1–S5 與尾神經根**（馬尾 cauda equina）；硬膜囊約在 S2 結束
 
 ---
 
@@ -76,12 +76,12 @@ weight: 1
 - 前界：**恥骨下角（subpubic angle）**
 - 後界：**尾骨尖**
 - 側界：**坐骨結節**
-- 由**骶結節韌帶**與**骶棘韌帶**分隔為：
+- 以**兩側坐骨結節的連線**分成前後兩個三角：
 
 | 結構 | 位置 |
 |------|------|
-| **泌尿生殖裂孔（urogenital hiatus）** | 前方，介於恥骨與坐骨之間 |
-| **肛門裂孔（anal hiatus）** | 後方，介於尾骨與坐骨之間 |
+| **泌尿生殖三角（urogenital triangle）** | 前方：恥骨聯合、兩側坐恥支 |
+| **肛門三角（anal triangle）** | 後方：尾骨尖、兩側骶結節韌帶 |
 
 ---
 
@@ -94,7 +94,8 @@ weight: 1
 | **整體外觀** | 較寬、較淺 | 較窄、較深 |
 | **骨盆入口（Inlet）** | 橢圓形或圓形 | 心形 |
 | **骨盆出口（Outlet）** | 較寬大 | 較窄小 |
-| **坐骨切跡（Obturator Foramen）** | 較圓 | 較橢圓/心形 |
+| **閉孔（Obturator Foramen）** | 卵圓形／三角形 | 圓形 |
+| **坐骨大切跡（Greater Sciatic Notch）** | 較寬（約 90°） | 較窄（約 70°） |
 | **恥骨下角（Subpubic Angle）** | > 90°（較寬） | < 90°（較窄） |
 | **骶骨** | 較短而直 | 較長而彎 |
 | **髂嵴** | 較低 | 較高 |
@@ -109,7 +110,7 @@ weight: 1
 
 - 類型：**滑膜關節（synovial joint）**，但活動度極小
 - 關節面：骶骨與髂骨的耳狀面（auricular surface）
-- 穩定結構：**骶結節韌帶**、**骶棘韌帶**、**髂腰韌帶**
+- 穩定結構：**骨間薦髂韌帶**（最強）、前／後薦髂韌帶，加上**骶結節韌帶**、**骶棘韌帶**、**髂腰韌帶**
 - 運動：輕微的前後旋轉運動（nutation/counter-nutation）
 - 臨床：強直性脊椎炎（ankylosing spondylitis）好發於此關節
 
@@ -129,7 +130,7 @@ weight: 1
 骨盆骨折多由高能量創傷（如車禍、墜落）引起，常伴隨大量出血。
 
 - **"開書式"骨折（Open Book Fracture）**：恥骨聯合分離 + 骶髂關節脫位，骨盆前後徑增大
-- **桶柄式骨折（Bucket-Handle Fracture）**：一側髂骨骨折，似桶柄
+- **桶柄式骨折（Bucket-Handle Fracture）**：側方壓迫型，一側恥骨支骨折加上**對側**薦髂關節損傷，半邊骨盆像桶柄一樣往內上旋轉
 - **骶髂關節脫位（SI joint dislocation）**：極度不穩定，需手術固定
 
 ### 🚨 產科骨盆評估（Obstetric Pelvic Assessment）

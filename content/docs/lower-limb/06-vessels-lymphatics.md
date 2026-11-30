@@ -22,11 +22,11 @@ summary: "下肢動靜脈、淋巴系統"
 | 順序 | 動脈 | 英文名 | 主要分支 |
 |------|------|--------|---------|
 | 1 | **髂外動脈** | External iliac artery | — |
-| 2 | **股動脈** | Femoral artery | 旋股內側/外側動脈、股深動脈 |
-| 3 | **膕動脈** | Popliteal artery | 膝降動脈、腓動脈 |
+| 2 | **股動脈** | Femoral artery | 股深動脈（→ 旋股內／外側動脈）、膝降動脈 |
+| 3 | **膕動脈** | Popliteal artery | 膝動脈群（genicular aa.）、腓腸動脈；終末分成脛前／脛後動脈 |
 | 4 | **脛前動脈** | Anterior tibial artery | — |
 | 5 | **足背動脈** | Dorsalis pedis artery | — |
-| — | **脛後動脈** | Posterior tibial artery | 足底外側/內側動脈 |
+| — | **脛後動脈** | Posterior tibial artery | 腓動脈、足底內／外側動脈 |
 | — | **腓動脈** | Peroneal artery | — |
 
 > **臨床應用**：**股動脈**是最常用於介入性導管檢查與治療的血管之一，常見用途包括：
@@ -43,12 +43,12 @@ summary: "下肢動靜脈、淋巴系統"
 | **旋股內側動脈** | Medial circumflex femoral artery | 股骨頭（主要血液供應）、大腿後側 |
 | **股深動脈** | Deep artery of thigh | 大腿深層肌肉（最粗分支） |
 
-### 1.3 膕動脈分支
+### 1.3 膕動脈與小腿的主要動脈
 
 | 分支 | 英文名 | 供應區域 |
 |------|--------|---------|
-| **膝降動脈** | Descending genicular artery | 膝關節 |
-| **腓動脈** | Peroneal artery | 腓骨肌、小腿後側深層 |
+| **膝動脈群** | Genicular arteries（膕動脈分支；另有股動脈的膝降動脈） | 膝關節周圍吻合網 |
+| **腓動脈** | Peroneal artery（脛後動脈分支） | 腓骨肌、小腿後側深層 |
 | **脛前動脈** | Anterior tibial artery | 小腿前側 |
 | **脛後動脈** | Posterior tibial artery | 小腿後側、足部 |
 

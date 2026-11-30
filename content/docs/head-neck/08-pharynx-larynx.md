@@ -77,7 +77,7 @@ weight: 10
 
 | 肌肉 | 起點 | 止點 | 功能 |
 |------|------|------|------|
-| **上咽縮肌**（Superior constrictor） | 翼突下頜縫、頦舌骨線、舌根 | 咽縫（Pharyngeal raphe） | 收縮咽腔，推送食物向下 |
+| **上咽縮肌**（Superior constrictor） | 翼突鉤、翼突下頜縫、下頜舌骨線後端、舌側緣 | 咽縫（Pharyngeal raphe） | 收縮咽腔，推送食物向下 |
 | **中咽縮肌**（Middle constrictor） | 舌骨大角、小角 | 咽縫 | 收縮咽腔 |
 | **下咽縮肌**（Inferior constrictor） | 甲狀軟骨、環狀軟骨 | 咽縫 | 收縮咽腔，最有力的縮肌 |
 
@@ -108,7 +108,7 @@ weight: 10
 | **會厭軟骨**（Epiglottis） | 1 | 葉狀 | 覆蓋喉入口，防止食物進入氣道 |
 | **杓狀軟骨**（Arytenoid cartilages） | 2 | 三稜錐形 | 聲帶附著處，可滑動與旋轉 |
 | **小角軟骨**（Corniculate cartilages） | 2 | 小角狀 | 杓狀軟骨上方 |
-| **楔狀軟骨**（Cuneiform cartilages） | 2 | 楔狀 | 會厭皺襞中 |
+| **楔狀軟骨**（Cuneiform cartilages） | 2 | 楔狀 | 杓會厭皺襞中 |
 
 ### 甲狀軟骨的特點
 
@@ -123,7 +123,7 @@ weight: 10
 | 韌帶 | 連接 | 臨床意義 |
 |------|------|----------|
 | **甲狀舌骨韌帶**（Thyrohyoid ligament） | 甲狀軟骨上角↔舌骨大角 | 甲狀軟骨與舌骨之間 |
-| **甲狀會厭韌帶**（Thyroepiglottic ligament） | 甲狀軟骨前面↔會厭軟骨 | 會厭附著 |
+| **甲狀會厭韌帶**（Thyroepiglottic ligament） | 會厭軟骨柄↔甲狀軟骨角的內（後）面 | 會厭附著 |
 | **環甲韌帶**（Cricothyroid ligament） | 環狀軟骨↔甲狀軟骨下緣 | **緊急穿刺位置（Cricothyrotomy）** |
 | **環狀軟骨氣管韌帶**（Cricotracheal ligament） | 環狀軟骨↔第一氣管軟骨 | 連接喉與氣管 |
 | **聲韌帶**（Vocal ligament） | 甲狀軟骨後面↔杓狀軟骨聲突 | 構成聲帶的基礎 |

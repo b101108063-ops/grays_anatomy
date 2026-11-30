@@ -21,11 +21,11 @@ summary: "足部骨骼、關節、肌肉"
 |------|--------|------|
 | **跟骨**（calcaneus） | Calcaneus | 最大、最強的跗骨，形成足跟 |
 | **距骨**（talus） | Talus | 位於跟骨上方，連接小腿與足部 |
-| **舟狀骨**（navicular） | Navicular | 位於距骨前方，內側楔形 |
+| **舟狀骨**（navicular） | Navicular | 位於足內側、距骨前方（舟形） |
 | **內側楔骨**（medial cuneiform） | Medial cuneiform | 最內側楔骨 |
 | **中間楔骨**（intermediate cuneiform） | Intermediate cuneiform | 最小的楔骨 |
 | **外側楔骨**（lateral cuneiform） | Lateral cuneiform | 最外側楔骨 |
-| **骰骨**（cuboid） | Cuboid | 蓮花樣外側跗骨 |
+| **骰骨**（cuboid） | Cuboid | 足外側的立方形跗骨 |
 
 ### 1.2 蹠骨（Metatarsals）
 
@@ -92,8 +92,8 @@ summary: "足部骨骼、關節、肌肉"
 
 | 肌肉 | 英文名 | 功能 |
 |------|--------|------|
-| **蚓狀肌**（lumbricals） | Lumbricals (4條) | 屈近端趾間關節，伸遠端趾間關節 |
-| **蹠韌帶**（plantar ligaments） | — | — |
+| **蚓狀肌**（lumbricals） | Lumbricals (4條) | 屈蹠趾關節（MTP）、伸趾間關節（IP） |
+| **蹠方肌**（quadratus plantae） | Quadratus plantae | 協助趾長屈肌屈趾（校正拉力方向） |
 
 #### 第三層（Layer 3）
 
@@ -107,8 +107,8 @@ summary: "足部骨骼、關節、肌肉"
 
 | 肌肉 | 英文名 | 功能 |
 |------|--------|------|
-| **背側骨間肌**（dorsal interossei） | Dorsal interossei (3條) | 外展第2-4趾 |
-| **蹠側骨間肌**（plantar interossei） | Plantar interossei (4條) | 內收第2-4趾 |
+| **背側骨間肌**（dorsal interossei） | Dorsal interossei (4條) | 外展第 2–4 趾（以第 2 趾為中軸） |
+| **蹠側骨間肌**（plantar interossei） | Plantar interossei (3條) | 內收第 3–5 趾 |
 
 ---
 
@@ -154,5 +154,5 @@ summary: "足部骨骼、關節、肌肉"
 | **腓淺神經**（superficial peroneal nerve） | 腓骨長肌、腓骨短肌 | 足背（除第1-2趾間） |
 | **隱神經**（saphenous nerve） | — | 內踝至足內側 |
 | **腓腸神經**（sural nerve） | — | 足外側與小趾 |
-| **足底內側神經**（medial plantar nerve） | 拇展肌、趾短屈肌、蚓狀肌（1-2）、拇短屈肌 | 足底內側2/3 |
+| **足底內側神經**（medial plantar nerve） | 拇展肌、趾短屈肌、拇短屈肌、第 1 蚓狀肌 | 足底內側2/3 |
 | **足底外側神經**（lateral plantar nerve） | 其他蹠側肌肉 | 足底外側1/3 |

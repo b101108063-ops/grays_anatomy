@@ -8,7 +8,7 @@ weight: 6
 - **髂總動脈（Common Iliac Artery）**分為**髂外動脈（External Iliac Artery）**（→下肢）與**髂內動脈（Internal Iliac Artery）**（→盆腔臟器）
 - **髂內動脈（Internal Iliac Artery）**分支分為**壁支**（臀上/臀下動脈、閉孔動脈等）與**臟支**（膀胱上/下動脈、子宮動脈、直腸中動脈、陰部內動脈）
 - **骨盆靜脈**與同行動脈同名，回流至**髂內靜脈**
-- **腰骶叢（Lumbosacral Plexus, L4-S3）**分為**閉孔神經（obturator nerve）**、**股神經（femoral nerve）**、**坐骨神經（sciatic nerve）**、**臀上/臀下神經**
+- 骨盆相關神經：**腰叢（L1–L4）**的閉孔神經、股神經（股神經不進入真骨盆）；**薦叢（L4–S4）**的坐骨神經、臀上／臀下神經、陰部神經
 - **交感神經（T10-L2）**經**上腹下叢（hypogastric plexus）**支配盆腔；**副交感神經（S2-S4）**經**下腹下叢（inferior hypogastric plexus）**支配盆腔
 
 ---
@@ -19,14 +19,14 @@ weight: 6
 
 | 項目 | 說明 |
 |------|------|
-| **起點** | **主動骻（Aorta）**在 **L4 椎體**水平分叉 |
+| **起點** | **主動脈（Aorta）**在 **L4 椎體**水平分叉 |
 | **終點** | 在**骶髂關節（sacroiliac joint）**前方分為髂外動脈與髂內動脈 |
 | **長度** | 約 4-5 cm |
-| **分支** | **髂腰動脈（iliolumbar artery）**（常見） |
+| **分支** | 通常**沒有**主要分支（髂腰動脈來自髂內動脈後幹） |
 
 ### 髂總動脈分叉處的臨床意義
 
-- **分叉角度**：左髂總動脈較右側更向前傾斜
+- **解剖關係**：右髂總動脈從左髂總靜脈前方跨過，可能壓迫左髂總靜脈（May–Thurner syndrome）
 - **臨床**：腹主動脈瘤、髂總動脈瘤的手術評估需注意此處解剖關係
 
 ---
@@ -39,7 +39,7 @@ weight: 6
 | **終點** | 在**腹股溝韌帶（inguinal ligament）**下方穿出改稱為**股動脈（femoral artery）** |
 | **重要分支** | **腹壁下動脈（inferior epigastric artery）**、**旋髂深動脈（deep circumflex iliac artery）** |
 
-> **腹壁下動脈（Inferior Epigastric Artery）**：與**睪丸/卵巢動脈**在胎兒期的吻合退化有關，是**腹股溝直疝（direct inguinal hernia）**與**腹股溝斜疝（indirect inguinal hernia）**鑑別的重要參考標誌。
+> **腹壁下動脈（Inferior Epigastric Artery）**：分出提睪肌動脈（cremasteric a.），是**腹股溝直疝（direct inguinal hernia）**與**腹股溝斜疝（indirect inguinal hernia）**鑑別的重要參考標誌。
 
 ---
 
@@ -66,7 +66,7 @@ weight: 6
 | **骶外側動脈** | Lateral Sacral Arteries | 通常有上下兩支，供血骶骨、硬膜、馬尾 |
 | **臀上動脈** | Superior Gluteal Artery | 穿過**梨狀肌上孔（suprapiriform foramen）**→臀部 |
 | **臀下動脈** | Inferior Gluteal Artery | 穿過**梨狀肌下孔（infrapiriform foramen）**→臀部 |
-| **閉孔動脈** | Obturator Artery | 穿過**閉孔**→大腿內側 |
+| **閉孔動脈** | Obturator Artery | 穿過**閉孔管**→大腿內側 |
 
 > ⚠️ **臀上動脈**與**臀下動脈**均穿過**坐骨大切跡**，是臀區域最粗大的血管，手術時需特別注意。
 
@@ -80,7 +80,7 @@ weight: 6
 | **直腸中動脈** | Middle Rectal Artery | 直腸中段、攝護腺（男性） |
 | **陰部內動脈** | Internal Pudendal Artery | 會陰、外生殖器 |
 
-> **臍動脈（Umbilical Artery）**：胎兒期為主要供血通道，出生後遠側段退化為**膀胱上動脈（近側段）**與**膀胱臍韌帶（medial umbilical ligament）**（遠側段）。
+> **臍動脈（Umbilical Artery）**：胎兒期為主要供血通道，出生後近側段保持通暢並分出**膀胱上動脈**，遠側段閉鎖成**臍內側韌帶（medial umbilical ligament）**。
 
 ---
 
