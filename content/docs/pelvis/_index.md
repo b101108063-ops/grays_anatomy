@@ -851,210 +851,115 @@ The area enclosed by the boundaries of the pelvic outlet and below the pelvic fl
 
 ---
 
-## Pelvic Floor（骨盆腔底）
+## 骨盆底（重點筆記）
 
-The pelvic floor is formed by the **pelvic diaphragm** and, in the anterior midline, the **perineal membrane** and the muscles in the **deep perineal pouch**。The **pelvic diaphragm** is formed by the **levator ani** and the **coccygeus muscles** from both sides. The pelvic floor separates the pelvic cavity, above, from the perineum, below.
+- 組成：**pelvic diaphragm**（levator ani ＋ coccygeus）＋前方中線的 **perineal membrane** 和 deep perineal pouch 的肌肉
+- 分隔上方的骨盆腔和下方的會陰
+- Pelvic diaphragm 是碗（漏斗）狀，附著在骨盆壁的位置剛好在**坐骨大孔和坐骨小孔之間**：
+  - **Greater sciatic foramen 在骨盆底上方** → 骨盆腔 ↔ 臀部
+  - **Lesser sciatic foramen 在骨盆底下方** → 臀部 ↔ 會陰
 
-### The Pelvic Diaphragm（骨盆橫膈）
+### Levator ani
 
-The **pelvic diaphragm** is the muscular part of the pelvic floor. Shaped like a bowl or funnel and attached superiorly to the pelvic walls, it consists of the **levator ani** and the **coccygeus muscles**（圖 5.34 及 Table 5.2）。
+- 起點沿著骨盆壁繞一圈：**恥骨體後面** → obturator internus 筋膜上的 **tendinous arch** → **ischial spine**
+- 往內下匯合：女性在陰道後方、兩性都在肛門周圍；肛門後方形成 **anococcygeal ligament** 接到尾骨
+- 前方留一個 U 形缺口 → **urogenital hiatus**（尿道、女性的陰道從這裡穿過）
 
-The pelvic diaphragm's circular line of attachment to the cylindrical pelvic wall passes, on each side, between the **greater sciatic foramen** and the **lesser sciatic foramen**。Thus:
+| 部分 | 起點 | 重點 |
+|------|------|------|
+| **Pubococcygeus** | 恥骨體 | 往後到尾骨；依中線器官再分 puboprostaticus（levator prostatae）、pubovaginalis、puboanalis |
+| **Puborectalis** | 恥骨 | 在肛門直腸交界處形成 **U 形吊帶** → 維持 **anorectal angle（perineal flexure）** → 保持禁便 |
+| **Iliococcygeus** | Obturator internus 筋膜（tendinous arch） | 在中線形成從肛門到尾骨的 raphe |
 
-- The **greater sciatic foramen** is situated **above** the level of the pelvic floor and is a route of communication between the pelvic cavity and the gluteal region of the lower limb.
-- The **lesser sciatic foramen** is situated **below** the pelvic floor, providing a route of communication between the gluteal region of the lower limb and the perineum.
+### Pelvic diaphragm 肌肉表
 
----
+| 肌肉 | 神經 | 作用 |
+|------|------|------|
+| **Levator ani** | **S4 前枝**直接分支、pudendal n. 的 inferior rectal branch（S2–S4） | 支撐骨盆器官；維持直腸和肛管的角度；加強 external anal sphincter；女性也有陰道括約的作用 |
+| **Coccygeus** | **S3–S4 前枝** | 蓋在 sacrospinous ligament 上，完成骨盆底後部；排便後把尾骨往前拉 |
 
-### Levator Ani（提肛肌）
+> **臨床重點：排便機轉**
+> - 關閉聲門固定橫膈，腹壁肌肉收縮 → 腹內壓上升
+> - **Puborectalis 放鬆** → anorectal angle 從約 **90°** 打開到 **130°–140°**；內、外括約肌也放鬆
+> - 直腸環狀肌收縮推送糞便；骨盆底稍微下降，**ischio-anal fossa** 的脂肪讓肛管有移動和擴張的空間
+> - 排完後，直腸縱走肌和 levator ani 把肛管拉回原位
 
-The two **levator ani muscles** originate from each side of the pelvic wall, course medially and inferiorly, and join together in the midline. The attachment to the pelvic wall follows the circular contour of the wall and includes:
+## 會陰膜與深會陰囊
 
-- the **posterior aspect of the body of the pubic bone**
-- a linear thickening called the **tendinous arch**（腱弓），in the fascia covering the **obturator internus muscle**
-- the **spine of the ischium**
+- **Perineal membrane**：附著在 **pubic arch** 的三角形厚筋膜，呈水平、後緣游離；前方和 inferior pubic ligament 之間有小空隙
+- 上方是 **deep perineal pouch**：上面沒有明確的筋膜隔開 → 和 urogenital hiatus 一起構成骨盆底的一部分，支撐泌尿生殖器官
+- 外生殖器的根部和相關肌肉附著在 perineal membrane 和 pubic arch 上
+- 尿道垂直穿過 perineal membrane；女性的陰道在尿道後方穿過
 
-At the midline, the muscles blend together posterior to the **vagina** in women and around the **anal aperture** in both sexes. Posterior to the anal aperture, the muscles come together as a ligament or raphe called the **anococcygeal ligament**（肛尾韌帶）and attaches to the **coccyx**。
+| 深會陰囊肌肉 | 位置 | 作用 |
+|-------------|------|------|
+| **External urethral sphincter** | 包住**膜部尿道** | 隨意控制的尿道括約肌；排尿時放鬆 |
+| **Deep transverse perineal** | Ischial ramus → perineal body | 固定 perineal body |
+| **Compressor urethrae**（女性） | Ischiopubic ramus → 在尿道前方左右會合 | 輔助尿道括約 |
+| **Sphincter urethrovaginalis**（女性） | Perineal body → 繞過陰道兩側 → 尿道前方 | 輔助尿道括約，也可能幫助閉合陰道 |
 
-Anteriorly, the muscles are separated by a U-shaped defect or gap termed the **urogenital hiatus**（泌尿生殖裂孔）。The margins of this hiatus merge with the walls of the associated viscera and with muscles in the deep perineal pouch below. The hiatus allows the **urethra**（in both men and women），and the **vagina**（in women），to pass through the pelvic diaphragm.
+- 神經全部是 **pudendal n. 的 perineal branches（S2–S4）**
 
-The levator ani muscles are divided into at least three collections of muscle fibers, based on site of origin and relationship to viscera in the midline: the **pubococcygeus**, the **puborectalis**, and the **iliococcygeus muscles**.
+## 會陰體（Perineal body）
 
-- The **pubococcygeus** originates from the body of the pubis and courses posteriorly to attach along the midline as far back as the coccyx. This part of the muscle is further subdivided on the basis of association with structures in the midline into the **puboprostaticus**（levator prostatae），the **pubovaginalis**，and the **puboanalis muscles**.
-- A second major collection of muscle fibers, the **puborectalis portion** of the levator ani muscles, originates, in association with the pubococcygeus muscle, from the pubis and passes inferiorly on each side to form a sling around the terminal part of the gastrointestinal tract. This muscular sling maintains an angle or flexure, called the **perineal flexure**（會陰彎曲），at the anorectal junction. This angle functions as part of the mechanism that keeps the end of the gastrointestinal system closed.
-- The final part of the levator ani muscle is the **iliococcygeus**。This part of the muscle originates from the fascia that covers the **obturator internus muscle**。It joins the same muscle on the other side in the midline to form a ligament or raphe that extends from the anal aperture to the coccyx.
+- 位於中線、perineal membrane 後緣的結締組織結，界線不清楚但很重要；urogenital hiatus 的後端也接到這裡
+- 附著的肌肉：deep／superficial transverse perineal、**external anal sphincter**、**bulbospongiosus**、女性的 sphincter urethrovaginalis、levator ani
 
-The levator ani muscles help support the pelvic viscera and maintain closure of the rectum and vagina. They are innervated directly by branches from the **anterior ramus of S4** and by branches of the **pudendal nerve**（S2 to S4）。
-
----
-
-### Coccygeus（尾骨肌）
-
-The two **coccygeus muscles**，one on each side, are triangular and overlie the **sacrospinous ligaments**；together they complete the posterior part of the pelvic diaphragm（圖 5.34 及 Table 5.2）。They are attached, by their apices, to the tips of the **ischial spines** and, by their bases, to the lateral margins of the **coccyx** and adjacent margins of the **sacrum**。
-
-These coccygeus muscles are innervated by branches from the **anterior rami of S3 and S4** and participate in supporting the posterior aspect of the pelvic floor.
-
-#### Table 5.2 — Muscles of the Pelvic Diaphragm
-
-| Muscle | Origin | Insertion | Innervation | Function |
-|--------|---------|-----------|-------------|----------|
-| **Levator ani** | In a line around the pelvic wall beginning on the posterior aspect of the pubic bone and extending across the obturator internus muscle as a tendinous arch（thickening of the obturator internus fascia）to the ischial spine | The anterior part is attached to the superior surface of the perineal membrane；the posterior part meets its partner on the other side at the perineal body, around the anal canal, and along the anococcygeal ligament | Branches direct from the anterior ramus of S4, and by the inferior rectal branch of the pudendal nerve（S2 to S4） | Contributes to the formation of the pelvic floor, which supports the pelvic viscera；maintains an angle between the rectum and anal canal；reinforces the external anal sphincter and, in women, functions as a vaginal sphincter |
-| **Coccygeus** | Ischial spine and pelvic surface of the sacrospinous ligament | Lateral margin of coccyx and related border of sacrum | Branches from the anterior rami of S3 and S4 | Contributes to the formation of the pelvic floor, which supports the pelvic viscera；pulls coccyx forward after defecation |
-
-> **Clinical Point（臨床重點）：**
-> **Defecation（排便）**
-> At the beginning of defecation, closure of the larynx stabilizes the diaphragm and intraabdominal pressure is increased by contraction of abdominal wall muscles. As defecation proceeds, the **puborectalis muscle** surrounding the anorectal junction relaxes, which straightens the anorectal angle. Both the internal and the external anal sphincters also relax to allow feces to move through the anal canal. Normally, the puborectal sling maintains an angle of about **90°** between the rectum and the anal canal and acts as a "pinch valve" to prevent defecation. When the puborectalis muscle relaxes, the anorectal angle increases to about **130° to 140°**。
->
-> The fatty tissue of the **ischio-anal fossa**（坐骨直腸窩）allows for changes in the position and size of the anal canal and anus during defecation. During evacuation, the anorectal junction moves down and back and the pelvic floor usually descends slightly.
->
-> During defecation, the circular muscles of the rectal wall undergo a wave of contraction to push feces toward the anus. As feces emerge from the anus, the longitudinal muscles of the rectum and levator ani bring the anal canal back up, the feces are expelled, and the anus and rectum return to their normal positions.
-
----
-
-## The Perineal Membrane and Deep Perineal Pouch（會陰膜與深層會陰腔）
-
-The **perineal membrane** is a thick fascial, triangular structure attached to the bony framework of the **pubic arch**（圖 5.35A）。It is oriented in the horizontal plane and has a free posterior margin. Anteriorly, there is a small gap between the membrane and the **inferior pubic ligament**（a ligament associated with the pubic symphysis）。
-
-The perineal membrane is related above to a thin space called the **deep perineal pouch**（深層會陰腔）（deep perineal space）（圖 5.35B），which contains a layer of skeletal muscle and various neurovascular elements.
-
-The deep perineal pouch is open above and is not separated from more superior structures by a distinct layer of fascia. The parts of the perineal membrane and structures in the deep perineal pouch, enclosed by the **urogenital hiatus** above, therefore contribute to the pelvic floor and support elements of the urogenital system in the pelvic cavity.
-
-The perineal membrane and adjacent pubic arch provide attachment for the roots of the external genitalia and the muscles associated with them.
-
-The **urethra** penetrates vertically through a circular hiatus in the perineal membrane as it passes from the pelvic cavity, above, to the perineum, below. In women, the **vagina** also passes through a hiatus in the perineal membrane just posterior to the urethral hiatus.
-
-Within the deep perineal pouch, a sheet of skeletal muscle functions as a sphincter, mainly for the urethra, and as a stabilizer of the posterior edge of the perineal membrane（圖 5.36 及 Table 5.3）。
-
-- **Anteriorly**, a group of muscle fibers surround the urethra and collectively form the **external urethral sphincter**（尿道外括約肌）。
-- **Two additional groups of muscle fibers** are associated with the urethra and vagina in women:
- - One group forms the **sphincter urethrovaginalis**（尿道陰道括約肌），which surrounds the urethra and vagina as a unit.
- - The second group forms the **compressor urethrae**（尿道壓迫肌），on each side，which originate from the **ischiopubic rami** and meet anterior to the urethra. Together with the external urethral sphincter, the sphincter urethrovaginalis and compressor urethrae facilitate closing of the urethra.
-- In both men and women, a **deep transverse perineal muscle** on each side parallels the free margin of the perineal membrane and joins with its partner at the midline. These muscles are thought to stabilize the position of the **perineal body**（會陰體）。
-
-#### Table 5.3 — Muscles Within the Deep Perineal Pouch
-
-| Muscle | Origin | Insertion | Innervation | Function |
-|--------|---------|-----------|-------------|----------|
-| **External urethral sphincter** | From the inferior ramus of the pubis on each side and adjacent walls of the deep perineal pouch | Surrounds membranous part of urethra | Perineal branches of the pudendal nerve（S2 to S4） | Compresses the membranous urethra；relaxes during micturition |
-| **Deep transverse perineal** | Medial aspect of ischial ramus | Perineal body | Perineal branches of the pudendal nerve（S2 to S4） | Stabilizes the position of the perineal body |
-| **Compressor urethrae**（women only） | Ischiopubic ramus on each side | Blends with partner on other side anterior to the urethra | Perineal branches of the pudendal nerve（S2 to S4） | Functions as an accessory sphincter of the urethra |
-| **Sphincter urethrovaginalis**（women only） | Perineal body | Passes forward lateral to the vagina to blend with partner on other side anterior to the urethra | Perineal branches of the pudendal nerve（S2 to S4） | Functions as an accessory sphincter of the urethra（also may facilitate closing the vagina） |
+> **臨床重點：Episiotomy**
+> - 生產時會陰體可能被撐開撕裂；episiotomy 是在會陰做切口，讓胎頭通過
+> - **Median**：直接切過 perineal body；**mediolateral**：從中線斜 45°
+> - 以前認為可以減少會陰創傷和產後骨盆底功能障礙，但目前證據**不支持常規施行**
 
 ---
 
-## Perineal Body（會陰體）
+## 骨盆內臟
 
-The **perineal body** is an ill-defined but important connective tissue structure into which muscles of the pelvic floor and the perineum attach（圖 5.37）。It is positioned in the midline along the posterior border of the perineal membrane, to which it attaches. The posterior end of the **urogenital hiatus** in the levator ani muscles is also connected to it.
+- 包括腸胃道、泌尿道、生殖系統的骨盆部分；從前到後排在中線，神經血管從骨盆側壁往內分支供應
 
-The deep transverse perineal muscles intersect at the perineal body；in women, the **sphincter urethrovaginalis** also attaches to the perineal body. Other muscles that connect to the perineal body include the **external anal sphincter**, the **superficial transverse perineal muscles**, and the **bulbospongiosus muscles** of the perineum.
+## 直腸
 
-> **Clinical Point（臨床重點）：**
-> **Episiotomy（會陰切開術）**
-> During childbirth the perineal body may be stretched and torn. Traditionally it was felt that if a perineal tear is likely, the obstetrician may proceed with an **episiotomy**. This is a procedure in which an incision is made in the perineal body to allow the head of the fetus to pass through the vagina. There are two types of episiotomies:
->
-> - A **median episiotomy** cuts through the perineal body.
-> - A **mediolateral episiotomy** is an incision 45° from the midline.
->
-> The maternal benefits of this procedure have been thought to be less traumatic to the perineum and to result in decreased pelvic floor dysfunction after childbirth. However, more recent evidence suggests that an episiotomy should **not be performed routinely**. Review of data has failed to show a decrease in pelvic floor damage with routine use of episiotomies.
+- 上端約在 **S3** 接乙狀結腸；下端穿過骨盆底接**肛管**
+- 是骨盆內臟最後方的器官，貼著**薦骨的凹面**
+- Puborectalis 把肛門直腸交界處往前拉（**perineal flexure**）→ 肛管穿過骨盆底時往**後下**走
+- 三個側彎：上、下彎向**右**，中間彎向**左**（對應 transverse rectal folds）；下段膨大成 **rectal ampulla**
+- 和結腸不同：**沒有 taeniae coli、omental appendices、haustra**
 
----
+## 肛管
 
-## Viscera（內臟）
+- 從 rectal ampulla 末端（骨盆底處變窄）到**肛門**；全長被內、外括約肌包住，平常保持閉合
 
-The **pelvic viscera** include parts of the gastrointestinal system, the urinary system, and the reproductive system.
+| 區段 | 內襯 | 構造 |
+|------|------|------|
+| 上段 | 類似直腸的黏膜（柱狀上皮） | **Anal columns**（縱向皺褶），下端由 **anal valves** 相連，瓣膜上方是 **anal sinuses** |
+| — | **Pectinate（dentate）line**：anal valves 圍成的一圈，約是胎兒 anal membrane 的位置 | — |
+| 中段 | **Anal pecten**：非角化複層鱗狀上皮 | 下界是 **anocutaneous（white）line** |
+| 下段 | 真正的皮膚，和肛門周圍皮膚連續 | — |
 
-The viscera are arranged in the midline, from front to back；the neurovascular supply is through branches that pass medially from vessels and nerves associated with the pelvic walls.
+| 括約肌 | 性質 | 神經 |
+|--------|------|------|
+| **Internal anal sphincter** | 直腸環狀**平滑肌**增厚 → 不隨意 | **自主神經**：交感維持收縮，副交感（pelvic splanchnic nn., S2–S4）讓它放鬆 |
+| **External anal sphincter** | **骨骼肌** → 隨意控制；分 subcutaneous、superficial、deep 三部分，上方和 puborectalis 融合 | Pudendal n. 的 **inferior rectal branch（S2–S4）**＋S4 前枝 |
+| **Puborectalis** | 骨骼肌 | S4 前枝 |
 
----
+> **更正**：原文把 internal anal sphincter 寫成由 pudendal n. 支配；內括約肌是平滑肌，由自主神經支配，pudendal n. 支配的是外括約肌。
 
-## Gastrointestinal System（胃腸系統）
+> **記憶點：Pectinate line 上下的差異**
+> - **上方**：內胚層來源；superior rectal a.（IMA）；靜脈回流到**門脈系統**；淋巴到 internal iliac／inferior mesenteric nodes；**內臟感覺 → 痛覺不明顯**（internal hemorrhoids 通常不痛）
+> - **下方**：外胚層來源；inferior rectal a.（internal pudendal）；靜脈回流到**體循環**；淋巴到 **superficial inguinal nodes**；**pudendal n. 體感覺 → 很痛**（external hemorrhoids、肛裂會痛）
 
-Pelvic parts of the gastrointestinal system consist mainly of the **rectum** and the **anal canal**, although the terminal part of the **sigmoid colon** is also in the pelvic cavity（圖 5.38）。
+### 直腸與肛管的臨床
 
-### Rectum（直腸）
+- **Digital rectal examination（DRE）**：可以摸肛門黏膜的腫塊；女性可以隔著直腸前壁摸到陰道後壁和子宮頸；男性可以評估**攝護腺**結節。之後常接著做 proctoscopy／colonoscopy；經直腸超音波可評估婦科構造或在攝護腺切片前使用
+- **大腸直腸癌**：常見且致命；多從良性**息肉**惡性變化而來
+  - 預後取決於**穿透腸壁的深度**、**有沒有淋巴轉移**、**有沒有遠端轉移**
+  - 骨盆內的腫瘤可能侵犯子宮或膀胱 → 需要超音波、CT、MRI 精確分期
 
-The **rectum** is continuous:
+## 陰道（與直腸的關係）
 
-- **Above**, with the **sigmoid colon** at about the level of vertebra **SIII**
-- **Below**, with the **anal canal** as this structure penetrates the pelvic floor and passes through the perineum to end as the **anus**
+- 從前庭延伸到子宮的纖維肌肉管；後壁和直腸、肛管之間隔著 **rectovaginal septum**
+- 陰道開口在前庭，周圍是 deep perineal pouch 和 perineal membrane；**尿道開口在前、陰道開口在後**（導尿和檢查時要分清楚）
 
-The rectum, the most posterior element of the pelvic viscera, is immediately anterior to, and follows the concave contour of the **sacrum**.
-
-The anorectal junction is pulled forward（**perineal flexure**）by the action of the **puborectalis part** of the levator ani muscle, so the anal canal moves in a posterior direction as it passes inferiorly through the pelvic floor.
-
-In addition to conforming to the general curvature of the sacrum in the anteroposterior plane, the rectum has three lateral curvatures: the upper and lower curvatures to the right and the middle curvature to the left. The lower part of the rectum is expanded to form the **rectal ampulla**（直腸壺腹）。
-
-Finally, unlike the colon, the rectum lacks distinct **taeniae coli muscles**, **omental appendices**, and **sacculations**（haustra of the colon）。
-
-### Anal Canal（肛管）
-
-The **anal canal** begins at the terminal end of the rectal ampulla where it narrows at the pelvic floor. It terminates as the **anus** after passing through the perineum. As it passes through the pelvic floor, the anal canal is surrounded along its entire length by the **internal** and **external anal sphincters**, which normally keep it closed.
-
-The lining of the anal canal bears a number of characteristic structural features that reflect the approximate position of the **anococcygeal membrane** in the fetus（which closes the terminal end of the developing gastrointestinal system in the fetus）and the transition from gastrointestinal mucosa to skin in the adult（圖 5.38B）:
-
-- The **upper part** of the anal canal is lined by mucosa similar to that lining the rectum and is distinguished by a number of longitudinally oriented folds known as **anal columns**（肛柱）。
-- The **middle part** of the anal canal is lined by smooth, pale tissue called the **anal pecten**（肛梳），which is bounded above by the **pectinate line**（齒狀線）and below by the **anocutaneous line**（肛皮線）。
-- The **lower part** of the anal canal is lined by skin continuous with the skin surrounding the anus.
-
-The **internal anal sphincter**（肛門內括約肌）is a thickening of the circular smooth muscle of the rectal wall and is therefore involuntary. The **external anal sphincter**（肛門外括約肌）is a cylinder of skeletal muscle that surrounds the internal anal sphincter and is under voluntary control. The external anal sphincter is described as having three parts: **subcutaneous**, **superficial**, and **deep** parts, which blend with each other and with the **puborectalis muscle** superiorly.
-
-> **Clinical Point（臨床重點）：**
-> The **internal anal sphincter** is innervated by the **inferior rectal branch of the pudendal nerve**（S2–S4），and its relaxation is mediated by **parasympathetic**（S2–S4）input from the **pelvic splanchnic nerves**. The **external anal sphincter** is innervated by the **inferior rectal branch of the pudendal nerve**（S2–S4）and by the **branch from the anterior ramus of S4**。The **puborectalis muscle** is innervated by the branch from the **anterior ramus of S4**。
-
-
-## Anal Canal
-
-### Anal Columns, Anal Valves, and Pectinate Line
-
-The **anal columns** are longitudinal folds of mucosa in the upper anal canal. They are united inferiorly by crescentic folds called **anal valves**. Superior to each valve lies a depression termed the **anal sinus**. The anal valves together form a circle around the anal canal at a location known as the **pectinate line**, which marks the approximate position of the anal membrane in the fetus.
-
-### Anal Pecten and Anocutaneous Line
-
-Inferior to the pectinate line is a transition zone known as the **anal pecten** (anal transition zone), which is lined by nonkeratinized stratified squamous epithelium. The anal pecten ends inferiorly at the **anocutaneous line** (also called the "white line"), or where the lining of the anal canal becomes true skin.
-
-Given the position of the colon and rectum in the abdominopelvic cavity and its proximity to other organs, it is extremely important to accurately stage colorectal tumors: a tumor in the pelvis, for example, could invade the uterus or bladder.
-
-> **臨床重點**：評估腫瘤是否發生擴散可能需要超聲波掃描、電腦斷層（CT）和磁振造影（MRI）。
-
----
-
-## Rectum and Anal Canal — Clinical Correlations
-
-### Digital Rectal Examination (DRE)
-
-A **digital rectal examination (DRE)** is performed by placing the gloved and lubricated index finger into the rectum through the anus. The anal mucosa can be palpated for abnormal masses, and in women, the posterior wall of the vagina and the cervix can be palpated. In men, the prostate can be evaluated for any extraneous nodules or masses.
-
-In many instances the digital rectal examination may be followed by proctoscopy or colonoscopy. An ultrasound probe may be placed into the rectum to assess the gynecological structures in females and the prostate in the male before performing a prostatic biopsy.
-
-> **臨床重點**：直腸指檢是快速篩查骨盆腔腫瘤的重要工具，臨床上常作為 Proctoscopy 或 Colonoscopy 的前導檢查。
-
----
-
-### Carcinoma of the Colon and Rectum
-
-**Carcinoma of the colon and rectum (colorectum)** is a common and often lethal disease. Recent advances in surgery, radiotherapy, and chemotherapy have only slightly improved 5-year survival rates.
-
-The biological behavior of tumors of the colon and rectum is relatively predictable. Most tumors develop from benign polyps, some of which undergo malignant change. The overall prognosis is related to:
-
-- the degree of tumor penetration through the bowel wall,
-- the presence or absence of lymphatic dissemination, and
-- the presence or absence of systemic metastases.
-
-> **臨床重點**：大腸直腸癌的預後與腫瘤穿透腸壁深度、淋巴轉移與遠端轉移與否密切相關。骨盆腔內的腫瘤可能侵犯膀胱、子宮或直腸本身。
-
----
-
-## Vagina
-
-*(Content in this segment is primarily referenced within clinical examination contexts. The vagina is described in relation to its anatomical position and proximity to other pelvic organs.)*
-
-The **vagina** is a fibromuscular canal extending from the vestibule to the uterus. Its posterior wall is closely related to the **rectum** and **anal canal**, separated by the rectovaginal septum. During digital rectal examination in women, the posterior wall of the vagina and the cervix can be palpated through the anterior rectal wall.
-
-### Vaginal Openings and Supporting Structures
-
-The vaginal opening in the vestibule is surrounded by the **deep perineal pouch** and **perineal membrane**. The relationship between the urethral opening (anterior) and vaginal opening (posterior) is clinically significant for catheterization and examination.
-
-> **臨床重點**：在女性中，尿道較短（約 4 公分），使得她們比男性更容易發生膀胱感染（膀胱炎）。尿道開口位於前庭，陰道開口位於其後方。
+> **臨床重點**：女性尿道短（約 **4 cm**）→ 比男性更容易得膀胱炎。
 
 ---
 
