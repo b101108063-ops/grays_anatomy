@@ -4,6 +4,7 @@ description: "Gray's Anatomy - Back"
 categories: ["anatomy", "grays-anatomy"]
 tags: ["back", "spine", "vertebral-column", "anatomy"]
 date: 2026-09-09
+weight: 2
 ---
 
 # 背部 Back
@@ -443,7 +444,7 @@ Sacrum 上方與 **LV** 形成關節，下方與 **coccyx** 形成關節。兩�
 
 ### Herniation of Intervertebral Discs（椎間盤突出）
 
-椎間盤由中央的 **nucleus pulposus** 和围绕的 **anulus fibrosus（纖維環）**組成。Anulus fibrosus 內可能發生撕裂，nucleus pulposus 的物質可能通過撕裂處追蹤。經過一段時間後，這些物質可能追蹤到脊椎管或椎間孔，壓迫神經結構。
+椎間盤由中央的 **nucleus pulposus** 和圍繞的 **anulus fibrosus（纖維環）**組成。Anulus fibrosus 內可能發生撕裂，nucleus pulposus 的物質可能通過撕裂處追蹤。經過一段時間後，這些物質可能追蹤到脊椎管或椎間孔，壓迫神經結構。
 
 > **臨床重點**：這是背痛的常見原因。椎間盤可能向後突出直接壓迫脊髓或腰神經根（取決於節段），或向後外側突出鄰近椎弓根，壓迫下行的神經根。
 >
@@ -582,19 +583,19 @@ Sacrum 上方與 **LV** 形成關節，下方與 **coccyx** 形成關節。兩�
 
 **Trapezius 的運動神經支配**由**副神經 [XI]（accessory nerve [XI]）**執行，神經從頸部下降到肌肉深面（圖 2.38）。來自 Trapezius 的本體感覺纖維經由**頸神經叢（cervical plexus）**分支進入脊髓的 **C3 和 C4** 節段。
 
-**血液供應**來自：**Transverse cervical artery（橫頸動脈）** 的淺支、**Suprascapular artery（肩胛上動脈）** 的肩峰支，以及**後肋間动脉（posterior intercostal arteries）**的背支。
+**血液供應**來自：**Transverse cervical artery（橫頸動脈）** 的淺支、**Suprascapular artery（肩胛上動脈）** 的肩峰支，以及**後肋間動脈（posterior intercostal arteries）**的背支。
 
 ### Latissimus Dorsi（闊背肌）
 
 **Latissimus dorsi** 是一塊大而扁平的三角形肌肉，起於背部下方，向上逐漸變細，形成窄細的肌腱附著於肱骨前面（圖 2.36 至 2.39 和表 2.1）。因此，與該肌肉相關的運動包括**上肢的伸展（extension）**、**內收（adduction）** 和**內旋（medial rotation）**。Latissimus dorsi 也能**下壓肩部**，防止肩部向上移動。
 
-**Latissimus dorsi 由臂神經叢的胸背神經（thoracodorsal nerve）**支配。伴隨該神經的是**胸背动脉（thoracodorsal artery）**，是肌肉的主要血液供應。額外的小动脉來自後肋間动脉和腰动脉的背支。
+**Latissimus dorsi 由臂神經叢的胸背神經（thoracodorsal nerve）**支配。伴隨該神經的是**胸背動脈（thoracodorsal artery）**，是肌肉的主要血液供應。額外的小動脈來自後肋間動脈和腰動脈的背支。
 
 ### Levator Scapulae（提肩胛肌）
 
 **Levator scapulae** 是一塊細長的肌肉，從**上頸椎的橫突（transverse processes）**下降，附著於肩胛骨內側緣上部的**上角（superior angle）**（圖 2.37 和 2.39，以及表 2.1）。它**抬起肩胛骨**，並可協助其他肌肉使肩胛骨外側面向**下旋轉**。
 
-**Levator scapulae 由 C3 和 C4 脊神經前支的分支**以及**背肩胛神經（dorsal scapular nerve）**支配，血液供應主要來自 **Transverse cervical artery（橫頸动脉）** 和 **Ascending cervical artery（升頸动脉）** 的分支。
+**Levator scapulae 由 C3 和 C4 脊神經前支的分支**以及**背肩胛神經（dorsal scapular nerve）**支配，血液供應主要來自 **Transverse cervical artery（橫頸動脈）** 和 **Ascending cervical artery（升頸動脈）** 的分支。
 
 ### Rhomboid Minor（小菱形肌）and Rhomboid Major（大菱形肌）
 
@@ -626,7 +627,7 @@ Sacrum 上方與 **LV** 形成關節，下方與 **coccyx** 形成關節。兩�
 
 **Serratus posterior superior** 位於 **Rhomboid 肌肉的深層**，而 **Serratus posterior inferior** 位於 **Latissimus dorsi 的深層**。兩塊 Serratus posterior 肌肉都在內側附著於脊柱及相關結構，向上（**Serratus posterior superior** 的纖維）或向下（**Serratus posterior inferior** 的纖維）附著於肋骨。因此這兩塊肌肉可**抬起和下壓肋骨**。
 
-**Serratus posterior 肌肉**由**肋間神經前支的節段性分支**支配。血液供應由類似的節段性模式通過**肋間动脉**提供。
+**Serratus posterior 肌肉**由**肋間神經前支的節段性分支**支配。血液供應由類似的節段性模式通過**肋間動脈**提供。
 
 ---
 
@@ -647,7 +648,7 @@ Sacrum 上方與 **LV** 形成關節，下方與 **coccyx** 形成關節。兩�
 - **脊柱的伸展和旋轉肌**：**Erector spinae（豎脊肌）** 和 **Transversospinales（橫突棘肌）**
 - **短節段肌肉**：**Interspinales（棘間肌）** 和 **Intertransversarii（橫突間肌）**
 
-血液供應來自：**Vertebral artery（椎动脉）**、**Deep cervical artery（深頸动脉）**、**Occipital artery（枕动脉）**、**Transverse cervical artery（橫頸动脉）**、**後肋間动脉**、**Subcostal artery（肋下动脉）**、**Lumbar artery（腰动脉）** 和 **Lateral sacral artery（外側骶动脉）** 的分支。
+血液供應來自：**Vertebral artery（椎動脈）**、**Deep cervical artery（深頸動脈）**、**Occipital artery（枕動脈）**、**Transverse cervical artery（橫頸動脈）**、**後肋間動脈**、**Subcostal artery（肋下動脈）**、**Lumbar artery（腰動脈）** 和 **Lateral sacral artery（外側骶動脈）** 的分支。
 
 ---
 
@@ -818,7 +819,7 @@ Cord 內部有一個小的 **central canal**，周圍被 **gray matter** 和 **w
 
 ### Arachnoid Mater
 
-**Arachnoid mater** 是一層薄而精細的膜，緊贴但不黏附於 **dura mater** 的深面（圖 2.51）。它與 **pia mater** 之間隔著 **subarachnoid space**。**Arachnoid mater** 在 **vertebra SII** level 終止（見圖 2.47）。
+**Arachnoid mater** 是一層薄而精細的膜，緊貼但不黏附於 **dura mater** 的深面（圖 2.51）。它與 **pia mater** 之間隔著 **subarachnoid space**。**Arachnoid mater** 在 **vertebra SII** level 終止（見圖 2.47）。
 
 ### Subarachnoid Space
 
@@ -839,7 +840,7 @@ Cord 內部有一個小的 **central canal**，周圍被 **gray matter** 和 **w
 
 **Denticulate ligaments** 的外側附著通常發生在相鄰 **posterior** 與 **anterior rootlets** 出口之間。這些韌帶的作用是將 **spinal cord** 定位在 **subarachnoid space** 的中心。
 
-> **臨床重點**：**Lumbar puncture**（腰椎穿刺/脊椎麻醉）用於取得 CSF 樣本，或注射抗生素、化療藥物和麻醉劑。成人的 **spinal cord** 終於 **L1-L2** level，而 **subarachnoid space** 延伸至 **SII** 下緣，因此有大量的 CSF-filled space 包含腰骶神經根但無 **spinal cord**。穿刺時，針通過中線進入相鄰 **spinous processes** 之间，穿過 **supraspinous ligament** 和 **interspinous ligaments**，進入 **extradural space**，繼續穿過 **dura mater** 和 **arachnoid mater** 進入含有 CSF 的 **subarachnoid space**。
+> **臨床重點**：**Lumbar puncture**（腰椎穿刺/脊椎麻醉）用於取得 CSF 樣本，或注射抗生素、化療藥物和麻醉劑。成人的 **spinal cord** 終於 **L1-L2** level，而 **subarachnoid space** 延伸至 **SII** 下緣，因此有大量的 CSF-filled space 包含腰骶神經根但無 **spinal cord**。穿刺時，針通過中線進入相鄰 **spinous processes** 之間，穿過 **supraspinous ligament** 和 **interspinous ligaments**，進入 **extradural space**，繼續穿過 **dura mater** 和 **arachnoid mater** 進入含有 CSF 的 **subarachnoid space**。
 
 ---
 
@@ -855,7 +856,7 @@ Cord 內部有一個小的 **central canal**，周圍被 **gray matter** 和 **w
 
 **Vertebral spinous processes** 可通過 thoracic 和 lumbar 區域背部的皮膚觸摸。在皮膚與 **spinous processes** 之間有一層 **superficial fascia**。在 **lumbar regions**，相鄰的 **spinous processes** 及其兩側的相關 **laminae** 不重疊，導致相鄰 **vertebral arches** 之間有縫隙。
 
-> **臨床重點**：進行 **lumbar puncture**（腰椎穿刺）時，針穿過相鄰 **vertebral spinous processes** 之间，通過 **supraspinous ligament** 和 **interspinous ligaments**，進入 **extradural space**。針繼續穿過 **dura mater** 和 **arachnoid mater** 進入含有 CSF 的 **subarachnoid space**。
+> **臨床重點**：進行 **lumbar puncture**（腰椎穿刺）時，針穿過相鄰 **vertebral spinous processes** 之間，通過 **supraspinous ligament** 和 **interspinous ligaments**，進入 **extradural space**。針繼續穿過 **dura mater** 和 **arachnoid mater** 進入含有 CSF 的 **subarachnoid space**。
 
 ---
 
@@ -865,7 +866,7 @@ Cord 內部有一個小的 **central canal**，周圍被 **gray matter** 和 **w
 
 每條 **spinal nerve** 通過 **posterior** 和 **anterior roots** 與 **spinal cord** 連接（圖 2.53）：
 
-- **Posterior root**：含有感覺神經元（攜帶資訊進入 CNS）的突起——感覺神經元的細胞體（起源於 **neural crest cells**）聚集在 **posterior root** 遠端的 **spinal ganglion** 内，通常在 **intervertebral foramen** 內。
+- **Posterior root**：含有感覺神經元（攜帶資訊進入 CNS）的突起——感覺神經元的細胞體（起源於 **neural crest cells**）聚集在 **posterior root** 遠端的 **spinal ganglion** 內，通常在 **intervertebral foramen** 內。
 - **Anterior root**：含有運動神經纖維，攜帶信號離開 CNS——初級運動神經元的細胞體位於 **spinal cord** 的前區域。
 
 內側的 **posterior** 和 **anterior roots** 分成 **rootlets**，附著於 **spinal cord**。
@@ -889,7 +890,7 @@ Cord 內部有一個小的 **central canal**，周圍被 **gray matter** 和 **w
 
 ### Arteries
 
-**Spinal cord** 的动脉供應來自兩個來源（圖 2.49）：
+**Spinal cord** 的動脈供應來自兩個來源（圖 2.49）：
 
 1. **縱向血管**：起源於 **cervical portion of the cord** 上方，沿 **spinal cord** 表面下行。
 2. **Feeder arteries**：通過每個椎體 level 的 **intervertebral foramina** 進入 **vertebral canal**——這些 feeder vessels 或 **segmental spinal arteries** 主要起源於：
@@ -908,7 +909,7 @@ Cord 內部有一個小的 **central canal**，周圍被 **gray matter** 和 **w
 
 **Anterior** 和 **posterior spinal arteries** 在其走行過程中由 **8 至 10 條 segmental medullary arteries** 加強（圖 2.49）。其中最大的是 **arteria radicularis magna** 或 **artery of Adamkiewicz**（圖 2.49）。這條血管起源於下胸部或上腰部區域，通常在左側，加強 **spinal cord** 下部（包括 **lumbar enlargement**）的血液供應。
 
-> **臨床重點**：**Artery of Adamkiewicz**（Adamkiewicz 动脉）是 **spinal cord** 最重要的血液供應血管之一，通常起源於左側下胸部或上腰部區域。在胸腹主動脈手術中，若此血管被損傷或阻塞，可能導致 **spinal cord** 缺血，造成永久性下半身癱瘓。術前評估和術中保護此血管的血流至關重要。
+> **臨床重點**：**Artery of Adamkiewicz**（Adamkiewicz 動脈）是 **spinal cord** 最重要的血液供應血管之一，通常起源於左側下胸部或上腰部區域。在胸腹主動脈手術中，若此血管被損傷或阻塞，可能導致 **spinal cord** 缺血，造成永久性下半身癱瘓。術前評估和術中保護此血管的血流至關重要。
 
 ### Veins
 
@@ -1045,7 +1046,7 @@ Key landmarks:
 
 > **臨床重點**：The tips of the vertebral spinous processes do not always lie in the same horizontal plane as their corresponding vertebral bodies. In thoracic regions, the spinous processes are long and sharply sloped downward so that their tips lie at the level of the vertebral body **below**. In lumbar and sacral regions, the spinous processes are generally shorter and less sloped, and their palpable tips more closely reflect the position of their corresponding vertebral bodies.
 
-### Visualizing the Inferior Ends of the Spinal Cord and Subarachnoid Space（可视化脊髓和蛛網膜下隙的下端）
+### Visualizing the Inferior Ends of the Spinal Cord and Subarachnoid Space（可視化脊髓和蛛網膜下隙的下端）
 
 > **臨床重點**：The **spinal cord** does not occupy the entire length of the vertebral canal. Normally in adults, it terminates at the level of the disc between vertebrae **LI and LII**; however, it may end as high as **TXII** or as low as the disc between vertebrae **LII and LIII**. The **subarachnoid space** ends at approximately the level of vertebra **SII**.
 

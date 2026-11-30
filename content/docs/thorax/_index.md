@@ -1,9 +1,10 @@
 ---
-title: "第三章：胸部 Chapter 3: Thorax"
+title: "第三章：胸腔 Chapter 3: Thorax"
 description: "Gray's Anatomy - Thorax"
 categories: ["anatomy", "grays-anatomy"]
 tags: ["thorax", "chest", "lungs", "heart", "anatomy"]
 date: 2026-09-09
+weight: 3
 ---
 
 # 胸部 Thorax
@@ -379,7 +380,7 @@ Subclavius 和 pectoralis minor 都將肩部尖端向下拉。
 
 連續的深層筋膜層——**clavipectoral fascia**（鎖胸筋膜）——包繞 subclavius 和 pectoralis minor，附著於上方的鎖骨和下方的腋窩底。
 
-胸區的肌肉形成腋窩的前壁。腋窩是上肢和頸部之間的區域，所有主要結構都通過此處。在胸區和腋窩之間行走的神經、血管和淋巴管，通過 subclavius 和 pectoralis minor 之间的 clavipectoral fascia，或通過 pectoralis major 和 minor 的下緣下方。
+胸區的肌肉形成腋窩的前壁。腋窩是上肢和頸部之間的區域，所有主要結構都通過此處。在胸區和腋窩之間行走的神經、血管和淋巴管，通過 subclavius 和 pectoralis minor 之間的 clavipectoral fascia，或通過 pectoralis major 和 minor 的下緣下方。
 
 ---
 
@@ -416,14 +417,14 @@ Subclavius 和 pectoralis minor 都將肩部尖端向下拉。
 
 典型胸椎有心形（heart-shaped）的 **vertebral body**，橫向和前後方向的尺寸大致相等，並有一個長的 **spinous process**（棘突）（圖 3.18）。**Vertebral foramen**（椎孔）通常為圓形，**laminae**（椎板）寬闊，與下方脊椎的 laminae 重疊。上關節突（superior articular processes）是扁平的，關節面幾乎直接向後；而下關節突（inferior articular processes）從椎板伸出，關節面朝向前方。
 
-横突（transverse processes）呈棍棒狀（club shaped），向後外側突出。
+橫突（transverse processes）呈棍棒狀（club shaped），向後外側突出。
 
 #### Articulation with Ribs（與肋骨的關節連接）
 
 典型胸椎的每側有 **三個** 與肋骨關節連接的位置：
 
 - **兩個 demifacets（半關節面）** 位於椎體的上下表面，與相鄰肋骨頭部的相應位置關節連接。上肋骨關節面（superior costal facet）與自身肋骨頭的一部分關節連接，下肋骨關節面（inferior costal facet）與下方肋骨頭的一部分關節連接
-- 在横突末端的橢圓形關節面（**transverse costal facet**），與自身肋骨的結節（tubercle）關節連接
+- 在橫突末端的橢圓形關節面（**transverse costal facet**），與自身肋骨的結節（tubercle）關節連接
 
 並非所有脊椎都以相同方式與肋骨關節連接（圖 3.19）：
 
@@ -450,7 +451,6 @@ Subclavius 和 pectoralis minor 都將肩部尖端向下拉。
 
 ## Sternum（胸骨）
 
-（胸骨 content 待續於下一段落）
 
 ---
 
@@ -461,7 +461,7 @@ Subclavius 和 pectoralis minor 都將肩部尖端向下拉。
 > 多發性肋骨骨折（flail chest）可導致胸壁不穩定，嚴重影響呼吸功能，需要積極的臨床處理。
 
 
-## Atypical Ribs（典型肋骨）
+## Atypical Ribs（非典型肋骨）
 ### Rib I
 
 **Rib I** 在水平面上呈扁平狀，具有寬廣的 superior 和 inferior surfaces。從與胸椎 T1 的關節處，向下斜行至胸骨 manubrium 的附著處。**Head** 只與胸椎 T1 的椎體關節，因此只有一個關節面。與其他肋骨相同，**tubercle** 有一個關節面與相關椎骨的 transverse process 關節。**Rib I** 的 superior surface 以明顯的 **scalene tubercle** 為特徵，將穿過 shaft 中段附近的兩個平滑溝槽分開：
@@ -527,7 +527,7 @@ Rib head 上的兩個關節面分別與：
 - 自身椎骨 body 上的 superior facet
 - 上方椎骨 body 上的 inferior facet
 
-此關節被 **intra-articular ligament** 分隔為兩個 synovial compartments，韌帶附著於 crest 並與相鄰的 intervertebral disc 連接，分隔 rib head 上的兩個關節面。兩個 synovial compartments和中間的韌帶由单一關節囊包繞。
+此關節被 **intra-articular ligament** 分隔為兩個 synovial compartments，韌帶附著於 crest 並與相鄰的 intervertebral disc 連接，分隔 rib head 上的兩個關節面。兩個 synovial compartments和中間的韌帶由單一關節囊包繞。
 
 #### Costotransverse Joints
 
@@ -544,15 +544,15 @@ Sternocostal joints 是上七個 costal cartilages 與 sternum 之間的關節�
 - **第二 costal cartilage 與 sternum** 的關節被 intra-articular ligament 分隔為兩個 compartments
 
 ### Interchondral Joints（軟骨間關節）
-Interchondral joints 發生在相鄰肋骨的 costal cartilages 之间（主要在 Ribs VII–X 之間，亦可能涉及 Ribs V–VI）。提供間接的 sternum 錨定，有助於形成平滑的 inferior costal margin。通常為 synovial，薄纖維囊由 interchondral ligaments 增強。
+Interchondral joints 發生在相鄰肋骨的 costal cartilages 之間（主要在 Ribs VII–X 之間，亦可能涉及 Ribs V–VI）。提供間接的 sternum 錨定，有助於形成平滑的 inferior costal margin。通常為 synovial，薄纖維囊由 interchondral ligaments 增強。
 
 ### Manubriosternal and Xiphisternal Joints
 
-Manubrium 與 body of sternum，以及 body 與 xiphoid process 之間的關節通常為 **symphyses**。呼吸時 manubrium 與 body 之间僅有輕微角度運動。Body 與 xiphoid process 之間的關節常隨年齡骨化。
+Manubrium 與 body of sternum，以及 body 與 xiphoid process 之間的關節通常為 **symphyses**。呼吸時 manubrium 與 body 之間僅有輕微角度運動。Body 與 xiphoid process 之間的關節常隨年齡骨化。
 
 > **臨床重點**：**Sternal angle（胸骨角）** — manubriosternal joint 可輕易觸及，因為 manubrium 通常向後傾斜於 body of sternum 上，形成稱為 **sternal angle** 的突起。此處標示 Rib II 與 sternum 的關節位置。Rib I 因位於 clavicle 下方且埋於頸部基底組織中而無法觸及，故臨床上以 Rib II 作為肋骨計數的參考點，可在 sternal angle 的外側觸及。
 
-Sternal angle 位於穿過胸椎 TIV 和 TV 之间 intervertebral disc 的水平面上。此平面分隔 **superior mediastinum** 與 **inferior mediastinum**，標記 pericardium 的 superior border。該平面亦穿過：
+Sternal angle 位於穿過胸椎 TIV 和 TV 之間 intervertebral disc 的水平面上。此平面分隔 **superior mediastinum** 與 **inferior mediastinum**，標記 pericardium 的 superior border。該平面亦穿過：
 - Ascending aorta 末端及 **aortic arch** 起始處
 - **Aortic arch** 末端及 **thoracic aorta** 起始處
 - **Trachea** 的分叉處
@@ -585,7 +585,7 @@ Small collateral branches of major intercostal nerves and vessels 常存在於�
 ## Muscles of Thoracic Wall（胸壁肌肉）
 胸壁肌肉包括：
 - 填充和支撐 intercostal spaces 的肌肉
-- 在 sternum 和 ribs 之间通過的肌肉
+- 在 sternum 和 ribs 之間通過的肌肉
 - 在多根肋骨之間（於 costal 附著處）橫穿的肌肉
 
 胸壁肌肉與後方脊椎和肋骨之間的肌肉（即 **levatores costarum**、**serratus posterior superior** 和 **serratus posterior inferior** muscles）共同改變肋骨和 sternum 的位置，從而改變呼吸時的胸腔容積，同時強化胸壁。
@@ -593,9 +593,9 @@ Small collateral branches of major intercostal nerves and vessels 常存在於�
 ---
 
 ## Intercostal Muscles（肋間肌）
-**Intercostal muscles** 是存在於每個 intercostal space 中的三塊扁平肌肉，在相鄰肋骨之间通過。命名根據其位置：
+**Intercostal muscles** 是存在於每個 intercostal space 中的三塊扁平肌肉，在相鄰肋骨之間通過。命名根據其位置：
 - **External intercostal muscles** — 最淺層
-- **Internal intercostal muscles** — 夾在 external 和 innermost muscles 之间
+- **Internal intercostal muscles** — 夾在 external 和 innermost muscles 之間
 - **Innermost intercostal muscles** — 三者中最深層
 
 | **Muscle** | **Superior Attachment** | **Inferior Attachment** | **Innervation** | **Function** |
@@ -645,7 +645,7 @@ Intercostal muscles 由相關的 intercostal nerves 支配。作為一個整體�
 
 胸壁的血管供應主要來自於**posterior intercostal arteries**（後肋間動脈）和**anterior intercostal arteries**（前肋間動脈），兩者行走於相鄰肋骨之間的肋間隙中。
 
-> **臨床重點**：胸壁的肋間动脉形成籃狀的血管供應模式，確保側支循環的建立。
+> **臨床重點**：胸壁的肋間動脈形成籃狀的血管供應模式，確保側支循環的建立。
 
 #### Supreme Intercostal Artery（最上肋間動脈）
 
@@ -753,7 +753,7 @@ Intercostal muscles 由相關的 intercostal nerves 支配。作為一個整體�
 >
 > 適應症包括：**pneumothorax**（氣胸）、**hemothorax**（血胸）、**hemopneumothorax**（血氣胸）、**malignant pleural effusion**（惡性肋膜積液）、**empyema**（膿胸）、**hydrothorax**（水胸）、**chylothorax**（乳糜胸），以及胸腔手術後。
 >
-> 引流管的位置：从前腋線到中腋線之間，由上而下位於第4或第5肋間隙。應清楚標記肋骨位置。神經血管束行走於肋間隙的上方（緊鄰肋骨下方），因此引流管應置於肋骨上緣（即肋間隙的最低位置），以避免損傷神經血管束。
+> 引流管的位置：從前腋線到中腋線之間，由上而下位於第4或第5肋間隙。應清楚標記肋骨位置。神經血管束行走於肋間隙的上方（緊鄰肋骨下方），因此引流管應置於肋骨上緣（即肋間隙的最低位置），以避免損傷神經血管束。
 
 ---
 
@@ -763,7 +763,7 @@ Intercostal muscles 由相關的 intercostal nerves 支配。作為一個整體�
 >
 > **Intercostal nerves**位於神經血管束內、肋骨下緣的**subcostal groove**（肋下溝）中。每條神經血管束都位於**external intercostal muscle**（外肋間肌）和**internal intercostal muscle**（內肋間肌）的深層。
 >
-> 神经阻斷可採用「盲法」技術或在超聲導引下進行。將針頭推進至**subcostal groove**區域，然後注射局部麻醉劑。根據麻醉劑類型，止痛效果可為短效或長效。
+> 神經阻斷可採用「盲法」技術或在超聲導引下進行。將針頭推進至**subcostal groove**區域，然後注射局部麻醉劑。根據麻醉劑類型，止痛效果可為短效或長效。
 >
 > 由於神經血管束和**subcostal groove**的位置特點，可能的併發症包括刺穿**parietal pleura**導致**pneumothorax**（氣胸），以及在穿刺過程中損傷血管導致出血。
 
@@ -913,13 +913,11 @@ Intercostal muscles 由相關的 intercostal nerves 支配。作為一個整體�
 
 ## Lungs（肺臟）
 
-*（本段落內容將於後續章節中詳述）*
 
 ---
 
 ## Bronchial Tree（支氣管樹）
 
-*（本段落內容將於後續章節中詳述）*
 
 
 ---
@@ -1172,7 +1170,7 @@ Superficial (subpleural) and deep lymphatics of the lung drain into lymph nodes 
 
 ### Coronary Arteries
 
-**Right coronary artery (RCA)** 起源自 **aorta** 的主動脈竇（left coronary sinus 後方），行走於 **coronary sulcus** 與 **right atrium** 之间。其分支供應：
+**Right coronary artery (RCA)** 起源自 **aorta** 的主動脈竇（left coronary sinus 後方），行走於 **coronary sulcus** 與 **right atrium** 之間。其分支供應：
 - **Right atrium**
 - **Right ventricle**（大部分）
 - **Posterior 1/3 of interventricular septum**
@@ -1275,7 +1273,7 @@ Superficial (subpleural) and deep lymphatics of the lung drain into lymph nodes 
 
 ### Aorta
 
-**Aorta** 是人體最大的动脉，分为以下部分：
+**Aorta** 是人體最大的動脈，分為以下部分：
 
 **Ascending aorta（升主動脈）**
 - 起源自 **left ventricle**
@@ -1448,7 +1446,7 @@ Superficial (subpleural) and deep lymphatics of the lung drain into lymph nodes 
 ---
 
 ## Pulmonary Valve（肺動脈瓣）
-漏斗部頂端、右心室流出道通往肺幹的開口，由**肺動脈瓣（pulmonary valve）**關閉（圖 3.64）。肺動脈瓣由三個半月瓣組成，遊離緣向上突入肺幹管腔。每個小葉的遊離上緣有中部增厚的**小结節（nodule of semilunar cusp）**及薄的側部**半月瓣小葉（lunule）**（圖 3.65）。
+漏斗部頂端、右心室流出道通往肺幹的開口，由**肺動脈瓣（pulmonary valve）**關閉（圖 3.64）。肺動脈瓣由三個半月瓣組成，遊離緣向上突入肺幹管腔。每個小葉的遊離上緣有中部增厚的**小結節（nodule of semilunar cusp）**及薄的側部**半月瓣小葉（lunule）**（圖 3.65）。
 
 三個小葉分別命名為**左、右、前半月瓣**，在心室流出道旋轉完成前的胚胎位置命名。每個小葉形成囊狀竇（圖 3.65）——肺幹起始部的壁性膨大。心室收縮後，血液反彈充盈肺竇，將小葉壓閉，防止肺幹血液回流右心室。
 
@@ -1493,9 +1491,9 @@ Superficial (subpleural) and deep lymphatics of the lung drain into lymph nodes 
 ## Aortic Valve（主動脈瓣）
 左心室流出道（主動脈前庭）向上與升主動脈延續。血液從左心室進入主動脈的開口由**主動脈瓣（aortic valve）**關閉。結構與肺動脈瓣相似，由三個半月瓣組成，遊離緣向上突入升主動脈管腔（圖 3.68）。
 
-半月瓣與升主脈壁之間為囊狀竇——**右、左、後主動脈竇**。右、左冠狀动脉分别源自右、左主動脈竇，因此後主動脈竇/瓣有時被稱為**無冠竇/瓣（noncoronary sinus/cusp）**。
+半月瓣與升主脈壁之間為囊狀竇——**右、左、後主動脈竇**。右、左冠狀動脈分別源自右、左主動脈竇，因此後主動脈竇/瓣有時被稱為**無冠竇/瓣（noncoronary sinus/cusp）**。
 
-> **臨床重點**：主動脈瓣的功能與肺動脈瓣相同，但有一重要附加機制：心室收縮後血液反彈充盈主動脈竇時，會自動被擠入冠狀动脉，因為這些血管正起源於右、左主動脈竇。
+> **臨床重點**：主動脈瓣的功能與肺動脈瓣相同，但有一重要附加機制：心室收縮後血液反彈充盈主動脈竇時，會自動被擠入冠狀動脈，因為這些血管正起源於右、左主動脈竇。
 
 ---
 
@@ -1531,35 +1529,35 @@ Superficial (subpleural) and deep lymphatics of the lung drain into lymph nodes 
 ---
 
 ## Coronary Vasculature（冠狀血管）
-兩條冠狀动脉起源於升主動脈起始部的主動脈竇，供應心肌及心臟其他組織。它們在**冠狀溝（coronary sulcus）**中環繞心臟行走，邊緣支及室間支位於室間溝中，向心尖匯聚（圖 3.70）。
+兩條冠狀動脈起源於升主動脈起始部的主動脈竇，供應心肌及心臟其他組織。它們在**冠狀溝（coronary sulcus）**中環繞心臟行走，邊緣支及室間支位於室間溝中，向心尖匯聚（圖 3.70）。
 
 靜脈血通過心臟靜脈回流，大部分注入位於心臟後表面、左心房與左心室之間冠狀溝內的**冠狀竇（coronary sinus）**。冠狀竇注入右心房，位於下腔靜脈與右心室開口之間。
 
-### Right Coronary Artery（右冠狀动脉）
-右冠狀动脉起源於升主動脈的**右主動脈竇**。向前行走後在冠狀溝中垂直下行，介於右心房與右心室之間（圖 3.71A）。到達心臟下緣（鈍緣）時轉向後，沿膈面及心底繼續在溝中行走。其分支包括：
+### Right Coronary Artery（右冠狀動脈）
+右冠狀動脈起源於升主動脈的**右主動脈竇**。向前行走後在冠狀溝中垂直下行，介於右心房與右心室之間（圖 3.71A）。到達心臟下緣（鈍緣）時轉向後，沿膈面及心底繼續在溝中行走。其分支包括：
 
 - **早期心房支**：介於右心耳與升主動脈之間的溝中行走，發出**竇房結支（sinu-atrial nodal branch）**（圖 3.71A），繞上腔靜脈後行走，供應竇房結；
-- **右緣支（Right marginal branch）**：當右冠狀动脉接近心臟下（銳）緣時發出，沿此邊緣向心尖行走（圖 3.71A,B）；
+- **右緣支（Right marginal branch）**：當右冠狀動脈接近心臟下（銳）緣時發出，沿此邊緣向心尖行走（圖 3.71A,B）；
 - **後室間支（Posterior interventricular branch）**：在心底/膈面行走時發出，位於後室間溝中（圖 3.71A）。
 
-右冠狀动脉供應：右心房、右心室、竇房結與房室結、房間隔、部分左心房、室間隔的後下1/3，及左心室後壁的一部分。
+右冠狀動脈供應：右心房、右心室、竇房結與房室結、房間隔、部分左心房、室間隔的後下1/3，及左心室後壁的一部分。
 
-### Left Coronary Artery（左冠狀动脉）
-左冠狀动脉起源於升主動脈的**左主動脈竇**，在肺幹與左心耳之間穿行後進入冠狀溝。從肺幹後方出現後，分為兩條終支——**前室間支**與**迴旋支（circumflex）**（圖 3.71A）：
+### Left Coronary Artery（左冠狀動脈）
+左冠狀動脈起源於升主動脈的**左主動脈竇**，在肺幹與左心耳之間穿行後進入冠狀溝。從肺幹後方出現後，分為兩條終支——**前室間支**與**迴旋支（circumflex）**（圖 3.71A）：
 
 - **前室間支（前室間分支 / 左前降支 LAD）**（圖 3.71A,C）：繞肺幹左側，斜向前下，在前室間溝中向心尖行走（圖 3.71A,C）。過程中可能發出一至兩條大的**對角支**，斜跨左心室前表面；
 - **迴旋支（Circumflex）**（圖 3.71A,C）：向左行走於冠狀溝中，至心底/膈面，通常在到達後室間溝前終止。常從中發出**左緣支（left marginal artery）**（圖 3.71A,C），延續越過心臟的鈍緣。
 
-左冠狀动脉的分布範圍包括：大部分左心房、左心室、大部分室間隔（含房室束及其分支）。
+左冠狀動脈的分布範圍包括：大部分左心房、左心室、大部分室間隔（含房室束及其分支）。
 
-### Variations in Coronary Artery Distribution（冠狀动脉分布的變異）
-> **臨床重點**：冠狀动脉的基本分布模式存在數種主要變異：
+### Variations in Coronary Artery Distribution（冠狀動脈分布的變異）
+> **臨床重點**：冠狀動脈的基本分布模式存在數種主要變異：
 >
-> - **右冠狀动脉優勢型（右優勢）**：後室間支起源於右冠狀动脉（最常見）。右冠狀动脉供應左心室後壁的大部分，迴旋支相對較小；
-> - **左冠狀动脉優勢型（左優勢）**：後室間支起源於迴旋支；
+> - **右冠狀動脈優勢型（右優勢）**：後室間支起源於右冠狀動脈（最常見）。右冠狀動脈供應左心室後壁的大部分，迴旋支相對較小；
+> - **左冠狀動脈優勢型（左優勢）**：後室間支起源於迴旋支；
 > - **均衡型（balanced）**：左右兩側對心臟後壁的供應相對均衡。
 >
-> 冠狀动脉分布模式對於理解心肌梗塞的範圍及心臟手術（如冠狀动脉繞道術）具有重要的臨床意義。
+> 冠狀動脈分布模式對於理解心肌梗塞的範圍及心臟手術（如冠狀動脈繞道術）具有重要的臨床意義。
 
 ---
 
@@ -1575,7 +1573,7 @@ Superficial (subpleural) and deep lymphatics of the lung drain into lymph nodes 
 | 圖 3.68 | 主動脈瓣前觀 |
 | 圖 3.69 | 心臟骨骼（心房已移除） |
 | 圖 3.70 | 心臟血管（A. 前觀；B. 上觀——心房已移除） |
-| 圖 3.71 | 冠狀动脉（A, B, C） |
+| 圖 3.71 | 冠狀動脈（A, B, C） |
 
 
 ## Thorax Surface Anatomy
@@ -1640,23 +1638,23 @@ Superficial (subpleural) and deep lymphatics of the lung drain into lymph nodes 
 >
 > 根據嚴重程度，患者可能出現疼痛（**心絞痛〔Angina〕**）或**心肌梗塞（MI, Myocardial Infarction）**。
 
-### Percutaneous Coronary Intervention（ 經皮冠狀动脉介入治療 ）
+### Percutaneous Coronary Intervention（ 經皮冠狀動脈介入治療 ）
 
-> **臨床重點**：經皮冠狀动脉介入治療（PCI）
+> **臨床重點**：經皮冠狀動脈介入治療（PCI）
 >
-> 此技術將一根細長管子（**導管〔Catheter〕**）插入大腿的**股總動脈**，穿過外髂與總髂动脉，進入腹主動脈。導管繼續向上移動，經過胸主動脈，到達冠狀动脉的開口處。冠狀动脉也可經由**橈动脉**或**肱动脉**進入。
+> 此技術將一根細長管子（**導管〔Catheter〕**）插入大腿的**股總動脈**，穿過外髂與總髂動脈，進入腹主動脈。導管繼續向上移動，經過胸主動脈，到達冠狀動脈的開口處。冠狀動脈也可經由**橈動脈**或**肱動脈**進入。
 >
-> 接著將一根細導絲穿入冠狀动脉，用以跨越狹窄處。再將細氣球沿導絲送至阻塞部位並充氣，以擴張狹窄處——這稱為**血管成形術（Angioplasty）**。臨床上更常見的是在阻塞處放置細金屬網（**支架〔Stent〕**）以維持血管暢通。
+> 接著將一根細導絲穿入冠狀動脈，用以跨越狹窄處。再將細氣球沿導絲送至阻塞部位並充氣，以擴張狹窄處——這稱為**血管成形術（Angioplasty）**。臨床上更常見的是在阻塞處放置細金屬網（**支架〔Stent〕**）以維持血管暢通。
 >
-> 其他經皮介入治療包括：冠狀动脉血栓的抽吸取出，以及斑塊的旋轉消融術。
+> 其他經皮介入治療包括：冠狀動脈血栓的抽吸取出，以及斑塊的旋轉消融術。
 
-### Coronary Artery Bypass Grafts（ 冠狀动脉繞道移植術 ）
+### Coronary Artery Bypass Grafts（ 冠狀動脈繞道移植術 ）
 
-> **臨床重點**：冠狀动脉繞道移植術（CABG）
+> **臨床重點**：冠狀動脈繞道移植術（CABG）
 >
-> 若冠狀动脉疾病範圍過廣，無法以經皮介入治療處理，則可能需要手術進行**冠狀动脉繞道移植術（Coronary Artery Bypass Grafting）**。
+> 若冠狀動脈疾病範圍過廣，無法以經皮介入治療處理，則可能需要手術進行**冠狀動脈繞道移植術（Coronary Artery Bypass Grafting）**。
 >
-> 取下下肢的**大隱靜脈（Great saphenous vein）**作為移植血管，將其分成數段，用於繞過冠狀动脉的阻塞區段。**內胸动脉**與**橈动脉**也可作為移植血管使用。
+> 取下下肢的**大隱靜脈（Great saphenous vein）**作為移植血管，將其分成數段，用於繞過冠狀動脈的阻塞區段。**內胸動脈**與**橈動脈**也可作為移植血管使用。
 
 ---
 
@@ -1687,7 +1685,7 @@ Superficial (subpleural) and deep lymphatics of the lung drain into lymph nodes 
 > 多數 ASD 患者無症狀，但部分案例需要手術關閉或使用**血管內裝置（Endovascular devices）**封堵。長期過多血流進入右心房可能導致：
 > - 右心房與右心室肥大
 > - 肺幹擴大
-> - **肺动脉高血壓（Pulmonary arterial hypertension）**
+> - **肺動脈高血壓（Pulmonary arterial hypertension）**
 
 ### Ventriculoseptal Defect（VSD, 室間隔缺損 ）
 
@@ -1695,7 +1693,7 @@ Superficial (subpleural) and deep lymphatics of the lung drain into lymph nodes 
 >
 > VSD 是最常見的先天性心臟缺陷，好發於室間隔的**膜部**。血液從左心室（高壓）流向右心室（低壓），導致：
 > - 右心室肥大
-> - 肺动脉高血壓
+> - 肺動脈高血壓
 >
 > 若缺損夠大且未治療，可能產生明顯的臨床問題，需要手術處理。
 
@@ -1703,7 +1701,7 @@ Superficial (subpleural) and deep lymphatics of the lung drain into lymph nodes 
 
 > **臨床重點**：開放性動脈導管（PDA）
 >
-> **動脈導管（Ductus arteriosus）**連接肺动脉左支與主動脈弓的下表面。若出生時未能關閉，高壓的**主動脈弓含氧血**會進入低壓的**肺动脉左支**，導致肺高血壓。這稱為**Patent（或Persistent）Ductus Arteriosus（PDA）**。
+> **動脈導管（Ductus arteriosus）**連接肺動脈左支與主動脈弓的下表面。若出生時未能關閉，高壓的**主動脈弓含氧血**會進入低壓的**肺動脈左支**，導致肺高血壓。這稱為**Patent（或Persistent）Ductus Arteriosus（PDA）**。
 
 ### Shunt Patterns（ 分流模式 ）
 
@@ -1718,7 +1716,7 @@ Superficial (subpleural) and deep lymphatics of the lung drain into lymph nodes 
 
 > **臨床重點**：男女心臟病發作症狀是否相同？
 >
-> 雖然男女均可能出现典型症狀（劇烈胸痛、冷汗、左臂疼痛），但**女性**比男性更容易出現較不明顯、較難識別的症狀，包括：
+> 雖然男女均可能出現典型症狀（劇烈胸痛、冷汗、左臂疼痛），但**女性**比男性更容易出現較不明顯、較難識別的症狀，包括：
 >
 > - 腹部疼痛
 > - 下顎或背部痠痛
@@ -1734,12 +1732,12 @@ Superficial (subpleural) and deep lymphatics of the lung drain into lymph nodes 
 
 | 主題 | 關鍵術語 |
 |------|---------|
-| 冠狀动脉系統 | **Right coronary artery**, **Left coronary artery**, **Anterior interventricular branch**, **Posterior interventricular branch**, **Circumflex branch** |
+| 冠狀動脈系統 | **Right coronary artery**, **Left coronary artery**, **Anterior interventricular branch**, **Posterior interventricular branch**, **Circumflex branch** |
 | 優勢型態 | Right dominant vs **Left dominant** |
 | 臨床命名 | LAD（左前降支）, PDA（後降支） |
 | 心臟病發作 | **Angina**（心絞痛）, **Myocardial Infarction**（心肌梗塞） |
 | 介入治療 | **Angioplasty**（血管成形術）, **Stent**（支架）, **PCI**（經皮冠狀介入） |
-| 繞道手術 | **CABG**（冠狀动脉繞道移植術）, **Great saphenous vein**（大隱靜脈） |
+| 繞道手術 | **CABG**（冠狀動脈繞道移植術）, **Great saphenous vein**（大隱靜脈） |
 | 先天性缺陷 | **ASD**（房間隔缺損）, **VSD**（室間隔缺損）, **PDA**（開放性動脈導管） |
 | 分流類型 | **Left-to-right shunt**, **Right-to-left shunt** |
 

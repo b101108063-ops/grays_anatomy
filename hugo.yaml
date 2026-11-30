@@ -4,21 +4,12 @@ title: "Gray's Anatomy for Students - 3rd Edition"
 enableEmoji: true
 hasCJKLanguage: true
 enableRobotsTXT: true
-disableFastRender: true
-theme: []
 
 markup:
   goldmark:
     renderer:
       unsafe: true
-  heading Anchors:
-    idPrefix: "heading-"
-    class: "heading-anchor"
+    parser:
+      autoHeadingIDType: github
 
-params:
-  BookSection: "docs"
-  disableBreadcrumb: false
-  disableChapterBreadcrumb: true
-  BookSearch: true
-  BookPublic: true
-  BookMenuFormat: "full"
+disableKinds: ["taxonomy", "term"]

@@ -1,5 +1,5 @@
 ---
-title: "頭頸部 - Head & Neck"
+title: "第八章：頭頸部 Chapter 8: Head and Neck"
 weight: 8
 ---
 
@@ -235,7 +235,6 @@ The lateral view of the skull consists of the lateral wall of the cranium, which
 
 > **臨床重點**：顱底的孔洞（Foramina）為神經和血管提供了出入顱腔的通道。臨床上，這些孔洞的位置對於顱底手術至關重要，術前影像學評估應仔細確認這些結構的解剖關係。
 
-# Gray's Anatomy — Head & Neck：Regional Anatomy（區域解剖學）
 
 ---
 
@@ -324,7 +323,7 @@ The lateral view of the skull consists of the lateral wall of the cranium, which
 
 **Sagittal suture（矢狀縫）** 與 **coronal suture（冠狀縫）** 的交界是 **bregma（前図）**，**sagittal suture（矢狀縫）** 與 **lambdoid suture（人字縫）** 的交界是 **lambda（後図）**。
 
-此視圖中可見的唯一孔可能是成對的 **parietal foramina（頂骨孔）**，位於後方，每塊頂骨紧邻 **sagittal suture（矢狀縫）** 的外側（圖 8.21）。
+此視圖中可見的唯一孔可能是成對的 **parietal foramina（頂骨孔）**，位於後方，每塊頂骨緊鄰 **sagittal suture（矢狀縫）** 的外側（圖 8.21）。
 
 構成 **calvaria（顱頂）**（圖 8.22）的骨骼在結構上很獨特，由緻密骨質的內板和外板組成，兩板之間由疏鬆骨（**diploe（板障）**）分隔。
 
@@ -444,7 +443,7 @@ The lateral view of the skull consists of the lateral wall of the cranium, which
 
 **Mastoid process（乳突）** 的前內側是從顳骨下緣突出的針狀 **styloid process（莖突）**。**Styloid process（莖突）** 也是多塊肌肉和韌帶的附著點。
 
-最後，**styloid process（莖突）** 和 **mastoid process（乳突）** 之間是 **stylomastoid foramen（茎乳突孔）**。
+最後，**styloid process（莖突）** 和 **mastoid process（乳突）** 之間是 **stylomastoid foramen（莖乳突孔）**。
 
 ---
 
@@ -507,7 +506,7 @@ The lateral view of the skull consists of the lateral wall of the cranium, which
 
 在內側，每個小翼擴寬，向後彎曲，以圓形的 **anterior clinoid process（前床突）** 終止（圖 8.25）。這些突起作為 **cavernous sinus（海綿竇）** 前壁的骨性標誌。
 
-> **臨床重點**：Anterior clinoid process（前床突）是頸內动脉瘤和海綿竇病變手術治療中的重要骨性標誌。
+> **臨床重點**：Anterior clinoid process（前床突）是頸內動脈瘤和海綿竇病變手術治療中的重要骨性標誌。
 
 ---
 
@@ -519,11 +518,10 @@ The lateral view of the skull consists of the lateral wall of the cranium, which
 | Foramen cecum（盲孔） | 導靜脈至鼻腔 |
 | Cribriform plate 內的 olfactory foramen（篩板嗅神經孔） | 嗅神經 [I] |
 | **中顱窩** | |
-| Foramen ovale（卵圓孔） | 下頜神經 [V3]、腦膜中腦膜靜脈、accessory meningeal artery（輔助腦膜动脉） |
-| Foramen spinosum（棘孔） | 腦膜中动脉、腦膜中靜脈 |
-| Foramen lacerum（破裂孔） | 頸內动脉（通過）、軟骨部 |
+| Foramen ovale（卵圓孔） | 下頜神經 [V3]、腦膜中腦膜靜脈、accessory meningeal artery（輔助腦膜動脈） |
+| Foramen spinosum（棘孔） | 腦膜中動脈、腦膜中靜脈 |
+| Foramen lacerum（破裂孔） | 頸內動脈（通過）、軟骨部 |
 
-# Gray's Anatomy — Head & Neck: Segment 03
 ## Cranial Fossa: Middle & Posterior | Meninges
 
 ---
@@ -722,7 +720,7 @@ The two layers of dura separate from each other at numerous locations to form:
 
 ### Compound Fractures（開放性骨折）
 - 骨折合併皮膚破裂，可能導致感染
-- 通常伴有头皮裂傷，可用抗生素治療
+- 通常伴有頭皮裂傷，可用抗生素治療
 - **重要併發症**：腦膜炎，可能致命
 - 穿越鼻竇的骨折可能不易在初次檢查中發現，但應考慮在創傷後出現顱內感染的患者
 
@@ -755,7 +753,6 @@ The two layers of dura separate from each other at numerous locations to form:
 - 顱外超音披在腫瘤分期、頸部腫塊評估、頸動腽分叉處評估極為重要
 - 對兒童特別有用，因為他們有透過囪門的聲學窗
 
-# Gray's Anatomy — Head & Neck Segment 04
 
 ## 腦膜的血管與神經支配
 
@@ -771,11 +768,11 @@ The two layers of dura separate from each other at numerous locations to form:
 
 #### 前腦膜動脈
 
-前腦膜 arteries 是**篩动脉 (ethmoidal arteries)** 的分支。
+前腦膜 arteries 是**篩動脈 (ethmoidal arteries)** 的分支。
 
 #### 中腦膜 artery
 
-**Middle meningeal artery** 是**上頜动脉 (maxillary artery)** 的分支，經**卵圓孔 (foramen spinosum)** 進入中顱窩，分為：
+**Middle meningeal artery** 是**上頜動脈 (maxillary artery)** 的分支，經**卵圓孔 (foramen spinosum)** 進入中顱窩，分為：
 
 - **前支 (anterior branch)**：幾乎垂直走向頭頂，途經**翼點 (pterion)** 區域
 - **後支 (posterior branch)**：向後上方分布，供應中顱窩後部區域
@@ -788,10 +785,10 @@ The two layers of dura separate from each other at numerous locations to form:
 
 後顱窩**硬腦膜**的供應來源多元：
 
-- **Posterior meningeal artery**：為**咽升动脉 (ascending pharyngeal artery)** 的終支，經**頸靜脈孔 (jugular foramen)** 進入後顱窩
+- **Posterior meningeal artery**：為**咽升動脈 (ascending pharyngeal artery)** 的終支，經**頸靜脈孔 (jugular foramen)** 進入後顱窩
 - **Ascending pharyngeal artery** 的腦膜分支：經**舌下神經管 (hypoglossal canal)** 進入
-- **枕动脉 (occipital artery)** 的腦膜分支：經**頸靜脈孔**及**乳突孔 (mastoid foramen)** 進入
-- **椎动脉 (vertebral artery)** 的腦膜分支：經**枕骨大孔 (foramen magnum)** 進入
+- **枕動脈 (occipital artery)** 的腦膜分支：經**頸靜脈孔**及**乳突孔 (mastoid foramen)** 進入
+- **椎動脈 (vertebral artery)** 的腦膜分支：經**枕骨大孔 (foramen magnum)** 進入
 
 ---
 
@@ -861,7 +858,7 @@ The two layers of dura separate from each other at numerous locations to form:
 
 **Arachnoid mater** 深方是腦膜相關的唯一正常含液空間——**subarachnoid space**。
 
-此空間的存在是因為：**arachnoid mater** 附著於**硬腦膜**內面，不隨腦輪廓起伏；而**pia mater** 緊贴腦表面，隨腦溝腦裂起伏。兩膜之間因此形成狹窄的**蛛網膜下腔**。
+此空間的存在是因為：**arachnoid mater** 附著於**硬腦膜**內面，不隨腦輪廓起伏；而**pia mater** 緊貼腦表面，隨腦溝腦裂起伏。兩膜之間因此形成狹窄的**蛛網膜下腔**。
 
 **Subarachnoid space** 圍繞腦與脊髓，在某些部位擴大形成**蛛網膜下池 (subarachnoid cisterns)**，內含**腦脊髓液 (CSF)** 和**血管**。
 
@@ -940,43 +937,43 @@ CSF 經**蛛網膜絨毛 (arachnoid villi)** 回流至靜脈系統。這些絨�
 ---
 
 ### Blood supply（血液供應）
-腦的arterial supply 來自兩對血管：**椎动脉 (vertebral arteries)** 和**頸內动脉 (internal carotid arteries)**，兩者在顱腔內互相吻合，形成**大腦动脉環 (cerebral arterial circle / of Willis)**。
+腦的arterial supply 來自兩對血管：**椎動脈 (vertebral arteries)** 和**頸內動脈 (internal carotid arteries)**，兩者在顱腔內互相吻合，形成**大腦動脈環 (cerebral arterial circle / of Willis)**。
 
-#### 椎动脉 (Vertebral arteries)
+#### 椎動脈 (Vertebral arteries)
 
-每側**vertebral artery** 起自**鎖骨下动脉**第一部分，穿過上位六節頸椎的**橫突孔 (transverse foramina)** 上行，經**枕骨大孔**進入顱腔後發出**腦膜支**。
+每側**vertebral artery** 起自**鎖骨下動脈**第一部分，穿過上位六節頸椎的**橫突孔 (transverse foramina)** 上行，經**枕骨大孔**進入顱腔後發出**腦膜支**。
 
-椎动脉在會合形成**基底动脉 (basilar artery)** 前發出三支：
+椎動脈在會合形成**基底動脈 (basilar artery)** 前發出三支：
 
-- **前脊髓动脉 (anterior spinal artery)**：兩側會合形成單一动脉，沿脊髓前正中裂下行
-- **後脊髓动脉 (posterior spinal arteries)**：繞過延髓後沿脊髓後表面下行（通常分支自**後下小腦动脉**）
-- **後下小腦动脉 (posterior inferior cerebellar artery, PICA)**：即將會合前發出
+- **前脊髓動脈 (anterior spinal artery)**：兩側會合形成單一動脈，沿脊髓前正中裂下行
+- **後脊髓動脈 (posterior spinal arteries)**：繞過延髓後沿脊髓後表面下行（通常分支自**後下小腦動脈**）
+- **後下小腦動脈 (posterior inferior cerebellar artery, PICA)**：即將會合前發出
 
 **Basilar artery** 沿橋腦前面上行，依次發出：
 
-- **前下小腦动脉 (anterior inferior cerebellar arteries, AICA)**
-- 數支**橋腦动脉 (pontine arteries)**
-- **上小腦动脉 (superior cerebellar arteries)**
+- **前下小腦動脈 (anterior inferior cerebellar arteries, AICA)**
+- 數支**橋腦動脈 (pontine arteries)**
+- **上小腦動脈 (superior cerebellar arteries)**
 
-最終分叉形成兩側**大腦後动脉 (posterior cerebral arteries)**。
+最終分叉形成兩側**大腦後動脈 (posterior cerebral arteries)**。
 
-#### 頸內动脉 (Internal carotid arteries)
+#### 頸內動脈 (Internal carotid arteries)
 
-每側**internal carotid artery** 是**總頸动脉 (common carotid artery)** 的兩終支之一，上行至顱底進入**頸總动脉管 (carotid canal)**。
+每側**internal carotid artery** 是**總頸動脈 (common carotid artery)** 的兩終支之一，上行至顱底進入**頸總動脈管 (carotid canal)**。
 
 進入顱腔後依次發出：
 
-- **眼动脉 (ophthalmic artery)**
-- **後交通动脉 (posterior communicating artery)**
-- **大腦中动脉 (middle cerebral artery)**
-- **大腦前动脉 (anterior cerebral artery)**
+- **眼動脈 (ophthalmic artery)**
+- **後交通動脈 (posterior communicating artery)**
+- **大腦中動脈 (middle cerebral artery)**
+- **大腦前動脈 (anterior cerebral artery)**
 
-#### 大腦动脉環 (Cerebral arterial circle)
+#### 大腦動脈環 (Cerebral arterial circle)
 
-由**椎基底系統**與**頸內动脉系統**在腦底吻合而成：
+由**椎基底系統**與**頸內動脈系統**在腦底吻合而成：
 
-- **前交通动脉 (anterior communicating artery)**：連接左右**大腦前动脉**
-- **後交通动脉 (posterior communicating arteries)**：連接**頸內动脉**與**大腦後动脉**
+- **前交通動脈 (anterior communicating artery)**：連接左右**大腦前動脈**
+- **後交通動脈 (posterior communicating arteries)**：連接**頸內動脈**與**大腦後動脈**
 
 ---
 
@@ -985,7 +982,7 @@ CSF 經**蛛網膜絨毛 (arachnoid villi)** 回流至靜脈系統。這些絨�
 > **腦中風 (stroke / CVA)** 定義為流向腦或腦幹的血流中斷，導致神經功能受損超過 24 小時。24 小時內緩解者稱為**短暫性缺血發作 (TIA)**。
 >
 > **分類**：
-> - **缺血性 (ischemic)**：血栓性或栓塞性；最常見，多因**頸动脉粥狀硬化斑塊**脫落栓塞
+> - **缺血性 (ischemic)**：血栓性或栓塞性；最常見，多因**頸動脈粥狀硬化斑塊**脫落栓塞
 > - **出血性 (hemorrhagic)**：血管破裂
 >
 > **危險因子**：糖尿病、高血壓、抽菸；年輕患者尚需注意凝血疾病、口服避孕藥、藥物濫用。
@@ -995,7 +992,7 @@ CSF 經**蛛網膜絨毛 (arachnoid villi)** 回流至靜脈系統。這些絨�
 > **診斷**：
 > - **緊急頭部 CT**：排除出血性中風（禁用血栓溶解劑）
 > - **MRI (DWI/ADC)**：評估實際腦損傷範圍，確認急性缺血變化
-> - **頸/椎动脉影像**：超聲、CT 或 MRI 評估粥狀硬化與狹窄
+> - **頸/椎動脈影像**：超聲、CT 或 MRI 評估粥狀硬化與狹窄
 >
 > **治療**：血栓溶解劑 (tPA) 須於症狀發生後 **3–4.5 小時**內給予。康復需多專科團隊合作，長期使用**抗血小板藥物**（如阿斯匹靈）並控制心血管危險因子以預防復發。
 
@@ -1003,8 +1000,7 @@ CSF 經**蛛網膜絨毛 (arachnoid villi)** 回流至靜脈系統。這些絨�
 
 *Content sourced from Gray's Anatomy for Students, Head & Neck Section*
 
-# Gray's Anatomy — Head & Neck
-## Segment 05: Brain and Its Blood Supply
+## Brain and Its Blood Supply
 
 ---
 
@@ -1145,13 +1141,13 @@ CSF 經**蛛網膜絨毛 (arachnoid villi)** 回流至靜脈系統。這些絨�
 ---
 
 ### Intracerebral Aneurysms（顱內動脈瘤）
-腦动脉瘤起源於**大腦动脉環（Willis 環）**及其周圍的血管。好發部位包括：**前交通动脉**、**後交通动脉**、**大腦中动脉分支**、**基底动脉末端**（圖 8.41）及**後下小腦动脉**。
+腦動脈瘤起源於**大腦動脈環（Willis 環）**及其周圍的血管。好發部位包括：**前交通動脈**、**後交通動脈**、**大腦中動脈分支**、**基底動脈末端**（圖 8.41）及**後下小腦動脈**。
 
-隨著动脉瘤增大，破裂風險顯著增加。患者通常不自覺有任何異常。破裂時，患者會抱怨突然發作的「雷擊般」頭痛，伴隨頸部僵硬及嘔吐。部分患者會死亡，許多患者則能送達醫院並確診。
+隨著動脈瘤增大，破裂風險顯著增加。患者通常不自覺有任何異常。破裂時，患者會抱怨突然發作的「雷擊般」頭痛，伴隨頸部僵硬及嘔吐。部分患者會死亡，許多患者則能送達醫院並確診。
 
-> **臨床重點**：CT 掃描顯示**蛛網膜下腔（subarachnoid space）**內有血液，可能合併顱內出血。進一步處置包括腦血管造影，以確定动脉瘤的位置、大小及來源。
+> **臨床重點**：CT 掃描顯示**蛛網膜下腔（subarachnoid space）**內有血液，可能合併顱內出血。進一步處置包括腦血管造影，以確定動脈瘤的位置、大小及來源。
 
-通常患者需接受複雜手術以夾閉动脉瘤頸部。近年來，放射介入治療已取代部分特定部位动脉瘤的傳統處理。治療包括穿刺股动脉，將長導管經主动脉送入頸动脉循環，再進入腦循環。導管尖端置於动脉瘤內，填塞細微線圈（圖 8.42），封閉破裂處。
+通常患者需接受複雜手術以夾閉動脈瘤頸部。近年來，放射介入治療已取代部分特定部位動脈瘤的傳統處理。治療包括穿刺股動脈，將長導管經主動脈送入頸動脈循環，再進入腦循環。導管尖端置於動脈瘤內，填塞細微線圈（圖 8.42），封閉破裂處。
 
 ---
 
@@ -1163,14 +1159,14 @@ CSF 經**蛛網膜絨毛 (arachnoid villi)** 回流至靜脈系統。這些絨�
 初次頭部創傷時，兩種過程同時發生：
 
 - **原發性腦損傷**：涉及原發性軸突及細胞損傷，由於腦內的剪切減速力造成。這些損傷通常無法修復。其他原發性腦損傷包括顱內出血及穿透性損傷，可能直接破壞灰質和白質。
-- **二次損傷**：是初始創傷的後遺症，包括：头皮裂傷、顱穹窿骨折、顱內動靜脈斷裂、顱內水腫及感染。多數情況下，若能早期診斷，可予以治療；迅速有效的處置將顯著改善患者康復及預後。
+- **二次損傷**：是初始創傷的後遺症，包括：頭皮裂傷、顱穹窿骨折、顱內動靜脈斷裂、顱內水腫及感染。多數情況下，若能早期診斷，可予以治療；迅速有效的處置將顯著改善患者康復及預後。
 
 ---
 
 ### Types of Intracranial Hemorrhage（顱內出血的類型）
 #### 硬膜外出血（Extradural Hemorrhage）
 
-**硬膜外出血**（圖 8.47）由動脈損傷引起，通常因**腦膜中动脉（middle meningeal artery）**分支撕裂所致，好發於**翼點（pterion）**區域。血液積聚於硬腦膜骨膜層與顱骨之間，在動脈壓力下慢慢擴展。
+**硬膜外出血**（圖 8.47）由動脈損傷引起，通常因**腦膜中動脈（middle meningeal artery）**分支撕裂所致，好發於**翼點（pterion）**區域。血液積聚於硬腦膜骨膜層與顱骨之間，在動脈壓力下慢慢擴展。
 
 典型病史：頭部受擊（常見於運動），短暫意識喪失，受傷後患者恢復意識並有一段清醒期（lucid interval），數小時後迅速出現嗜睡及意識喪失，可能導致死亡。
 
@@ -1182,7 +1178,7 @@ CSF 經**蛛網膜絨毛 (arachnoid villi)** 回流至靜脈系統。這些絨�
 
 #### 蛛網膜下腔出血（Subarachnoid Hemorrhage）
 
-**蛛網膜下腔出血**（圖 8.49）可見於遭受嚴重腦創傷的患者，但典型原因是起源於供應 Willis 環及其周圍血管的顱內动脉瘤破裂。
+**蛛網膜下腔出血**（圖 8.49）可見於遭受嚴重腦創傷的患者，但典型原因是起源於供應 Willis 環及其周圍血管的顱內動脈瘤破裂。
 
 ---
 
@@ -1239,34 +1235,33 @@ Glasgow 昏迷量表於 1974 年提出，現已廣泛被全世界接受。總分
 - 兩者作為一個結構單元連接在一起
 - 結締組織層：含有頭皮的主要神經及血管
 - **鬆散結締組織（危險區）**：
- - 在头皮剝脫傷中，此層是分離發生的層次
+ - 在頭皮剝脫傷中，此層是分離發生的層次
  - 感染可輕易在此層擴散
  - 鈍性創傷可導致此層出血（血液可向前擴散至面部，導致「熊貓眼」）
 - **導靜脈**：可將感染從頭皮擴散至顱內
 - **硬膜下血腫**：大腦靜脈進入顱內靜脈竇時的撕裂可導致硬膜下血腫
-- **动脉瘤**：Willis 環血管的破裂动脉瘤直接出血至蛛網膜下腔及 CSF
+- **動脈瘤**：Willis 環血管的破裂動脈瘤直接出血至蛛網膜下腔及 CSF
 
 > **臨床重點**：
-> 1. **腦膜中动脉（分支）破裂**：因顱骨內板骨折導致硬膜外血腫。血液在壓力下逐漸將硬膜與顱骨分離。
+> 1. **腦膜中動脈（分支）破裂**：因顱骨內板骨折導致硬膜外血腫。血液在壓力下逐漸將硬膜與顱骨分離。
 > 2. **大腦靜脈撕裂**：進入靜脈竇時的撕裂可導致硬膜下血腫。
-> 3. **动脉瘤破裂**：直接出血至蛛網膜下腔。
+> 3. **動脈瘤破裂**：直接出血至蛛網膜下腔。
 
 ---
 
 ## Figures Referenced（圖說）
 - **圖 8.40**：評估中風的不同影像學模式（CT、T2 加權、DWI、ADC）
-- **圖 8.41**：基底動脉頂端動脉瘤（三維顱骨 CT 斷層掃描）
-- **圖 8.42**：前交通動脉瘤（左頸动脉血管造影及線圈栓塞術後）
+- **圖 8.41**：基底動脈頂端動脈瘤（三維顱骨 CT 斷層掃描）
+- **圖 8.42**：前交通動脈瘤（左頸動脈血管造影及線圈栓塞術後）
 - **圖 8.43**：硬腦膜靜脈竇（導靜脈、板障靜脈、大腦靜脈、硬膜靜脈竇、顱骨、硬膜隔、軟腦膜、蛛網膜下腔、蛛網膜）
 - **圖 8.44**：靜脈、腦膜及硬腦膜靜脈竇
-- **圖 8.45**：海綿竇（通過的結構：動眼神經、滑車神經、外旋神經、頸內动脉、眼神經、上頷神經、腦下垂體、鞍膈）
+- **圖 8.45**：海綿竇（通過的結構：動眼神經、滑車神經、外旋神經、頸內動脈、眼神經、上頷神經、腦下垂體、鞍膈）
 - **圖 8.46**：頭皮與腦膜（硬膜外血腫、硬膜下血腫、矢狀竇）
 - **圖 8.47**：硬膜外血腫（腦部軸向 CT）
 - **圖 8.48**：慢性（低密度）硬膜下血腫（腦部軸向 CT）
 - **圖 8.49**：蛛網膜下腔出血（腦部軸向 CT）
 
-# Gray's Anatomy — Head & Neck
-## Segment 06: Cranial Nerves
+## Cranial Nerves
 
 ---
 
@@ -1288,7 +1283,7 @@ Glasgow 昏迷量表於 1974 年提出，現已廣泛被全世界接受。總分
 | **Accessory nerve [XI]** | GSE | — | **Jugular foramen** | Innervates sternocleidomastoid and trapezius muscles |
 | **Hypoglossal nerve [XII]** | GSE | — | **Hypoglossal canal** | Innervates hyoglossus, genioglossus, and styloglossus muscles and all intrinsic muscles of the tongue |
 
-> **臨床重點**：這些顱神經攜帶支配衍生自咽弓（pharyngeal arch）的肌肉組織的传出纖維。五個咽弓的神經支配如下：
+> **臨床重點**：這些顱神經攜帶支配衍生自咽弓（pharyngeal arch）的肌肉組織的傳出纖維。五個咽弓的神經支配如下：
 > - 第一咽弓 — **Trigeminal nerve [V3]**
 > - 第二咽弓 — **Facial nerve [VII]**
 > - 第三咽弓 — **Glossopharyngeal nerve [IX]**
@@ -1365,7 +1360,7 @@ Glasgow 昏迷量表於 1974 年提出，現已廣泛被全世界接受。總分
 
 **Trigeminal nerve [V]** 以大的感覺根及小的運動根從橋腦前外側表面離開（圖 8.51）。兩根繼續向前，經過顳骨岩部內側尖端上方，離開後顱窩進入中顱窩（圖 8.50）。
 
-在中顱窩，感覺根擴展形成**三叉神經節（trigeminal ganglion）**（圖 8.50），其內含有三叉神經中感覺神經元的細胞體，功用相當於脊髓神經節。該神經節位於顳骨岩部前面的凹陷（三叉神經凹陷）中的硬腦膜腔室（三叉神經腔）。運動根在此时位於感覺根下方並完全分開。
+在中顱窩，感覺根擴展形成**三叉神經節（trigeminal ganglion）**（圖 8.50），其內含有三叉神經中感覺神經元的細胞體，功用相當於脊髓神經節。該神經節位於顳骨岩部前面的凹陷（三叉神經凹陷）中的硬腦膜腔室（三叉神經腔）。運動根在此時位於感覺根下方並完全分開。
 
 **三叉神經節**前緣發出三條終末分支，依序為：
 
@@ -1551,8 +1546,8 @@ Glasgow 昏迷量表於 1974 年提出，現已廣泛被全世界接受。總分
 | 顱神經 | 臨床發現 | 病變範例 |
 |---|---|---|
 | **Olfactory nerve [I]** | 嗅覺喪失（Anosmia） | 篩板損傷；先天性缺失 |
-| **Optic nerve [II]** | 失明/視野異常，瞳孔收縮消失 | 眼眶直接創傷；視覺路徑中断 |
-| **Oculomotor nerve [III]** | 瞳孔放大、眼瞼下垂、瞳孔反射消失、眼球向下向外偏移 | 後交通动脉、大腦後动脉或小腦上动脉來的動靜脈瘤壓迫 |
+| **Optic nerve [II]** | 失明/視野異常，瞳孔收縮消失 | 眼眶直接創傷；視覺路徑中斷 |
+| **Oculomotor nerve [III]** | 瞳孔放大、眼瞼下垂、瞳孔反射消失、眼球向下向外偏移 | 後交通動脈、大腦後動脈或小腦上動脈來的動靜脈瘤壓迫 |
 | **Trochlear nerve [IV]** | 眼球內收時無法向下注視（「down and in」） | — |
 | **Trigeminal nerve [V]** | 面部三叉神經分布區感覺及疼痛喪失；咀嚼肌運動功能喪失 | — |
 | **Abducent nerve [VI]** | 眼球無法向外側移動 | — |
@@ -1564,7 +1559,6 @@ Glasgow 昏迷量表於 1974 年提出，現已廣泛被全世界接受。總分
 | **Hypoglossal nerve [XII]** | 同側舌肌萎縮，舌頭偏向病變側；言語障礙 | — |
 
 
-# Gray's Anatomy — Head & Neck Segment 07
 ## Cranial Nerve Reflexes & Face Anatomy
 
 ---
@@ -1745,7 +1739,7 @@ Glasgow 昏迷量表於 1974 年提出，現已廣泛被全世界接受。總分
 
 ### Nasalis（鼻肌）
 
-> **臨床重點**：nasalis 肌张力异常可導致**鼻孔變形**或**鼻功能障礙**。
+> **臨床重點**：nasalis 肌張力異常可導致**鼻孔變形**或**鼻功能障礙**。
 
 **兩部分**：
 - **Transverse part（橫部/壓鼻孔肌）**：壓縮鼻孔
@@ -1794,7 +1788,7 @@ Glasgow 昏迷量表於 1974 年提出，現已廣泛被全世界接受。總分
 
 ### Buccinator（頰肌）
 
-> **臨床重點**：頰肌維持面頰张力，防止食物堆積。臨床上**面頰部膿腫**可能壓迫頰肌導致**咀嚼困難**。
+> **臨床重點**：頰肌維持面頰張力，防止食物堆積。臨床上**面頰部膿腫**可能壓迫頰肌導致**咀嚼困難**。
 
 **解剖結構**：
 - 起點：上頜骨、下頜骨（臼齒對面）、**翼突下頜縫（pterygomandibular raphe）**
@@ -1868,7 +1862,7 @@ Glasgow 昏迷量表於 1974 年提出，現已廣泛被全世界接受。總分
 
 #### Levator Anguli Oris（提口角肌）
 
-> **臨床重點**：此肌為口腔組最深层結構。
+> **臨床重點**：此肌為口腔組最深層結構。
 
 - 起點：上頜骨（眶下孔下方）
 - 止點：口角
@@ -1894,7 +1888,7 @@ Glasgow 昏迷量表於 1974 年提出，現已廣泛被全世界接受。總分
 | 部分 | 起點 | 止點 | 作用 |
 |------|------|------|------|
 | **Frontal belly（額腹）** | 眉毛皮膚 | 帽狀腱膜 | 皺額、提眉 |
-| **Occipital belly（枕腹）** | 上項線外側、乳突 | 帽狀腱膜 | 向後拉動头皮 |
+| **Occipital belly（枕腹）** | 上項線外側、乳突 | 帽狀腱膜 | 向後拉動頭皮 |
 
 ### Platysma（頸闊肌）
 
@@ -1924,7 +1918,6 @@ Glasgow 昏迷量表於 1974 年提出，現已廣泛被全世界接受。總分
 
 *Segment 07 — Cranial Nerve Reflexes & Face Muscles*
 
-# Gray's Anatomy — Head & Neck Segment 08
 ## Face — Regional Anatomy
 
 ---
@@ -1965,7 +1958,7 @@ The **occipitofrontalis** 是此類「顏面表情肌」的最後一塊肌肉，
 
 ### 血液供應
 
-腮腺的血液供應來自穿過其實質的多條动脉。
+腮腺的血液供應來自穿過其實質的多條動脈。
 
 ### Innervation（神經支配）
 
@@ -2037,9 +2030,9 @@ The **occipitofrontalis** 是此類「顏面表情肌」的最後一塊肌肉，
 
 面部的血液供應主要來自 **external carotid artery** 的分支，但亦有限量來自 **internal carotid artery** 的分支。靜脈回流主要至 **internal jugular vein**，但面部有一些重要的連接通道涉及顱內 **cavernous sinus** 的顱內途徑。
 
-### Arteries（动脉）
+### Arteries（動脈）
 
-#### Facial Artery（面动脉）
+#### Facial Artery（面動脈）
 
 **Facial artery** 是面部主要供血血管（見 Fig. 8.64）。起於 **external carotid artery** 前面，穿過頸部深層結構，在繞過 **submandibular gland** 後於下頜骨下緣出現。在下頜骨下緣、**masseter** 前方彎曲繞出（此處可觸及脈搏），然後進入面部。從此處 **facial artery** 以曲折的路徑向上向內行走，沿鼻側進行，最終在眼的內側角終於 **angular artery**。
 
@@ -2054,13 +2047,13 @@ The **occipitofrontalis** 是此類「顏面表情肌」的最後一塊肌肉，
 - **Inferior labial branch**：供應下唇。
 - **Superior labial branch**：供應上唇，並發出分支至鼻中隔。
 
-在中線附近，**superior and inferior labial branches** 與對側的伴行动脉吻合。這提供了面部两侧 **facial arteries** 與 **external carotid arteries** 之間的重要連接。
+在中線附近，**superior and inferior labial branches** 與對側的伴行動脈吻合。這提供了面部两側 **facial arteries** 與 **external carotid arteries** 之間的重要連接。
 
 ##### Lateral Nasal Branch（鼻外側支）
 
 **Lateral nasal branch** 是小分支，在 **facial artery** 沿鼻側行走時發出，供應鼻外側面及鼻背。
 
-#### Transverse Facial Artery（面橫动脉）
+#### Transverse Facial Artery（面橫動脈）
 
 **Transverse facial artery** 是面部血管供應的另一供應者（見 Fig. 8.64），是 **superficial temporal artery**（**external carotid artery** 的兩個終支中較小者）的分支。
 
@@ -2076,7 +2069,7 @@ The **occipitofrontalis** 是此類「顏面表情肌」的最後一塊肌肉，
 
 #### Branches of the Ophthalmic Artery（Ophthalmic Artery 的分支）
 
-三條來自 **internal carotid artery** 的小动脉也有助於面部的血液供應。這些血管起於 **ophthalmic artery**（**internal carotid artery** 的分支），在 **ophthalmic artery** 進入眼眶後發出：
+三條來自 **internal carotid artery** 的小動脈也有助於面部的血液供應。這些血管起於 **ophthalmic artery**（**internal carotid artery** 的分支），在 **ophthalmic artery** 進入眼眶後發出：
 
 - **Zygomaticofacial artery** 及 **zygomaticotemporal artery**：來自 **ophthalmic artery** 的 **lacrimal branch**（見 Fig. 8.64），經 **zygomaticofacial** 及 **zygomaticotemporal foramina** 進入面部，供應顴骨上面的面部區域。
 - **Dorsal nasal artery**：**ophthalmic artery** 的終支，從眼眶內側角走出，供應鼻背。
@@ -2163,7 +2156,6 @@ The **occipitofrontalis** 是此類「顏面表情肌」的最後一塊肌肉，
 
 三叉神經痛的病因不明，雖然相鄰於神經根的異常血管可能是因素之一。
 
-# Head & Neck — Segment 09: Scalp 與 Orbit
 
 ---
 
@@ -2181,7 +2173,7 @@ Scalp 為多層結構，可由「SCALP」這個字的各字母來記憶：
 - **L** — **Loose connective tissue**（疏鬆結締組織層）
 - **P** — **Pericranium**（顱骨膜）
 
-> **臨床重點**：前三层紧密结合形成「scalp proper」，是嚴重「scalping」外傷中被撕裂的組織層。
+> **臨床重點**：前三層緊密結合形成「scalp proper」，是嚴重「scalping」外傷中被撕裂的組織層。
 
 ---
 
@@ -2242,7 +2234,7 @@ Scalp 的感覺神經支配可分為兩大來源，取決於位置在耳前或�
 
 #### Arteries（動脈）
 
-Scalp 的动脉来源於 **external carotid artery** 或 **ophthalmic artery**（internal carotid artery 的分支）。
+Scalp 的動脈來源於 **external carotid artery** 或 **ophthalmic artery**（internal carotid artery 的分支）。
 
 **來自 Ophthalmic Artery 的分支：**
 
@@ -2276,7 +2268,7 @@ Scalp 的淋巴引流大致與 arterial 分布模式相同：
 - **枕部區域** → **Occipital nodes**（到位於 trapezius 附著處的顱底淋巴結）→ **Upper deep cervical nodes**
 - **頭頂後方** → **Mastoid nodes（retro-auricular / posterior auricular nodes）** → **Upper deep cervical nodes**
 - **頭頂前方** → **Pre-auricular nodes** 與 **Parotid nodes**（耳前，位於 parotid gland 表面）
-- **額部** → 可經面动脉伴行的淋巴管引流至 **Submandibular nodes**
+- **額部** → 可經面動脈伴行的淋巴管引流至 **Submandibular nodes**
 
 ---
 
@@ -2326,7 +2318,7 @@ Orbits 是顏面上半部的雙側結構，位於 **anterior cranial fossa** 下
 
 - **Maxilla（上頜骨）**
 - **Lacrimal bone（淚骨）**
-- **Ethmoid bone（篩骨）** — 最大贡献者，含 **ethmoidal cells（篩竇氣房）**
+- **Ethmoid bone（篩骨）** — 最大貢獻者，含 **ethmoidal cells（篩竇氣房）**
 - **Sphenoid bone（蝶骨）**
 
 特殊結構：
@@ -2444,7 +2436,7 @@ Upper 與 lower eyelids 為前方結構，閉合時保護眼球表面。瞼裂�
 
 #### Veins（靜脈）
 
-- **External pattern**：隨各同名动脉的靜脈
+- **External pattern**：隨各同名動脈的靜脈
 - **Internal pattern**：經眼眶與 **ophthalmic veins** 交通
 
 #### Lymphatic Drainage
@@ -2459,9 +2451,8 @@ Upper 與 lower eyelids 為前方結構，閉合時保護眼球表面。瞼裂�
 | 區域 | 淋巴結 |
 |------|--------|
 | 眼瞼大部分 | **Parotid nodes** |
-| 眼內側角 | **Submandibular nodes**（經面動脉伴行淋巴管）|
+| 眼內側角 | **Submandibular nodes**（經面動脈伴行淋巴管）|
 
-# Gray's Anatomy — Head & Neck：Segment 10
 
 ## Orbit（眼眶）
 
@@ -2486,7 +2477,7 @@ Upper 與 lower eyelids 為前方結構，閉合時保護眼球表面。瞼裂�
 > - **部分眼瞼下垂**（因 **superior tarsal muscle**（上瞼板肌）麻痺）
 > - **患側面部及頸部無汗**（因汗腺失去神經支配）
 >
-> 次級變化还包括：
+> 次級變化還包括：
 >
 > - **患側血管擴張**（因皮下血管失去正常交感神經控制）
 > - **眼球內陷（enophthalmos）**（認為因 **orbitalis muscle**（眶肌）麻痺所致，雖為不常見特徵）
@@ -2537,7 +2528,7 @@ Upper 與 lower eyelids 為前方結構，閉合時保護眼球表面。瞼裂�
 
 副交感神經系統的分泌運動纖維刺激淚腺分泌。這些節前副交感神經元在 **facial nerve [VII]** 中離開中樞神經系統，進入 **greater petrosal nerve（岩大神經）**（面神經 [VII] 的分支），並與之神同行直到成為 **nerve of the pterygoid canal（翼管神經）**。
 
-**nerve of the pterygoid canal** 最终加入 **pterygopalatine ganglion（蝶顎神經節）**，節前副交感神經元在此與節後副交感神經元形成突觸。節後神經元加入 **maxillary nerve [V₂]**，與之同行直到 **zygomatic nerve（顴神經）** 分出，隨 **zygomatic nerve** 到 **zygomaticotemporal nerve（顴顳神經）** 分出，最終以一小分支與淚腺神經相連。淚腺神經進入淚腺。
+**nerve of the pterygoid canal** 最終加入 **pterygopalatine ganglion（蝶顎神經節）**，節前副交感神經元在此與節後副交感神經元形成突觸。節後神經元加入 **maxillary nerve [V₂]**，與之同行直到 **zygomatic nerve（顴神經）** 分出，隨 **zygomatic nerve** 到 **zygomaticotemporal nerve（顴顳神經）** 分出，最終以一小分支與淚腺神經相連。淚腺神經進入淚腺。
 
 **交感神經支配（Sympathetic innervation）**
 
@@ -2688,7 +2679,6 @@ Upper 與 lower eyelids 為前方結構，閉合時保護眼球表面。瞼裂�
 - **Sphincter pupillae（瞳孔括約肌）**
 - **Dilator pupillae（瞳孔擴大肌）**
 
-# Gray's Anatomy — Head & Neck: Segment 11
 ## 眼眶（Orbit）解剖學
 
 ---
@@ -2730,7 +2720,7 @@ Upper 與 lower eyelids 為前方結構，閉合時保護眼球表面。瞼裂�
 ---
 
 ## Oblique Muscles（斜肌）
-斜肌位於眼眶上方與下方，不起於總腱環，以斜角接近眼球，且附著於眼球**後半部**（表 8.8），这一点與直肌不同。
+斜肌位於眼眶上方與下方，不起於總腱環，以斜角接近眼球，且附著於眼球**後半部**（表 8.8），這一點與直肌不同。
 
 ### Superior Oblique（上斜肌）
 - **起點**：蝶骨（sphenoid）體部，視神經管內上側。
@@ -2813,7 +2803,7 @@ Upper 與 lower eyelids 為前方結構，閉合時保護眼球表面。瞼裂�
 >
 > - **動眼神經 [III]** 支配**提上瞼肌（levator palpebrae superioris）**，若受損，會導致上眼瞼無法上提，產生**眼瞼下垂（ptosis）**。動眼神經 [III] 損傷通常由嚴重頭部外傷引起。
 >
-> - **交感神經纖維**支配**上瞼板肌（superior tarsal muscle）**，若喪失交感神經支配，會造成持續性部分眼瞼下垂。任何沿交感神經幹的病灶都可能引起此症狀。臨床上應始终懷疑**肺尖惡性腫瘤（apical pulmonary malignancy）**，因為眼瞼下垂可能是**霍納氏症候群（Horner's syndrome）**的一部分（見第 931 頁臨床專欄）。
+> - **交感神經纖維**支配**上瞼板肌（superior tarsal muscle）**，若喪失交感神經支配，會造成持續性部分眼瞼下垂。任何沿交感神經幹的病灶都可能引起此症狀。臨床上應始終懷疑**肺尖惡性腫瘤（apical pulmonary malignancy）**，因為眼瞼下垂可能是**霍納氏症候群（Horner's syndrome）**的一部分（見第 931 頁臨床專欄）。
 
 ---
 
@@ -2834,12 +2824,12 @@ Upper 與 lower eyelids 為前方結構，閉合時保護眼球表面。瞼裂�
 | **視網膜中央動脈（Central retinal artery）** | 進入視神經，穿行於神經中央至視網膜；用眼底鏡（ophthalmoscope）檢查視網膜時清晰可見；此血管或母血管阻塞會導致失明 |
 | **後睫狀長/短動脈（Long & short posterior ciliary arteries）** | 分支進入眼球後方，穿過鞏膜，供應眼球內部結構 |
 | **肌支（Mascular arteries）** | 分支供應眼球內在肌 |
-| **眶上動脈（Supra-orbital artery）** | 通常起自眼動脈越過視神經後，隨眶上神經經眶上孔出眼眶，供應額部與头皮 |
-| **後篩动脉（Posterior ethmoidal artery）** | 經後篩孔出眼眶，供應篩竇與鼻腔 |
-| **前篩动脉（Anterior ethmoidal artery）** | 經前篩孔出眼眶，進入顱腔發出前腦膜支後進入鼻腔，供應鼻中隔與外側壁，終支為鼻背側动脉 |
-| **瞼內側动脉（Medial palpebral arteries）** | 小分支，供應上下眼瞼內側區域 |
-| **鼻背側动脉（Dorsal nasal artery）** | 眼動脉兩終支之一，出眼眶供應鼻背上表面 |
-| **滑車上动脉（Supratrochlear artery）** | 眼動脉另一終支，隨滑車上神經出眼眶，向上越過額部 |
+| **眶上動脈（Supra-orbital artery）** | 通常起自眼動脈越過視神經後，隨眶上神經經眶上孔出眼眶，供應額部與頭皮 |
+| **後篩動脈（Posterior ethmoidal artery）** | 經後篩孔出眼眶，供應篩竇與鼻腔 |
+| **前篩動脈（Anterior ethmoidal artery）** | 經前篩孔出眼眶，進入顱腔發出前腦膜支後進入鼻腔，供應鼻中隔與外側壁，終支為鼻背側動脈 |
+| **瞼內側動脈（Medial palpebral arteries）** | 小分支，供應上下眼瞼內側區域 |
+| **鼻背側動脈（Dorsal nasal artery）** | 眼動脈兩終支之一，出眼眶供應鼻背上表面 |
+| **滑車上動脈（Supratrochlear artery）** | 眼動脈另一終支，隨滑車上神經出眼眶，向上越過額部 |
 
 ---
 
@@ -2848,7 +2838,7 @@ Upper 與 lower eyelids 為前方結構，閉合時保護眼球表面。瞼裂�
 
 **眼眶上靜脈（Superior Ophthalmic Vein）**
 - **起點**：眼眶前方，由眶上靜脈（supra-orbital vein）與眼角靜脈（angular vein）的連接靜脈匯合而成。
-- **行經**：越過眼眶上部，接收眼動脉分支的伴行靜脈及眼球後部靜脈引流。
+- **行經**：越過眼眶上部，接收眼動脈分支的伴行靜脈及眼球後部靜脈引流。
 - **出口**：經**眶上裂（superior orbital fissure）**離開眼眶，注入**海綿竇（cavernous sinus）**。
 
 **眼眶下靜脈（Inferior Ophthalmic Vein）**
@@ -2876,7 +2866,7 @@ Upper 與 lower eyelids 為前方結構，閉合時保護眼球表面。瞼裂�
 
 因此，任何顱內壓力升高都會導致視神經周圍蛛網膜下腔壓力增加，可能阻礙視網膜靜脈回流，造成**視乳頭水腫（papilledema）**，可用眼底鏡檢查視網膜時發現。
 
-視神經經**視神經管（optic canal）**離開眼眶，伴行於**眼動脉**。
+視神經經**視神經管（optic canal）**離開眼眶，伴行於**眼動脈**。
 
 ---
 
@@ -2919,7 +2909,7 @@ Upper 與 lower eyelids 為前方結構，閉合時保護眼球表面。瞼裂�
 ### Postganglionic Sympathetic Fibers（節後交感纖維）
 節前交感纖維起於胸椎上段（主要 T₁），經白交通支進入交感幹，上行至**上頸神經節（superior cervical ganglion）**換元。
 
-節後交感纖維沿**頸內動脈**及其分支分佈。進入眼眶的節後交感纖維隨**眼動脉**進入眼眶後，分佈至眼球的方式有：
+節後交感纖維沿**頸內動脈**及其分支分佈。進入眼眶的節後交感纖維隨**眼動脈**進入眼眶後，分佈至眼球的方式有：
 
 1. **穿過睫狀神經節**（不換元），加入**短睫狀神經**，進入眼球
 2. **穿過長睫狀神經**，直達眼球
@@ -2954,12 +2944,12 @@ Upper 與 lower eyelids 為前方結構，閉合時保護眼球表面。瞼裂�
 | 終支 | 行經與分布 |
 |---|---|
 | **滑車上神經（Supratrochlear nerve）** | 向前內側前行，經滑車上方，經眶上孔內側出眼眶，供應結膜、上眼瞼皮膚及額下部內側皮膚 |
-| **眶上神經（Supra-orbital nerve）** | 較大，沿提上瞼肌與眼眶骨膜之間前行（圖 8.101），經眶上切跡出眼眶後上升，越過額部與头皮至頭頂，供應上眼瞼、結膜、額部及头皮中部 |
+| **眶上神經（Supra-orbital nerve）** | 較大，沿提上瞼肌與眼眶骨膜之間前行（圖 8.101），經眶上切跡出眼眶後上升，越過額部與頭皮至頭頂，供應上眼瞼、結膜、額部及頭皮中部 |
 
 #### 鼻睫狀神經（Nasociliary Nerve）
 
 - 大小介於額神經與淚腺神經之間，通常為眼神經 [V₁] 的第一個分支（圖 8.100）。
-- 在眼眶內位置最深，进入總腱環內，位於動眼神經 [III] 上、下支之間（圖 8.97）。
+- 在眼眶內位置最深，進入總腱環內，位於動眼神經 [III] 上、下支之間（圖 8.97）。
 - 在眼眶內越過**視神經**上方，向內側走行（下於上直肌下方）（圖 8.100、8.102）。
 
 ---
@@ -2968,7 +2958,7 @@ Upper 與 lower eyelids 為前方結構，閉合時保護眼球表面。瞼裂�
 
 - **圖 8.93**：眼球肌起點（冠狀面觀）
 - **圖 8.94**：眼球肌肉動作（A. 各肌肉解剖動作；B. 測試特定肌肉時的眼球運動）
-- **圖 8.95**：眼眶與眼球血供（動脉）
+- **圖 8.95**：眼眶與眼球血供（動脈）
 - **圖 8.96**：眼眶與眼球靜脈引流
 - **圖 8.97**：眼眶與眼球神經支配（總圖）
 - **圖 8.98**：動眼神經 [III] 及其分叉
@@ -2981,7 +2971,6 @@ Upper 與 lower eyelids 為前方結構，閉合時保護眼球表面。瞼裂�
 
 *Source: Gray's Anatomy for Students, 4th Edition — Head & Neck, Segment 11*
 
-# Gray's Anatomy — Head & Neck Segment 12：眼眶與眼球、耳朵
 
 ---
 
@@ -3130,7 +3119,7 @@ Upper 與 lower eyelids 為前方結構，閉合時保護眼球表面。瞼裂�
 - **視神經盤**（Optic disc）：視神經離開視網膜之處（圖 8.105）。顏色較周圍視網膜淺，視網膜中央動脈的典型四分支由此向外分布。由於無光感受器細胞，為視網膜的「盲點」。
 - **黃斑**（Macula lutea）：視神經盤外側的淡黃色小區域，中央凹陷為**中央凹**（Fovea centralis）（圖 8.105）。此處為視網膜最薄區域，視覺敏感度最高——因為此處桿細胞（rod cells，負責暗光視覺、無色覺）較少，錐細胞（cone cells，負責強光與色彩視覺）較多。
 
-> **臨床重點**：**光學相干斷層掃描（OCT, Optical Coherence Tomography）**：HD-OCT 可取得半透明或不透明材料的 subsurface 影像，以光代替聲波產生高解析度横截面影像，對視神經及視網膜疾病的診斷與管理極有價值。
+> **臨床重點**：**光學相干斷層掃描（OCT, Optical Coherence Tomography）**：HD-OCT 可取得半透明或不透明材料的 subsurface 影像，以光代替聲波產生高解析度橫截面影像，對視神經及視網膜疾病的診斷與管理極有價值。
 
 > **臨床重點**：**視網膜前膜（Epiretinal membrane）**：視網膜前膜為黃斑區域視網膜表面發生的纖維組織薄膜，可導致視覺問題。若症狀嚴重，可能需要手術移除。
 
@@ -3143,13 +3132,13 @@ Upper 與 lower eyelids 為前方結構，閉合時保護眼球表面。瞼裂�
 眼球的動脈供應來自多個來源：
 
 - **睫狀後短神經**（Short posterior ciliary arteries）：眼動脈的分支，穿過視神經周圍的鞏膜進入脈絡膜層
-- **睫狀後長神經**（Long posterior ciliary arteries）：通常為兩條，於視神經內外側進入鞏膜，沿脈絡膜層前行，與睫狀前动脉吻合
-- **睫狀前动脉**（Anterior ciliary arteries）：由供應肌肉的动脉分支而來，隨肌肉附著於鞏膜處穿過鞏膜，與睫狀後長动脉在脈絡膜層吻合
-- **視網膜中央动脉**（Central retinal artery）：穿過視神經後，於視乳頭處進入視網膜
+- **睫狀後長神經**（Long posterior ciliary arteries）：通常為兩條，於視神經內外側進入鞏膜，沿脈絡膜層前行，與睫狀前動脈吻合
+- **睫狀前動脈**（Anterior ciliary arteries）：由供應肌肉的動脈分支而來，隨肌肉附著於鞏膜處穿過鞏膜，與睫狀後長動脈在脈絡膜層吻合
+- **視網膜中央動脈**（Central retinal artery）：穿過視神經後，於視乳頭處進入視網膜
 
 ### Venous Drainage（靜脈回流）
 
-眼球靜脈回流主要與脈絡膜層引流相關。四條大靜脈（**渦靜脈**，Vorticose veins）參與此過程，於眼球後四象限穿過鞏膜，注入眼上靜脈與眼下靜脈。另有視網膜中央靜脈伴隨視網膜中央动脉。
+眼球靜脈回流主要與脈絡膜層引流相關。四條大靜脈（**渦靜脈**，Vorticose veins）參與此過程，於眼球後四象限穿過鞏膜，注入眼上靜脈與眼下靜脈。另有視網膜中央靜脈伴隨視網膜中央動脈。
 
 > **臨床重點**：**眼底鏡檢查（Ophthalmoscopy）**：使用眼底鏡可直接觀察玻璃體腔。眼底鏡為小型電池供電光源配合微小鏡片，可直接觀察玻璃體腔及經瞳孔與晶狀體可見的眼後壁。有時需使用藥物散瞳以獲得更好視野。醫師可藉此檢查視神經疾病、血管異常及視網膜變化（圖 8.105）。
 
@@ -3180,7 +3169,7 @@ Upper 與 lower eyelids 為前方結構，閉合時保護眼球表面。瞼裂�
 
 耳廓有多個內在肌與外在肌：
 - **內在肌**（Intrinsic muscles）：於耳廓軟骨各部之間行走，可能改變耳廓形狀
-- **外在肌**（Extrinsic muscles）：包括**耳前肌**、**耳上肌**、**耳後肌**，自头皮或顱骨延伸至耳廓，可能協助定位耳廓
+- **外在肌**（Extrinsic muscles）：包括**耳前肌**、**耳上肌**、**耳後肌**，自頭皮或顱骨延伸至耳廓，可能協助定位耳廓
 
 兩組肌肉皆由**顏面神經** [VII] 支配。
 
@@ -3193,7 +3182,7 @@ Upper 與 lower eyelids 為前方結構，閉合時保護眼球表面。瞼裂�
 
 #### Vessels（血管）
 
-耳廓的動脈供應來自多個來源：頸外动脉供應**耳後动脉**，顳浅动脉供應**耳前分支**，枕动脉供應一個分支。靜脈回流沿动脉路徑。淋巴引流向前至腮腺結，向後至乳突結，可能亦引流至頸深上淋巴結。
+耳廓的動脈供應來自多個來源：頸外動脈供應**耳後動脈**，顳淺動脈供應**耳前分支**，枕動脈供應一個分支。靜脈回流沿動脈路徑。淋巴引流向前至腮腺結，向後至乳突結，可能亦引流至頸深上淋巴結。
 
 ### External Acoustic Meatus（外耳道）
 
@@ -3220,7 +3209,6 @@ Upper 與 lower eyelids 為前方結構，閉合時保護眼球表面。瞼裂�
 - **外耳道**為聲波傳導至鼓膜的通道，長約 2.5 公分
 - 耳廓感覺神經支配複雜，來自耳大神經（C2, C3）、枕小神經（C2）、耳顳神經（V₃）及迷走神經（X）
 
-# Gray's Anatomy — Head & Neck Segment 13：Ear (External, Middle, Internal)
 
 ## External Acoustic Meatus
 
@@ -3485,7 +3473,6 @@ Clinical examination is carried out to assess hearing and balance. Further exami
 >
 > Drainage of the pus within the mastoid air cells is necessary and there are numerous approaches for doing this. When undertaking this type of surgery, it is extremely important that care is taken not to damage the mastoid wall of the middle ear to prevent injury to the facial nerve [VII]. Any breach of the inner table of the cranial vault may allow bacteria to enter the cranial cavity and meningitis will ensue.
 
-# Gray's Anatomy — Head & Neck Segment 14
 ## Internal Ear, Facial Nerve & Temporal/Infratemporal Fossae
 
 ---
@@ -3545,7 +3532,7 @@ Vestibule 是 bony labyrinth 的中央部分，其外側壁有 **oval window**�
 
 自 vestibule 向前突出的為 **cochlea**，是一個繞自身旋轉 2.5 至 2.75 圈的骨性結構，繞著中央骨柱（**modiolus**）旋轉。此結構呈錐形，底部朝後內側，頂端朝前外側（圖 8.126）。此位置使 modiolus 的寬底部靠近 internal acoustic meatus， cochlear nerve 的分支由此進入。
 
-**Modiolus** 內有一薄層骨板（**lamina of the modiolus**，亦稱 **spiral lamina**）縱貫其全长。**Cochlear duct** 附著於 modiolus 的 lamina 並環繞 modiolus，為 membranous labyrinth 的一部分。
+**Modiolus** 內有一薄層骨板（**lamina of the modiolus**，亦稱 **spiral lamina**）縱貫其全長。**Cochlear duct** 附著於 modiolus 的 lamina 並環繞 modiolus，為 membranous labyrinth 的一部分。
 
 附著於 cochlea 外壁的 cochlear duct 形成兩條管道（**scala vestibuli** 與 **scala tympani**），兩者於頂端通過狹窄裂隙（**helicotrema**）相連：
 - **Scala vestibuli** 與 vestibule 相連。
@@ -3706,7 +3693,7 @@ Temporal 與 infratemporal fossae 是頭部外側相互連通的間隙（圖 8.1
 
 Squamous part 的外表面在 temporal fossa 內側壁上有兩個表面特徵：
 - **Supramastoid crest**（乳突上嵴），從 zygomatic process 基部向後延伸，標誌 temporal fossa 的後下界；
-- **Middle temporal artery groove**（顳中动脉溝），垂直走向，為 **superficial temporal artery** 的分支。
+- **Middle temporal artery groove**（顳中動脈溝），垂直走向，為 **superficial temporal artery** 的分支。
 
 在 zygomatic process 基部下方，參與形成 temporomandibular joint 的兩個特徵是 **articular tubercle** 與 **mandibular fossa**。兩者均由內向外延伸。Mandibular fossa 之後是 **external acoustic meatus**。Tympanic part 是一塊扁平的凹形骨板，從 mandibular fossa 後方向下彎曲，形成 external auditory meatus 壁的一部分。
 
@@ -3768,7 +3755,6 @@ Maxilla 的 **posterior surface** 構成 infratemporal fossa 的前壁（圖 8.1
 | Tensor tympani | 鼓膜張肌 |
 | Stapedius | 鐙骨肌 |
 
-# Gray's Anatomy — Head & Neck: Segment 15
 ## Regional Anatomy: Temporal and Infratemporal Fossae
 
 ---
@@ -3854,7 +3840,7 @@ Three extracapsular ligaments are associated with the temporomandibular joint �
 - The **sphenomandibular ligament** is medial to the temporomandibular joint, runs from the **spine of the sphenoid bone** at the base of the skull to the **lingula** on the medial side of the ramus of the mandible.
 - The **stylomandibular ligament** passes from the **styloid process** of the temporal bone to the **posterior margin and angle of the mandible**.
 
-> **臨床重點**：**Sphenomandibular ligament** 位於 **foramen ovale** 附近，臨床上在进行牙科局部麻醉時（如 **inferior alveolar nerve block**），針頭位置過深可能觸及此韌帶或鄰近結構。
+> **臨床重點**：**Sphenomandibular ligament** 位於 **foramen ovale** 附近，臨床上在進行牙科局部麻醉時（如 **inferior alveolar nerve block**），針頭位置過深可能觸及此韌帶或鄰近結構。
 
 ---
 
@@ -4036,7 +4022,6 @@ Like the **ophthalmic [V1]** and **maxillary [V2] nerves**, the sensory part of 
 | **Lateral pterygoid** | Upper head—**roof of infratemporal fossa**; Lower head—**lateral surface of lateral plate of pterygoid process** | **Capsule of temporomandibular joint** in the region of attachment to the **articular disc** and to the **pterygoid fovea on the neck of mandible** | **Nerve to lateral pterygoid** directly from the anterior trunk of the **mandibular nerve [V3]** or from the **buccal branch** | **Protrusion and side-to-side movements of the mandible** |
 
 
-# Gray's Anatomy — Head & Neck: Segment 16
 
 ## Temporal and Infratemporal Fossae（顳窩與顳下窩）
 ---
@@ -4102,7 +4087,7 @@ Like the **ophthalmic [V1]** and **maxillary [V2] nerves**, the sensory part of 
 
 **Auriculotemporal nerve** 的終支支配大面積顳部皮膚的一般感覺，並供應外耳、外耳道、鼓膜及顳顎關節的感覺纖維。此外，攜帶來自 **glossopharyngeal nerve [IX]** 的節後副交感神經至**parotid gland**。
 
-> **臨床重點**：**Auriculotemporal nerve syndrome**（耳顳神經症候群）可能導致臉部潮紅、出汗等症状，與此神經的副交感功能障礙有關。
+> **臨床重點**：**Auriculotemporal nerve syndrome**（耳顳神經症候群）可能導致臉部潮紅、出汗等症狀，與此神經的副交感功能障礙有關。
 
 ### Lingual Nerve（舌神經）
 
@@ -4114,7 +4099,7 @@ Like the **ophthalmic [V1]** and **maxillary [V2] nerves**, the sensory part of 
 
 **Lingual nerve** 先下降於 **tensor veli palatini muscle** 與 **lateral pterygoid muscle** 之間（在此與 chorda tympani 會合），隨後下降跨過 **medial pterygoid muscle** 外側面進入口腔。
 
-**Lingual nerve** 進入口腔時位於 **mylohyoid muscle** 後附著處至 **pterygomandibular raphe**（上咽縮肌附著處）之間。進入口腔底時，神經位於下頜骨內面、最后一顆臼齒正下方的淺溝中。此位置可通過口腔黏膜觸及，在臼齒及齦手術時有受損風險（圖 8.145C）。
+**Lingual nerve** 進入口腔時位於 **mylohyoid muscle** 後附著處至 **pterygomandibular raphe**（上咽縮肌附著處）之間。進入口腔底時，神經位於下頜骨內面、最後一顆臼齒正下方的淺溝中。此位置可通過口腔黏膜觸及，在臼齒及齦手術時有受損風險（圖 8.145C）。
 
 **Lingual nerve** 進入舌頭時位於 **hyoglossus muscle** 外側面，並在此處與 **submandibular ganglion**（下頜下神經節）相連。
 
@@ -4198,7 +4183,7 @@ Tympanic nerve 重新進入顳骨，通過位於 jugular foramen 與 carotid can
 
 **Middle meningeal artery** 是腦膜血管中最大者，供應硬腦膜、顱壁骨頭及其骨髓。
 
-> **臨床重點**：顱腔內，**middle meningeal artery** 及其分支行走於緊密附著於骨壁的硬腦膜骨膜層（外層）中。當頭部受到側方撞擊時，**middle meningeal artery** 的主要分支可受損。血管撕裂時，滲出的血液在动脉壓下慢慢將硬腦膜從骨附著處分開，形成**硬膜外血腫（extradural hematoma）**。
+> **臨床重點**：顱腔內，**middle meningeal artery** 及其分支行走於緊密附著於骨壁的硬腦膜骨膜層（外層）中。當頭部受到側方撞擊時，**middle meningeal artery** 的主要分支可受損。血管撕裂時，滲出的血液在動脈壓下慢慢將硬腦膜從骨附著處分開，形成**硬膜外血腫（extradural hematoma）**。
 
 #### Inferior Alveolar Artery（下齒槽動脈）
 
@@ -4261,7 +4246,6 @@ Tympanic nerve 重新進入顳骨，通過位於 jugular foramen 與 carotid can
 - **Foramen rotundum**（圓孔）— **maxillary nerve [V2]** 由此通過
 - **Pterygoid canal**（翼管）— 含有來自 **greater petrosal nerve** 及 **deep petrosal nerve** 的交感纖維
 
-# Gray's Anatomy — Head & Neck, Segment 17
 
 ---
 
@@ -4544,7 +4528,6 @@ The **prevertebral fascia** is attached posteriorly along the length of the **li
 
 - **anteriorly** as the fascia attaches to the **basilar part of the occipital bone**, the area of the **jugular foramen**, and the **carotid canal**
 
-# Gray's Anatomy — Head & Neck：Segment 18
 
 ## Fascia of the Neck（頸部筋膜）
 ### Prevertebral Fascia（椎前筋膜）
@@ -4605,7 +4588,7 @@ The **prevertebral fascia** is attached posteriorly along the length of the **li
 ### External Jugular Veins（頸外靜脈）
 **頸外靜脈**於下頜角後方由**耳後靜脈（posterior auricular vein）**與**下頜後靜脈（retromandibular vein）**匯合而成：
 
-- **耳後靜脈**引流耳後及耳上的头皮血液。
+- **耳後靜脈**引流耳後及耳上的頭皮血液。
 - **下頜後靜脈**由**顳淺靜脈（superficial temporal vein）**與**上頜靜脈（maxillary vein）**在腮腺內匯合形成，下行至下頜角，分為前支與後支：後支與耳後靜脈匯合形成頸外靜脈，前支與面靜脈匯合形成**總面靜脈（common facial vein）**，深行成為內頸靜脈的支流。
 
 頸外靜脈形成後，在淺筋膜中垂直下行於頸部，全程淺於**胸鎖乳突肌（sternocleidomastoid muscle）**，下行時斜行穿過此肌。
@@ -4633,7 +4616,7 @@ The **prevertebral fascia** is attached posteriorly along the length of the **li
 >
 > 在大多數情況下，手臂和腿的外周靜脈足以用於給藥、補液及採血。但在某些情況下需要放置較大口徑導管至中心靜脈，例如血液透析、腸道外營養或給予易引起靜脈炎的藥物。
 >
-> 過去「盲目穿刺」鎖骨下靜脈及頸靜脈以建立中心靜脈通路是標準做法。然而，鎖骨下靜脈穿刺並非沒有併發症。鎖骨下靜脈下行時，位於鎖骨後方通過肺尖上方。針刺入過深或位置不當可能刺穿胸膜，導致**氣胸（pneumothorax）**。意外的动脉穿刺及靜脈撕裂也可能產生**血氣胸（hemopneumothorax）**。
+> 過去「盲目穿刺」鎖骨下靜脈及頸靜脈以建立中心靜脈通路是標準做法。然而，鎖骨下靜脈穿刺並非沒有併發症。鎖骨下靜脈下行時，位於鎖骨後方通過肺尖上方。針刺入過深或位置不當可能刺穿胸膜，導致**氣胸（pneumothorax）**。意外的動脈穿刺及靜脈撕裂也可能產生**血氣胸（hemopneumothorax）**。
 >
 > **內頸靜脈（internal jugular vein）穿刺**風險較低，但仍可能發生局部血腫及頸總動脈損傷。目前的標準做法是使用超聲波定位主要血管，在直視下進行中心靜脈穿刺，以避免嚴重併發症。
 
@@ -4651,7 +4634,7 @@ The **prevertebral fascia** is attached posteriorly along the length of the **li
 ### Muscular Triangle（肌性三角）
 邊界：上方為**舌骨**、前外側為**肩胛舌骨肌上腹**與**胸鎖乳突肌前緣**、內側為**中線**。
 
-### Carotid Triangle（頸动脉三角）
+### Carotid Triangle（頸動脈三角）
 邊界：前下為**肩胛舌骨肌上腹**、上方為**莖突舌骨肌**與**二腹肌後腹**、後方為**胸鎖乳突肌前緣**。
 
 每個三角都包含許多結構，這些結構可能是某個特定三角內的結構、從外部進入某三角的結構、在一個三角起源並進入另一三角的結構，或穿過多個三角的結構。
@@ -4734,27 +4717,26 @@ The **prevertebral fascia** is attached posteriorly along the length of the **li
 ---
 
 ## Vessels（血管）
-通過頸部前三角的血管包括**總頸動脈（common carotid arteries）**及其分支**頸外动脉（external carotid artery）**與**內頸動脈（internal carotid artery）**。這些血管供應頭頸部所有結構。
+通過頸部前三角的血管包括**總頸動脈（common carotid arteries）**及其分支**頸外動脈（external carotid artery）**與**內頸動脈（internal carotid artery）**。這些血管供應頭頸部所有結構。
 
-與此動脉系統相伴的是**內頸靜脈（internal jugular vein）**及其支流，接收頭頸部所有結構的血液。
+與此動脈系統相伴的是**內頸靜脈（internal jugular vein）**及其支流，接收頭頸部所有結構的血液。
 
 ### Carotid System（頸總動脈系統）
 #### 總頸動脈（Common Carotid Arteries）
 
-**總頸动脉**是頸动脉系統的起始（圖 8.165）：
+**總頸動脈**是頸動脈系統的起始（圖 8.165）：
 
-- **右總頸动脉**起於**頭臂幹（brachiocephalic trunk）**，位於右胸鎖關節後方，全程僅在頸部。
-- **左總頸动脉**起於**主動脈弓**的胸腔內分支，上行至左胸鎖關節附近進入頸部。
+- **右總頸動脈**起於**頭臂幹（brachiocephalic trunk）**，位於右胸鎖關節後方，全程僅在頸部。
+- **左總頸動脈**起於**主動脈弓**的胸腔內分支，上行至左胸鎖關節附近進入頸部。
 
-左右總頸动脉均上行通過頸部，位於**氣管**與**食道**的外側，位於**頸动脉鞘**內。它們在頸部不發出分支。
+左右總頸動脈均上行通過頸部，位於**氣管**與**食道**的外側，位於**頸動脈鞘**內。它們在頸部不發出分支。
 
-接近甲狀軟骨上緣時，每側總頸动脉分為兩終支——**頸外动脉**與**內頸动脉**（圖 8.166）。
+接近甲狀軟骨上緣時，每側總頸動脈分為兩終支——**頸外動脈**與**內頸動脈**（圖 8.166）。
 
-每側總頸动脉及其分為頸外、內頸动脉的分叉部位位於**頸动脉三角**（圖 8.166），為前三角的細分（見圖 8.162）。
+每側總頸動脈及其分為頸外、內頸動脈的分叉部位位於**頸動脈三角**（圖 8.166），為前三角的細分（見圖 8.162）。
 
-在分叉處，總頸动脉與內頸动脉起始部均呈擴張狀。此擴張即為**頸动脉竇（carotid sinus）**。
+在分叉處，總頸動脈與內頸動脈起始部均呈擴張狀。此擴張即為**頸動脈竇（carotid sinus）**。
 
-# Gray's Anatomy — Head & Neck: Segment 19
 
 ## 頸部的血管與神經
 
@@ -4789,8 +4771,8 @@ The **prevertebral fascia** is attached posteriorly along the length of the **li
 | **Ascending pharyngeal artery**（咽升動脈） | Pharyngeal constrictors、**stylopharyngeus muscle**、 palate、tonsil、pharyngotympanic tube、後顱窩腦膜 |
 | **Lingual artery**（舌動脈） | 舌頭肌肉、palatine tonsil、soft palate、epiglottis、口腔底部、sublingual gland |
 | **Facial artery**（面動脈） | 顏面結構（下頜骨下緣至眼內角）、soft palate、palatine tonsil、pharyngotympanic tube、submandibular gland |
-| **Occipital artery**（枕動脈） | **Sternocleidomastoid muscle**、後顱窩腦膜、乳突氣房、背部深層肌肉、後側头皮 |
-| **Posterior auricular artery**（耳後動脈） | Parotid gland 及鄰近肌肉、外耳及耳後头皮、中耳及內耳結構 |
+| **Occipital artery**（枕動脈） | **Sternocleidomastoid muscle**、後顱窩腦膜、乳突氣房、背部深層肌肉、後側頭皮 |
+| **Posterior auricular artery**（耳後動脈） | Parotid gland 及鄰近肌肉、外耳及耳後頭皮、中耳及內耳結構 |
 | **Superficial temporal artery**（顳淺動脈） | Parotid gland 及其導管、**masseter muscle**、顏面外側、外耳前部、**temporalis muscle**、parietal 及 temporal fossae |
 | **Maxillary artery**（上頜動脈） | 外耳道、tympanic membrane 內外側面、顳顎關節、硬腦膜、trigeminal ganglion、**mylohyoid muscle**、下顎齒列、temporalis muscle、顱骨外板、infratemporal fossa 結構、上顎竇、上顎齒列及齒齦、眶下皮膚、palate、咽頂、鼻腔 |
 
@@ -4800,25 +4782,25 @@ The **prevertebral fascia** is attached posteriorly along the length of the **li
 為第一個分支——起源於前方表面，接近或就在分叉處，向下向前行至甲狀腺上極。
 
 #### **Ascending Pharyngeal Artery（咽升動脈）**
-為第二個分支，亦為最小的分支——起源於外頸動脈後表面，在內頸动脉與咽之間向上攀升。
+為第二個分支，亦為最小的分支——起源於外頸動脈後表面，在內頸動脈與咽之間向上攀升。
 
 #### **Lingual Artery（舌動脈）**
-起源於外頸動脈前方表面，位於甲狀腺上动脉上方、**hyoid bone**（舌骨）高度。穿過 **hypoglossal nerve [XII]**（舌下神經）深層，行於 **middle constrictor** 與 **hyoglossus muscle**（舌骨舌肌）之間。
+起源於外頸動脈前方表面，位於甲狀腺上動脈上方、**hyoid bone**（舌骨）高度。穿過 **hypoglossal nerve [XII]**（舌下神經）深層，行於 **middle constrictor** 與 **hyoglossus muscle**（舌骨舌肌）之間。
 
 #### **Facial Artery（面動脈）**
-為外頸動脈第三個前方分支——起源於舌动脉上方，穿過 **stylohyoid** 及 **digastric muscle**（二腹肌）後腹深層，於下頜骨與 **submandibular gland**（顎下腺）之間繼續前行，越過下頜骨前緣、**masseter muscle** 前方，進入面部。
+為外頸動脈第三個前方分支——起源於舌動脈上方，穿過 **stylohyoid** 及 **digastric muscle**（二腹肌）後腹深層，於下頜骨與 **submandibular gland**（顎下腺）之間繼續前行，越過下頜骨前緣、**masseter muscle** 前方，進入面部。
 
 #### **Occipital Artery（枕動脈）**
-起源於外頸動脈後表面，位於面动脉起始高度附近。向上向後穿過 **digastric muscle** 後腹深層，出現於头皮後側。
+起源於外頸動脈後表面，位於面動脈起始高度附近。向上向後穿過 **digastric muscle** 後腹深層，出現於頭皮後側。
 
 #### **Posterior Auricular Artery（耳後動脈）**
-為小分支，起源於外頸动脉後表面，向上向後行進。
+為小分支，起源於外頸動脈後表面，向上向後行進。
 
 #### **Superficial Temporal Artery（顳淺動脈）**
-為兩條終支之一，為外頸动脉的向上延續——始於下頜骨頸部後方，向前越過耳朵，越過顴骨突起，在此高度以上分為前、後分支。
+為兩條終支之一，為外頸動脈的向上延續——始於下頜骨頸部後方，向前越過耳朵，越過顴骨突起，在此高度以上分為前、後分支。
 
 #### **Maxillary Artery（上頜動脈）**
-為外頸动脉兩條終支中較大者——起源於下頜骨頸部後方，穿過 **parotid gland**（腮腺），繼續於下頜骨頸部內側進入 **infratemporal fossa**（顳下窩），並穿過此區進入 **pterygopalatine fossa**（翼齶窩）。
+為外頸動脈兩條終支中較大者——起源於下頜骨頸部後方，穿過 **parotid gland**（腮腺），繼續於下頜骨頸部內側進入 **infratemporal fossa**（顳下窩），並穿過此區進入 **pterygopalatine fossa**（翼齶窩）。
 
 ---
 
@@ -4829,7 +4811,7 @@ The **prevertebral fascia** is attached posteriorly along the length of the **li
 
 ### 內頸靜脈於頸部的行徑
 
-內頸靜脈於頸部在頸动脉鞘內行進，初始位於 **internal carotid artery**（內頸动脉）後方，但向下較遠處移至更外側位置。通過頸部其餘部分時，位於 **common carotid artery**（總頸动脉）外側，**vagus nerve [X]**（迷走神經）位於其後方，介於兩血管之間。
+內頸靜脈於頸部在頸動脈鞘內行進，初始位於 **internal carotid artery**（內頸動脈）後方，但向下較遠處移至更外側位置。通過頸部其餘部分時，位於 **common carotid artery**（總頸動脈）外側，**vagus nerve [X]**（迷走神經）位於其後方，介於兩血管之間。
 
 成對的內頸靜脈在鎖骨胸骨端後方與 **subclavian veins**（鎖骨下靜脈）會合，形成右、左 **brachiocephalic veins**（頭臂靜脈）（圖 8.165）。
 
@@ -4859,38 +4841,38 @@ The **prevertebral fascia** is attached posteriorly along the length of the **li
 
 ### Glossopharyngeal Nerve [IX]（舌咽神經）
 
-舌咽神經 [IX] 經 **jugular foramen** 離開顱腔。初始位於內頸动脉與內頸靜脈之間下行，深於 **styloid process**（莖突）及其相關肌肉。
+舌咽神經 [IX] 經 **jugular foramen** 離開顱腔。初始位於內頸動脈與內頸靜脈之間下行，深於 **styloid process**（莖突）及其相關肌肉。
 
-當舌咽神經 [IX] 完成下降後，穿過內、外頸动脉之間，繞行 **stylopharyngeus muscle**（莖突咽肌）外側緣（圖 8.168）。此後向前方向運行，深於 **hyoglossus muscle**（舌骨舌肌），到達舌根及 **palatine tonsil**（腭扁桃體）區域。
+當舌咽神經 [IX] 完成下降後，穿過內、外頸動脈之間，繞行 **stylopharyngeus muscle**（莖突咽肌）外側緣（圖 8.168）。此後向前方向運行，深於 **hyoglossus muscle**（舌骨舌肌），到達舌根及 **palatine tonsil**（腭扁桃體）區域。
 
 舌咽神經 [IX] 在穿越頸部前三角時：
 - 支配 **stylopharyngeus muscle**
-- 發出分支至 **carotid sinus**（頸總动脉竇）
+- 發出分支至 **carotid sinus**（頸總動脈竇）
 - 供應感覺分支至咽部
 
 ### Vagus Nerve [X]（迷走神經）
 
 迷走神經 [X] 經 **jugular foramen** 介於 **glossopharyngeal [IX]** 與 **accessory [XI]** 神經之間離開顱腔。
 
-顱骨外，迷走神經 [X] 進入頸动脉鞘，封閉於此結構內下行，位於內頸靜脈內側及內頸动脉和總頸动脉後方（圖 8.169）。
+顱骨外，迷走神經 [X] 進入頸動脈鞘，封閉於此結構內下行，位於內頸靜脈內側及內頸動脈和總頸動脈後方（圖 8.169）。
 
 迷走神經 [X] 穿越頸部前三角時的分支包括：
 - 至咽的運動分支
-- 至 **carotid body**（頸總动脉體）的分支
+- 至 **carotid body**（頸總動脈體）的分支
 - **Superior laryngeal nerve**（喉上神經）——分為外側及內側分支
 - 可能的心臟分支
 
 ### Accessory Nerve [XI]（副神經）
 
-副神經 [XI] 為三條經 **jugular foramen** 離開顱腔的腦神經中最後方者。初始於內頸靜脈內側下降，自內頸靜脈與內頸动脉之間出現，越過內頸靜脈外側表面，向下向後至消失在 **sternocleidomastoid muscle**（胸鎖乳突肌）前緣或其下方（圖 8.170）。
+副神經 [XI] 為三條經 **jugular foramen** 離開顱腔的腦神經中最後方者。初始於內頸靜脈內側下降，自內頸靜脈與內頸動脈之間出現，越過內頸靜脈外側表面，向下向後至消失在 **sternocleidomastoid muscle**（胸鎖乳突肌）前緣或其下方（圖 8.170）。
 
 副神經在穿越頸部前三角時不發出任何分支。
 
 ### Hypoglossal Nerve [XII]（舌下神經）
 
-舌下神經 [XII] 經 **hypoglossal canal**（舌下神經管）離開顱腔，顱骨外側時位於內頸靜脈及內頸动脉內側。下降時穿出，介於內頸靜脈與內頸动脉之間（圖 8.171）。
+舌下神經 [XII] 經 **hypoglossal canal**（舌下神經管）離開顱腔，顱骨外側時位於內頸靜脈及內頸動脈內側。下降時穿出，介於內頸靜脈與內頸動脈之間（圖 8.171）。
 
-此點後向前，越過 **occipital artery**（枕动脉），穿過內、外頸动脉及舌动脉外側面，然後繼續深於 **digastric muscle** 後腹及 **stylohyoid muscle**。越過 **hyoglossus muscle** 表面，消失在 **mylohyoid muscle**（下頜舌骨肌）深層。
+此點後向前，越過 **occipital artery**（枕動脈），穿過內、外頸動脈及舌動脈外側面，然後繼續深於 **digastric muscle** 後腹及 **stylohyoid muscle**。越過 **hyoglossus muscle** 表面，消失在 **mylohyoid muscle**（下頜舌骨肌）深層。
 
 支配舌頭的舌下神經 [XII]，在穿越頸部前三角時不發出任何分支。
 
@@ -4904,7 +4886,7 @@ Ansa cervicalis 為源自 **cervical nerves C1 至 C3** 的神經纖維環，支
 
 其起始為：**cervical nerve C1** 的分支於舌下神經 [XII] 離開顱骨後不久與其會合。
 
-當舌下神經 [XII] 完成下降並開始向前越過內、外頸动脉時，部分頸神經纖維離開它，下行於內頸靜脈與內頸动脉之間，繼而總頸动脉之間。此為 **ansa cervicalis 上根**，支配：
+當舌下神經 [XII] 完成下降並開始向前越過內、外頸動脈時，部分頸神經纖維離開它，下行於內頸靜脈與內頸動脈之間，繼而總頸動脈之間。此為 **ansa cervicalis 上根**，支配：
 - **Omohyoid muscle**（肩胛舌骨肌）上腹
 - **Sternohyoid muscle**（胸骨舌骨肌）及 **sternothyroid muscle**（胸骨甲狀肌）上部
 
@@ -4958,16 +4940,16 @@ Ansa cervicalis 為源自 **cervical nerves C1 至 C3** 的神經纖維環，支
 
 #### 血液供應
 
-甲狀腺由兩條主要动脉供應。
+甲狀腺由兩條主要動脈供應。
 
-**甲狀腺上动脉（Superior Thyroid Artery）**：為外頸动脉的第一個分支（圖 8.175）。下行沿 **thylohyoid muscle**（甲狀舌骨肌）外側緣，到達腺體側葉上極，分為前、後腺支：
-- **前腺支**：沿甲狀腺上緣行进，與對側同名分支越過峽部吻合（圖 8.175）
-- **後腺支**：至腺體後側，可能與**甲狀腺下动脉**吻合（圖 8.176）
+**甲狀腺上動脈（Superior Thyroid Artery）**：為外頸動脈的第一個分支（圖 8.175）。下行沿 **thylohyoid muscle**（甲狀舌骨肌）外側緣，到達腺體側葉上極，分為前、後腺支：
+- **前腺支**：沿甲狀腺上緣行進，與對側同名分支越過峽部吻合（圖 8.175）
+- **後腺支**：至腺體後側，可能與**甲狀腺下動脈**吻合（圖 8.176）
 
-**甲狀腺下动脉（Inferior Thyroid Artery）**：為甲狀腺頸幹的分支，起源於鎖骨下动脉第一段（圖 8.175 及 8.176）。沿 **anterior scalene muscle**（前斜角肌）內側緣上行，於頸动脉鞘後方通過，到達甲狀腺側葉下極。
+**甲狀腺下動脈（Inferior Thyroid Artery）**：為甲狀腺頸幹的分支，起源於鎖骨下動脈第一段（圖 8.175 及 8.176）。沿 **anterior scalene muscle**（前斜角肌）內側緣上行，於頸動脈鞘後方通過，到達甲狀腺側葉下極。
 
-甲狀腺下动脉於甲狀腺處分為：
-- **下支**：供應甲狀腺下部，與甲狀腺上动脉後支吻合
+甲狀腺下動脈於甲狀腺處分為：
+- **下支**：供應甲狀腺下部，與甲狀腺上動脈後支吻合
 - **上行支**：供應副甲狀腺
 
 偶爾有小的 **thyroid ima artery** 起於頭臂幹或主動脈弓，沿氣管前表面上行供應甲狀腺。
@@ -4975,7 +4957,7 @@ Ansa cervicalis 為源自 **cervical nerves C1 至 C3** 的神經纖維環，支
 #### 靜脈與淋巴引流
 
 三條靜脈引流甲狀腺（圖 8.175）：
-- **甲狀腺上靜脈**：主要引流甲狀腺上动脉供應區
+- **甲狀腺上靜脈**：主要引流甲狀腺上動脈供應區
 - **甲狀腺中、下靜脈**：引流甲狀腺其餘部分
 
 甲狀腺上、中靜脈注入內頸靜脈，下靜脈分別注入右、左頭臂靜脈。
@@ -4984,9 +4966,9 @@ Ansa cervicalis 為源自 **cervical nerves C1 至 C3** 的神經纖維環，支
 
 #### 喉返神經（Recurrent Laryngeal Nerves）
 
-甲狀腺與喉返神經關係密切。分支自迷走神經 [X]，在右側繞過鎖骨下动脉、左側繞過主動脈弓後，喉返神經於氣管與食道之間的溝槽向上攀升（圖 8.176）。穿行於甲狀腺側葉後內側表面深層，經咽下縮肌下緣深層進入喉。
+甲狀腺與喉返神經關係密切。分支自迷走神經 [X]，在右側繞過鎖骨下動脈、左側繞過主動脈弓後，喉返神經於氣管與食道之間的溝槽向上攀升（圖 8.176）。穿行於甲狀腺側葉後內側表面深層，經咽下縮肌下緣深層進入喉。
 
-喉返神經與甲狀腺下动脉分支密切相關，可能穿過兩側將甲狀腺固定於氣管及甲狀軟骨的韌帶。進行甲狀腺切除或操作時需考慮這些關係。
+喉返神經與甲狀腺下動脈分支密切相關，可能穿過兩側將甲狀腺固定於氣管及甲狀軟骨的韌帶。進行甲狀腺切除或操作時需考慮這些關係。
 
 > **臨床重點**：甲狀腺切除術（Thyroidectomy）為常見外科手術。多數情況涉及切除部分或大部分甲狀腺。此手術通常用於良性疾病，如多結節性甲狀腺腫及甲狀腺癌。
 >
@@ -4997,13 +4979,12 @@ Ansa cervicalis 為源自 **cervical nerves C1 至 C3** 的神經纖維環，支
 > 甲狀腺最常見的疾病之一是多結節性甲狀腺腫，為甲狀腺瀰漫性不規則腫大，伴有甲狀腺肥大及膠質囊腫形成。多數患者為甲狀腺功能正常（即血清甲狀腺素水平正常）。典型症狀為頸部瀰漫性腫塊，可藥物治療或若腫塊大至影響生活或引起呼吸問題則需手術切除。
 
 ### Parathyroid Glands（副甲狀腺）
-副甲狀腺為兩對小型橢圓形黃色結構，位於甲狀腺側葉深層表面。分為上、副甲狀腺（圖 8.176）。然而，其位置變異性大，可能位於頸總动脉分叉上方至縱膈下方任何位置。
+副甲狀腺為兩對小型橢圓形黃色結構，位於甲狀腺側葉深層表面。分為上、副甲狀腺（圖 8.176）。然而，其位置變異性大，可能位於頸總動脈分叉上方至縱膈下方任何位置。
 
 起源於第三（副甲狀腺）與第四（上副甲狀腺）咽囊，這些成對結構遷移至最終成人位置並據此命名。
 
-副甲狀腺的供應动脉為甲狀腺下动脉，靜脈及淋巴引流與甲狀腺所述相同。
+副甲狀腺的供應動脈為甲狀腺下動脈，靜脈及淋巴引流與甲狀腺所述相同。
 
-# Gray's Anatomy — Head & Neck Segment 20
 
 ## Regional Anatomy — Neck
 
@@ -5031,7 +5012,7 @@ Ansa cervicalis 為源自 **cervical nerves C1 至 C3** 的神經纖維環，支
 |----------|------|--------|
 | **頦下三角（Submental triangle）**（不成對） | 下頷骨聯合（mandibular symphysis）；二腹肌前腹（anterior belly of digastric muscle）；舌骨體（body of hyoid bone） | 頦下淋巴結（submental lymph nodes）；形成頸前靜脈（anterior jugular vein）的屬支 |
 | **下頷下三角（Submandibular triangle）**（成對） | 下頷骨下緣；二腹肌前腹；二腹肌後腹（posterior belly of digastric muscle） | 下頷下腺（submandibular gland）；下頷下淋巴結；舌下神經 [XII]（hypoglossal nerve [XII]）；下頷舌骨肌神經（mylohyoid nerve）；面動靜脈（facial artery and vein） |
-| **頸动脉三角（Carotid triangle）**（成對） | 二腹肌後腹；肩舌骨肌上腹（superior belly of omohyoid muscle）；胸鎖乳突肌前緣（anterior border of sternocleidomastoid muscle） | 面總靜脈屬支（tributaries to common facial vein）；面神經 [VII] 的頸支（cervical branch of facial nerve [VII]）；頸總動脉（common carotid artery）；頸外及頸內動脉（external and internal carotid arteries）；甲狀腺上動脉、咽升動脉、舌動脉、面動脉及枕動脉（superior thyroid, ascending pharyngeal, lingual, facial, and occipital arteries）；頸內靜脈（internal jugular vein）；迷走神經 [X]、副神經 [XI] 及舌下神經 [XII]（vagus [X], accessory [XI], and hypoglossal [XII] nerves）；頸袢上、下根（superior and inferior roots of ansa cervicalis）；頸橫神經（transverse cervical nerve） |
+| **頸動脈三角（Carotid triangle）**（成對） | 二腹肌後腹；肩舌骨肌上腹（superior belly of omohyoid muscle）；胸鎖乳突肌前緣（anterior border of sternocleidomastoid muscle） | 面總靜脈屬支（tributaries to common facial vein）；面神經 [VII] 的頸支（cervical branch of facial nerve [VII]）；頸總動脈（common carotid artery）；頸外及頸內動脈（external and internal carotid arteries）；甲狀腺上動脈、咽升動脈、舌動脈、面動脈及枕動脈（superior thyroid, ascending pharyngeal, lingual, facial, and occipital arteries）；頸內靜脈（internal jugular vein）；迷走神經 [X]、副神經 [XI] 及舌下神經 [XII]（vagus [X], accessory [XI], and hypoglossal [XII] nerves）；頸袢上、下根（superior and inferior roots of ansa cervicalis）；頸橫神經（transverse cervical nerve） |
 | **肌三角（Muscular triangle）**（成對） | 頸部正中線；肩舌骨肌上腹；胸鎖乳突肌前緣 | 胸骨舌骨肌、肩舌骨肌、胸骨甲狀肌及甲狀舌骨肌（sternohyoid, omohyoid, sternohyoid, and thyrohyoid muscles）；甲狀腺及甲狀腺旁腺（thyroid and parathyroid glands）；咽（pharynx） |
 
 ---
@@ -5217,7 +5198,6 @@ Ansa cervicalis 為源自 **cervical nerves C1 至 C3** 的神經纖維環，支
 
 左鎖骨下動靜脈在胸廓內的位置比右側低，是主動脈弓的直接分支。位於左側總頸動靜脈後方。
 
-# Gray's Anatomy — Head & Neck: Segment 21
 
 ## Vasculature of the Root of the Neck（頸部根部血管）
 ### Subclavian Arteries（分支概覽）
@@ -5274,14 +5254,14 @@ Ansa cervicalis 為源自 **cervical nerves C1 至 C3** 的神經纖維環，支
 兩側均向上走行並越過肋膜頂後方，最終分為兩支：
 
 - **Deep cervical artery**：在頸後上行，與 **occipital artery** 降支吻合
-- **Supreme intercostal artery**：在第一肋骨前方下降，形成第一、二肋間隙的後肋間动脉
+- **Supreme intercostal artery**：在第一肋骨前方下降，形成第一、二肋間隙的後肋間動脈
 
 ---
 
 ## Veins（頸部根部的靜脈）
 **Subclavian vein** 起於第一肋骨外側緣，是 **axillary vein** 的延續。兩側均向前走於 **anterior scalene muscle** 前方，隨後與 **internal jugular vein** 會合形成 **brachiocephalic vein**。
 
-> **臨床重點**：每條 **subclavian vein** 的唯一支流是 **external jugular vein**。伴隨上述各條动脉的靜脈均注入其他靜脈。
+> **臨床重點**：每條 **subclavian vein** 的唯一支流是 **external jugular vein**。伴隨上述各條動脈的靜脈均注入其他靜脈。
 
 ---
 
@@ -5387,15 +5367,15 @@ Ansa cervicalis 為源自 **cervical nerves C1 至 C3** 的神經纖維環，支
 
 頭部周圍形成淋巴結環，主要負責面部與頭皮的淋巴引流：
 
-- **Occipital nodes**：位於 **trapezius muscle** 附著於顱骨處附近，與 **occipital artery** 相關，引流後側头皮與頸部
-- **Mastoid nodes（Retro-auricular/Posterior auricular nodes）**：位於耳後 **sternocleidomastoid muscle** 附著處附近，與 **posterior auricular artery** 相關，引流头皮後外側半
+- **Occipital nodes**：位於 **trapezius muscle** 附著於顱骨處附近，與 **occipital artery** 相關，引流後側頭皮與頸部
+- **Mastoid nodes（Retro-auricular/Posterior auricular nodes）**：位於耳後 **sternocleidomastoid muscle** 附著處附近，與 **posterior auricular artery** 相關，引流頭皮後外側半
 - **Pre-auricular and parotid nodes**：位於耳前，與 **superterior temporal artery** 和 **transverse facial artery** 相關，引流耳廓前面、頭皮前外側半、面部上半、眼瞼與面頰
-- **Submandibular nodes**：位於下頜骨體下方，與 **facial artery** 相關，引流沿面动脉路徑的結構（上行至額部）、牙齦、牙齒與舌頭
+- **Submandibular nodes**：位於下頜骨體下方，與 **facial artery** 相關，引流沿面動脈路徑的結構（上行至額部）、牙齦、牙齒與舌頭
 - **Submental nodes**：位於下巴下方與後方，引流下唇中部、下巴、口腔底、舌尖與下門牙
 
 #### 淺層頸淋巴結（Superficial Cervical Lymph Nodes）
 
-沿 **external jugular vein** 、位於 **sternocleidomastoid muscle** 淺面分布。主要接收後側與後外側头皮的淋巴（經枕部與乳突淋巴結），然後引向深層頸淋巴結。
+沿 **external jugular vein** 、位於 **sternocleidomastoid muscle** 淺面分布。主要接收後側與後外側頭皮的淋巴（經枕部與乳突淋巴結），然後引向深層頸淋巴結。
 
 #### 深層頸淋巴結（Deep Cervical Lymph Nodes）
 
@@ -5442,8 +5422,7 @@ Ansa cervicalis 為源自 **cervical nerves C1 至 C3** 的神經纖維環，支
 - **Level VI**：位於舌骨下方與胸骨柄切跡（jugular/sternal notch）上方之間的頸部正中線區域
 - **Level VII**：位於胸骨柄切跡平面以下
 
-# Gray's Anatomy — Head & Neck
-## Segment 22：Pharynx（咽）
+## Pharynx（咽）
 
 ---
 
@@ -5452,7 +5431,7 @@ Ansa cervicalis 為源自 **cervical nerves C1 至 C3** 的神經纖維環，支
 
 咽壁附著於顱底的界線呈不規則的 C 形（圖 8.196）。C 的開放處朝向鼻腔。C 的兩臂各起於**sphenoid bone**（蝶骨）**pterygoid process**（翼突）內側板後緣，緊鄰**pharyngotympanic tube**（咽鼓管）軟骨部下方。界線越過咽鼓管下方後，延伸至**temporal bone**（顳骨）岩部，恰好在**levator veli palatini**（腭帆提肌）附著處的內側。隨後界線向內彎入**occipital bone**（枕骨），會合於中線的顯著骨性突起（**pharyngeal tubercle**，咽結節）。
 
-> **臨床重點**：當 pharyngeal raphe 受损或张力异常时，可能影响咽壁的完整性，导致咽憩室或吞咽功能障碍。
+> **臨床重點**：當 pharyngeal raphe 受損或張力異常時，可能影響咽壁的完整性，導致咽憩室或吞咽功能障礙。
 
 ---
 
@@ -5490,7 +5469,7 @@ Ansa cervicalis 為源自 **cervical nerves C1 至 C3** 的神經纖維環，支
 
 縮肌以類似三個花盆疊放的方式相互重疊。**Inferior constrictors** 重疊於 **middle constrictors** 下緣，同樣地 **middle constrictors** 重疊於 **superior constrictors**。
 
-> **臨床重點**：縮肌依次收縮（由上而下）推動食糰通過咽部進入食道，此過程中任何肌肉功能障碍均可导致吞咽困难（dysphagia）。
+> **臨床重點**：縮肌依次收縮（由上而下）推動食糰通過咽部進入食道，此過程中任何肌肉功能障礙均可導致吞咽困難（dysphagia）。
 
 #### 表 8.17：咽部縮肌
 
@@ -5660,21 +5639,20 @@ Palatopharyngeus 除了上提咽部外，亦參與封閉口咽峽——下壓軟
 
 供應咽上部的 arteries 包括：
 
-- **Ascending pharyngeal artery**（咽升动脉）
-- **Facial artery**（面动脉）的 **ascending palatine**（腭升支）與 **tonsillar branches**（扁桃體支）
-- **Maxillary artery**（上頜动脉）與 **lingual artery**（舌动脉）的多條分支
+- **Ascending pharyngeal artery**（咽升動脈）
+- **Facial artery**（面動脈）的 **ascending palatine**（腭升支）與 **tonsillar branches**（扁桃體支）
+- **Maxillary artery**（上頜動脈）與 **lingual artery**（舌動脈）的多條分支
 
-以上所有血管均來自**external carotid artery**（頸外动脉）。
+以上所有血管均來自**external carotid artery**（頸外動脈）。
 
-供應咽下部的 arteries 包括甲狀下动脉（源於**subclavian artery**【鎖骨下动脉】的**thyrocervical trunk**【甲狀頸幹】）的咽支。
+供應咽下部的 arteries 包括甲狀下動脈（源於**subclavian artery**【鎖骨下動脈】的**thyrocervical trunk**【甲狀頸幹】）的咽支。
 
 腭扁桃體主要血液供應來自 **facial artery** 的 **tonsillar branch**（扁桃體支），該血管穿過 **superior constrictor**（咽上縮肌）。
 
-> **臨床重點**：扁桃體切除術中，扁桃體支的止血至關重要。咽升动脉與面动脉扁桃體支的解剖變異可能增加術中出血風險。
+> **臨床重點**：扁桃體切除術中，扁桃體支的止血至關重要。咽升動脈與面動脈扁桃體支的解剖變異可能增加術中出血風險。
 
 ---
 
-# Gray's Anatomy — Head & Neck：Segment 23
 
 ## 咽部靜脈與淋巴
 
@@ -5918,7 +5896,6 @@ Palatopharyngeus 除了上提咽部外，亦參與封閉口咽峽——下壓軟
 
 （表 8.19 相關內容）
 
-# Gray's Anatomy — Head & Neck Segment 24
 ## 喉部（Larynx）與鼻腔（Nasal Cavities）
 
 ---
@@ -6076,7 +6053,7 @@ Palatopharyngeus 除了上提咽部外，亦參與封閉口咽峽——下壓軟
 喉的主要血供來自**甲狀子上動脈（superior laryngeal artery）**與**甲狀舌下動脈（inferior laryngeal artery）**：
 
 - **甲狀子上動脈**：起於甲狀軟骨上緣附近，來自**甲狀上動脈（superior thyroid artery）**（**頸外動脈 external carotid artery** 的分支），伴隨**喉上神經內支（internal branch of superior laryngeal nerve）**穿過**甲狀舌骨膜（thyrohyoid membrane）**到達喉部
-- **甲狀舌下動脈**：起於**鎖骨下 artery** 的**甲狀頸幹（thyrocervical trunk）**的**甲狀下动脉（inferior thyroid artery）**分支，在頸部低位，與**喉返神經（recurrent laryngeal nerve）**一起上行於**食道**與**氣管**之間的溝中——穿過**下咽縮肌（inferior constrictor muscle of pharynx）**邊緣進入喉部
+- **甲狀舌下動脈**：起於**鎖骨下 artery** 的**甲狀頸幹（thyrocervical trunk）**的**甲狀下動脈（inferior thyroid artery）**分支，在頸部低位，與**喉返神經（recurrent laryngeal nerve）**一起上行於**食道**與**氣管**之間的溝中——穿過**下咽縮肌（inferior constrictor muscle of pharynx）**邊緣進入喉部
 
 ### Veins（靜脈）
 引流喉部的靜脈與動脈伴行：
@@ -6088,7 +6065,7 @@ Palatopharyngeus 除了上提咽部外，亦參與封閉口咽峽——下壓軟
 淋巴引流分為聲帶上下兩個區域：
 
 - **聲帶上方**：隨**甲狀子上動脈**引流，最終注入**頸總動脈分叉處**的深頸淋巴結
-- **聲帶下方**：引流至**甲狀下动脉**相關的深淋巴結，或與**環甲韌帶前面**或**上氣管**相關的淋巴結
+- **聲帶下方**：引流至**甲狀下動脈**相關的深淋巴結，或與**環甲韌帶前面**或**上氣管**相關的淋巴結
 
 ---
 
@@ -6096,7 +6073,7 @@ Palatopharyngeus 除了上提咽部外，亦參與封閉口咽峽——下壓軟
 喉的感覺與運動神經支配來自迷走神經 [X] 的兩個分支——**喉上神經（superior laryngeal nerves）**與**喉返神經（recurrent laryngeal nerves）**。
 
 ### Superior Laryngeal Nerves（喉上神經）
-**喉上神經**起源於頸部高位的**下迷走神經節（inferior vagal ganglion）**。每側，神經沿**內頸动脉**內側下降，在**舌骨大角**上方水平分为內支與外支：
+**喉上神經**起源於頸部高位的**下迷走神經節（inferior vagal ganglion）**。每側，神經沿**內頸動脈**內側下降，在**舌骨大角**上方水平分為內支與外支：
 
 - **外支（External branch / External laryngeal nerve）**：沿咽外壁下行，穿入並支配**下咽縮肌**，終止於支配**環甲肌**
 - **內支（Internal branch / Internal laryngeal nerve）**：向前下走行，穿過**甲狀舌骨膜**——主要為感覺神經，支配**聲帶水平以下**的喉腔
@@ -6149,7 +6126,6 @@ Palatopharyngeus 除了上提咽部外，亦參與封閉口咽峽——下壓軟
 
 除了容納嗅覺受體外，鼻腔還通過豐富的血液供應來調節吸入空氣的**溫度**與**濕度**。
 
-# Gray's Anatomy — Head & Neck Segment 25：Nasal Cavities
 
 ---
 
@@ -6194,7 +6170,7 @@ Palatopharyngeus 除了上提咽部外，亦參與封閉口咽峽——下壓軟
 
 **Cribriform plate** 位於鼻腔頂端，填充 **frontal bone** 的 **ethmoidal notch**，將下方的鼻腔與上方的顱腔分開。骨板上的小孔讓 **olfactory nerve [I]** 的纖維通過。
 
-**Cribriform plate** 上表面中線處有一個大型三角形突起（**crista galli（雞冠）**），用於固定顱腔內的 **falx cerebri（大脑镰）**。
+**Cribriform plate** 上表面中線處有一個大型三角形突起（**crista galli（雞冠）**），用於固定顱腔內的 **falx cerebri（大腦鐮）**。
 
 **Ethmoid bone** 的 **perpendicular plate（垂直板）** 呈四邊形，從 **cribriform plate** 沿中線向下延伸，形成鼻中隔上部（圖 8.229）。它與以下結構相連：
 - 後方：**sphenoid bone** 體上的 **sphenoidal crest**
@@ -6272,12 +6248,12 @@ Palatopharyngeus 除了上提咽部外，亦參與封閉口咽峽——下壓軟
 鼻腔內側壁是覆蓋黏膜的薄 **nasal septum（鼻中隔）**，垂直位於正中矢狀面，分隔左右鼻腔。
 
 **Nasal septum（鼻中隔）**（圖 8.232）由以下組成：
-- 前方的 **septal nasal cartilage（鼻中隔软骨）**
+- 前方的 **septal nasal cartilage（鼻中隔軟骨）**
 - 後方主要為 **vomer** 與 **ethmoid bone** 的 **perpendicular plate**
 - **nasal bones** 中線交匯處及 **frontal bone** 的 **nasal spine** 的少量貢獻
 - **maxillary** 與 **palatine bones** 的 **nasal crests**、**sphenoid bone** 的 **rostrum**、**maxilla** 的 **incisor crest**
 
-> **臨床重點**：**Deviated nasal septum（鼻中隔偏曲）** 臨床上常見，多因外傷導致。嚴重偏曲可造成鼻塞，需手術矫正（septoplasty）。
+> **臨床重點**：**Deviated nasal septum（鼻中隔偏曲）** 臨床上常見，多因外傷導致。嚴重偏曲可造成鼻塞，需手術矯正（septoplasty）。
 
 ### Floor（地板）
 
@@ -6369,7 +6345,6 @@ Palatopharyngeus 除了上提咽部外，亦參與封閉口咽峽——下壓軟
 **Olfactory nerve [I]** 的纖維經 **cribriform plate** 離開鼻腔。
 
 
-# Gray's Anatomy - Head & Neck Segment 26
 
 ## Gateways to the Nasal Cavities（鼻腔通道）
 鼻腔的神經與血管主要透過以下通道進出顱腔。
@@ -6394,12 +6369,12 @@ Palatopharyngeus 除了上提咽部外，亦參與封閉口咽峽——下壓軟
 另一個結構進入和離開鼻腔的途徑是每側鼻腔底部的**切牙管（incisive canal）**。此管道緊鄰鼻中隔，外側就在**上頜骨（maxilla）** 中門齒根部的後上方。兩側的切牙管均開口於口腔頂部的一個單一不成對的**切牙窩（incisive fossa）**，通過以下結構：
 
 - 從鼻腔到口腔的**鼻顎神經（nasopalatine nerve）**
-- 從口腔到鼻腔的**大腭动脉（greater palatine artery）** 終末端
+- 從口腔到鼻腔的**大腭動脈（greater palatine artery）** 終末端
 
 ### Small Foramina in the Lateral Wall（側壁的小孔）
 其他血管和神經進入和離開鼻腔的途徑包括**鼻孔（nares）** 和側壁的小孔：
 
-- **上頜神經 [V2]** 的**眶下神經（infra-orbital nerve）** 內鼻分支，以及來自**面动脉（facial artery）** 的**鼻动脉（nasal artery）** 翼部分支，繞過鼻孔邊緣進入鼻腔側壁
+- **上頜神經 [V2]** 的**眶下神經（infra-orbital nerve）** 內鼻分支，以及來自**面動脈（facial artery）** 的**鼻動脈（nasal artery）** 翼部分支，繞過鼻孔邊緣進入鼻腔側壁
 - 來自**上頜神經 [V2]** 的**大腭神經（greater palatine nerve）** 的**下鼻分支（inferior nasal branches）**，通過側壁的小孔從腭管進入鼻腔側壁
 
 ---
@@ -6410,52 +6385,52 @@ Palatopharyngeus 除了上提咽部外，亦參與封閉口咽峽——下壓軟
 ### Arteries（鼻腔的動脈）
 供應鼻腔的動脈包括來自**頸內動脈（internal carotid artery）** 和**頸外動脈（external carotid artery）** 分支的血管（圖 8.239）：
 
-- 來自頸外動脈分支的血管包括：**蝶顎动脉、腭大动脉、上唇动脉** 和**側鼻动脉**
-- 來自頸內动脉分支的血管是：**前、後篩动脉（anterior and posterior ethmoidal arteries）**
+- 來自頸外動脈分支的血管包括：**蝶顎動脈、腭大動脈、上唇動脈** 和**側鼻動脈**
+- 來自頸內動脈分支的血管是：**前、後篩動脈（anterior and posterior ethmoidal arteries）**
 
-#### 蝶顎动脉（Sphenopalatine Artery）
+#### 蝶顎動脈（Sphenopalatine Artery）
 
-供應鼻腔最大的血管是**蝶顎动脉（sphenopalatine artery）**（圖 8.239），它是**翼齶窩** 中**上頜动脉** 的終末端。它離開翼齶窩，通過蝶顎孔向內側進入鼻腔，到達鼻腔側壁。
+供應鼻腔最大的血管是**蝶顎動脈（sphenopalatine artery）**（圖 8.239），它是**翼齶窩** 中**上頜動脈** 的終末端。它離開翼齶窩，通過蝶顎孔向內側進入鼻腔，到達鼻腔側壁。
 
-蝶顎动脉的**後外側鼻分支（posterior lateral nasal branches）** 供應側壁的很大部分，並向前與前、後篩动脉的分支以及面动脉的側鼻动脉分支吻合。
+蝶顎動脈的**後外側鼻分支（posterior lateral nasal branches）** 供應側壁的很大部分，並向前與前、後篩動脈的分支以及面動脈的側鼻動脈分支吻合。
 
-#### 前篩动脉（Anterior Ethmoidal Artery）
+#### 前篩動脈（Anterior Ethmoidal Artery）
 
-蝶顎动脉的**後隔分支（posterior septal branches）** 越過鼻腔頂部到達鼻中隔，供應內側壁。這些分支之一繼續向前沿鼻中隔向下，與腭大动脉末端以及上唇动脉的隔分支吻合。
+蝶顎動脈的**後隔分支（posterior septal branches）** 越過鼻腔頂部到達鼻中隔，供應內側壁。這些分支之一繼續向前沿鼻中隔向下，與腭大動脈末端以及上唇動脈的隔分支吻合。
 
-#### 腭大动脉（Greater Palatine Artery）
+#### 腭大動脈（Greater Palatine Artery）
 
-腭大动脉的終末端從口腔頂部通過切牙管向上進入鼻腔底部的前方（圖 8.239）。
+腭大動脈的終末端從口腔頂部通過切牙管向上進入鼻腔底部的前方（圖 8.239）。
 
-與蝶顎动脉一樣，腭大动脉起源於翼齶窩中上頜动脉的分支。它首先通過腭管和腭大孔向下進入口腔頂部的後方，然後向前通過腭的下表面，再向上通過切牙窩和切牙管到達鼻腔底部。腭大动脉供應鼻腔內側壁和相鄰底部的前側區域，並與蝶顎动脉的隔分支吻合。
+與蝶顎動脈一樣，腭大動脈起源於翼齶窩中上頜動脈的分支。它首先通過腭管和腭大孔向下進入口腔頂部的後方，然後向前通過腭的下表面，再向上通過切牙窩和切牙管到達鼻腔底部。腭大動脈供應鼻腔內側壁和相鄰底部的前側區域，並與蝶顎動脈的隔分支吻合。
 
-#### 上唇动脉與側鼻动脉（Superior Labial and Lateral Nasal Arteries）
+#### 上唇動脈與側鼻動脈（Superior Labial and Lateral Nasal Arteries）
 
-**上唇动脉（superior labial artery）** 和**側鼻动脉（lateral nasal artery）** 起源於面部前面的**面动脉（facial artery）**。
+**上唇動脈（superior labial artery）** 和**側鼻動脈（lateral nasal artery）** 起源於面部前面的**面動脈（facial artery）**。
 
-上唇动脉起源於面动脉靠近口裂外側端處，向內側通過嘴唇，供應嘴唇並發出供應鼻子和鼻腔的分支。翼部分支供應鼻孔外側區域，隔分支進入鼻腔並供應鼻中隔的前側區域。
+上唇動脈起源於面動脈靠近口裂外側端處，向內側通過嘴唇，供應嘴唇並發出供應鼻子和鼻腔的分支。翼部分支供應鼻孔外側區域，隔分支進入鼻腔並供應鼻中隔的前側區域。
 
-側鼻动脉起源於面动脉，與外鼻邊緣相關，參與外鼻的血液供應。翼部分支繞過鼻孔外側緣，供應鼻腔前庭。
+側鼻動脈起源於面動脈，與外鼻邊緣相關，參與外鼻的血液供應。翼部分支繞過鼻孔外側緣，供應鼻腔前庭。
 
-#### 前、後篩动脉（Anterior and Posterior Ethmoidal Arteries）
+#### 前、後篩動脈（Anterior and Posterior Ethmoidal Arteries）
 
-**前、後篩动脉（anterior and posterior ethmoidal arteries）**（圖 8.239）起源於眼眶中起源於頸內动脉主要分支的**眼动脉（ophthalmic artery）**。它們穿過眼眶內側壁——介於篩骨迷路與額骨之間——的管道，供應相鄰的鼻竇，然後進入顱腔，位置正好在篩板的外側和上方。
+**前、後篩動脈（anterior and posterior ethmoidal arteries）**（圖 8.239）起源於眼眶中起源於頸內動脈主要分支的**眼動脈（ophthalmic artery）**。它們穿過眼眶內側壁——介於篩骨迷路與額骨之間——的管道，供應相鄰的鼻竇，然後進入顱腔，位置正好在篩板的外側和上方。
 
-後篩动脉通過篩板下降進入鼻腔，有分支供應內側壁和外側壁的上部。
+後篩動脈通過篩板下降進入鼻腔，有分支供應內側壁和外側壁的上部。
 
-前篩动脉與伴隨的前篩神經一起通過篩板上的一條溝向前行進，通過緊鄰雞冠外側的一個裂隙狀孔洞下降進入鼻腔。它發出分支供應內側（隔）壁和外側壁，然後繼續向前在鼻骨的深面向前走行，最終通過鼻骨與側鼻軟骨之間穿出外鼻，作為外鼻分支供應皮膚和相鄰組織。
+前篩動脈與伴隨的前篩神經一起通過篩板上的一條溝向前行進，通過緊鄰雞冠外側的一個裂隙狀孔洞下降進入鼻腔。它發出分支供應內側（隔）壁和外側壁，然後繼續向前在鼻骨的深面向前走行，最終通過鼻骨與側鼻軟骨之間穿出外鼻，作為外鼻分支供應皮膚和相鄰組織。
 
-> **臨床重點**：供應鼻腔的血管彼此形成廣泛的吻合。這在內側壁的前側區域特別明顯，那裡有腭大动脉、蝶顎动脉、上唇动脉和前篩动脉分支之間的吻合，且這些血管相對接近表面（圖 8.239B）。這個區域是鼻出血（epistaxis，鼻血）的主要部位。
+> **臨床重點**：供應鼻腔的血管彼此形成廣泛的吻合。這在內側壁的前側區域特別明顯，那裡有腭大動脈、蝶顎動脈、上唇動脈和前篩動脈分支之間的吻合，且這些血管相對接近表面（圖 8.239B）。這個區域是鼻出血（epistaxis，鼻血）的主要部位。
 
 ### Veins（鼻腔的靜脈）
-鼻腔的靜脈引流一般伴隨著同名动脉（圖 8.240）：
+鼻腔的靜脈引流一般伴隨著同名動脈（圖 8.240）：
 
-- 通過最終起源於上頜动脉的分支的靜脈，引流至**顳下窩（infratemporal fossa）** 的**翼靜脈叢（pterygoid plexus）**
+- 通過最終起源於上頜動脈的分支的靜脈，引流至**顳下窩（infratemporal fossa）** 的**翼靜脈叢（pterygoid plexus）**
 - 鼻腔前側區域的靜脈會合入**面靜脈（facial vein）**
 
 某些個體有一條附加的**鼻腔靜脈** 向上通過額骨中線的一個孔洞（**盲孔（foramen cecum）**），在雞冠前方，與**上矢狀竇（superior sagittal sinus）** 的前端匯合。因為這條鼻腔靜脈連接顱內靜脈竇與顱外靜脈，所以被歸類為**導靜脈（emissary vein）**。導靜脈通常是感染可以從周邊區域追蹤進入顱腔的路徑。
 
-伴隨前、後篩动脉的靜脈是**眼上靜脈（superior ophthalmic vein）** 的支流，眼上靜脈是最大的導靜脈之一，引流至位於垂體窩兩側的**海綿竇（cavernous sinus）**。
+伴隨前、後篩動脈的靜脈是**眼上靜脈（superior ophthalmic vein）** 的支流，眼上靜脈是最大的導靜脈之一，引流至位於垂體窩兩側的**海綿竇（cavernous sinus）**。
 
 ---
 
@@ -6469,7 +6444,7 @@ Palatopharyngeus 除了上提咽部外，亦參與封閉口咽峽——下壓軟
 
 ### 嗅神經 [I]（Olfactory Nerve [I]）
 
-嗅神經 [I] 由鼻腔頂部嗅上皮受體的軸突組成。這些軸突的束狀結構向上穿過篩板上的孔洞，與大腦嗅球的神经元形成突觸。
+嗅神經 [I] 由鼻腔頂部嗅上皮受體的軸突組成。這些軸突的束狀結構向上穿過篩板上的孔洞，與大腦嗅球的神經元形成突觸。
 
 ### 眼神經 [V1] 的分支（Branches from the Ophthalmic Nerve [V1]）
 
@@ -6477,7 +6452,7 @@ Palatopharyngeus 除了上提咽部外，亦參與封閉口咽峽——下壓軟
 
 #### 前、後篩神經（Anterior and Posterior Ethmoidal Nerves）
 
-**前篩神經（anterior ethmoidal nerve）**（圖 8.241）與前篩动脉伴行，通過介於篩骨迷路與額骨之間的管道離開眼眶。它穿過並供應相鄰的篩房和額竇，然後進入顱腔，正好在篩板的外側和上方。它隨後在篩板上的一條溝中向前行進，通過緊鄰雞冠外側的一個裂隙狀孔洞下降進入鼻腔。它有分支到鼻腔內側壁和外側壁，然後繼續向前在鼻骨的下表面走行。它通過鼻骨與側鼻軟骨之間走到鼻子外表麵皮，然後終止為**外鼻神經（external nasal nerve）**，供應鼻孔周圍、鼻腔前庭以及鼻尖的皮膚。
+**前篩神經（anterior ethmoidal nerve）**（圖 8.241）與前篩動脈伴行，通過介於篩骨迷路與額骨之間的管道離開眼眶。它穿過並供應相鄰的篩房和額竇，然後進入顱腔，正好在篩板的外側和上方。它隨後在篩板上的一條溝中向前行進，通過緊鄰雞冠外側的一個裂隙狀孔洞下降進入鼻腔。它有分支到鼻腔內側壁和外側壁，然後繼續向前在鼻骨的下表面走行。它通過鼻骨與側鼻軟骨之間走到鼻子外表麵皮，然後終止為**外鼻神經（external nasal nerve）**，供應鼻孔周圍、鼻腔前庭以及鼻尖的皮膚。
 
 與前篩神經一樣，**後篩神經（posterior ethmoidal nerve）** 通過眼眶內側壁的類似管道離開眼眶。它終止於供應篩房和蝶竇的黏膜，通常不延伸到鼻腔本身。
 
@@ -6495,7 +6470,7 @@ Palatopharyngeus 除了上提咽部外，亦參與封閉口咽峽——下壓軟
 鼻腔黏膜和副鼻竇腺體的分泌運動神經支配由**面神經 [VII]** 的腭大神經分支攜帶的節前副交感神經纖維提供。這些纖維進入翼齶窩，在**翼齶神經節（pterygopalatine ganglion）** 中突觸。節後副交感神經纖維隨後加入上頜神經 [V2] 的分支離開窩，最終到達目標腺體。
 
 ### Sympathetic Innervation（交感神經支配）
-交感神經支配，主要參與調節鼻腔黏膜的血流，來自脊髓 T1 水平。節前交感神經纖維進入交感幹，向上突觸於**頸上交感神經節（superior cervical sympathetic ganglion）**。節後交感神經纖維經過頸內动脉，進入顱腔，然後離開頸內动脉形成**深岩神經（deep petrosal nerve）**，加入面神經 [VII] 的腭大神經，進入翼齶窩。與副交感神經纖維一樣，交感神經纖維跟上頜神經 [V2] 的分支進入鼻腔。
+交感神經支配，主要參與調節鼻腔黏膜的血流，來自脊髓 T1 水平。節前交感神經纖維進入交感幹，向上突觸於**頸上交感神經節（superior cervical sympathetic ganglion）**。節後交感神經纖維經過頸內動脈，進入顱腔，然後離開頸內動脈形成**深岩神經（deep petrosal nerve）**，加入面神經 [VII] 的腭大神經，進入翼齶窩。與副交感神經纖維一樣，交感神經纖維跟上頜神經 [V2] 的分支進入鼻腔。
 
 ---
 
@@ -6535,7 +6510,7 @@ Palatopharyngeus 除了上提咽部外，亦參與封閉口咽峽——下壓軟
 - 口腔內腺體的副交感神經纖維也由面神經 [VII] 的分支攜帶，與三叉神經 [V] 的分支分布
 - 口腔的交感神經纖維最終來自脊髓 T1 水平，在頸上交感神經節突觸，最終沿三叉神經 [V] 的分支或直接沿血管分布到口腔
 
-舌头的所有肌肉都由**舌下神經 [XII]** 支配，但**腭舌肌（palatoglossus）** 由**迷走神經 [X]** 支配。
+舌頭的所有肌肉都由**舌下神經 [XII]** 支配，但**腭舌肌（palatoglossus）** 由**迷走神經 [X]** 支配。
 
 軟腭的所有肌肉都由迷走神經 [X] 支配，但**腭帆張肌（tensor veli palatini）** 由下頜神經 [V3] 的分支支配。形成口腔底部的肌肉（**下頜舌骨肌 mylohyoid**）也由下頜神經 [V3] 支配。
 
@@ -6581,8 +6556,7 @@ L 形腭骨對口腔頂部有貢獻的部分是**水平板（horizontal plate）
 
 在顱底翼突內側板根部是另一個小船形窩（**舟狀窩 scaphoid fossa）**，它從卵圓孔的內側開始，向前內側延伸到翼突內側板的根部（圖 8.244A）。
 
-# Gray's Anatomy — Head & Neck
-## Segment 27：口腔底（Floor of the Oral Cavity）
+## 口腔底（Floor of the Oral Cavity）
 
 ---
 
@@ -6624,7 +6598,7 @@ L 形腭骨對口腔頂部有貢獻的部分是**水平板（horizontal plate）
 ---
 
 ## Mandible（下頜骨）
-下頜骨（mandible）是下頜的骨骼（圖 8.245），由左右兩側融合於正中線（**mandibular symphysis**（下頜聯合））的**體**（body）以及兩個**分支**（ramus）所組成。融合处在骨外表面尤其明顯，呈正中線上的小垂直嵴。
+下頜骨（mandible）是下頜的骨骼（圖 8.245），由左右兩側融合於正中線（**mandibular symphysis**（下頜聯合））的**體**（body）以及兩個**分支**（ramus）所組成。融合處在骨外表面尤其明顯，呈正中線上的小垂直嵴。
 
 下頜骨體的上表面有承托下排牙齒的**齒槽弓**（alveolar arch）（圖 8.245B），兩側外表面各有**mental foramen**（頦孔）（圖 8.245B）。
 
@@ -6636,7 +6610,7 @@ L 形腭骨對口腔頂部有貢獻的部分是**水平板（horizontal plate）
 
 最後一顆臼齒與**mylohyoid line**之間有一淺溝，為**lingual nerve**（舌神經）所在。
 
-最後一顆臼齒後方、下頜骨體內上表面有一個小三角形凹陷（**retromolar triangle**（磨牙後三角））（圖 8.245A、C）。**pterygomandibular raphe**（翼下頜縫）紧邻此三角頂點的內側附着，向上延伸至**pterygoid hamulus**（翼鉤）尖端。
+最後一顆臼齒後方、下頜骨體內上表面有一個小三角形凹陷（**retromolar triangle**（磨牙後三角））（圖 8.245A、C）。**pterygomandibular raphe**（翼下頜縫）緊鄰此三角頂點的內側附著，向上延伸至**pterygoid hamulus**（翼鉤）尖端。
 
 下頜骨的**分支**（ramus），左右各一，呈四邊形，位於矢狀面。每個分支內面有大型**mandibular foramen**（下頜孔），供應**inferior alveolar nerve**（下齒槽神經）及血管通過（圖 8.245C）。
 
@@ -6649,7 +6623,7 @@ L 形腭骨對口腔頂部有貢獻的部分是**水平板（horizontal plate）
 
 舌骨是頸部重要的骨頭，因為它連接前方的**口腔底**與後方的**咽**，以及下方的**喉**。
 
-> **臨床重點**：**舌骨骨折**可能指示頸部嚴重創傷（如勒頸或交通事故），常伴随**喉部結構**損傷。臨床上可利用舌骨位置評估頸部氣道完整性。
+> **臨床重點**：**舌骨骨折**可能指示頸部嚴重創傷（如勒頸或交通事故），常伴隨**喉部結構**損傷。臨床上可利用舌骨位置評估頸部氣道完整性。
 
 ---
 
@@ -6697,7 +6671,7 @@ L 形腭骨對口腔頂部有貢獻的部分是**水平板（horizontal plate）
 - 在吞嚥初期協助提升並向前拉動舌骨（及其附著的喉），
 - 當舌骨固定時，可使下頜骨下降並張開嘴巴。
 
-與咀嚼肌一样，**mylohyoid muscles** 由**下頜神經 [V3]** 支配，具體為**inferior alveolar nerve**（下齒槽神經）的分支——**nerve to mylohyoid**（下頜舌骨肌神經）。
+與咀嚼肌一樣，**mylohyoid muscles** 由**下頜神經 [V3]** 支配，具體為**inferior alveolar nerve**（下齒槽神經）的分支——**nerve to mylohyoid**（下頜舌骨肌神經）。
 
 ### Geniohyoid Muscles（頦舌骨肌）
 
@@ -6726,7 +6700,7 @@ L 形腭骨對口腔頂部有貢獻的部分是**水平板（horizontal plate）
 
 大型唾液腺——**submandibular gland**（頜下腺）——「鉤」過**mylohyoid** 的遊離後緣，因此也通過此開口。
 
-> **臨床重點**：口腔底膿腫（floor-of-mouth abscess）可經由此通道擴散至**下頜下隙**（submandibular space）或**頸部深隙**（deep neck spaces**），甚至向下延伸至縱隔，屬於** Ludwig's angina** 的典型表現。
+> **臨床重點**：口腔底膿腫（floor-of-mouth abscess）可經由此通道擴散至**下頜下隙**（submandibular space）或**頸部深隙**（deep neck spaces），甚至向下延伸至縱隔，屬於** Ludwig's angina** 的典型表現。
 
 ---
 
@@ -6790,7 +6764,7 @@ L 形腭骨對口腔頂部有貢獻的部分是**水平板（horizontal plate）
 
 厚而呈扇形的**genioglossus muscles** 對舌的結構有重要貢獻，位於分隔舌左右兩半的正中隔兩側。
 
-**genioglossus muscles** 起源於下頜聯合後面的**上頦棘**（superior mental spines），紧邻**geniohyoid**（起於下頦棘）起點的上方（圖 8.252）。從這個狹小的起點，每塊肌肉向後上方擴展。最下方的纖維附著於舌骨，其餘纖維向上散開，與內在肌沿舌頭幾乎整個長度相互交織。
+**genioglossus muscles** 起源於下頜聯合後面的**上頦棘**（superior mental spines），緊鄰**geniohyoid**（起於下頦棘）起點的上方（圖 8.252）。從這個狹小的起點，每塊肌肉向後上方擴展。最下方的纖維附著於舌骨，其餘纖維向上散開，與內在肌沿舌頭幾乎整個長度相互交織。
 
 **genioglossus muscles** 的功能：
 
@@ -6844,12 +6818,11 @@ L 形腭骨對口腔頂部有貢獻的部分是**水平板（horizontal plate）
 
 > **臨床重點摘要（Key Clinical Pearls）**：
 >
-> 1. **甲狀舌管囊腫**（Thyroglossal duct cyst）源於胚胎髮育時甲狀腺組織沿**foramen cecum** 下降的路徑残留，典型表現為頸部中線可移動的囊性腫塊，隨吞嚥與伸舌而移動。
+> 1. **甲狀舌管囊腫**（Thyroglossal duct cyst）源於胚胎髮育時甲狀腺組織沿**foramen cecum** 下降的路徑殘留，典型表現為頸部中線可移動的囊性腫塊，隨吞嚥與伸舌而移動。
 > 2. **口腔底蜂窩組織炎 / Ludwig's angina** 為口腔底的快速擴散性感染，常起源於**下頜磨牙**感染，表現為口腔底、舌體抬高，嚴重時可導致氣道阻塞，需緊急氣道管理。
 > 3. **舌下神經 [XII]** 損傷的臨床徵象：伸舌時舌尖偏向**患側**（因對側 genioglossus 功能正常，持續將舌尖拉向患側）。
 > 4. **面神經 [VII] 貝爾氏麻痹** 影響 **buccinator**，導致咀嚼時食物堆積、吹口哨困難，以及患側嘴角下垂。
 
-# Gray's Anatomy — Head & Neck Segment 28
 ## Tongue, Salivary Glands, and Palate
 
 ---
@@ -7118,7 +7091,6 @@ The tendon loops 90° medially around the pterygoid hamulus, penetrating the ori
 The palatine aponeurosis is attached anteriorly to the margin of the hard palate, but is unattached posteriorly where it ends in a free margin.
 
 
-# Gray's Anatomy — Head & Neck: Segment 29
 ## Soft Palate Muscles, Palate Vessels & Nerves, Oral Cavity
 
 ---
@@ -7390,8 +7362,7 @@ The upper teeth are innervated by the **anterior, middle, and posterior superior
 
 (Material continues — Segments 30+ will cover remaining superior alveolar nerve details and additional Oral Cavity structures.)
 
-# Gray's Anatomy — Head & Neck
-## Segment 30：牙齒與口腔、頸部表面解剖、臨床案例
+## 牙齒與口腔、頸部表面解剖、臨床案例
 
 ---
 
@@ -7460,7 +7431,7 @@ The upper teeth are innervated by the **anterior, middle, and posterior superior
 - **後緣（Posterior margin）**：**Sternocleidomastoid muscle** 前緣
 - **頂點（Apex）**：指向下方，位於 **suprasternal notch**
 
-前三角與氣道、消化道、甲状腺、甲狀旁腺及通過胸廓與頭部間的神經血管結構相關。
+前三角與氣道、消化道、甲狀腺、甲狀旁腺及通過胸廓與頭部間的神經血管結構相關。
 
 ### Posterior Triangle（後三角）
 - **底（Base）**：**clavicle** 中三分之一
@@ -7498,12 +7469,12 @@ The upper teeth are innervated by the **anterior, middle, and posterior superior
 
 ---
 
-## Estimating the Position of the Middle Meningeal Artery（中腦膜动脉位置評估）
+## Estimating the Position of the Middle Meningeal Artery（中腦膜動脈位置評估）
 **Middle meningeal artery**（圖 8.283）是 **infratemporal fossa** 中 **maxillary artery** 的分支，穿過 **foramen spinosum** 進入顱腔，位於硬腦膜內。
 
 > **臨床重點**：頭部側面撞擊可導致 **middle meningeal artery** 破裂，造成 **extradural hemorrhage**（硬膜外血腫），若未治療可致命。最常受損的是 **middle meningeal artery** 的前分支，位於眼眶上緣與外耳道上部之間的 **pterion** 區域（約太陽穴位置）。**Pterion** 是蝶骨、額骨、頂骨與顳骨交匯的小圓形區域。
 
-**Pathophysiology**：頭部撞擊可造成顱骨內板骨折，撕裂融合於顱骨的硬膜外層血管。血液在搏動性动脉壓力下滲出，逐漸將硬膜與骨質分離，形成日益增大的硬膜外血腫。
+**Pathophysiology**：頭部撞擊可造成顱骨內板骨折，撕裂融合於顱骨的硬膜外層血管。血液在搏動性動脈壓力下滲出，逐漸將硬膜與骨質分離，形成日益增大的硬膜外血腫。
 
 ---
 
@@ -7555,9 +7526,9 @@ The upper teeth are innervated by the **anterior, middle, and posterior superior
 ---
 
 ## Pulse Points（脈搏檢測點）
-頭頸部有四個可觸及动脉搏動的位置（圖 8.287）：
+頭頸部有四個可觸及動脈搏動的位置（圖 8.287）：
 
-| 脈搏位置 | 动脉 | 觸摸方法 |
+| 脈搏位置 | 動脈 | 觸摸方法 |
 |----------|------|----------|
 | **Carotid pulse** | **Common carotid artery** 或 **external carotid artery** | 前三角中、甲狀軟骨上緣與舌骨大角之間的喉部後外側 |
 | **Facial pulse** | **Facial artery** | 下頜骨下緣、**masseter muscle** 前緣附近 |
@@ -7581,7 +7552,7 @@ The upper teeth are innervated by the **anterior, middle, and posterior superior
 
 典型症狀為甲狀腺無痛性腫大，可為結節性或光滑性，偶爾可延伸至上縱隔形成**胸骨後甲狀腺腫（retrosternal goiter）**。
 
-> **臨床重點**：氣管偏移是由於甲狀腺非對稱性增大所致。本例左葉顯著增大導致氣管向右偏移。甲狀腺顯著增大可壓迫氣管，導致吸氣時出現「喘鳴聲」（stridor）。聲音嘶啞的可能原因包括甲狀腺腫压迫左侧 **recurrent laryngeal nerve** 導致聲帶麻痹。惡性變化罕見。
+> **臨床重點**：氣管偏移是由於甲狀腺非對稱性增大所致。本例左葉顯著增大導致氣管向右偏移。甲狀腺顯著增大可壓迫氣管，導致吸氣時出現「喘鳴聲」（stridor）。聲音嘶啞的可能原因包括甲狀腺腫壓迫左側 **recurrent laryngeal nerve** 導致聲帶麻痹。惡性變化罕見。
 
 ### 甲狀腺功能減退
 
@@ -7603,8 +7574,7 @@ The upper teeth are innervated by the **anterior, middle, and posterior superior
 
 *本文件由 AI 轉換自 Gray's Anatomy Head & Neck Segment 30*
 
-# Gray's Anatomy — Head & Neck
-## Segment 31：臨床案例 (Clinical Cases)
+## 臨床案例 (Clinical Cases)
 
 ---
 
@@ -7669,7 +7639,7 @@ The upper teeth are innervated by the **anterior, middle, and posterior superior
 
 ### 病史
 
-33 歲男性，業餘板球選手。比賽中被球擊中頭部側面，立即倒地失去意識約 30 秒，醒來後自覺良好，僅有太陽穴周圍瘀傷。一小時後出現極度嗜睡，最終無法唤醒，送醫急救。
+33 歲男性，業餘板球選手。比賽中被球擊中頭部側面，立即倒地失去意識約 30 秒，醒來後自覺良好，僅有太陽穴周圍瘀傷。一小時後出現極度嗜睡，最終無法喚醒，送醫急救。
 
 ### 檢查與影像
 
@@ -7692,7 +7662,7 @@ The upper teeth are innervated by the **anterior, middle, and posterior superior
 
 緊急手術：於血腫周圍放置**顱骨鑽孔（burr holes）**引流，結紮腦膜中動膜分支。術後於加護病房觀察數日，復原順利。
 
-> **臨床重點**：翼點骨折可能撕裂腦膜中動膜，造成硬膜外血腫。臨床上若頭部外傷後出现「清醒-嗜睡-昏迷」演變，需高度懷疑。CT 掃描所見透鏡狀高密度影像為典型表現。
+> **臨床重點**：翼點骨折可能撕裂腦膜中動膜，造成硬膜外血腫。臨床上若頭部外傷後出現「清醒-嗜睡-昏迷」演變，需高度懷疑。CT 掃描所見透鏡狀高密度影像為典型表現。
 
 ---
 
@@ -7757,7 +7727,7 @@ The upper teeth are innervated by the **anterior, middle, and posterior superior
 
 ### 診斷
 
-确立為同側**第三對腦神經癱瘓（oculomotor nerve [III] palsy）**。
+確立為同側**第三對腦神經癱瘓（oculomotor nerve [III] palsy）**。
 
 ### 第三對腦神經之解剖
 
@@ -7769,7 +7739,7 @@ The upper teeth are innervated by the **anterior, middle, and posterior superior
 
 - **視丘下核（oculomotor nerve nucleus）**病變：典型表現為瞳孔不受影響且無疼痛。
 - **Edinger-Westphal 核**發出的副交感纖維通過**睫狀神經節（ciliary ganglion）**，支配瞳孔反射。
-- 本案瞳孔反射及視力均受影響且有疼痛，病变应位於**動眼神經路徑上**，而非核性損傷。
+- 本案瞳孔反射及視力均受影響且有疼痛，病變應位於**動眼神經路徑上**，而非核性損傷。
 - 糖尿病及血管疾病可造成單純性動眼神經 [III] 損傷，但**不伴疼痛**。
 
 ### 病因
@@ -7808,7 +7778,7 @@ The upper teeth are innervated by the **anterior, middle, and posterior superior
 
 ### 血液供應
 
-Kiesselbach's area 不僅有豐富靜脈叢，**动脉供血**亦相當可觀：
+Kiesselbach's area 不僅有豐富靜脈叢，**動脈供血**亦相當可觀：
 
 - **篩前後動膜（anterior and posterior ethmoidal arteries）**之鼻中隔分支
 - **顎大動膜（greater palatine artery）**分支
@@ -7819,7 +7789,7 @@ Kiesselbach's area 不僅有豐富靜脈叢，**动脉供血**亦相當可觀：
 多數出血可保守治療（鼻腔填塞至止血、糾正凝血異常）。頑固性出血可採用以下手段：
 
 - **眼內眥（medial canthus）切口**：結紮前後篩動膜
-- **經股动脉路徑**：以導管由股动脉、腹主動膜進入頸總動膜，進而進入**蝶顎動膜（sphenopalatine artery）**（上頜動膜之分支）進行**栓塞（embolization）**
+- **經股動脈路徑**：以導管由股動脈、腹主動膜進入頸總動膜，進而進入**蝶顎動膜（sphenopalatine artery）**（上頜動膜之分支）進行**栓塞（embolization）**
 
 > **臨床重點**：鼻腔血液供應來源多元（前後篩動膜、顎大動膜、上唇動膜），即便結紮主要血管仍可能復發出血，因側支循環豐富。
 
@@ -7895,7 +7865,6 @@ Kiesselbach's area 不僅有豐富靜脈叢，**动脉供血**亦相當可觀：
 
 *整理自 Gray's Anatomy for Students, Head & Neck Section — Clinical Cases*
 
-# Gray's Anatomy — Head & Neck：Segment 32（Index）
 
 ---
 
@@ -7916,7 +7885,7 @@ Kiesselbach's area 不僅有豐富靜脈叢，**动脉供血**亦相當可觀：
 ### Allen test
 - **814b**
 
-> **臨床重點**：Allen test 用於評估手部側支循環，確認尺動脈與橈動脈間的交通是否通暢。檢查時需同時阻斷兩條动脉，觀察手部蒼白恢復情形。
+> **臨床重點**：Allen test 用於評估手部側支循環，確認尺動脈與橈動脈間的交通是否通暢。檢查時需同時阻斷兩條動脈，觀察手部蒼白恢復情形。
 
 ### Alveolar foramen
 - 981f, 992f
@@ -8251,7 +8220,7 @@ Kiesselbach's area 不僅有豐富靜脈叢，**动脉供血**亦相當可觀：
 
 | 臨床術語 | 說明 |
 |---|---|
-| **Allen test** | 評估手部側支循環（尺橈动脉交通） |
+| **Allen test** | 評估手部側支循環（尺橈動脈交通） |
 | **Anatomical snuffbox** | 舟狀骨骨折壓痛點 |
 | **Bell's palsy** | 周邊性顏面神經麻痺 |
 | **Brachial plexus nerve block** | 上肢手術區域麻醉技術 |
@@ -8263,7 +8232,6 @@ Kiesselbach's area 不僅有豐富靜脈叢，**动脉供血**亦相當可觀：
 
 *Gray's Anatomy, 32nd Edition — Head & Neck Index (Segment 32)*
 
-# Gray's Anatomy — Head & Neck Segment 33
 ## Index（索引）
 ---
 
@@ -8293,7 +8261,7 @@ Kiesselbach's area 不僅有豐富靜脈叢，**动脉供血**亦相當可觀：
 - **Cardiac innervation**，206–209
 - **Cardiac veins**，204, 205f
 
-> **臨床重點**：**Coronary artery disease**（冠狀動脈疾病）嚴重時需考虑 **bypass grafts**（冠狀動脈繞道移植），206 與 202。
+> **臨床重點**：**Coronary artery disease**（冠狀動脈疾病）嚴重時需考慮 **bypass grafts**（冠狀動脈繞道移植），206 與 202。
 
 ---
 
@@ -8667,7 +8635,6 @@ Kiesselbach's area 不僅有豐富靜脈叢，**动脉供血**亦相當可觀：
 
 > **重要提醒**：臨床診斷需結合病史、影像學檢查（CT、MRI）及實驗室數據，本索引僅供解剖學參考。
 
-# Gray's Anatomy — Head & Neck Segment 34
 ## Index (D – F)
 
 ---
@@ -8705,7 +8672,7 @@ Kiesselbach's area 不僅有豐富靜脈叢，**动脉供血**亦相當可觀：
 - **Developmental changes** — elbow joint — 767b
 - **Deviated nasal septum** — 1077b
 
-> **臨床重點**：Deviated nasal septum — 鼻中隔偏曲可能導致鼻塞、呼吸困難及鼻竇炎反覆發作，常需手術矫正。
+> **臨床重點**：Deviated nasal septum — 鼻中隔偏曲可能導致鼻塞、呼吸困難及鼻竇炎反覆發作，常需手術矯正。
 
 ### Diagnostic Imaging
 
@@ -8827,7 +8794,7 @@ Kiesselbach's area 不僅有豐富靜脈叢，**动脉供血**亦相當可觀：
  - **superior and inferior petrosal sinuses** — 889
  - **superior sagittal sinus** — 888
 
-> **臨床重點**：硬膜外血腫（Extradural hematoma）通常由中腦膜动脉撕裂引起，典型表現為昏迷-清醒-昏迷序列，緊急開顱手術為主要治療方式。
+> **臨床重點**：硬膜外血腫（Extradural hematoma）通常由中腦膜動脈撕裂引起，典型表現為昏迷-清醒-昏迷序列，緊急開顱手術為主要治療方式。
 
 - **Dural venous sinuses** — emissary veins relationship — 886f, 893b, 991f, 992, 1116f
 
@@ -9130,7 +9097,7 @@ Kiesselbach's area 不僅有豐富靜脈叢，**动脉供血**亦相當可觀：
 
 - **Fibroids** — uterine — 532b
 
-> **臨床重點**： uterine fibroids（子宫肌瘤）為生育年齡婦女最常見之良性腫瘤，可能導致經血過多、子宮增大及不孕，治療方式包括藥物控制及手術切除。
+> **臨床重點**： uterine fibroids（子宮肌瘤）為生育年齡婦女最常見之良性腫瘤，可能導致經血過多、子宮增大及不孕，治療方式包括藥物控制及手術切除。
 
 ### Femur
 
@@ -9363,7 +9330,6 @@ Kiesselbach's area 不僅有豐富靜脈叢，**动脉供血**亦相當可觀：
 
 *本內容為 Gray's Anatomy Index D–F 章節之繁體中文轉換版本，保留所有英文解剖術語並提供臨床重點摘要。*
 
-# Gray's Anatomy — Head & Neck Segment 35
 ## Index (F – In)
 
 ---
@@ -9681,7 +9647,7 @@ Kiesselbach's area 不僅有豐富靜脈叢，**动脉供血**亦相當可觀：
  - Supported by ligamentum nuchae — *81–82*
  - Surface anatomy — *1120*
 
-> **臨床重點**：Head 的**淋巴引流**（lymphatic drainage）在感染與腫瘤分期中至關重要。**面部**（face）淋巴主要流向**下頜下淋巴結**（submandibular lymph nodes），而**头皮**（scalp）淋巴則流向**枕淋巴結**（occipital lymph nodes）與**耳後淋巴結**（postauricular lymph nodes）。
+> **臨床重點**：Head 的**淋巴引流**（lymphatic drainage）在感染與腫瘤分期中至關重要。**面部**（face）淋巴主要流向**下頜下淋巴結**（submandibular lymph nodes），而**頭皮**（scalp）淋巴則流向**枕淋巴結**（occipital lymph nodes）與**耳後淋巴結**（postauricular lymph nodes）。
 
 - **Head injury** — *891b*
  - Clinical assessment — *893b*
@@ -9965,7 +9931,6 @@ Kiesselbach's area 不僅有豐富靜脈叢，**动脉供血**亦相當可觀：
  - Spermatic cord — *297*
  - Superficial inguinal ring — *295*
 
-# Gray's Anatomy — Head & Neck: Segment 36
 
 ## Inguinal Hernia
 
@@ -10671,7 +10636,6 @@ Kiesselbach's area 不僅有豐富靜脈叢，**动脉供血**亦相當可觀：
 
 *Gray's Anatomy Index — Head & Neck Segment 36*
 
-# Gray's Anatomy — Head & Neck Segment 37
 
 ## L — Lower Limb & Back (Index)
 
@@ -11098,7 +11062,7 @@ Kiesselbach's area 不僅有豐富靜脈叢，**动脉供血**亦相當可觀：
 - **Nasal nerves**, 995-996
 - **Nasal septum**, 1076
 
-> **臨床重點**：**Deviated nasal septum** (鼻中隔偏曲) — 可能導致鼻塞、頭痛、鼻竇炎，嚴重者需手術矫正。
+> **臨床重點**：**Deviated nasal septum** (鼻中隔偏曲) — 可能導致鼻塞、頭痛、鼻竇炎，嚴重者需手術矯正。
 
 - **Nasal vestibules**, 1071f
 - **Nasalis muscle**, 904f, 907-908, 1080f
@@ -11203,7 +11167,7 @@ Kiesselbach's area 不僅有豐富靜脈叢，**动脉供血**亦相當可觀：
 - **Interpretation of images**, 11
 - **Myocardial infarction**, 245
 
-> **臨床重點**：**Nuclear medicine imaging** — 利用放射性同位素標記追踪生理功能，常用於心臟、骨骼、甲狀腺等器官掃描。
+> **臨床重點**：**Nuclear medicine imaging** — 利用放射性同位素標記追蹤生理功能，常用於心臟、骨骼、甲狀腺等器官掃描。
 
 ---
 
@@ -11224,7 +11188,6 @@ Kiesselbach's area 不僅有豐富靜脈叢，**动脉供血**亦相當可觀：
 *Gray's Anatomy, 37th Edition — Head & Neck Segment 37*
 *Index entries: L, M, N*
 
-# Gray's Anatomy — Head & Neck Segment 38
 ## Index (O — P)
 
 ---
@@ -11935,7 +11898,7 @@ Kiesselbach's area 不僅有豐富靜脈叢，**动脉供血**亦相當可觀：
 **Posterior cardiac vein** — 204
 **Posterior commissure** — 81f
 
-> **臨床重點**：Posterior communicating artery aneurysm（後交通动脉瘤）是顱內動脈瘤常見類型，破裂可致蛛網膜下腔出血（subarachnoid hemorrhage），表現為「雷擊式頭痛」（thunderclap headache）。
+> **臨床重點**：Posterior communicating artery aneurysm（後交通動脈瘤）是顱內動脈瘤常見類型，破裂可致蛛網膜下腔出血（subarachnoid hemorrhage），表現為「雷擊式頭痛」（thunderclap headache）。
 
 **Posterior circumflex humeral artery** — 720f, 721, 735
 
@@ -11956,7 +11919,6 @@ Kiesselbach's area 不僅有豐富靜脈叢，**动脉供血**亦相當可觀：
 
 **Posterior compartment of thigh** — 584, 589, 595f, 601f
 
-# Gray's Anatomy — Head & Neck 區段 39
 
 ## Posterior Cord of Brachial Plexus（臂神經叢後側束）
 
@@ -12233,7 +12195,7 @@ Kiesselbach's area 不僅有豐富靜脈叢，**动脉供血**亦相當可觀：
 - **Pterion**：1125f
 - **Pterion fractures（翼點骨折）**：872
 
-> **臨床重點**：翼點是額骨、頂骨、顳骨與蝶骨大翼的交匯處，是顱骨最薄弱的區域之一。翼點骨折可能損傷腦膜中动脉，導致急性硬膜外血腫。
+> **臨床重點**：翼點是額骨、頂骨、顳骨與蝶骨大翼的交匯處，是顱骨最薄弱的區域之一。翼點骨折可能損傷腦膜中動脈，導致急性硬膜外血腫。
 
 ## Pterygoid Canal（翼管）
 
@@ -12735,7 +12697,6 @@ Kiesselbach's area 不僅有豐富靜脈叢，**动脉供血**亦相當可觀：
 
 - **Arterial anastomoses around shoulder**：720f
 
-# Gray's Anatomy — Head & Neck Segment 40
 
 ## Skeletal Framework
 
@@ -13038,7 +12999,7 @@ Kiesselbach's area 不僅有豐富靜脈叢，**动脉供血**亦相當可觀：
 ## Vagus Nerve (迷走神經)
 
 ### Course in neck
-- **In carotid sheath** (頸动脉鞘)
+- **In carotid sheath** (頸動脈鞘)
 - **Pharyngeal branch** (咽支), 1068
 - **Superior laryngeal nerve** (喉上神經), 1068
 - **Recurrent laryngeal nerve** (喉返神經)
@@ -13046,8 +13007,7 @@ Kiesselbach's area 不僅有豐富靜脈叢，**动脉供血**亦相當可觀：
 > **臨床重點**：**Vagus nerve injury** (迷走神經損傷) — hoarseness, swallowing difficulties
 
 
-# Gray's Anatomy — Head & Neck
-## Segment 41：Index（索引）
+## Index（索引）
 
 ---
 
@@ -13632,7 +13592,6 @@ Kiesselbach's area 不僅有豐富靜脈叢，**动脉供血**亦相當可觀：
 ### Zygomatic Bone（顴骨）
 - **Zygomatic bone**，856, 858, 934f
 
-# Gray's Anatomy — Head & Neck Segment 42
 
 ## Zygomatic Region (顴骨區)
 

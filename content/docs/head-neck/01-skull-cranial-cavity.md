@@ -36,11 +36,11 @@ weight: 1
 
 | 結構 | 內容物 |
 |------|--------|
-| **視神經管**（Optic canal） | **視神經**（II）、眼动脉（Ophthalmic artery） |
+| **視神經管**（Optic canal） | **視神經**（II）、眼動脈（Ophthalmic artery） |
 | **圓孔**（Foramen rotundum） | **上頜神經**（V2） |
 | **卵圓孔**（Foramen ovale） | **下頜神經**（V3）、岩小神經（Lesser petrosal nerve） |
-| **棘孔**（Foramen spinosum） | **中腦膜动脉**（Middle meningeal artery） |
-| **破裂孔**（Foramen lacerum） | 內頸动脉（Internal carotid artery）通過 |
+| **棘孔**（Foramen spinosum） | **中腦膜動脈**（Middle meningeal artery） |
+| **破裂孔**（Foramen lacerum） | 內頸動脈（Internal carotid artery）通過 |
 
 ### 顱後窩（Posterior Cranial Fossa）
 
@@ -49,7 +49,7 @@ weight: 1
 | **頸靜脈孔**（Jugular foramen） | **舌咽神經（IX）**、**迷走神經（X）**、**副神經（XI）**、頸靜脈（Internal jugular vein） |
 | **舌下神經管**（Hypoglossal canal） | **舌下神經**（XII） |
 | **內耳道**（Internal acoustic meatus） | **前庭蝸神經**（VIII）、面神經（VII） |
-| **枕骨大孔**（Foramen magnum） | **延腦**（Medulla oblongata）、椎动脉（Vertebral artery）、脊副神經（Spinal accessory nerve） |
+| **枕骨大孔**（Foramen magnum） | **延腦**（Medulla oblongata）、椎動脈（Vertebral artery）、脊副神經（Spinal accessory nerve） |
 
 ## 顱底外面（Exocranial Base）
 
@@ -59,7 +59,7 @@ weight: 1
 - **莖突**（Styloid process）：莖突咽肌、莖突舌肌、莖突下頜韌帶附著
 - **卵圓孔**與**棘孔**：與顱中窩相同結構的外面開口
 - **頸靜脈窩**（Jugular fossa）：容納頸靜脈上球
-- **破裂孔**：軟骨封閉，內有內頸动脉神經叢
+- **破裂孔**：軟骨封閉，內有內頸動脈神經叢
 
 ## 顱腔內容物
 

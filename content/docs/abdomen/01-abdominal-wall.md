@@ -7,7 +7,7 @@ weight: 1
 
 > - 腹壁骨骼邊界與肌肉層次是理解腹部外科的基礎
 > - **腹股溝管（Inguinal Canal）** 的結構與內容物是考試重點
-> - **腹壁下动脉（Inferior Epigastric Artery）** 是區分直疝與斜疝的標誌
+> - **腹壁下動脈（Inferior Epigastric Artery）** 是區分直疝與斜疝的標誌
 
 ---
 
@@ -45,7 +45,7 @@ weight: 1
 ### 4. 腹直肌（Rectus Abdominis）
 
 - 雙側成對，位於白線兩側
-- 包含**腹壁上动脉（Superior Epigastric Artery）** 與**腹壁下动脉（Inferior Epigastric Artery）**
+- 包含**腹壁上動脈（Superior Epigastric Artery）** 與**腹壁下動脈（Inferior Epigastric Artery）**
 - 被**腹直肌鞘（Rectus Sheath）** 包覆
 
 ---
@@ -76,21 +76,21 @@ weight: 1
 
 | 性別 | 內容物 |
 |------|--------|
-| **男性** | **精索（Spermatic Cord）**：包含睪丸动脉、蔓狀靜脈叢、輸精管 |
-| **女性** | **子宫圓韌帶（Round Ligament）** |
+| **男性** | **精索（Spermatic Cord）**：包含睪丸動脈、蔓狀靜脈叢、輸精管 |
+| **女性** | **子宮圓韌帶（Round Ligament）** |
 
 ---
 
 ## 腹壁血管
 
-### 动脉供應
+### 動脈供應
 
-| 动脉 | 起源 | 分布範圍 |
+| 動脈 | 起源 | 分布範圍 |
 |------|------|----------|
-| **腹壁上动脉（Superior Epigastric A.）** | 胸廓內动脉（Internal Mammary A.） | 腹直肌上部 |
-| **腹壁下动脉（Inferior Epigastric A.）** | 髂外动脉（External Iliac A.） | 腹直肌下部 |
+| **腹壁上動脈（Superior Epigastric A.）** | 胸廓內動脈（Internal Mammary A.） | 腹直肌上部 |
+| **腹壁下動脈（Inferior Epigastric A.）** | 髂外動脈（External Iliac A.） | 腹直肌下部 |
 
-> **臨床重點**：腹壁下动脉是區分**直疝（Direct Hernia）** 與**斜疝（Indirect Hernia）** 的重要標誌。斜疝穿過內腹股溝環（在腹壁下动脉外側），直疝則從海氏三角區域突出（在腹壁下动脉內側）。
+> **臨床重點**：腹壁下動脈是區分**直疝（Direct Hernia）** 與**斜疝（Indirect Hernia）** 的重要標誌。斜疝穿過內腹股溝環（在腹壁下動脈外側），直疝則從海氏三角區域突出（在腹壁下動脈內側）。
 
 ---
 
@@ -100,7 +100,7 @@ weight: 1
 > 
 > - **斜疝（Indirect Hernia）**：經由腹股溝內環突出，沿精索路徑，可進入陰囊。常見於年輕男性，與先天性腹膜鞘突未閉有關。
 > 
-> - **直疝（Direct Hernia）**：經由海氏三角（Hesselbach's Triangle）突出，位於腹壁下动脉內側，多見於老年男性，與腹壁肌肉退化有關。
+> - **直疝（Direct Hernia）**：經由海氏三角（Hesselbach's Triangle）突出，位於腹壁下動脈內側，多見於老年男性，與腹壁肌肉退化有關。
 > 
 > - 手術修補方式包括：**Shouldice修補**、**Lichtenstein無張力修補**、以及腹腔鏡修補術。
 

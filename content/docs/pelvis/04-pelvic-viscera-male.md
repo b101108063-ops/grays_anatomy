@@ -10,7 +10,7 @@ weight: 4
 - **攝護腺（Prostate）**位於膀胱下方，**正中葉**肥大可壓迫尿道導致尿路阻塞
 - **肛門指診（DRE）**可在距肛門約 **4 cm** 處觸及攝護腺
 - **儲精囊（Seminal Vesicles）**位於膀胱底與直腸之間，分泌精液
-- **睪丸（Testis）**血液供應來自**睪丸动脉（testicular artery）**，靜脈回流經**蔓狀靜脈叢（pampiniform plexus）**
+- **睪丸（Testis）**血液供應來自**睪丸動脈（testicular artery）**，靜脈回流經**蔓狀靜脈叢（pampiniform plexus）**
 
 ---
 
@@ -47,9 +47,9 @@ weight: 4
 
 | 血管 | 來源 |
 |------|------|
-| **膀胱上动脉（Superior Vesical Artery）** | 臍动脉（umbilical artery）→ 髂內动脉 |
-| **膀胱下动脉（Inferior Vesical Artery）** | 髂內动脉（internal iliac artery） |
-| **閉孔动脉（Obturator Artery）** | 髂內动脉（通常） |
+| **膀胱上動脈（Superior Vesical Artery）** | 臍動脈（umbilical artery）→ 髂內動脈 |
+| **膀胱下動脈（Inferior Vesical Artery）** | 髂內動脈（internal iliac artery） |
+| **閉孔動脈（Obturator Artery）** | 髂內動脈（通常） |
 
 ### 膀胱的神經支配
 
@@ -67,24 +67,24 @@ weight: 4
 
 | 區段 | 說明 |
 |------|------|
-| **腰段** | 從腎盂向下，跨過**髂總动脉（common iliac artery）**分叉處 |
+| **腰段** | 從腎盂向下，跨過**髂總動脈（common iliac artery）**分叉處 |
 | **骨盆段** | 沿盆腔側壁向前內側走行，介於**卵巢窝**（女）與**閉孔內肌**（男）表面 |
 | **膀胱壁段** | 斜行穿過膀胱壁，形成**輸尿管口（ureteric orifice）** |
 
-### 输尿管口（Ureteric Orifice）
+### 輸尿管口（Ureteric Orifice）
 
-- 两侧输尿管口與**膀胱頸（bladder neck）**呈**三角形**排列，構成**膀胱三角（trigone）**
-- 输尿管斜行穿過膀胱壁的機制：**防止尿液逆流（vesicoureteral reflux）**
+- 两側輸尿管口與**膀胱頸（bladder neck）**呈**三角形**排列，構成**膀胱三角（trigone）**
+- 輸尿管斜行穿過膀胱壁的機制：**防止尿液逆流（vesicoureteral reflux）**
 
-> ⚠️ **解剖關係**：男性輸尿管骨盆段在**攝護腺**外上方，與**儲精囊**相鄰；女性輸尿管在**卵巢懸韌帶**與**子宫动脉**下方走行，與子宫血管關係密切。
+> ⚠️ **解剖關係**：男性輸尿管骨盆段在**攝護腺**外上方，與**儲精囊**相鄰；女性輸尿管在**卵巢懸韌帶**與**子宮動脈**下方走行，與子宮血管關係密切。
 
-### 输尿管的血液供應
+### 輸尿管的血液供應
 
 | 區段 | 主要供血 |
 |------|----------|
-| **上段（腎盂至髂總动脉）** | 腎动脉、卵巢/睪丸动脉 |
-| **中段（髂總动脉至膀胱）** | 髂總/髂外动脉、卵巢/睪丸动脉 |
-| **下段（膀胱壁段）** | 膀胱上/下动脉、子宮动脉（女性） |
+| **上段（腎盂至髂總動脈）** | 腎動脈、卵巢/睪丸動脈 |
+| **中段（髂總動脈至膀胱）** | 髂總/髂外動脈、卵巢/睪丸動脈 |
+| **下段（膀胱壁段）** | 膀胱上/下動脈、子宮動脈（女性） |
 
 ---
 
@@ -103,7 +103,7 @@ weight: 4
 
 | 分葉 | 英文 | 位置 | 臨床意義 |
 |------|------|------|----------|
-| **正中葉（Middle Lobe）** | Middle Lobe | 尿道內口與射精管之間 | **肥大**可壓迫尿道内口 → 排尿困難、尿潴留 |
+| **正中葉（Middle Lobe）** | Middle Lobe | 尿道內口與射精管之間 | **肥大**可壓迫尿道內口 → 排尿困難、尿潴留 |
 | **左/右葉（Left/Right Lobe）** | Left/Right Lobe | 尿道兩側 | 前列腺增生主要發生部位 |
 | **後葉（Posterior Lobe）** | Posterior Lobe | 直腸可觸及處 | **癌症**好發部位，肛門指診（DRE）可觸及 |
 
@@ -113,9 +113,9 @@ weight: 4
 
 | 血管 | 來源 |
 |------|------|
-| **攝護腺動骻（Prostatic Artery）** | 髂內动脉（internal iliac artery）→ 膀胱下动脉分支 |
-| **直腸中动脉（Middle Rectal Artery）** | 髂內动脉 |
-| **閉孔动脉（Obturator Artery）** | 髂內动脉（變異分支） |
+| **攝護腺動骻（Prostatic Artery）** | 髂內動脈（internal iliac artery）→ 膀胱下動脈分支 |
+| **直腸中動脈（Middle Rectal Artery）** | 髂內動脈 |
+| **閉孔動脈（Obturator Artery）** | 髂內動脈（變異分支） |
 
 ### 攝護腺的神經支配
 
@@ -159,16 +159,16 @@ weight: 4
 
 | 血管 | 來源 | 說明 |
 |------|------|------|
-| **睪丸动脉（Testicular Artery）** | 主動骻（Abdominal Aorta，腎动脉下方） | 直接來自主動骻，血氧含量高 |
-| **提睪肌动脉（Cremasteric Artery）** | 腹壁下动脉（inferior epigastric artery） | 营养提睪肌 |
-| **輸精管动脉（Deferential Artery）** | 膀胱上动脉 | 营养输精管 |
+| **睪丸動脈（Testicular Artery）** | 主動骻（Abdominal Aorta，腎動脈下方） | 直接來自主動骻，血氧含量高 |
+| **提睪肌動脈（Cremasteric Artery）** | 腹壁下動脈（inferior epigastric artery） | 營養提睪肌 |
+| **輸精管動脈（Deferential Artery）** | 膀胱上動脈 | 營養輸精管 |
 
 ### 靜脈回流
 
 | 靜脈 | 回流途徑 | 臨床意義 |
 |------|----------|----------|
 | **蔓狀靜脈叢（ Pampiniform Plexus）** | → **睪丸靜脈（Testicular Vein）** | 左側 → 左腎靜脈；右側 → 下腔靜脈（IVC） |
-| **蔓狀靜脈叢** | 睪丸动脉周圍靜脈網 | **精子生成**需要低溫環境（約 35°C，低於體溫） |
+| **蔓狀靜脈叢** | 睪丸動脈周圍靜脈網 | **精子生成**需要低溫環境（約 35°C，低於體溫） |
 
 > **靜脈曲張**：**左側**睪丸靜脈曲張常因左腎靜脈高壓所致，可影響精子品質導致**男性不孕症**。
 

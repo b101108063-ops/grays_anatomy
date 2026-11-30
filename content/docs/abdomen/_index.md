@@ -4,6 +4,7 @@ description: "Gray's Anatomy - Abdomen"
 categories: ["anatomy", "grays-anatomy"]
 tags: ["abdomen", "gi", "stomach", "intestine", "anatomy"]
 date: 2026-09-09
+weight: 4
 ---
 
 # 腹部 Abdomen
@@ -58,7 +59,7 @@ date: 2026-09-09
 
 迴腸開口於大腸，即 **cecum（盲腸）** 與 **ascending colon（升結腸）** 交界處。兩個向腸腔突出的瓣膜（**ileocecal fold（迴盲褶）**）包繞此開口（圖 4.67）。ileocecal fold 的兩瓣在末端會合形成脊狀結構，迴腸的肌肉組織延續至每瓣，形成一個 **sphincter（括約肌）**。ileocecal fold 的可能功能包括防止內容物從盲腸逆流至迴腸，以及調節內容物從迴腸進入盲腸的通過。
 
-> **臨床重點**：ileocecal fold 的生理功能使其具有防止逆流與調控通過的双重作用。
+> **臨床重點**：ileocecal fold 的生理功能使其具有防止逆流與調控通過的雙重作用。
 
 迴腸的血液供應（圖 4.68）包括：
 - 來自 **superior mesenteric artery（腸繫膜上動脈）** 的 **ileal arteries（迴腸動脈）**
@@ -76,7 +77,7 @@ date: 2026-09-09
 
 十二指腸潰瀆通常發生在十二指腸上部，但現今已比五十年前少見得多。早期無有效治療，患者死於出血或腹膜炎。隨著外科技術發展，患者接受廣泛的上胃腸手術以預防潰瀆復發，對部分患者而言治療本身具有危險性。隨著對胃酸分泌機制認識的深入，藥物相繼問世，包括間接阻斷 acid stimulation（酸刺激）的 **histamine H2-receptor antagonists（H2 受體拮抗劑）**，以及直接抑制胃壁細胞產酸的 **proton pump inhibitors（氫離子幫浦抑制劑）**。患者亦需篩檢 **Helicobacter pylori（幽門螺旋桿菌）**，除菌治療（抗生素）可顯著減少十二指腸潰瀆的形成。
 
-> **臨床重點**：從解剖學角度，十二指腸潰瀆可分為前壁潰瀆與後壁潰瀆。**後壁潰瀆**侵蝕 **gastroduodenal artery（胃十二指腸動脈）** 或更常見的 **posterior superior pancreaticoduodenal artery（後上胰十二指腸動脈）**，可能導致大出血甚至致命。治療可能需要廣泛上腹部手術結紮血管，或由放射科醫師從股动脉逆行插管至腹腔动脉，以線圈栓塞出血區域。**前壁潰瀆**侵蝕進入腹膜腔，引起腹膜炎，強烈的發炎反應與局部腸阻塞促使 **greater omentum（大網膜）** 黏連封堵穿孔。胃與十二指腸中大量的氣體進入腹膜腔，可在患者站立時的胸部 X 光片中見到橫膈膜下氣體。手街治療在多數情況下仍是必要的。
+> **臨床重點**：從解剖學角度，十二指腸潰瀆可分為前壁潰瀆與後壁潰瀆。**後壁潰瀆**侵蝕 **gastroduodenal artery（胃十二指腸動脈）** 或更常見的 **posterior superior pancreaticoduodenal artery（後上胰十二指腸動脈）**，可能導致大出血甚至致命。治療可能需要廣泛上腹部手術結紮血管，或由放射科醫師從股動脈逆行插管至腹腔動脈，以線圈栓塞出血區域。**前壁潰瀆**侵蝕進入腹膜腔，引起腹膜炎，強烈的發炎反應與局部腸阻塞促使 **greater omentum（大網膜）** 黏連封堵穿孔。胃與十二指腸中大量的氣體進入腹膜腔，可在患者站立時的胸部 X 光片中見到橫膈膜下氣體。手街治療在多數情況下仍是必要的。
 
 ### Examination of the Upper Gastrointestinal Tract（上胃腸道檢查）
 
@@ -165,7 +166,7 @@ date: 2026-09-09
 - **left colic artery（左結腸動脈）**，來自 inferior mesenteric artery
 
 **乙狀結腸**：
-- **sigmoidal arteries（乙狀結腸动脉）**，來自 inferior mesenteric artery
+- **sigmoidal arteries（乙狀結腸動脈）**，來自 inferior mesenteric artery
 
 ### In the Clinic（臨床內容）
 
@@ -185,9 +186,9 @@ date: 2026-09-09
 
 #### 直腸與肛管的血液供應（圖 4.86）
 
-- **superior rectal artery（直腸上动脉）**，來自 **inferior mesenteric artery（腸繫膜下动脉）**
-- **middle rectal artery（直腸中动脉）**，來自 **internal iliac artery（髂內动脉）**
-- **inferior rectal artery（直腸下动脉）**，來自 **internal pudendal artery（陰部內动脉）**（來自 internal iliac artery）
+- **superior rectal artery（直腸上動脈）**，來自 **inferior mesenteric artery（腸繫膜下動脈）**
+- **middle rectal artery（直腸中動脈）**，來自 **internal iliac artery（髂內動脈）**
+- **inferior rectal artery（直腸下動脈）**，來自 **internal pudendal artery（陰部內動脈）**（來自 internal iliac artery）
 
 ---
 
@@ -230,7 +231,7 @@ date: 2026-09-09
 
 > **臨床重點**：小腸腸繫膜的近端附著處從 **suspensory muscle of duodenum**（十二指腸懸韌帶，又稱 **ligament of Treitz**）開始，此結構決定了 **duodenojejunal junction**（十二指腸空腸交界處）的位置。小腸腸繫膜的終點位於右腰部的 **ileocecal junction**（迴腸盲腸交界處）。這條長軸的固定線可防止腸道意外扭轉。
 >
-> 若十二指腸空腸曲或盲腸未能到達正常位置，小腸腸繫膜的起源點會縮短，使小腸得以繞著**上腸繫膜动脉（superior mesenteric artery）**的軸線扭轉。腸道的扭轉稱為 **volvulus**（腸扭結），可能導致血流減少甚至組織梗塞。
+> 若十二指腸空腸曲或盲腸未能到達正常位置，小腸腸繫膜的起源點會縮短，使小腸得以繞著**上腸繫膜動脈（superior mesenteric artery）**的軸線扭轉。腸道的扭轉稱為 **volvulus**（腸扭結），可能導致血流減少甚至組織梗塞。
 >
 > 有些患者的盲腸位於中腹部。從盲腸及右側結腸會形成一系列腹膜褶皺（**Ladd's bands**），延伸至肝臟右下方並壓迫十二指腸。此時可能同時發生小腸扭結與十二指腸阻塞，可能需要緊急手術切斷這些黏連帶。
 
@@ -239,7 +240,7 @@ date: 2026-09-09
 ## Bowel Obstruction（腸道阻塞）
 腸道阻塞可分為功能性或機械性。**Mechanical obstruction**（機械性阻塞）由腔內、壁內或外在腫塊引起，可能源於異物、腸壁腫瘤，或來自黏連、胚胎期黏帶的外在壓迫（圖 4.89）。
 
-**Functional obstruction**（功能性阻塞）通常因腸道無法蠕動所致，常見於術後過度操作腸道所引起。其他原因包括電解質異常（例如鈉、鉀失衡），導致腸道麻痺，纠正後可恢復。
+**Functional obstruction**（功能性阻塞）通常因腸道無法蠕動所致，常見於術後過度操作腸道所引起。其他原因包括電解質異常（例如鈉、鉀失衡），導致腸道麻痺，糾正後可恢復。
 
 > **臨床重點**：阻塞的症狀與體徵取決於阻塞發生的位置。主要症狀為腹部中央的間歇性絞痛，反映蠕動波試圖克服阻塞的過程。低位置（遠端）阻塞會導致腹部膨脹，因近端腸段充滿液體。高位置（近端小腸）阻塞可能不引起腹部膨脹。
 >
@@ -315,7 +316,7 @@ date: 2026-09-09
 - **Right kidney**（右腎）
 - **Right suprarenal gland**（右腎上腺）
 
-**Porta hepatis**（肝門）是**hepatic arteries**（肝动脉）與**portal vein**（門靜脈）進入肝臟的入口，也是**hepatic ducts**（肝管）離開的出口（圖 4.95）。
+**Porta hepatis**（肝門）是**hepatic arteries**（肝動脈）與**portal vein**（門靜脈）進入肝臟的入口，也是**hepatic ducts**（肝管）離開的出口（圖 4.95）。
 
 ### Associated Ligaments（相關韌帶）
 肝臟透過**falciform ligament**（鐮狀韌帶）附著於前腹壁，除了與橫膈相連的一小區域（**bare area**，裸露區）外，肝臟幾乎完全被臟層腹膜包圍（圖 4.96）。
@@ -337,8 +338,8 @@ date: 2026-09-09
 
 肝臟的**arterial supply（動脈供應）**包括：
 
-- **Right hepatic artery**（右肝动脉）——來自**proper hepatic artery**（肝固有动脉），為**common hepatic artery**（肝總动脉）的分支（起源於**celiac trunk**，腹腔幹）；
-- **Left hepatic artery**（左肝动脉）——同樣來自肝固有动脉，肝總动脉的分支。
+- **Right hepatic artery**（右肝動脈）——來自**proper hepatic artery**（肝固有動脈），為**common hepatic artery**（肝總動脈）的分支（起源於**celiac trunk**，腹腔幹）；
+- **Left hepatic artery**（左肝動脈）——同樣來自肝固有動脈，肝總動脈的分支。
 
 ### Gallbladder（膽囊）
 **Gallbladder**（膽囊）是一個梨形的囊狀結構，位於肝臟右葉臟面的膽囊窩中，介於右葉與方葉之間（圖 4.95）。膽囊包括：
@@ -347,7 +348,7 @@ date: 2026-09-09
 - **Body of gallbladder**（膽囊體）：位於窩中的主要部分，可能與橫結腸及十二指腸上部相鄰；
 - **Neck of gallbladder**（膽囊頸）：狹窄的部分，黏膜褶皺形成**spiral fold**（螺旋瓣）。
 
-> **臨床重點**：膽囊的**arterial supply（動脈供應）**為**cystic artery**（膽囊动脉），來自右肝动脉（肝固有动脉的分支）（圖 4.97）。
+> **臨床重點**：膽囊的**arterial supply（動脈供應）**為**cystic artery**（膽囊動脈），來自右肝動脈（肝固有動脈的分支）（圖 4.97）。
 >
 > 膽囊接收、濃縮並儲存肝臟產生的膽汁。
 
@@ -374,13 +375,13 @@ date: 2026-09-09
 ### Arterial Supply to the Pancreas（胰臟的動脈供應）
 胰臟的**arterial supply（動脈供應）**包括（圖 4.101）：
 
-- **Gastroduodenal artery**（胃十二指腸动脉）——來自**common hepatic artery**（肝總动脉），為**celiac trunk**（腹腔幹）的分支
-- **Anterior superior pancreaticoduodenal artery**（胰十二指腸上前动脉）——來自胃十二指腸动脉
-- **Posterior superior pancreaticoduodenal artery**（胰十二指腸上後动脉）——來自胃十二指腸动脉
-- **Dorsal pancreatic artery**（胰背动脉）——來自**inferior pancreatic artery**（胰下动脉），為**splenic artery**（脾动脉）的分支
-- **Great pancreatic artery**（胰大动脉）——來自胰下动脉，脾动脉的分支
-- **Anterior inferior pancreaticoduodenal artery**（胰十二指腸下前动脉）——來自**inferior pancreaticoduodenal artery**（胰十二指腸下动脉），為**superior mesenteric artery**（上腸繫膜动脉）的分支
-- **Posterior inferior pancreaticoduodenal artery**（胰十二指腸下後动脉）——來自胰十二指腸下动脉，上腸繫膜动脉的分支
+- **Gastroduodenal artery**（胃十二指腸動脈）——來自**common hepatic artery**（肝總動脈），為**celiac trunk**（腹腔幹）的分支
+- **Anterior superior pancreaticoduodenal artery**（胰十二指腸上前動脈）——來自胃十二指腸動脈
+- **Posterior superior pancreaticoduodenal artery**（胰十二指腸上後動脈）——來自胃十二指腸動脈
+- **Dorsal pancreatic artery**（胰背動脈）——來自**inferior pancreatic artery**（胰下動脈），為**splenic artery**（脾動脈）的分支
+- **Great pancreatic artery**（胰大動脈）——來自胰下動脈，脾動脈的分支
+- **Anterior inferior pancreaticoduodenal artery**（胰十二指腸下前動脈）——來自**inferior pancreaticoduodenal artery**（胰十二指腸下動脈），為**superior mesenteric artery**（上腸繫膜動脈）的分支
+- **Posterior inferior pancreaticoduodenal artery**（胰十二指腸下後動脈）——來自胰十二指腸下動脈，上腸繫膜動脈的分支
 
 ---
 
@@ -392,7 +393,7 @@ date: 2026-09-09
 > 環狀胰臟有時可在產前超聲檢查中診斷出來。十二指腸阻塞可能阻止胎兒吞嚥足夠的羊水，導致羊水量增加（**polyhydramnios**，羊水過多）。
 
 ### Pancreatic Cancer（胰臟癌）
-> **臨床重點**：胰臟癌佔死亡總數的相當比例，常被稱為「無聲殺手」。胰臟惡性腫瘤可發生在胰臟任何部位，但最常見於胰頭與胰頸。患者可能出現非特異性症狀，包括上腹痛、食慾不振及體重減輕。根據腫瘤的确切位置，可能造成膽管阻塞，導致**obstructive jaundice**（阻塞性黃疸）。
+> **臨床重點**：胰臟癌佔死亡總數的相當比例，常被稱為「無聲殺手」。胰臟惡性腫瘤可發生在胰臟任何部位，但最常見於胰頭與胰頸。患者可能出現非特異性症狀，包括上腹痛、食慾不振及體重減輕。根據腫瘤的確切位置，可能造成膽管阻塞，導致**obstructive jaundice**（阻塞性黃疸）。
 >
 > 儘管在可能根治的患者中會建議手術治療，但大多數確診的癌症已經局部蔓延，侵犯門靜脈與上腸繫膜血管，並可能延伸至肝門。淋巴結轉移也很常見，這些因素通常已無法進行根治性手術。
 >
@@ -407,7 +408,7 @@ date: 2026-09-09
 
 ### 膽汁引流系統
 
-膽汁引流系統起自**肝臟**，連接**膽囊**，開口於**十二指腸降部**（圖 4.102）。導管的匯合始於**肝臟實質**，一路汇集直至形成**左、右肝管**（left and right hepatic ducts），分別引流肝臟相應葉的膽汁。
+膽汁引流系統起自**肝臟**，連接**膽囊**，開口於**十二指腸降部**（圖 4.102）。導管的匯合始於**肝臟實質**，一路匯集直至形成**左、右肝管**（left and right hepatic ducts），分別引流肝臟相應葉的膽汁。
 
 兩條肝管會合形成**總肝管**（common hepatic duct），與**肝固有動脈**（hepatic artery proper）及**肝門靜脈**（portal vein）共同走行於**小網膜**（lesser omentum）游離緣。
 
@@ -541,7 +542,7 @@ date: 2026-09-09
 
 ---
 
-## Arterial Supply — Abdominal Aorta（腹主動脈的动脉供應）
+## Arterial Supply — Abdominal Aorta（腹主動脈的動脈供應）
 
 ### Overview（概覽）
 
@@ -559,7 +560,7 @@ date: 2026-09-09
 |---|---|---|
 | **Foregut（前腸）** | 腹部食道 → 十二指腸降部大乳頭（major duodenal papilla）下方 | **腹腔幹**（Celiac trunk） |
 | **Midgut（中腸）** | 十二指腸降部大乳頭以下 → 橫結腸近端 2/3 與遠端 1/3 交界處 | **上腸繫膜動脈**（SMA） |
-| **Hindgut（後腸）** | 左結腸彎（横結腸遠端 1/3 交界處）→ 肛門管中部 | **下腸繫膜動脈**（IMA） |
+| **Hindgut（後腸）** | 左結腸彎（橫結腸遠端 1/3 交界處）→ 肛門管中部 | **下腸繫膜動脈**（IMA） |
 
 **前腸**包含：腹部食道、**胃**（stomach）、**十二指腸**（上部）、**肝臟**、**胰臟**及**膽囊**，以及與前腸發育相關的**脾臟**。
 
@@ -593,11 +594,11 @@ date: 2026-09-09
 - **右胃網膜動脈**（right gastro-omental artery）：沿胃大彎向左，與脾動脈來的左胃網膜動
 
 脈吻合，供應胃的兩面，並發出分支進入大網膜。
-- **胰十二指腸上前動脈**（anterior superior pancreaticoduodenal artery）：向下走行，與**胰十二指腸上後動脈**共同供應**胰臟頭部**與**十二指腸**（圖 4.113），最終與**胰十二指腸下动脉**的前後分支**吻合**。
+- **胰十二指腸上前動脈**（anterior superior pancreaticoduodenal artery）：向下走行，與**胰十二指腸上後動脈**共同供應**胰臟頭部**與**十二指腸**（圖 4.113），最終與**胰十二指腸下動脈**的前後分支**吻合**。
 
 ### Celiac Trunk — Clinical Summary
 
-> **臨床重點**：腹腔幹供應前腸的主要血流，其三條分支（left gastric、splenic、common hepatic）在上腹部手術中至關重要。肝固有動脈在肝門處的分叉變異常見，術前血管影像評估（CTA）對肝膽胰手術極為重要。膽囊切除術中若傷及右肝動脈或膽囊动脉，可導致膽道損傷與大出血。
+> **臨床重點**：腹腔幹供應前腸的主要血流，其三條分支（left gastric、splenic、common hepatic）在上腹部手術中至關重要。肝固有動脈在肝門處的分叉變異常見，術前血管影像評估（CTA）對肝膽胰手術極為重要。膽囊切除術中若傷及右肝動脈或膽囊動脈，可導致膽道損傷與大出血。
 
 ---
 
@@ -610,27 +611,27 @@ date: 2026-09-09
 - **前方**：被**脾靜脈**與**胰臟頸部**跨越。
 - **後方**：有**左腎靜脈**、**胰臟鉤突**（uncinate process）及**十二指腸下部**。
 
-上台腸繫膜動脈發出第一條分支——**胰十二指腸下动脉**（inferior pancreaticoduodenal artery）後，於左側發出**空腸动脉**（jejunal arteries）與**迴腸动脉**（ileal arteries）（圖 4.115）。右側主幹則發出三條血管：
+上台腸繫膜動脈發出第一條分支——**胰十二指腸下動脈**（inferior pancreaticoduodenal artery）後，於左側發出**空腸動脈**（jejunal arteries）與**迴腸動脈**（ileal arteries）（圖 4.115）。右側主幹則發出三條血管：
 
-- **中結腸动脉**（middle colic artery）
-- **右結腸动脉**（right colic artery）
-- **迴結腸动脉**（ileocolic artery）
+- **中結腸動脈**（middle colic artery）
+- **右結腸動脈**（right colic artery）
+- **迴結腸動脈**（ileocolic artery）
 
 以上三支供應**終端迴腸**、**盲腸**、**升結腸**及**橫結腸右側 2/3**。
 
-### Inferior Pancreaticoduodenal Artery（胰十二指腸下动脉）
+### Inferior Pancreaticoduodenal Artery（胰十二指腸下動脈）
 
-**胰十二指腸下动脉**是上台腸繫膜動脈的第一條分支，立即分為**前支**與**後支**，沿胰臟頭部相應側向上攀升。上方與**胰十二指腸上下动脉**的前後支**吻合**（圖 4.114、4.115）。此血管網供應**胰臟頭部、鉤突**與**十二指腸**。
+**胰十二指腸下動脈**是上台腸繫膜動脈的第一條分支，立即分為**前支**與**後支**，沿胰臟頭部相應側向上攀升。上方與**胰十二指腸上下動脈**的前後支**吻合**（圖 4.114、4.115）。此血管網供應**胰臟頭部、鉤突**與**十二指腸**。
 
-### Jejunal and Ileal Arteries（空腸與迴腸动脉）
+### Jejunal and Ileal Arteries（空腸與迴腸動脈）
 
-胰十二指腸下动脉遠端，上台腸繫膜動頸左側發出大量**空腸动脉**與**迴腸动脉**，供應**空腸**與**大部分迴腸**（圖 4.116）。這些分支離開主幹後，走行於**腸繫膜兩層之間**，在向外走行供應小腸的過程中，形成**吻合弓**（anastomosing arches / arcades）。空腸區以單弓為主，隨著向遠端走
+胰十二指腸下動脈遠端，上台腸繫膜動頸左側發出大量**空腸動脈**與**迴腸動脈**，供應**空腸**與**大部分迴腸**（圖 4.116）。這些分支離開主幹後，走行於**腸繫膜兩層之間**，在向外走行供應小腸的過程中，形成**吻合弓**（anastomosing arches / arcades）。空腸區以單弓為主，隨著向遠端走
 
 行，動頸弓的數量逐步增加。
 
 ### SMA — Clinical Summary
 
-> **臨床重點**：上台腸繫膜动脉在急性腸繫膜缺血（acute mesenteric ischemia）中扮演關鍵角色。SMA 開口处粥樣硬化斑塊或栓塞可導致小腸大面積缺血壞死，典型症狀為「腹痛與身體理學檢查不符」（pain out of proportion to exam）。腸繫膜血栓形成亦可發生於心房顫動、心內膜炎或主動脈夾層的患者。
+> **臨床重點**：上台腸繫膜動脈在急性腸繫膜缺血（acute mesenteric ischemia）中扮演關鍵角色。SMA 開口處粥樣硬化斑塊或栓塞可導致小腸大面積缺血壞死，典型症狀為「腹痛與身體理學檢查不符」（pain out of proportion to exam）。腸繫膜血栓形成亦可發生於心房顫動、心內膜炎或主動脈夾層的患者。
 
 ---
 
@@ -640,8 +641,8 @@ date: 2026-09-09
 |---|---|---|---|
 | **Stomach（胃）** | 左上腹，介於食道與十二指腸之間 | **腹腔幹**（左胃、右胃、胃網膜、胃短血管） | 胃小彎（小網膜）、胃大彎（大網膜） |
 | **Spleen（脾臟）** | 左上象限，IX–X 肋 | **脾動脈**（腹腔幹分支） | 胃脾韌帶、脾腎韌帶、胰尾 |
-| **Liver（肝臟）** | 右上腹，橫膈下方 | **肝固有动脉**（腹腔幹→總肝动脉） | 肝門（porta hepatis）、肝靜脈、下腔靜脈 |
-| **Gallbladder（膽囊）** | 肝臟膽囊窩，肝臟下面 | **膽囊动脉**（右肝动脉分支） | 膽囊管→總肝管→膽管 |
+| **Liver（肝臟）** | 右上腹，橫膈下方 | **肝固有動脈**（腹腔幹→總肝動脈） | 肝門（porta hepatis）、肝靜脈、下腔靜脈 |
+| **Gallbladder（膽囊）** | 肝臟膽囊窩，肝臟下面 | **膽囊動脈**（右肝動脈分支） | 膽囊管→總肝管→膽管 |
 
 ### Key Ligaments（關鍵韌帶）
 
@@ -771,18 +772,16 @@ date: 2026-09-09
 > - **上腸繫膜動脈**：供應**十二指腸其餘部分、空腸、迴腸、升結腸及橫結腸近端三分之二**
 > - **下腸繫膜動脈**：供應**橫結腸其餘部分、降結腸、乙狀結腸及大部分直腸**
 >
-> 在**十二指腸降部**存在一個潛在的**分水嶺區 (Watershed Area)**，介於**腹腔幹**與**上腸繫膜動脈**血供之間。該區域缺血並不常見；而介於**上腸繫膜動脈**與**下腸繫膜動
-
-脈**之間、位於**脾彎**的**分水嶺區**則極易缺血。
+> 在**十二指腸降部**存在一個潛在的**分水嶺區 (Watershed Area)**，介於**腹腔幹**與**上腸繫膜動脈**血供之間。該區域缺血並不常見；而介於**上腸繫膜動脈**與**下腸繫膜動脈**之間、位於**脾彎**的**分水嶺區**則極易缺血。
 >
 > 在某些疾病狀態下，**結腸脾彎**可發生缺血，導致黏膜脫落，患者易受感染及**大腸穿孔**，需緊急外科處理。
 >
-> **腹主動脈**及其**腹腔幹、上腸繫膜、下腸繫膜動脈**開口處可能發生**动脉粥狀硬化 (Arteriosclerosis)**。若**腹腔幹**及**上腸繫膜動脈**開口變窄，腸道血供減少，飯後腸道氧氣需求超過狹窄血管的血流供應，導致**腸系膜心絞痛 (Mesenteric Angina)**，患者因疼痛而拒食，迅速消瘦。診斷靠**主動脈血管攝影**，以**側位像 (Lateral View)** 最佳。
+> **腹主動脈**及其**腹腔幹、上腸繫膜、下腸繫膜動脈**開口處可能發生**動脈粥狀硬化 (Arteriosclerosis)**。若**腹腔幹**及**上腸繫膜動脈**開口變窄，腸道血供減少，飯後腸道氧氣需求超過狹窄血管的血流供應，導致**腸系膜心絞痛 (Mesenteric Angina)**，患者因疼痛而拒食，迅速消瘦。診斷靠**主動脈血管攝影**，以**側位像 (Lateral View)** 最佳。
 
 ---
 
 ## Lymphatics（淋巴系統）
-腹膜內胃腸道（至直腸下方）、**脾臟、胰臟、膽囊及肝臟**的淋巴引流，經由淋巴管及淋巴結，最終注入**主動脈前淋巴結 (Pre-aortic Lymph Nodes)** 在**腹部主動脈三條前分支起點**處的大集合群。這些淋巴結群依其相應的动脉分支命名為：
+腹膜內胃腸道（至直腸下方）、**脾臟、胰臟、膽囊及肝臟**的淋巴引流，經由淋巴管及淋巴結，最終注入**主動脈前淋巴結 (Pre-aortic Lymph Nodes)** 在**腹部主動脈三條前分支起點**處的大集合群。這些淋巴結群依其相應的動脈分支命名為：
 
 - **腹腔淋巴結群 (Celiac Group)**
 - **上腸繫膜淋巴結群 (Superior Mesenteric Group)**
@@ -822,7 +821,7 @@ date: 2026-09-09
 
 **行徑：**
 
-- **頸部**：位於**頸动脉鞘 (Carotid Sheath)** 後方
+- **頸部**：位於**頸動脈鞘 (Carotid Sheath)** 後方
 - **上胸部**：位於**肋骨頸**前方
 - **下胸部**：位於**椎體側面**
 - **腹部**：位於**腰椎椎體前外側**
@@ -908,7 +907,7 @@ date: 2026-09-09
 ### Thoracic Splanchnic Nerves（胸臟神經）
 Greater splanchnic nerve 起源於 **T5–T9** 或 **T6–T10** thoracic ganglia，穿過 **crura of the diaphragm** 進入 **celiac ganglion**。
 
-> **臨床重點**：Greater splanchnic nerve 携带節前交感纖維至 celiac ganglion，控制大部分腹部臟器的交感神經支配。
+> **臨床重點**：Greater splanchnic nerve 携帶節前交感纖維至 celiac ganglion，控制大部分腹部臟器的交感神經支配。
 
 **Lesser splanchnic nerve** 起源於第九、十對（或第十、十一對）胸神經節，分布至 **aorticorenal ganglion**。
 
@@ -920,9 +919,9 @@ Greater splanchnic nerve 起源於 **T5–T9** 或 **T6–T10** thoracic ganglia
 同樣地，**sacral splanchnic nerves** 從薦部發出，進入 **inferior hypogastric plexus**（prevertebral plexus 向骨盆腔的延伸）。
 
 ### Pelvic Splanchnic Nerves（盆腔臟神經）
-**Pelvic splanchnic nerves**（副交感根）為特有結構，為唯一携带副交感纖維的臟神經。它們**非**起源於交感幹，而是直接起源於 **S2–S4** 的前支。
+**Pelvic splanchnic nerves**（副交感根）為特有結構，為唯一携帶副交感纖維的臟神經。它們**非**起源於交感幹，而是直接起源於 **S2–S4** 的前支。
 
-節前副交感纖維自骶髓發出，經 S2–S4 脊神經至 **inferior hypogastric plexus**。部分纖維向上進入腹部 prevertebral plexus，隨动脉分布至 **hindgut**。
+節前副交感纖維自骶髓發出，經 S2–S4 脊神經至 **inferior hypogastric plexus**。部分纖維向上進入腹部 prevertebral plexus，隨動脈分布至 **hindgut**。
 
 > **臨床重點**：此路徑提供遠端 1/3 **橫結腸（Transverse Colon）**、**降結腸（Descending Colon）** 及 **乙狀結腸（Sigmoid Colon）** 的副交感神經支配。
 
@@ -939,7 +938,7 @@ Greater splanchnic nerve 起源於 **T5–T9** 或 **T6–T10** thoracic ganglia
 |---|---|---|
 | **Celiac plexus** | 兩側 **Celiac ganglia**、單一 **Superior mesenteric ganglion**、兩側 **Aorticorenal ganglia** | 主裂孔下方 |
 | **Aortic plexus** | **Inferior mesenteric ganglion**（於 **Inferior mesenteric artery** 根部） | 腹主動脈前外側面 |
-| **Superior hypogastric plexus** | 數目众多小神經節 | 進入骨盆腔前之分界 |
+| **Superior hypogastric plexus** | 數目眾多小神經節 | 進入骨盆腔前之分界 |
 
 ### Secondary Plexuses（二次叢）
 各主要叢發出多個次級叢，通常以相關血管命名：
@@ -1044,7 +1043,7 @@ Enteric system 調節與協調多項胃腸道活動，包括：
 
 各腰椎之間有 **intervertebral discs**，構成後腹壁中線邊界。
 
-荐骨（**Sacrum**）由五塊荐椎融合而成，楔形結構，上寬下窄。
+薦骨（**Sacrum**）由五塊薦椎融合而成，楔形結構，上寬下窄。
 
 ### Pelvic Bones（骨盆骨）
 **Ilium**（髂骨）構成骨盆骨的一部分，經 **sacroiliac joints** 連接於 sacrum 外側。髂骨的 **iliac fossa** 為後腹壁的組成部分。
@@ -1070,11 +1069,11 @@ Enteric system 調節與協調多項胃腸道活動，包括：
 
 ### Psoas Minor（Psoas minor）
 
-伴随 **psoas major**，通常可能**缺如**。為腰椎的弱屈肌。
+伴隨 **psoas major**，通常可能**缺如**。為腰椎的弱屈肌。
 
 ### Quadratus Lumborum
 
-填充 **Rib XII** 與 **iliac crest** 之间、脊柱外側的空間。內側被 **psoas major** 覆蓋，外側為 **transversus abdominis**。
+填充 **Rib XII** 與 **iliac crest** 之間、脊柱外側的空間。內側被 **psoas major** 覆蓋，外側為 **transversus abdominis**。
 
 功能：降穩第十二肋、輔助軀幹側屈。兩側共同作用可伸展腰椎。
 
@@ -1104,7 +1103,7 @@ Enteric system 調節與協調多項胃腸道活動，包括：
 ## Structures Passing Through or Around the Diaphragm（通過橫膈膜的結構）
 | 結構 | 位置 | 通過處 |
 |---|---|---|
-| **Aorta** | T12 水平，兩 crura 之间，median arcuate ligament 後方 | **Aortic hiatus**（偏左） |
+| **Aorta** | T12 水平，兩 crura 之間，median arcuate ligament 後方 | **Aortic hiatus**（偏左） |
 | **Thoracic duct** | 隨主動脈 | Aortic hiatus |
 | **Azygos vein**（有時） | 隨主動脈 | Aortic hiatus |
 | **Esophagus** | T10 水平，右 crus 肌肉內 | **Esophageal hiatus**（偏左） |
@@ -1149,7 +1148,7 @@ Enteric system 調節與協調多項胃腸道活動，包括：
 - 右側 phrenic nerve 隨 **inferior vena cava** 穿過橫膈膜
 - 左側 phrenic nerve 單獨穿過橫膈膜
 
-附加感覺纖維：由 **intercostal nerves** 供应橫膈膜周邊部。
+附加感覺纖維：由 **intercostal nerves** 供應橫膈膜周邊部。
 
 ---
 
@@ -1505,7 +1504,7 @@ The **ureter** is easily tunneled obliquely through the **bladder wall** with a 
 
 #### 超音波檢查（Ultrasound）
 
-> **臨床重點**：**超音波**可用於評估**腎臟大小**及**腎盞（calices）大小**——腎盞在阻塞時會擴張。雖然輸尿管在超音波下顯影不佳，但**膀胱**在充盈時易於觀察。可測量排尿前后的膀胱容積。
+> **臨床重點**：**超音波**可用於評估**腎臟大小**及**腎盞（calices）大小**——腎盞在阻塞時會擴張。雖然輸尿管在超音波下顯影不佳，但**膀胱**在充盈時易於觀察。可測量排尿前後的膀胱容積。
 
 #### 電腦斷層掃描（Computed Tomography）
 
@@ -1533,11 +1532,11 @@ The **ureter** is easily tunneled obliquely through the **bladder wall** with a 
 
 腎上腺的**血液供應**豐富，來自三個主要來源（圖 4.150）：
 
-- **Superior suprarenal arteries（腎上腺上动脉）：** 雙側**inferior phrenic arteries（膈下动脉）**從腹主動脈上行至橫膈的途中，發出多條分支供應腎上腺。
-- **Middle suprarenal artery（腎上腺中动脉）：** 通常直接起源於**腹主動膌（Abdominal Aorta）**。
-- **Inferior suprarenal arteries（腎上腺下动脉）：** 由**腎动脉（Renal Arteries）**發出，上行供應腎上腺。
+- **Superior suprarenal arteries（腎上腺上動脈）：** 雙側**inferior phrenic arteries（膈下動脈）**從腹主動脈上行至橫膈的途中，發出多條分支供應腎上腺。
+- **Middle suprarenal artery（腎上腺中動脈）：** 通常直接起源於**腹主動膌（Abdominal Aorta）**。
+- **Inferior suprarenal arteries（腎上腺下動脈）：** 由**腎動脈（Renal Arteries）**發出，上行供應腎上腺。
 
-**靜脈引流**與豐富的动脉供應不同，通常各有一條**單一靜脈**從**hilus（門部）**離開：
+**靜脈引流**與豐富的動脈供應不同，通常各有一條**單一靜脈**從**hilus（門部）**離開：
 - **右側：** 右腎上腺靜脈短，幾乎立即注入**下腔靜脈（IVC）**
 - **左側：** 左腎上腺靜脈向下注入**左側腎靜脈（Left Renal Vein）**
 
@@ -1547,7 +1546,7 @@ The **ureter** is easily tunneled obliquely through the **bladder wall** with a 
 
 ### Abdominal Aorta（腹主動膌）
 
-**Abdominal Aorta** 起點為橫膈的**aortic hiatus**，位於**胸椎 TXII** 高度的中線結構（圖 4.151）。沿**腰椎 LI 至 LIV** 椎體前面下行，終點約在**腰椎 LIV** 高度偏左側中線。在此分為**右、左 common iliac arteries（總髂动脉）**。此分叉點大約在臍下 2.5 公分，或與髂骨嵴最高點連線同一高度。
+**Abdominal Aorta** 起點為橫膈的**aortic hiatus**，位於**胸椎 TXII** 高度的中線結構（圖 4.151）。沿**腰椎 LI 至 LIV** 椎體前面下行，終點約在**腰椎 LIV** 高度偏左側中線。在此分為**右、左 common iliac arteries（總髂動脈）**。此分叉點大約在臍下 2.5 公分，或與髂骨嵴最高點連線同一高度。
 
 在腹主動膌下行過程中，其前方有**prevertebral plexus（椎前神經叢）**及神經節覆蓋。此外還有其他相關結構：
 
@@ -1558,30 +1557,30 @@ The **ureter** is easily tunneled obliquely through the **bladder wall** with a 
 
 ### Branches of the Abdominal Aorta（腹主動膌的分支）
 
-| Artery（动脉） | Branch（分支方向） | Origin（起源） | Parts Supplied（供應區域） |
+| Artery（動脈） | Branch（分支方向） | Origin（起源） | Parts Supplied（供應區域） |
 |---|---|---|---|
 | **Celiac trunk（腹腔幹）** | Anterior | 橫膈 aortic hiatus 正下方 | **Abdominal foregut（腹部前腸）** |
-| **Superior mesenteric artery（腸系膜上动脉）** | Anterior | 腹腔幹正下方 | **Abdominal midgut（腹部中腸）** |
-| **Inferior mesenteric artery（腸系膜下动脉）** | Anterior | 腸系膜上动脉下方 | **Abdominal hindgut（腹部後腸）** |
-| **Middle suprarenal arteries（腎上腺中动脉）** | Lateral | 腎动脉正上方 | **Suprarenal glands（腎上腺）** |
-| **Renal arteries（腎动脉）** | Lateral | 腰椎 LI–LII 之間，腸系膜上动脉下方 | **Kidneys（腎臟）** |
-| **Testicular/Ovarian arteries（睪丸/卵巢动脉）** | Paired anterior | 腎动脉下方 | **Testes（男性）/ Ovaries（女性）** |
-| **Inferior phrenic arteries（膈下动脉）** | Lateral | Aortic hiatus 正下方 | **Diaphragm（橫膈）** |
-| **Lumbar arteries（腰动脉）** | Posterior | 通常四對 | **Posterior abdominal wall（後腹壁）& Spinal cord（脊髓）** |
-| **Median sacral artery（骶正中动脉）** | Posterior | Aortic 分叉正上方 | **腰椎、薦骨、尾骨** |
-| **Common iliac arteries（總髂动脉）** | Terminal | LIV 椎體高度 | Bifurcation（分叉） |
+| **Superior mesenteric artery（腸系膜上動脈）** | Anterior | 腹腔幹正下方 | **Abdominal midgut（腹部中腸）** |
+| **Inferior mesenteric artery（腸系膜下動脈）** | Anterior | 腸系膜上動脈下方 | **Abdominal hindgut（腹部後腸）** |
+| **Middle suprarenal arteries（腎上腺中動脈）** | Lateral | 腎動脈正上方 | **Suprarenal glands（腎上腺）** |
+| **Renal arteries（腎動脈）** | Lateral | 腰椎 LI–LII 之間，腸系膜上動脈下方 | **Kidneys（腎臟）** |
+| **Testicular/Ovarian arteries（睪丸/卵巢動脈）** | Paired anterior | 腎動脈下方 | **Testes（男性）/ Ovaries（女性）** |
+| **Inferior phrenic arteries（膈下動脈）** | Lateral | Aortic hiatus 正下方 | **Diaphragm（橫膈）** |
+| **Lumbar arteries（腰動脈）** | Posterior | 通常四對 | **Posterior abdominal wall（後腹壁）& Spinal cord（脊髓）** |
+| **Median sacral artery（骶正中動脈）** | Posterior | Aortic 分叉正上方 | **腰椎、薦骨、尾骨** |
+| **Common iliac arteries（總髂動脈）** | Terminal | LIV 椎體高度 | Bifurcation（分叉） |
 
 ### Posterior Branches（後側分支）
 
-#### Inferior Phrenic Arteries（膈下动脉）
+#### Inferior Phrenic Arteries（膈下動脈）
 
 > **臨床重點**：Inferior phrenic arteries 在主動脈裂孔正下方起源，可直接來自腹主動膌、腹主動膌的共同幹，或來自 **celiac trunk（腹腔幹）** 基部。無論起源為何，它們向上行進，為腎上腺提供部分血液供應，然後繼續至橫膈下表面。
 
-#### Lumbar Arteries（腰动脉）
+#### Lumbar Arteries（腰動脈）
 
-通常有**四對腰动脉**起源於腹主動膌後表面（圖 4.151）。它們向外後行於腰椎椎體上，繼續向外經交感幹後方及相鄰腰椎橫突之間，最後到達腹壁。此後的分支模式與**後肋間动脉（posterior intercostal artery）**相似，包括供應**脊髓**的**節段分支（segmental branches）**。
+通常有**四對腰動脈**起源於腹主動膌後表面（圖 4.151）。它們向外後行於腰椎椎體上，繼續向外經交感幹後方及相鄰腰椎橫突之間，最後到達腹壁。此後的分支模式與**後肋間動脈（posterior intercostal artery）**相似，包括供應**脊髓**的**節段分支（segmental branches）**。
 
-#### Median Sacral Artery（骶正中动脉）
+#### Median Sacral Artery（骶正中動脈）
 
 最後一個後側分支是**median sacral artery**（圖 4.151）。此血管起源於腹主動膌分叉正上方的後表面，先下行越過下腰椎椎體前面，再越過薦骨及尾骨前面。
 
@@ -1593,7 +1592,7 @@ The **ureter** is easily tunneled obliquely through the **bladder wall** with a 
 >
 > 傳統治療採用**開放式手術**，需從胸骨劍突至恥骨聯合大切口，切除瘤體並縫合管狀人工血管移植。患者術後恢復需數日至數週，多需入住加護病房。
 >
-> **血管內移植（Endovascular graft）**是新發展的手術方式。技術包括：在腹股溝韌帶下方切開**股动脉（femoral artery）**，將附有金屬支架的壓縮移植體經導管由股动脉送入腹主動膌。在 X 光導引下打開移植體，襯托主動膌內壁。分支延伸至總髂血管。這種**分叉型管狀裝置**可有效隔絕腹主動膌瘤。
+> **血管內移植（Endovascular graft）**是新發展的手術方式。技術包括：在腹股溝韌帶下方切開**股動脈（femoral artery）**，將附有金屬支架的壓縮移植體經導管由股動脈送入腹主動膌。在 X 光導引下打開移植體，襯托主動膌內壁。分支延伸至總髂血管。這種**分叉型管狀裝置**可有效隔絕腹主動膌瘤。
 >
 > 此裝置並非所有患者都適用。使用此裝置的患者無需進入加護病房，許多患者在 **24 至 48 小時內**即可出院，且可用於不適合開放手術的患者。
 
@@ -1603,7 +1602,7 @@ The **ureter** is easily tunneled obliquely through the **bladder wall** with a 
 
 **Inferior Vena Cava（IVC）** 收集橫膈以下所有結構的血液，送回**心臟右心房（right atrium）**。由兩條**common iliac veins（總髂靜脈）**在**腰椎 LV** 高度、右側中線處會合而成（圖 4.153）。上行通過後腹壁，於椎柱前方、緊鄰腹主動膌右側（圖 4.153），繼續上行，穿透橫膈中心腱，於**胸椎 TVIII** 高度離開腹腔。
 
-在其行進途中，前方橫過的結構包括：**右總髂动脉、腸繫膜根部、右睪丸/卵巢动脉、十二指腸下部、胰臟頭部、十二指腸上部、膽管、門靜脈、肝臟**（肝臟可重疊或完全包繞下腔靜脈）。
+在其行進途中，前方橫過的結構包括：**右總髂動脈、腸繫膜根部、右睪丸/卵巢動脈、十二指腸下部、胰臟頭部、十二指腸上部、膽管、門靜脈、肝臟**（肝臟可重疊或完全包繞下腔靜脈）。
 
 #### Tributaries to the IVC（下腔靜脈的支流）
 
@@ -1637,7 +1636,7 @@ The **ureter** is easily tunneled obliquely through the **bladder wall** with a 
 >
 > 臨床上，疑似 DVT 的患者會接受 **D-二聚體（D-dimer）** 血液檢查——測量纖維蛋白降解產物。若結果為陽性，與 DVT 有高度相關。
 >
-> DVT 的後果有兩方面：血塊有時會脫落，經靜脈系統進入心臟右側，再進入肺總动脉。若血塊夠大，會阻塞肺部血流，可能造成猝死。續發性併發症包括腿部正常瓣膜系統破壞，導致**靜脈逆流及慢性腿部腫脹伴隨潰瘍**。
+> DVT 的後果有兩方面：血塊有時會脫落，經靜脈系統進入心臟右側，再進入肺總動脈。若血塊夠大，會阻塞肺部血流，可能造成猝死。續發性併發症包括腿部正常瓣膜系統破壞，導致**靜脈逆流及慢性腿部腫脹伴隨潰瘍**。
 >
 > DVT 的治療在於**預防**。患者需去除所有可能的危險因子。可注射**皮下肝素（subcutaneous heparin）**，住院期間穿著**彈性加壓襪**以預防靜脈瘀滯。
 >
@@ -1658,7 +1657,7 @@ The **ureter** is easily tunneled obliquely through the **bladder wall** with a 
 
 **Lateral aortic/Lumbar lymph nodes（para-aortic nodes）**接收來自**體壁、腎臟、腎上腺、睪丸或卵巢**的淋巴。
 
-**Pre-aortic nodes** 圍繞腹主動膌的三個前方分支排列，分為**celiac nodes（腹腔淋巴結）、superior mesenteric nodes（腸系膜上淋巴結）、inferior mesenteric nodes（腸系膜下淋巴結）**，接收由同名动脉供應器官的淋巴。
+**Pre-aortic nodes** 圍繞腹主動膌的三個前方分支排列，分為**celiac nodes（腹腔淋巴結）、superior mesenteric nodes（腸系膜上淋巴結）、inferior mesenteric nodes（腸系膜下淋巴結）**，接收由同名動脈供應器官的淋巴。
 
 最後，**lateral aortic/lumbar nodes** 形成**右、左腰幹（lumbar trunks）**，而 **pre-aortic nodes** 形成**腸幹（intestinal trunk）**（圖 4.155）。這些淋巴幹會合形成**淋巴叢**，有時呈囊狀擴張（**cisterna chyli，乳糜池**）。此淋巴叢位於腹主動膌右側後方、L1 及 L2 椎體前方，為**胸管（thoracic duct）**的起點。
 

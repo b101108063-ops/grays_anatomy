@@ -1,12 +1,13 @@
 ---
 title: "髖關節與大腿（Hip Joint & Thigh）"
 weight: 1
+summary: "髖關節結構、股三角、大腿肌肉群"
 ---
 
 ## 📌 本章重點
 
 - 髖關節是**球窩關節**（ball-and-socket joint），人體最穩定的關節
-- 股骨頭由**旋股內側动脉**（medial circumflex femoral artery）供血
+- 股骨頭由**旋股內側動脈**（medial circumflex femoral artery）供血
 - 大腿肌肉分為前側（伸肌）、內側（內收肌）、後側（屈肌）三群
 - **股三角**（Femoral Triangle）位於大腿上部，是臨床上重要的解剖區域
 
@@ -37,17 +38,17 @@ weight: 1
 | **髂股韌帶**（iliofemoral ligament） | 關節囊前方，限制過伸 |
 | **恥股韌帶**（pubofemoral ligament） | 關節囊前下方，限制外展與過伸 |
 | **坐股韌帶**（ischiofemoral ligament） | 關節囊後方，限制內收與過伸 |
-| **股骨頭韌帶**（ligamentum teres） | 內含至股骨頭的动脉，供應股骨頭血液 |
+| **股骨頭韌帶**（ligamentum teres） | 內含至股骨頭的動脈，供應股骨頭血液 |
 
 ### 1.4 血液供應
 
-> **臨床應用**：股骨頭的血液供應主要依賴**旋股內側动脉**（medial circumflex femoral artery）。股骨頭壞死（avascular necrosis of femoral head）常與此血管受損有關，常見於股骨頸骨折或髖關節脫位後。
+> **臨床應用**：股骨頭的血液供應主要依賴**旋股內側動脈**（medial circumflex femoral artery）。股骨頭壞死（avascular necrosis of femoral head）常與此血管受損有關，常見於股骨頸骨折或髖關節脫位後。
 
 | 血管 | 供應區域 |
 |------|---------|
-| **旋股內側动脉**（medial circumflex femoral artery） | 股骨頭主要的血液供應 |
-| **閉孔动脉**（obturator artery）分支 | 經股骨頭韌帶供應股骨頭 |
-| **旋股外側动脉**（lateral circumflex femoral artery） | 供應大轉子周圍 |
+| **旋股內側動脈**（medial circumflex femoral artery） | 股骨頭主要的血液供應 |
+| **閉孔動脈**（obturator artery）分支 | 經股骨頭韌帶供應股骨頭 |
+| **旋股外側動脈**（lateral circumflex femoral artery） | 供應大轉子周圍 |
 
 ---
 
@@ -99,13 +100,13 @@ weight: 1
 
 ### 3.2 內容物
 
-> **臨床應用**：股三角是臨床上進行**股靜脈穿刺**（femoral vein puncture）的首選部位，也常用於心導管檢查。操作時需注意避免傷及股动脉與股神經。
+> **臨床應用**：股三角是臨床上進行**股靜脈穿刺**（femoral vein puncture）的首選部位，也常用於心導管檢查。操作時需注意避免傷及股動脈與股神經。
 
 | 結構（由外側至內側） | 說明 |
 |---------------------|------|
 | **股神經**（femoral nerve） | 運動支配股四頭肌，感覺支配大腿前側 |
-| **股动脉**（femoral artery） | 髂外动脉的延續 |
-| **股靜脈**（femoral vein） | 股动脉內側，股管外側 |
+| **股動脈**（femoral artery） | 髂外動脈的延續 |
+| **股靜脈**（femoral vein） | 股動脈內側，股管外側 |
 | **股管**（femoral canal） | 內含**淋巴結**（ Cloquet節），為股疝好發處 |
 
 ---
@@ -124,4 +125,4 @@ weight: 1
 
 > **臨床應用**：髖關節置換術（total hip arthroplasty）後，需注意避免**髖關節脫位**（hip dislocation）。術後脫位常因姿勢不當（如屈髖超過90度、內收、內旋）引起。臨床上建議患者避免翹二郎腿、坐矮凳、蹲下等動作。
 
-> **臨床應用**：**髖部骨折**（hip fracture）在老年人中常見，常因骨質疏鬆導致。股骨頸骨折（femoral neck fracture）可能損傷**旋股內側动脉**，導致**股骨頭缺血性壞死**（avascular necrosis of femoral head）。治療方式包括內固定術或人工髖關節置換術，視患者年齡與骨折類型而定。
+> **臨床應用**：**髖部骨折**（hip fracture）在老年人中常見，常因骨質疏鬆導致。股骨頸骨折（femoral neck fracture）可能損傷**旋股內側動脈**，導致**股骨頭缺血性壞死**（avascular necrosis of femoral head）。治療方式包括內固定術或人工髖關節置換術，視患者年齡與骨折類型而定。

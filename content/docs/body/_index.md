@@ -1,9 +1,10 @@
 ---
-title: "第一章：身體概觀 Chapter 1: The Body"
+title: "第一章：全身概覽 Chapter 1: The Body"
 description: "Gray's Anatomy - The Body"
 categories: ["anatomy", "grays-anatomy"]
 tags: ["body", "anatomy", "overview"]
 date: 2026-09-09
+weight: 1
 ---
 
 # 身體概觀 The Body
@@ -104,7 +105,7 @@ X 光技術的改良，可從 X 光管產生連續 X 射線束，並收集在輸
 
 有些患者需要直接注射對比劑到**arteries（動脈）**或**veins（靜脈）**。在這種情況下，**iodine-based molecules（含碘分子）**是合適的對比劑。選擇碘是因為它具有相對較高的原子量，能顯著衰減 X 射線，而且重要的是，它可經泌尿系統自然排泄。**Arterial 與 venous 對比劑（intra-arterial and intravenous contrast agents）**非常安全，大多數患者都能良好耐受。少數患者可能對**arterial 或 venous 注射**產生**過敏性反應（anaphylactic reaction）**，因此必須採取必要的預防措施。
 
-這些對比劑不僅有助於視覺化 arteries 與 veins，由於它們經泌尿系統排泄，因此也可用来顯示**kidneys（腎臟）**、**ureter（輸尿管）**及**bladder（膀胱）**，此過程稱為**靜脈腎盂造影（intravenous urography）**。
+這些對比劑不僅有助於視覺化 arteries 與 veins，由於它們經泌尿系統排泄，因此也可用來顯示**kidneys（腎臟）**、**ureter（輸尿管）**及**bladder（膀胱）**，此過程稱為**靜脈腎盂造影（intravenous urography）**。
 
 > **臨床重點**：已知對碘對比劑過敏的患者，在接受血管內注射對比劑前，應給予**預防性類固醇（premedication with steroids）**，或在可能的情況下考慮替代成像方式（如 MRI 不使用含碘對比劑）。
 
@@ -138,7 +139,7 @@ X 光技術的改良，可從 X 光管產生連續 X 射線束，並收集在輸
 
 患者躺在檢查床上，X 光管繞著身體旋轉（圖 1.7），取得一系列影像。電腦對大量影像執行複雜的數學轉換，產生最終影像（圖 1.8）。
 
-> **臨床重點**：CT 是創傷評估的主要成像方式，可在短時間內取得全身的詳細橫断面影像，對於偵測 **hemorrhage（出血）**、**fractures（骨折）**及**organ injury（器官損傷）**非常有用。
+> **臨床重點**：CT 是創傷評估的主要成像方式，可在短時間內取得全身的詳細橫斷面影像，對於偵測 **hemorrhage（出血）**、**fractures（骨折）**及**organ injury（器官損傷）**非常有用。
 
 ---
 
@@ -171,7 +172,7 @@ Gamma 射線與 X 射線的重要區別在於：gamma 射線是在不穩定原�
 - 容易測量的 **gamma 射線**；
 - 在患者組織中盡可能低的**能量沉積（energy deposition）**。
 
-最常用的**radionuclide（放射性核種，radioisotope）**是 **technetium-99m**。可作為 technetium 鹽注射或與其他複雜分子結合。例如，將 technetium-99m 與 **methylene diphosphonate（MDP）**結合，產生**放射性製劑（radiopharmaceutical）**。注射到體內後，這種放射性製劑會特异性結合骨頭，允許評估骨骼系統。同樣地，將 technetium-99m 與其他化合物結合，可評估身體其他部分，例如泌尿系統與腦部血流。
+最常用的**radionuclide（放射性核種，radioisotope）**是 **technetium-99m**。可作為 technetium 鹽注射或與其他複雜分子結合。例如，將 technetium-99m 與 **methylene diphosphonate（MDP）**結合，產生**放射性製劑（radiopharmaceutical）**。注射到體內後，這種放射性製劑會特異性結合骨頭，允許評估骨骼系統。同樣地，將 technetium-99m 與其他化合物結合，可評估身體其他部分，例如泌尿系統與腦部血流。
 
 根據放射性製劑在注射後於體內的吸收、分佈、代謝及排泄方式，使用**gamma camera（伽馬相機）**取得影像（圖 1.11）。
 
@@ -244,7 +245,7 @@ CT 的一般原理在第 7 頁已有描述。學生了解影像的呈現方式�
 
 ### Computed Tomography (CT) Imaging
 
-在 CT 影像中，影像從床腳向頭部方向获取（由下往上）。依此原則：
+在 CT 影像中，影像從床腳向頭部方向獲取（由下往上）。依此原則：
 - 患者的右側位於影像的左側
 - 影像的最上緣為**前側（anterior）**
 
@@ -264,7 +265,7 @@ CT 掃描的最大優勢在於能夠擴展和壓縮灰階，以顯示**骨骼（
 
 ## Safety in Imaging
 
-> **臨床重點**：患者接受 X 光或核醫檢查時，會暴露於一定劑量的輻射（見下表）。一般原則是：輻射劑量應在獲得診斷影像的前提下尽可能低。各國均有法律規範患者在各種程序中可接受的輻射暴露量，並受到嚴格監控以防止過量或額外劑量。臨床醫師在開立 X 光檢查時，必須了解其必要性並理解患者所接受的劑量，以確保益處遠超過風險。
+> **臨床重點**：患者接受 X 光或核醫檢查時，會暴露於一定劑量的輻射（見下表）。一般原則是：輻射劑量應在獲得診斷影像的前提下盡可能低。各國均有法律規範患者在各種程序中可接受的輻射暴露量，並受到嚴格監控以防止過量或額外劑量。臨床醫師在開立 X 光檢查時，必須了解其必要性並理解患者所接受的劑量，以確保益處遠超過風險。
 
 **超音（超聲）檢查（ultrasound）**和 **MRI** 是理想的成像方式，因為它們不會對患者造成重大風險。此外，**超音檢查**是評估**胎兒（fetus）**的首選方式。
 
@@ -328,7 +329,7 @@ CT 掃描的最大優勢在於能夠擴展和壓縮灰階，以顯示**骨骼（
 - **不規則骨（Irregular bones）**：形狀多樣（如**顏面骨（bones of the face）**）
 - **籽骨（Sesamoid bones）**：發育於肌腱中的圓形或橢圓形骨
 
-骨具有**血管供應**並受**神經支配**。一般而言，相鄰的**artery（動脈）**发出一條**營養動脈（nutrient artery）**（通常每根骨一條），直接進入骨內部腔隙，供應**骨髓（marrow）**、**海綿骨**及緻密骨內層。此外，所有骨頭外表（關節處的關節軟骨區域除外）均覆蓋一層纖維結締組織膜——**骨膜（periosteum）**，具有生成新骨的特殊能力。骨膜接受供應緻密骨外層的血管分支。失去骨膜的骨頭將無法存活。伴隨血管進入骨頭及骨膜的神經中，大多數是**血管運動纖維（vasomotor fibers）**，用以調節血流量。骨本身感覺神經纖維很少；但骨膜有大量感覺神經纖維，對任何損傷都非常敏感。
+骨具有**血管供應**並受**神經支配**。一般而言，相鄰的**artery（動脈）**發出一條**營養動脈（nutrient artery）**（通常每根骨一條），直接進入骨內部腔隙，供應**骨髓（marrow）**、**海綿骨**及緻密骨內層。此外，所有骨頭外表（關節處的關節軟骨區域除外）均覆蓋一層纖維結締組織膜——**骨膜（periosteum）**，具有生成新骨的特殊能力。骨膜接受供應緻密骨外層的血管分支。失去骨膜的骨頭將無法存活。伴隨血管進入骨頭及骨膜的神經中，大多數是**血管運動纖維（vasomotor fibers）**，用以調節血流量。骨本身感覺神經纖維很少；但骨膜有大量感覺神經纖維，對任何損傷都非常敏感。
 
 從發育學角度，所有骨骼均源自**間葉組織（mesenchyme）**，透過以下兩種方式：
 - **膜內骨化（intramembranous ossification）**：間葉組織模型直接骨化
@@ -376,7 +377,7 @@ CT 掃描的最大優勢在於能夠擴展和壓縮灰階，以顯示**骨骼（
 
 ### In the Clinic — Avascular Necrosis
 
-> **臨床重點**：**缺血性壞死（avascular necrosis）**是因骨骼暫時或永久失去血液供應而導致的**細胞死亡（cellular death of bone）**。缺血性壞死可發生於多種醫學狀況，有些病因尚不明確。典型部位之一是老年患者的**股骨頸（femoral neck）**骨折——皮質骨髓血液供應連續性中断，深層**retinacular fibers（的支持帶纖維）**血液供應喪失，使**股骨頭（femoral head）**實質上失去血液供應，隨後發生壞死並塌陷。這類患者需要以**人工股骨頭（prosthesis）**置換。
+> **臨床重點**：**缺血性壞死（avascular necrosis）**是因骨骼暫時或永久失去血液供應而導致的**細胞死亡（cellular death of bone）**。缺血性壞死可發生於多種醫學狀況，有些病因尚不明確。典型部位之一是老年患者的**股骨頸（femoral neck）**骨折——皮質骨髓血液供應連續性中斷，深層**retinacular fibers（的支持帶纖維）**血液供應喪失，使**股骨頭（femoral head）**實質上失去血液供應，隨後發生壞死並塌陷。這類患者需要以**人工股骨頭（prosthesis）**置換。
 
 ---
 
@@ -390,7 +391,7 @@ CT 掃描的最大優勢在於能夠擴展和壓縮灰階，以顯示**骨骼（
 
 ### In the Clinic — Epiphyseal Fractures
 
-> **臨床重點**：在骨骼發育過程中，通常在 **7 至 10 歲**及**青春期晚期**會出現生長爆發期。這些生長爆發期伴隨著**生長板（growth plate）**和**乾骺端（metaphyseal region）**區域細胞活性的增加。此類活性增強使生長板和乾骺端更容易受傷，可能導致跨越生長板的脫位或穿過生長板的骨折。有時損傷可能造成生長板壓迫，摧毁生長板的該區域，導致關節區域的不對稱生長。所有跨越生長板的骨折都必須謹慎且迅速地處理，需要進行骨折復位。
+> **臨床重點**：在骨骼發育過程中，通常在 **7 至 10 歲**及**青春期晚期**會出現生長爆發期。這些生長爆發期伴隨著**生長板（growth plate）**和**乾骺端（metaphyseal region）**區域細胞活性的增加。此類活性增強使生長板和乾骺端更容易受傷，可能導致跨越生長板的脫位或穿過生長板的骨折。有時損傷可能造成生長板壓迫，摧毀生長板的該區域，導致關節區域的不對稱生長。所有跨越生長板的骨折都必須謹慎且迅速地處理，需要進行骨折復位。
 
 ---
 
@@ -488,7 +489,7 @@ Symphyses 發生於兩塊獨立骨骼以軟骨相互連接的部位。此類關�
 >
 > 關節鏡是使用小型望遠鏡經皮膚小切口觀察關節內部的方法。可應用於大多數關節，最常見於**膝關節、肩關節、踝關節及髖關節**，亦可用於肘關節及腕關節。
 >
-> 關節鏡可讓外科醫師觀察關節內部結構，尤其在膝關節中，**半月板（menisci）**及**韌帶（ligaments）**清晰可見，並可透過額外穿刺切口使用特殊器械移除半月板或置換**前、後十字韌帶（cruciate ligaments）**。優點包括：切口小、恢復快、可快速回復正常活動，仅需輕度麻醉或區域麻醉。
+> 關節鏡可讓外科醫師觀察關節內部結構，尤其在膝關節中，**半月板（menisci）**及**韌帶（ligaments）**清晰可見，並可透過額外穿刺切口使用特殊器械移除半月板或置換**前、後十字韌帶（cruciate ligaments）**。優點包括：切口小、恢復快、可快速回復正常活動，僅需輕度麻醉或區域麻醉。
 
 ---
 
@@ -677,7 +678,7 @@ Tunica media 含些許平滑肌，但最厚的層次是 tunica externa。例子�
 
 > **臨床重點：吻合與側支循環（Anastomoses and Collateral Circulation）**
 >
-> 所有器官均需 arteries 供血及靜脈引流。多數器官內有多种灌註組織的方式，因此即使主要供血或引流血管阻塞，一系列較小的血管（側支血管）可持續供應及引流器官。
+> 所有器官均需 arteries 供血及靜脈引流。多數器官內有多種灌註組織的方式，因此即使主要供血或引流血管阻塞，一系列較小的血管（側支血管）可持續供應及引流器官。
 >
 > 某些情況下器官有多於一條血管灌註，例如手部由**橈artery（radial artery）**及**尺artery（ulnar artery）**共同供血，任一血管損失可能不產生任何灌注減少的症狀。
 >
@@ -701,7 +702,7 @@ Tunica media 含些許平滑肌，但最厚的層次是 tunica externa。例子�
 
 除大腦、骨髓及無血管組織（如上皮及軟骨）外，淋巴管存在於身體大多數區域。
 
-淋巴在淋巴管內的流動主要由相鄰結構的間接作用所推動，尤其是**骨骼肌收縮**及**动脉搏動**。單向流動由管內瓣膜維持。
+淋巴在淋巴管內的流動主要由相鄰結構的間接作用所推動，尤其是**骨骼肌收縮**及**動脈搏動**。單向流動由管內瓣膜維持。
 
 ---
 
@@ -824,7 +825,7 @@ PNS 由所有位於 CNS 之外、連接 CNS 與身體的神經結構組成。該
 
 **Somatic sensory neurons**（軀體感覺神經元）將資訊從外周傳入 CNS，也稱為**somatic sensory afferents** 或 **general somatic afferents（GSA）**（一般軀體傳入纖維）。這些神經傳導的模態包括溫度、疼痛、觸覺和**proprioception**（本體感覺）。本體感覺是透過肌肉和肌腱中的特殊受器偵測骨骼系統位置和運動的感覺。
 
-**Somatic motor fibers**（軀體運動纖維）將資訊從 CNS 傳至骨骼肌，也稱為**somatic motor efferents** 或 **general somatic efferents（GSE）**（一般軀體传出纖維）。與來自外周的軀體感覺纖維一樣，軀體運動纖維可以非常長——它們從脊髓中的細胞體延伸至它們支配的肌細胞。
+**Somatic motor fibers**（軀體運動纖維）將資訊從 CNS 傳至骨骼肌，也稱為**somatic motor efferents** 或 **general somatic efferents（GSE）**（一般軀體傳出纖維）。與來自外周的軀體感覺纖維一樣，軀體運動纖維可以非常長——它們從脊髓中的細胞體延伸至它們支配的肌細胞。
 
 ---
 
@@ -1041,7 +1042,7 @@ III、VII、IX 的副交感纖維與四個獨立神經節連接，這些神經�
 
 **特點**：
 - 疼痛最常見於由**臟器神經系統**支配的區域，被同一脊髓節段由**軀體神經系統**支配的區域所詮釋
-- 疼痛也可从一个軀體區域牽涉至另一個，例如：**膈膜下表面的腹膜刺激**（受 phrenic nerve 支配）可牽涉至**肩頂皮膚**（由同一脊髓節段的其他軀體神經支配）
+- 疼痛也可從一個軀體區域牽涉至另一個，例如：**膈膜下表面的腹膜刺激**（受 phrenic nerve 支配）可牽涉至**肩頂皮膚**（由同一脊髓節段的其他軀體神經支配）
 
 ---
 
@@ -1160,26 +1161,19 @@ III、VII、IX 的副交感纖維與四個獨立神經節連接，這些神經�
 
 本章節（Chapter 2）涵蓋以下主題：
 
-### Vasculature（血管分布）— Page 100
-
-### Meninges（腦膜）— Page 103
-
-### Arrangement of Structures in the Vertebral Canal（椎管內結構排列）— Page 104
-
-### Spinal Nerves（脊神經）— Page 106
-
-### Surface Anatomy（表面解剖）— Page 111
-
-- **Back surface anatomy（背部表面解剖）** — Page 111
-- **Absence of lateral curvatures（橫向曲度的缺失）** — Page 111
-- **Primary and secondary curvatures in the sagittal plane（矢狀面上的原發性與次發性曲度）** — Page 112
-- **Useful nonvertebral skeletal landmarks（非脊椎骨骼標誌）** — Page 112
-- **How to identify specific vertebral spinous processes（如何辨識特定脊椎棘突）** — Page 114
-- **Visualizing the inferior ends of the spinal cord and subarachnoid space（脊髓與蜘蛛網膜下腔下端的視覺化）** — Page 115
-- **Identifying major muscles（主要肌肉的辨識）** — Page 116
-
-### Clinical Cases（臨床案例）— Page 118
-
+### Vasculature（血管分布）
+### Meninges（腦膜）
+### Arrangement of Structures in the Vertebral Canal（椎管內結構排列）
+### Spinal Nerves（脊神經）
+### Surface Anatomy（表面解剖）
+- **Back surface anatomy（背部表面解剖）**
+- **Absence of lateral curvatures（橫向曲度的缺失）**
+- **Primary and secondary curvatures in the sagittal plane（矢狀面上的原發性與次發性曲度）**
+- **Useful nonvertebral skeletal landmarks（非脊椎骨骼標誌）**
+- **How to identify specific vertebral spinous processes（如何辨識特定脊椎棘突）**
+- **Visualizing the inferior ends of the spinal cord and subarachnoid space（脊髓與蜘蛛網膜下腔下端的視覺化）**
+- **Identifying major muscles（主要肌肉的辨識）**
+### Clinical Cases（臨床案例）
 ---
 
 ## Key Anatomical Terms（重要解剖術語對照）

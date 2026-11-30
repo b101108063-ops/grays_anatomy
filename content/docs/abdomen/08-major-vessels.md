@@ -5,116 +5,116 @@ weight: 8
 
 ## 本章重點
 
-> - **腹主动脉（Abdominal Aorta）** 的不成對內臟分支：腹腔干、SMA、IMA
+> - **腹主動脈（Abdominal Aorta）** 的不成對內臟分支：腹腔幹、SMA、IMA
 > - **門靜脈（Portal Vein）** 系統引流全部非消化道（胃以下）的血液
 > - **門靜脈高壓（Portal Hypertension）** 可導致食管靜脈曲張出血
 
 ---
 
-## 腹主动脉（Abdominal Aorta）
+## 腹主動脈（Abdominal Aorta）
 
-腹主动脉是胸主动脉的延續，從T12水平的主動脈裂孔延伸至L4水平的分叉處：
+腹主動脈是胸主動脈的延續，從T12水平的主動脈裂孔延伸至L4水平的分叉處：
 
-### 腹主动脉的分支
+### 腹主動脈的分支
 
 #### 不成對的內臟分支
 
-| 动脉 | 英文名稱 | 分布器官 |
+| 動脈 | 英文名稱 | 分布器官 |
 |------|----------|----------|
-| **腹腔干** | Celiac Trunk | 胃、肝、膽囊、脾、胰 |
-| **腸系膜上动脉** | Superior Mesenteric A. (SMA) | 小腸（空腸、迴腸、十二指腸）、盲腸、闌尾、升結腸、橫結腸 |
-| **腸系膜下动脉** | Inferior Mesenteric A. (IMA) | 降結腸、乙狀結腸、直腸 |
+| **腹腔幹** | Celiac Trunk | 胃、肝、膽囊、脾、胰 |
+| **腸系膜上動脈** | Superior Mesenteric A. (SMA) | 小腸（空腸、迴腸、十二指腸）、盲腸、闌尾、升結腸、橫結腸 |
+| **腸系膜下動脈** | Inferior Mesenteric A. (IMA) | 降結腸、乙狀結腸、直腸 |
 
 #### 成對的內臟分支
 
-| 动脉 | 英文名稱 |
+| 動脈 | 英文名稱 |
 |------|----------|
-| **膈下动脉** | Inferior Phrenic A. |
-| **腎上腺中动脉** | Middle Suprarenal A. |
-| **腎动脉** | Renal A. |
-| **性腺动脉（睪丸/卵巢动脉）** | Gonadal A. (Testicular/Ovarian A.) |
+| **膈下動脈** | Inferior Phrenic A. |
+| **腎上腺中動脈** | Middle Suprarenal A. |
+| **腎動脈** | Renal A. |
+| **性腺動脈（睪丸/卵巢動脈）** | Gonadal A. (Testicular/Ovarian A.) |
 
 #### 壁支
 
-| 动脉 | 英文名稱 |
+| 動脈 | 英文名稱 |
 |------|----------|
-| **腰动脉**（4對） | Lumbar A. |
-| **骶正中动脉** | Median Sacral A. |
+| **腰動脈**（4對） | Lumbar A. |
+| **骶正中動脈** | Median Sacral A. |
 
 ---
 
-## 腹腔干（Celiac Trunk）
+## 腹腔幹（Celiac Trunk）
 
-腹腔干是腹主动脉的第一個主要內臟分支，約在T12-L1水平發出：
+腹腔幹是腹主動脈的第一個主要內臟分支，約在T12-L1水平發出：
 
-### 腹腔干的分支
+### 腹腔幹的分支
 
 ```
-腹腔干（Celiac Trunk）
-    ├── 胃左动脉（Left Gastric A.）
+腹腔幹（Celiac Trunk）
+    ├── 胃左動脈（Left Gastric A.）
     │       └── 食管支（Esophageal Branches）
     │
-    ├── 肝總动脉（Common Hepatic A.）
-    │       ├── 胃十二指肠动脉（Gastroduodenal A.）
-    │       │       ├── 胰十二指肠上前动脉（ASPPDA）
-    │       │       └── 胃網膜右动脉（Right Gastroepiploic A.）
+    ├── 肝總動脈（Common Hepatic A.）
+    │       ├── 胃十二指腸動脈（Gastroduodenal A.）
+    │       │       ├── 胰十二指腸上前動脈（ASPPDA）
+    │       │       └── 胃網膜右動脈（Right Gastroepiploic A.）
     │       │
-    │       └── 肝固有动脉（Proper Hepatic A.）
-    │               ├── 肝右动脉（Right Hepatic A.）
-    │               └── 肝左动脉（Left Hepatic A.）
+    │       └── 肝固有動脈（Proper Hepatic A.）
+    │               ├── 肝右動脈（Right Hepatic A.）
+    │               └── 肝左動脈（Left Hepatic A.）
     │
-    └── 脾动脉（Splenic A.）
+    └── 脾動脈（Splenic A.）
             ├── 胰支（Pancreatic Branches）
-            ├── 胃短动脉（Short Gastric A.）
-            └── 胃網膜左动脉（Left Gastroepiploic A.）
+            ├── 胃短動脈（Short Gastric A.）
+            └── 胃網膜左動脈（Left Gastroepiploic A.）
 ```
 
-> [!IMPORTANT]- 腹腔干的神經叢
+> [!IMPORTANT]- 腹腔幹的神經叢
 > 
-> 腹腔干周圍有**腹腔叢（Celiac Plexus）**，是最大的內臟神經叢：
+> 腹腔幹周圍有**腹腔叢（Celiac Plexus）**，是最大的內臟神經叢：
 > - 包含交感神經節前纖維與副交感神經迷走神經纖維
 > - 腹腔叢阻斷可用於慢性胰腺疼痛的治療
 
 ---
 
-## 腸系膜上动脉（Superior Mesenteric Artery, SMA）
+## 腸系膜上動脈（Superior Mesenteric Artery, SMA）
 
-SMA在腹腔干下方約1-2公分處發出，約在L1水平：
+SMA在腹腔幹下方約1-2公分處發出，約在L1水平：
 
 ### SMA的分支
 
-| 动脉 | 分布 |
+| 動脈 | 分布 |
 |------|------|
-| **胰十二指肠下前动脉（Anterior Inferior Pancreaticoduodenal A.）** | 胰頭、十二指腸 |
-| **胰十二指肠下后动脉（Posterior Inferior Pancreaticoduodenal A.）** | 胰頭、十二指腸 |
-| **空腸动脉（Jejunal A.）** | 空腸 |
-| **迴腸动脉（Ileal A.）** | 迴腸 |
-| **迴結腸动脉（Ileocolic A.）** | 盲腸、闌尾、迴腸末段 |
-| **右結腸动脉（Right Colic A.）** | 升結腸 |
-| **中結腸动脉（Middle Colic A.）** | 橫結腸（右侧2/3） |
+| **胰十二指腸下前動脈（Anterior Inferior Pancreaticoduodenal A.）** | 胰頭、十二指腸 |
+| **胰十二指腸下後動脈（Posterior Inferior Pancreaticoduodenal A.）** | 胰頭、十二指腸 |
+| **空腸動脈（Jejunal A.）** | 空腸 |
+| **迴腸動脈（Ileal A.）** | 迴腸 |
+| **迴結腸動脈（Ileocolic A.）** | 盲腸、闌尾、迴腸末段 |
+| **右結腸動脈（Right Colic A.）** | 升結腸 |
+| **中結腸動脈（Middle Colic A.）** | 橫結腸（右側2/3） |
 
 > **臨床意義**：SMA供應全部小腸與右半大腸。**急性腸系膜缺血（Acute Mesenteric Ischemia）** 最常見於SMA供應區域。
 
 ---
 
-## 腸系膜下动脉（Inferior Mesenteric Artery, IMA）
+## 腸系膜下動脈（Inferior Mesenteric Artery, IMA）
 
-IMA在L3水平發出，約在腹主动脉分叉上方5-6公分處：
+IMA在L3水平發出，約在腹主動脈分叉上方5-6公分處：
 
 ### IMA的分支
 
-| 动脉 | 分布 |
+| 動脈 | 分布 |
 |------|------|
-| **左結腸动脉（Left Colic A.）** | 降結腸 |
-| **乙狀結腸动脉（Sigmoid A.）** | 乙狀結腸 |
-| **直腸上动脉（Superior Rectal A.）** | 直腸上部 |
+| **左結腸動脈（Left Colic A.）** | 降結腸 |
+| **乙狀結腸動脈（Sigmoid A.）** | 乙狀結腸 |
+| **直腸上動脈（Superior Rectal A.）** | 直腸上部 |
 
-> [!IMPORTANT]- 邊緣动脉與Riolan弓
+> [!IMPORTANT]- 邊緣動脈與Riolan弓
 > 
-> SMA與IMA通過**邊緣动脉（Marginal Artery）** 相連：
-> - 邊緣动脉沿結腸系膜緣行走
-> - **Riolan弓（Arc of Riolan）**：連接中結腸动脉與左結腸动脉的交通支
-> - **外科意義**：在腹主动脉或腸系膜血管手術中，邊緣动脉確保側支循環
+> SMA與IMA通過**邊緣動脈（Marginal Artery）** 相連：
+> - 邊緣動脈沿結腸系膜緣行走
+> - **Riolan弓（Arc of Riolan）**：連接中結腸動脈與左結腸動脈的交通支
+> - **外科意義**：在腹主動脈或腸系膜血管手術中，邊緣動脈確保側支循環
 
 ---
 
@@ -175,7 +175,7 @@ IMA在L3水平發出，約在腹主动脉分叉上方5-6公分處：
 | **膈下靜脈** | 膈 |
 | **肝靜脈** | 肝臟 |
 
-> **左腎靜脈**跨過腹主动脉前方注入IVC，在此過程中可能受到**腸繫膜上动脉**的壓迫，導致**胡桃夾症候群（Nutcracker Syndrome）**。
+> **左腎靜脈**跨過腹主動脈前方注入IVC，在此過程中可能受到**腸繫膜上動脈**的壓迫，導致**胡桃夾症候群（Nutcracker Syndrome）**。
 
 ---
 
@@ -206,10 +206,10 @@ IMA在L3水平發出，約在腹主动脉分叉上方5-6公分處：
 
 ## 臨床應用
 
-> [!NOTE]+ 腹主动脉瘤（Abdominal Aortic Aneurysm, AAA）
+> [!NOTE]+ 腹主動脈瘤（Abdominal Aortic Aneurysm, AAA）
 > 
-> - **定義**：腹主动脉局部擴張 > 3.0 cm 或 > 正常直徑1.5倍
-> - **常見位置**：腎动脉下方（L2-L4水平）
+> - **定義**：腹主動脈局部擴張 > 3.0 cm 或 > 正常直徑1.5倍
+> - **常見位置**：腎動脈下方（L2-L4水平）
 > - **風險因子**：老年人（>65歲）、男性、吸煙、高血壓
 > - **篩檢**：腹部超聲、CT
 > - **治療**：

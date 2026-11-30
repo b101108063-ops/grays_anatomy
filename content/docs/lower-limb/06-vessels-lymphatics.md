@@ -1,57 +1,58 @@
 ---
 title: "下肢血管與淋巴（Vessels & Lymphatics of Lower Limb）"
 weight: 6
+summary: "下肢動靜脈、淋巴系統"
 ---
 
 ## 📌 本章重點
 
-- 下肢动脉主軸：**髂外动脉**→**股动脉**→**膕动脉**→**脛前/脛後动脉**→**足背/足底动脉**
+- 下肢動脈主軸：**髂外動脈**→**股動脈**→**膕動脈**→**脛前/脛後動脈**→**足背/足底動脈**
 - **大隱靜脈**（great saphenous vein）為下肢最長的淺靜脈
 - **腹股溝淋巴結**分為淺群（horizontal）與深群（vertical）
 - **淋巴水腫**（lymphedema）是淋巴迴流障礙的臨床表現
 
 ---
 
-## 1. 下肢动脉（Arteries of Lower Limb）
+## 1. 下肢動脈（Arteries of Lower Limb）
 
-### 1.1 主要动脉走行
+### 1.1 主要動脈走行
 
-下肢动脉的主軸延續如下：
+下肢動脈的主軸延續如下：
 
-| 順序 | 动脉 | 英文名 | 主要分支 |
+| 順序 | 動脈 | 英文名 | 主要分支 |
 |------|------|--------|---------|
-| 1 | **髂外动脉** | External iliac artery | — |
-| 2 | **股动脉** | Femoral artery | 旋股內側/外側动脉、股深动脉 |
-| 3 | **膕动脉** | Popliteal artery | 膝降动脉、腓动脉 |
-| 4 | **脛前动脉** | Anterior tibial artery | — |
-| 5 | **足背动脉** | Dorsalis pedis artery | — |
-| — | **脛後动脉** | Posterior tibial artery | 足底外側/內側动脉 |
-| — | **腓动脉** | Peroneal artery | — |
+| 1 | **髂外動脈** | External iliac artery | — |
+| 2 | **股動脈** | Femoral artery | 旋股內側/外側動脈、股深動脈 |
+| 3 | **膕動脈** | Popliteal artery | 膝降動脈、腓動脈 |
+| 4 | **脛前動脈** | Anterior tibial artery | — |
+| 5 | **足背動脈** | Dorsalis pedis artery | — |
+| — | **脛後動脈** | Posterior tibial artery | 足底外側/內側動脈 |
+| — | **腓動脈** | Peroneal artery | — |
 
-> **臨床應用**：**股动脉**是最常用於介入性導管檢查與治療的血管之一，常見用途包括：
-> - 心導管檢查（經股动脉）
+> **臨床應用**：**股動脈**是最常用於介入性導管檢查與治療的血管之一，常見用途包括：
+> - 心導管檢查（經股動脈）
 > - 血管造影
 > - 血管成形術與支架置放
-> - 股动脉穿刺後需注意**假性动脉瘤**（pseudoaneurysm）與**動靜脈瘻管**（arteriovenous fistula）等並發症
+> - 股動脈穿刺後需注意**假性動脈瘤**（pseudoaneurysm）與**動靜脈瘻管**（arteriovenous fistula）等並發症
 
-### 1.2 股动脉分支
-
-| 分支 | 英文名 | 供應區域 |
-|------|--------|---------|
-| **旋股外側动脉** | Lateral circumflex femoral artery | 大腿外側、股四頭肌 |
-| **旋股內側动脉** | Medial circumflex femoral artery | 股骨頭（主要血液供應）、大腿後側 |
-| **股深动脉** | Deep artery of thigh | 大腿深層肌肉（最粗分支） |
-
-### 1.3 膕动脉分支
+### 1.2 股動脈分支
 
 | 分支 | 英文名 | 供應區域 |
 |------|--------|---------|
-| **膝降动脉** | Descending genicular artery | 膝關節 |
-| **腓动脉** | Peroneal artery | 腓骨肌、小腿後側深层 |
-| **脛前动脉** | Anterior tibial artery | 小腿前側 |
-| **脛後动脉** | Posterior tibial artery | 小腿後側、足部 |
+| **旋股外側動脈** | Lateral circumflex femoral artery | 大腿外側、股四頭肌 |
+| **旋股內側動脈** | Medial circumflex femoral artery | 股骨頭（主要血液供應）、大腿後側 |
+| **股深動脈** | Deep artery of thigh | 大腿深層肌肉（最粗分支） |
 
-> **臨床應用**：下肢动脉粥樣硬化（peripheral arterial disease, PAD）是常見的血管疾病，典型癥狀：
+### 1.3 膕動脈分支
+
+| 分支 | 英文名 | 供應區域 |
+|------|--------|---------|
+| **膝降動脈** | Descending genicular artery | 膝關節 |
+| **腓動脈** | Peroneal artery | 腓骨肌、小腿後側深層 |
+| **脛前動脈** | Anterior tibial artery | 小腿前側 |
+| **脛後動脈** | Posterior tibial artery | 小腿後側、足部 |
+
+> **臨床應用**：下肢動脈粥樣硬化（peripheral arterial disease, PAD）是常見的血管疾病，典型癥狀：
 > - **間歇性跛行**（intermittent claudication）：步行時小腿或大腿疼痛，休息後緩解
 > - **嚴重缺血**（critical limb ischemia）：休息痛、潰瘍、壞疽
 > - **踝肱血壓指數**（ankle-brachial index, ABI）：診斷PAD的常用檢查，正常值>1.0
@@ -78,11 +79,11 @@ weight: 6
 
 | 靜脈 | 英文名 | 走行 |
 |------|--------|------|
-| **股靜脈** | Femoral vein | 股动脉內側，伴行股动脉 |
-| **膕靜脈** | Popliteal vein | 伴行膕动脉 |
-| **脛前靜脈** | Anterior tibial veins | 伴行脛前动脉 |
-| **脛後靜脈** | Posterior tibial veins | 伴行脛後动脉 |
-| **腓靜脈** | Peroneal veins | 伴行腓动脉 |
+| **股靜脈** | Femoral vein | 股動脈內側，伴行股動脈 |
+| **膕靜脈** | Popliteal vein | 伴行膕動脈 |
+| **脛前靜脈** | Anterior tibial veins | 伴行脛前動脈 |
+| **脛後靜脈** | Posterior tibial veins | 伴行脛後動脈 |
+| **腓靜脈** | Peroneal veins | 伴行腓動脈 |
 
 ### 2.3 穿通靜脈
 
@@ -135,18 +136,18 @@ weight: 6
 
 > **臨床應用**：**下肢缺血的血管重建**常用術式：
 > - **血管內介入手術**：血管成形術（angioplasty）+ 支架置放（stenting）
-> - **血管繞道移植術**：股动脉-膕动脉繞道（femoro-popliteal bypass）、股动脉-脛前动脉繞道等
+> - **血管繞道移植術**：股動脈-膕動脈繞道（femoro-popliteal bypass）、股動脈-脛前動脈繞道等
 > - 移植材料：自體大隱靜脈、人工血管（Gore-Tex、Dacron）
 
 ---
 
 ## 5. 總表：下肢血液供應
 
-| 區域 | 主要供應动脉 | 主要迴流靜脈 |
+| 區域 | 主要供應動脈 | 主要迴流靜脈 |
 |------|------------|-------------|
-| 大腿 | 股动脉、股深动脉 | 股靜脈 |
-| 膝關節 | 膕动脉、膝降动脉 | 膕靜脈 |
-| 小腿前側 | 脛前动脉 | 脛前靜脈 |
-| 小腿後側/外側 | 脛後动脉、腓动脉 | 脛後靜脈、腓靜脈 |
-| 足背 | 足背动脉（dorsalis pedis artery） | 足背靜脈 |
-| 足底 | 足底內側/外側动脉 | 足底內側/外側靜脈 |
+| 大腿 | 股動脈、股深動脈 | 股靜脈 |
+| 膝關節 | 膕動脈、膝降動脈 | 膕靜脈 |
+| 小腿前側 | 脛前動脈 | 脛前靜脈 |
+| 小腿後側/外側 | 脛後動脈、腓動脈 | 脛後靜脈、腓靜脈 |
+| 足背 | 足背動脈（dorsalis pedis artery） | 足背靜脈 |
+| 足底 | 足底內側/外側動脈 | 足底內側/外側靜脈 |

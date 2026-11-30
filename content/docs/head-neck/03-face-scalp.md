@@ -1,5 +1,5 @@
 ---
-title: "顏面部與头皮（Face & Scalp）"
+title: "顏面部與頭皮（Face & Scalp）"
 weight: 3
 ---
 
@@ -9,7 +9,7 @@ weight: 3
 - 顏面部表情肌由 **面神經（VII）** 支配
 - 顏面部感覺由 **三叉神經（V）** 三大分支支配
 - 面部靜脈引流至 **海綿竇（cavernous sinus）**，與顱內相通
-- 头皮五層（SCALP）：**Skin、Connective tissue、Aponeurosis、Loose areolar tissue、Pericranium**
+- 頭皮五層（SCALP）：**Skin、Connective tissue、Aponeurosis、Loose areolar tissue、Pericranium**
 - 面部危險三角：膿瘡可能導致 **海綿竇血栓**
 :::
 
@@ -42,21 +42,21 @@ weight: 3
 
 ## 顏面部血管（Facial Blood Vessels）
 
-### 动脉（Arteries）
+### 動脈（Arteries）
 
-| 动脉 | 來源 | 分布 |
+| 動脈 | 來源 | 分布 |
 |------|------|------|
-| **顏面动脉**（Facial artery） | 頸外动脉→面动脉 | 顏面部、唇部；終支為 **內眥动脉**（Angular artery） |
-| **顳浅动脉**（Superficial temporal artery） | 頸外动脉→顳浅动脉 | 顳部、前額部 |
-| **眶上动脉**（Supraorbital artery） | 眼动脉（頸內动脉分支） | 前額部、顱頂部 |
-| **滑車上动脉**（Supratrochlear artery） | 眼动脉 | 前額部 |
+| **顏面動脈**（Facial artery） | 頸外動脈→面動脈 | 顏面部、唇部；終支為 **內眥動脈**（Angular artery） |
+| **顳淺動脈**（Superficial temporal artery） | 頸外動脈→顳淺動脈 | 顳部、前額部 |
+| **眶上動脈**（Supraorbital artery） | 眼動脈（頸內動脈分支） | 前額部、顱頂部 |
+| **滑車上動脈**（Supratrochlear artery） | 眼動脈 | 前額部 |
 
 ### 靜脈（Veins）
 
 | 靜脈 | 引流 | 去向 |
 |------|------|------|
 | **面前靜脈**（Facial vein） | 顏面部、眶下區 | **海綿竇**（Cavernous sinus） |
-| **顳浅靜脈**（Superficial temporal vein） | 顳部 | 下頜後靜脈→頸內靜脉 |
+| **顳淺靜脈**（Superficial temporal vein） | 顳部 | 下頜後靜脈→頸內靜脈 |
 | **眶上靜脈**（Supraorbital vein） | 前額部 | 內眥靜脈→面前靜脈 |
 
 ::: {.callout-warning appearance="default"}
@@ -83,9 +83,9 @@ weight: 3
 頸內靜脈（Internal jugular vein）
 ```
 
-## 头皮層次（Scalp Layers）
+## 頭皮層次（Scalp Layers）
 
-头皮共分為五層，以英文首字母縮寫為 **SCALP**：
+頭皮共分為五層，以英文首字母縮寫為 **SCALP**：
 
 | 層次 | 中文名稱 | 英文 | 特點 |
 |------|----------|------|------|
@@ -96,23 +96,23 @@ weight: 3
 | 5 | 骨膜 | **P**ericranium | 覆蓋顱骨外表面 |
 
 ::: {.callout-note appearance="default"}
-### 臨床應用：头皮血腫
+### 臨床應用：頭皮血腫
 
-由於头皮各層結構特點：
+由於頭皮各層結構特點：
 - **帽狀腱膜下血腫**（Subgaleal hematoma）：位於第 3 層與第 4 層之間，由於此層疏鬆，血腫範圍可蔓延至整個顱頂
 - **骨膜下血腫**（Subperiosteal hematoma）：限於單一骨縫之內，不跨越顱縫
 :::
 
-## 头皮血管與神經
+## 頭皮血管與神經
 
-| 部位 | 动脉 | 靜脈 | 神經 |
+| 部位 | 動脈 | 靜脈 | 神經 |
 |------|------|------|------|
-| **顱頂前部** | 眶上动脉、滑車上动脉 | 眶上靜脈、滑車上靜脈 | 眶上神經（V1）、滑車上神經（V1） |
-| **顱頂後部** | 枕动脉 | 枕靜脈 | 枕大神經（ Cervical ramus C2） |
-| **顳部** | 顳浅动脉 | 顳浅靜脈 | 耳顳神經（V3） |
-| **耳後部** | 耳後动脉 | 耳後靜脈 | 耳大神經（ Cervical ramus C2） |
+| **顱頂前部** | 眶上動脈、滑車上動脈 | 眶上靜脈、滑車上靜脈 | 眶上神經（V1）、滑車上神經（V1） |
+| **顱頂後部** | 枕動脈 | 枕靜脈 | 枕大神經（ Cervical ramus C2） |
+| **顳部** | 顳淺動脈 | 顳淺靜脈 | 耳顳神經（V3） |
+| **耳後部** | 耳後動脈 | 耳後靜脈 | 耳大神經（ Cervical ramus C2） |
 
-### 头皮的神經分布原則
+### 頭皮的神經分布原則
 
 - **前面（額部）**：由 **V1（眼神經）** 的眶上神經、滑車上神經分布
 - **側面（顳部）**：由 **V3（下頜神經）** 的耳顳神經分布
