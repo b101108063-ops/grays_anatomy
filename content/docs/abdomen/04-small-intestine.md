@@ -7,7 +7,7 @@ weight: 4
 
 > - 小腸全場約6公尺：十二指腸（25cm）、空腸（2/5）、迴腸（3/5）
 > - **十二指腸乳頭（Duodenal Papilla）** 是膽汁與胰液共同開口處
-> - **腸系膜上动脉（Superior Mesenteric Artery, SMA）** 供應全部小腸血液
+> - **腸系膜上動脈（Superior Mesenteric Artery, SMA）** 供應全部小腸血液
 
 ---
 
@@ -72,29 +72,29 @@ weight: 4
 
 ## 血液供應
 
-小腸的血液供應來自**腸系膜上动脉（Superior Mesenteric Artery, SMA）**：
+小腸的血液供應來自**腸系膜上動脈（Superior Mesenteric Artery, SMA）**：
 
-### 空腸與迴腸的动脉
+### 空腸與迴腸的動脈
 
-- SMA在腸系膜根部發出**空腸动脉（Jejunal A.）**與**迴腸动脉（Ileal A.）**
-- 各动脉之間形成**動脈弓（Arcades）**
-- 從最後一級弓發出**直动脉（Vasa Rectae）**進入腸壁
+- SMA在腸系膜根部發出**空腸動脈（Jejunal A.）**與**迴腸動脈（Ileal A.）**
+- 各動脈之間形成**動脈弓（Arcades）**
+- 從最後一級弓發出**直動脈（Vasa Rectae）**進入腸壁
 
 ### 十二指腸的血液供應
 
-| 动脉 | 起源 |
+| 動脈 | 起源 |
 |------|------|
-| **胃十二指肠动脉（ gastroduodenal A.）** | 肝總动脉 |
-| **胰十二指肠上前动脉（Anterior Superior Pancreaticoduodenal A.）** | 胃十二指肠动脉 |
-| **胰十二指肠上后动脉（Posterior Superior Pancreaticoduodenal A.）** | 胃十二指肠动脉 |
-| **胰十二指肠下前动脉（Anterior Inferior Pancreaticoduodenal A.）** | 腸系膜上动脉 |
-| **胰十二指肠下后动脉（Posterior Inferior Pancreaticoduodenal A.）** | 腸系膜上动脉 |
+| **胃十二指腸動脈（ gastroduodenal A.）** | 肝總動脈 |
+| **胰十二指腸上前動脈（Anterior Superior Pancreaticoduodenal A.）** | 胃十二指腸動脈 |
+| **胰十二指腸上後動脈（Posterior Superior Pancreaticoduodenal A.）** | 胃十二指腸動脈 |
+| **胰十二指腸下前動脈（Anterior Inferior Pancreaticoduodenal A.）** | 腸系膜上動脈 |
+| **胰十二指腸下後動脈（Posterior Inferior Pancreaticoduodenal A.）** | 腸系膜上動脈 |
 
 ---
 
 ## 靜脈回流
 
-小腸靜脈與动脉伴行，最終匯入**腸繫膜上靜脈（SMV）**：
+小腸靜脈與動脈伴行，最終匯入**腸繫膜上靜脈（SMV）**：
 
 ```
 空腸靜脈 → 空腸靜脈 → SMV
@@ -142,7 +142,7 @@ weight: 4
 > - **發生率**：約2%人口
 > - **位置**：迴腸末段，距回盲瓣約60-90公分
 > - **特點**：先天性殘留，**Rule of 2s**—
->   - 2%人口、2英呎長、2岁时發病、2倍男性好發
+>   - 2%人口、2英呎長、2歲時發病、2倍男性好發
 > - **臨床意義**：
 >   - 可能含有**異位胃黏膜**（分泌胃酸）
 >   - 可引起消化道出血、腸套疊、憩室炎

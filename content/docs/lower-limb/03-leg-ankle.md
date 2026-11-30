@@ -1,6 +1,7 @@
 ---
 title: "小腿與踝關節（Leg & Ankle Joint）"
 weight: 3
+summary: "小腿筋膜室、踝關節"
 ---
 
 ## 📌 本章重點
@@ -24,7 +25,7 @@ weight: 3
 | **趾長伸肌**（extensor digitorum longus） | Extensor digitorum longus | 伸趾、背屈 |
 | **拇長伸肌**（extensor hallucis longus） | Extensor hallucis longus | 伸拇趾、背屈 |
 
-> **臨床應用**：前側間隔（前室）綜合症（anterior compartment syndrome）是緊急醫療狀況，因筋膜間隔內壓力增加導致血液循環受阻。常见原因包括：
+> **臨床應用**：前側間隔（前室）綜合症（anterior compartment syndrome）是緊急醫療狀況，因筋膜間隔內壓力增加導致血液循環受阻。常見原因包括：
 > - 脛骨骨折
 > - 劇烈運動後
 > - 小腿外傷血腫
@@ -35,8 +36,8 @@ weight: 3
 
 | 肌肉 | 英文名 | 主要功能 |
 |------|--------|---------|
-| **腓骨長肌**（peroneus longus） | Peroneus longus | **外翻**（eversion）、跖屈 |
-| **腓骨短肌**（peroneus brevis） | Peroneus brevis | 外翻、跖屈 |
+| **腓骨長肌**（peroneus longus） | Peroneus longus | **外翻**（eversion）、蹠屈 |
+| **腓骨短肌**（peroneus brevis） | Peroneus brevis | 外翻、蹠屈 |
 
 > **臨床應用**：**腓總神經**（common peroneal nerve）在腓骨頭處位置表淺，易受損傷，導致**垂足**（foot drop）——無法背屈，步行時足部拖地。
 
@@ -48,13 +49,13 @@ weight: 3
 
 | 肌肉 | 英文名 | 主要功能 |
 |------|--------|---------|
-| **腓腸肌**（gastrocnemius） | Gastrocnemius | **跖屈**（plantarflexion）、屈膝 |
-| **比目魚肌**（soleus） | Soleus | 跖屈 |
+| **腓腸肌**（gastrocnemius） | Gastrocnemius | **蹠屈**（plantarflexion）、屈膝 |
+| **比目魚肌**（soleus） | Soleus | 蹠屈 |
 
 > **臨床應用**：**腓腸肌**與**比目魚肌**共同構成**小腿三頭肌**，其遠端腱性結合為**阿基里斯腱**（Achilles tendon），是人體最強大的肌腱。**阿基里斯腱斷裂**（Achilles tendon rupture）常見於：
 > - 突然加速或跳躍時
 > - 30-40歲男性業餘運動員
-> - **湯普森測試**（Thompson test）陽性：擠壓小腿時無跖屈動作
+> - **湯普森測試**（Thompson test）陽性：擠壓小腿時無蹠屈動作
 > - 可選擇保守治療或手術修補
 
 #### 深層（Deep Layer）
@@ -62,9 +63,9 @@ weight: 3
 | 肌肉 | 英文名 | 主要功能 |
 |------|--------|---------|
 | **膕肌**（popliteus） | Popliteus | 屈膝時內旋小腿、解鎖膝關節 |
-| **趾長屈肌**（flexor digitorum longus） | Flexor digitorum longus | 屈趾、協助跖屈與內翻 |
-| **脛骨後肌**（tibialis posterior） | Tibialis posterior | 內翻、跖屈（最重要的內翻肌） |
-| **拇長屈肌**（flexor hallucis longus） | Flexor hallucis longus | 屈拇趾、協助跖屈 |
+| **趾長屈肌**（flexor digitorum longus） | Flexor digitorum longus | 屈趾、協助蹠屈與內翻 |
+| **脛骨後肌**（tibialis posterior） | Tibialis posterior | 內翻、蹠屈（最重要的內翻肌） |
+| **拇長屈肌**（flexor hallucis longus） | Flexor hallucis longus | 屈拇趾、協助蹠屈 |
 
 ---
 

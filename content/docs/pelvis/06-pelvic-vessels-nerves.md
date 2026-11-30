@@ -5,82 +5,82 @@ weight: 6
 
 ## 本章重點
 
-- **髂總动脉（Common Iliac Artery）**分為**髂外动脉（External Iliac Artery）**（→下肢）與**髂內动脉（Internal Iliac Artery）**（→盆腔臟器）
-- **髂內动脉（Internal Iliac Artery）**分支分為**壁支**（臀上/臀下动脉、閉孔动脉等）與**臟支**（膀胱上/下动脉、子宫动脉、直腸中动脉、陰部內动脉）
-- **骨盆靜脈**與同行動脉同名，回流至**髂內靜脈**
+- **髂總動脈（Common Iliac Artery）**分為**髂外動脈（External Iliac Artery）**（→下肢）與**髂內動脈（Internal Iliac Artery）**（→盆腔臟器）
+- **髂內動脈（Internal Iliac Artery）**分支分為**壁支**（臀上/臀下動脈、閉孔動脈等）與**臟支**（膀胱上/下動脈、子宮動脈、直腸中動脈、陰部內動脈）
+- **骨盆靜脈**與同行動脈同名，回流至**髂內靜脈**
 - **腰骶叢（Lumbosacral Plexus, L4-S3）**分為**閉孔神經（obturator nerve）**、**股神經（femoral nerve）**、**坐骨神經（sciatic nerve）**、**臀上/臀下神經**
 - **交感神經（T10-L2）**經**上腹下叢（hypogastric plexus）**支配盆腔；**副交感神經（S2-S4）**經**下腹下叢（inferior hypogastric plexus）**支配盆腔
 
 ---
 
-## 髂總动脉（Common Iliac Artery）
+## 髂總動脈（Common Iliac Artery）
 
 ### 起點與走行
 
 | 項目 | 說明 |
 |------|------|
 | **起點** | **主動骻（Aorta）**在 **L4 椎體**水平分叉 |
-| **終點** | 在**骶髂關節（sacroiliac joint）**前方分為髂外动脉與髂內动脉 |
+| **終點** | 在**骶髂關節（sacroiliac joint）**前方分為髂外動脈與髂內動脈 |
 | **長度** | 約 4-5 cm |
-| **分支** | **髂腰动脉（iliolumbar artery）**（常見） |
+| **分支** | **髂腰動脈（iliolumbar artery）**（常見） |
 
-### 髂總动脉分叉處的臨床意義
+### 髂總動脈分叉處的臨床意義
 
-- **分叉角度**：左髂總动脉較右側更向前傾斜
-- **臨床**：腹主动脉瘤、髂總动脉瘤的手術評估需注意此處解剖關係
+- **分叉角度**：左髂總動脈較右側更向前傾斜
+- **臨床**：腹主動脈瘤、髂總動脈瘤的手術評估需注意此處解剖關係
 
 ---
 
-## 髂外动脉（External Iliac Artery）
+## 髂外動脈（External Iliac Artery）
 
 | 項目 | 說明 |
 |------|------|
 | **主要功能** | 為**下肢**供血 |
-| **終點** | 在**腹股溝韌帶（inguinal ligament）**下方穿出改稱為**股动脉（femoral artery）** |
-| **重要分支** | **腹壁下动脉（inferior epigastric artery）**、**旋髂深动脉（deep circumflex iliac artery）** |
+| **終點** | 在**腹股溝韌帶（inguinal ligament）**下方穿出改稱為**股動脈（femoral artery）** |
+| **重要分支** | **腹壁下動脈（inferior epigastric artery）**、**旋髂深動脈（deep circumflex iliac artery）** |
 
-> **腹壁下动脉（Inferior Epigastric Artery）**：與**睪丸/卵巢动脉**在胎兒期的吻合退化有關，是**腹股溝直疝（direct inguinal hernia）**與**腹股溝斜疝（indirect inguinal hernia）**鑑別的重要參考標誌。
+> **腹壁下動脈（Inferior Epigastric Artery）**：與**睪丸/卵巢動脈**在胎兒期的吻合退化有關，是**腹股溝直疝（direct inguinal hernia）**與**腹股溝斜疝（indirect inguinal hernia）**鑑別的重要參考標誌。
 
 ---
 
-## 髂內动脉（Internal Iliac Artery）
+## 髂內動脈（Internal Iliac Artery）
 
 ### 概述
 
 | 項目 | 說明 |
 |------|------|
 | **主要功能** | 為**盆腔臟器**、**骨盆壁**、**臀部**供血 |
-| **起點** | 髂總动脉分叉，約在**骶髂關節**前方 |
+| **起點** | 髂總動脈分叉，約在**骶髂關節**前方 |
 | **長度** | 約 3-4 cm |
 | **走行** | 向後下方走行，進入盆腔 |
 
-### 髂內动脉分支
+### 髂內動脈分支
 
-髂內动脉分為**壁支（parietal branches）**與**臟支（visceral branches）**：
+髂內動脈分為**壁支（parietal branches）**與**臟支（visceral branches）**：
 
 #### 壁支（Parietal Branches）
 
 | 分支 | 英文 | 說明 |
 |------|------|------|
-| **髂腰动脉** | Iliolumbar Artery | 供血髂肌、腰大肌、腰方肌 |
-| **骶外側动脉** | Lateral Sacral Arteries | 通常有上下兩支，供血骶骨、硬膜、馬尾 |
-| **臀上动脉** | Superior Gluteal Artery | 穿過**梨狀肌上孔（suprapiriform foramen）**→臀部 |
-| **臀下动脉** | Inferior Gluteal Artery | 穿過**梨狀肌下孔（infrapiriform foramen）**→臀部 |
-| **閉孔动脉** | Obturator Artery | 穿過**閉孔**→大腿內側 |
+| **髂腰動脈** | Iliolumbar Artery | 供血髂肌、腰大肌、腰方肌 |
+| **骶外側動脈** | Lateral Sacral Arteries | 通常有上下兩支，供血骶骨、硬膜、馬尾 |
+| **臀上動脈** | Superior Gluteal Artery | 穿過**梨狀肌上孔（suprapiriform foramen）**→臀部 |
+| **臀下動脈** | Inferior Gluteal Artery | 穿過**梨狀肌下孔（infrapiriform foramen）**→臀部 |
+| **閉孔動脈** | Obturator Artery | 穿過**閉孔**→大腿內側 |
 
-> ⚠️ **臀上动脉**與**臀下动脉**均穿過**坐骨大切跡**，是臀區域最粗大的血管，手術時需特別注意。
+> ⚠️ **臀上動脈**與**臀下動脈**均穿過**坐骨大切跡**，是臀區域最粗大的血管，手術時需特別注意。
 
 #### 臟支（Visceral Branches）
 
 | 分支 | 英文 | 供血區域 |
 |------|------|----------|
-| **膀胱上动脉** | Superior Vesical Artery | 膀胱上半部（來自**臍动脉 umbilical artery**未閉部分） |
-| **膀胱下动脉** | Inferior Vesical Artery | 膀胱下半部、攝護腺（男性） |
-| **子宫动脉** | Uterine Artery | 子宮（女性） |
-| **直腸中动脉** | Middle Rectal Artery | 直腸中段、攝護腺（男性） |
-| **陰部內动脉** | Internal Pudendal Artery | 會陰、外生殖器 |
+| **膀胱上動脈** | Superior Vesical Artery | 膀胱上半部（來自**臍動脈 umbilical artery**未閉部分） |
+| **膀胱下動脈** | Inferior Vesical Artery | 膀胱下半部、攝護腺（男性） |
+| **子宮動脈** | Uterine Artery | 子宮（女性） |
+| **直腸中動脈** | Middle Rectal Artery | 直腸中段、攝護腺（男性） |
+| **陰部內動脈** | Internal Pudendal Artery | 會陰、外生殖器 |
 
-> **臍动脉（Umbilical Artery）**：胎兒期為主要供血通道，出生後遠側段退化為**膀胱上动脉（近側段）**與**膀胱臍韌帶（medial umbilical ligament）**（遠側段）。
+> **臍動脈（Umbilical Artery）**：胎兒期為主要供血通道，出生後遠側段退化為**膀胱上動脈（近側段）**與**膀胱臍韌帶（medial umbilical ligament）**（遠側段）。
 
 ---
 
@@ -90,7 +90,7 @@ weight: 6
 
 | 原則 | 說明 |
 |------|------|
-| **同名回流** | 骨盆靜脈與同行動脉同名（膀胱上靜脈 superior vesical vein 等） |
+| **同名回流** | 骨盆靜脈與同行動脈同名（膀胱上靜脈 superior vesical vein 等） |
 | **髂內靜脈** | 所有盆腔臟器靜脈回流至**髂內靜脈（internal iliac vein）** |
 | **髂總靜脈** | 左、右髂內靜脈 + 髂外靜脈 → **髂總靜脈（common iliac vein）** |
 | **下腔靜脈** | 左右髂總靜脈 → **下腔靜脈（IVC）** |
@@ -127,7 +127,7 @@ weight: 6
 |------|------|
 | **組成** | **L4-S3** 前支匯聚而成，是體內最粗大的神經 |
 | **走行** | 穿過**坐骨大孔（greater sciatic foramen）**→**梨狀肌下孔（infrapiriform foramen）**→大腿後側 |
-| **分叉** | 通常在**腘窩（popliteal fossa）**上方分為**脛神經**與**總腓神經**（約 30% 在盆腔內即分叉） |
+| **分叉** | 通常在**膕窩（popliteal fossa）**上方分為**脛神經**與**總腓神經**（約 30% 在盆腔內即分叉） |
 | **臨床意義** | 腰椎間盤突出（尤其是 **L4/L5**、**L5/S1**）可壓迫坐骨神經，導致**坐骨神經痛（sciatica）** |
 
 ### 閉孔神經（Obturator Nerve）
@@ -161,7 +161,7 @@ weight: 6
 |------|------|
 | **節前神經元胞體** | **S2-S4**（脊髓灰質側角） |
 | **投射途徑** | 節前纖維經**盆神經（Pelvic Splanchnic Nerves, S2-S4）**→**下腹下叢（Inferior Hypogastric Plexus）** |
-| **功能** | 促进排尿（逼尿肌收縮）、促进勃起、促進分泌 |
+| **功能** | 促進排尿（逼尿肌收縮）、促進勃起、促進分泌 |
 | **更換神經元** | 在盆腔器官壁內的神經節更換神經元（不經椎旁/椎前節） |
 
 ### 腹下叢（Hypogastric Plexuses）
@@ -177,11 +177,11 @@ weight: 6
 
 ## 骨盆神經的臨床相關性
 
-### 髂內动脉結紮（Internal Iliac Artery Ligation）
+### 髂內動脈結紮（Internal Iliac Artery Ligation）
 
 - **適應症**：盆腔出血、子宮陰道出血、無法控制的產後出血
 - **效果**：減少約 85% 的盆腔血流量（因側支循環豐富）
-- **側支路徑**：對側髂內动脉、卵巢动脉、直腸中动脉等
+- **側支路徑**：對側髂內動脈、卵巢動脈、直腸中動脈等
 
 ### 閉孔神經損傷（Obturator Nerve Injury）
 
@@ -203,12 +203,12 @@ weight: 6
 
 ## 臨床應用（Clinical Correlation）
 
-### 🚨 子宮动脉栓塞術（Uterine Artery Embolization, UAE）
+### 🚨 子宮動脈栓塞術（Uterine Artery Embolization, UAE）
 
-- **適應症**：**子宫肌瘤（uterine leiomyoma）**、產後出血
-- **方法**：經股动脉穿刺，置管至子宫动脉，注入栓塞物質
-- **原理**：阻斷肌瘤血供使其萎縮；正常子宫肌層可通過側支循環存活
-- **優點**：微創、保留子宫
+- **適應症**：**子宮肌瘤（uterine leiomyoma）**、產後出血
+- **方法**：經股動脈穿刺，置管至子宮動脈，注入栓塞物質
+- **原理**：阻斷肌瘤血供使其萎縮；正常子宮肌層可通過側支循環存活
+- **優點**：微創、保留子宮
 - **併發症**：栓塞後綜合徵（腹痛、發燒、噁心）、卵巢功能減退
 
 ### 🚨 攝護腺癌的神經保留手術（Nerve-Sparing Radical Prostatectomy）

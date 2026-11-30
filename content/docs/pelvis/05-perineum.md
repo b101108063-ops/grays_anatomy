@@ -11,7 +11,7 @@ weight: 5
 - **尿生殖三角**分為**會陰淺隙（Superficial Perineal Pouch）**與**會陰深隙（Deep Perineal Pouch）**
 - **會陰淺隙**含**球海綿體肌（bulbospongiosus）**、**坐骨海綿體肌（ischiocavernosus）**、**會陰淺橫肌**
 - **會陰深隙**含**泌尿生殖膈（urogenital diaphragm）**與**外尿道括約肌（urethral sphincter）**
-- **陰部內动脉（internal pudendal artery）**與**陰部神經（pudendal nerve, S2-S4）**支配會陰
+- **陰部內動脈（internal pudendal artery）**與**陰部神經（pudendal nerve, S2-S4）**支配會陰
 
 ---
 
@@ -27,7 +27,7 @@ weight: 5
 | **側方** | 恥骨下支、坐骨支、**坐骨結節（ischial tuberosity）** |
 | **後方** | **骶結節韌帶（sacrotuberous ligament）** |
 
-### 會陰的兩區划分
+### 會陰的兩區劃分
 
 會陰被一條想像的**經結節連線（intertubercular line）**分為兩個三角：
 
@@ -53,7 +53,7 @@ weight: 5
 | **類型** | 橫紋肌（隨意肌） |
 | **位置** | 環繞肛門管下段 |
 | **神經支配** | **陰部神經（pudendal nerve, S2-S4）**的**肛門下神經（inferior anal nerve）** |
-| **功能** | 隨意控制肛門关闭 |
+| **功能** | 隨意控制肛門關閉 |
 
 ### 坐骨直腸窩（Ischiorectal Fossa）
 
@@ -61,10 +61,10 @@ weight: 5
 |------|------|
 | **位置** | 肛門口兩側，介於**提肛肌（levator ani）**與**臀大肌**之間 |
 | **形狀** | 楔形，尖向上，底向下 |
-| **內容物** | 脂肪組織（潤滑與緩衝）、**陰部內动脉/靜脈**、**陰部神經**（Alcock's 管內） |
+| **內容物** | 脂肪組織（潤滑與緩衝）、**陰部內動脈/靜脈**、**陰部神經**（Alcock's 管內） |
 | **臨床意義** | 感染可擴散至對側（馬蹄形膿腫 horseshoe abscess） |
 
-> **Alcock's 管（Alcock's Canal / Pudendal Canal）**：**陰部內动脉**與**陰部神經**通過的筋膜管，位於**閉孔內肌（obturator internus）**筋膜上。
+> **Alcock's 管（Alcock's Canal / Pudendal Canal）**：**陰部內動脈**與**陰部神經**通過的筋膜管，位於**閉孔內肌（obturator internus）**筋膜上。
 
 ---
 
@@ -89,7 +89,7 @@ weight: 5
 | **坐骨海綿體肌** | Ischiocavernosus | 壓迫**陰莖/陰蒂海綿體**，協助維持勃起 |
 | **會陰淺橫肌** | Superficial Transverse Perineal Muscle | 固定會陰體中心，加強盆底 |
 
-> **會陰體（Perineal Body）**：會陰淺隙中線上的纤维肌肉組織，是多塊肌肉的共同附著點，對於維持肛門與尿道的正常位置至關重要。
+> **會陰體（Perineal Body）**：會陰淺隙中線上的纖維肌肉組織，是多塊肌肉的共同附著點，對於維持肛門與尿道的正常位置至關重要。
 
 #### 會陰淺筋膜（Colles' Fascia）
 
@@ -134,10 +134,10 @@ weight: 5
 
 | 血管 | 來源 | 支配區域 |
 |------|------|----------|
-| **陰部內动脉（Internal Pudendal Artery）** | 髂內动脉（Internal Iliac Artery） | 會陰主要供血 |
-| **會陰动脉（Perineal Artery）** | 陰部內动脉 | 會陰淺層 |
-| **肛門动脉（Inferior Rectal Artery）** | 陰部內动脉 | 肛門區域 |
-| **陰莖/陰蒂背动脉（Dorsal Artery of Penis/Clitoris）** | 陰部內动脉 | 陰莖/陰蒂 |
+| **陰部內動脈（Internal Pudendal Artery）** | 髂內動脈（Internal Iliac Artery） | 會陰主要供血 |
+| **會陰動脈（Perineal Artery）** | 陰部內動脈 | 會陰淺層 |
+| **肛門動脈（Inferior Rectal Artery）** | 陰部內動脈 | 肛門區域 |
+| **陰莖/陰蒂背動脈（Dorsal Artery of Penis/Clitoris）** | 陰部內動脈 | 陰莖/陰蒂 |
 
 ### 會陰的神經支配
 
