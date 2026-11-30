@@ -1199,295 +1199,127 @@ The diaphragm is formed from four structures:
 
 These structures fuse together, separating the **abdominal cavity** from the **thoracic cavity**. Fusion may fail at certain points, allowing hernias to occur.
 
-### Common Hernia Sites
+### 橫膈疝氣（重點筆記）
 
-> **臨床重點**：常見的橫膈膜疝氣好發位置包括：
+| 類型 | 位置／成因 | 表現 |
+|------|-----------|------|
+| **Morgagni** | 前方，右側 xiphoid 和肋緣之間 | 先天性，出生前後或嬰兒期出現；腸子進入胸腔壓迫肺 → 多半要手術修補 |
+| **Bochdalek** | 後外側，**左側**較常見；pleuroperitoneal membrane 沒有關閉 pericardioperitoneal canal | 同上 |
+| 其他 | Central tendon 缺損、先天性過大的 esophageal hiatus | — |
+| 小缺損 | 只有液體能通過 | 腹水 ↔ 肋膜積液可以互相流通 |
 
-- **Morgagni's hernia** — between the **xiphoid process** and **costal margins** on the right
-- **Bochdalek's hernia** — through an opening on the left when the **pleuroperitoneal membrane** fails to close the **pericardioperitoneal canal**
+## Hiatus hernia
 
-Hernias may also occur through the **central tendon** and through a congenitally large **esophageal hiatus**.
-
-### Clinical Presentation
-
-Morgagni's and Bochdalek's hernias tend to appear at or around the time of birth or in early infancy. They allow abdominal bowel to enter the thoracic cavity, which may compress the lungs and reduce respiratory function. Most of these hernias require **surgical closure** of the diaphragmatic defect.
-
-### Fluid Movement Defects
-
-Occasionally, small defects within the diaphragm allow free movement of fluid but not bowel. Patients with **ascites** may develop **pleural effusions**, while patients with **pleural effusions** may develop ascites when these defects are present.
+- Esophageal hiatus 鬆弛 → **胃底**往上疝入**後縱膈**
+- 症狀：胃酸逆流；可能潰瘍、出血、貧血
+- 診斷：barium study 或內視鏡；先用藥物治療，必要時手術
 
 ---
 
-## Hiatus Hernia
+## 腎臟（重點筆記）
 
-At the level of the **esophageal hiatus**, the diaphragm may be lax, allowing the **fundus of the stomach** to herniate into the **posterior mediastinum**.
+- **後腹腔器官**，位於脊椎兩側
+- 平躺時約從 **T12 到 L3**；**右腎較低**（被肝臟往下推）；左腎較細長、較靠近中線
 
-> **臨床重點**：This typically causes symptoms of **acid reflux**. Ulceration may occur and may produce bleeding and anemia. Diagnosis is usually made by **barium studies** or **endoscopy**. Treatment in the first instance is medical management, although surgery may be necessary.
+### 前方鄰接器官
 
----
+| | 右腎 | 左腎 |
+|---|---|---|
+| 上極 | Right suprarenal gland | Left suprarenal gland（內側）；胃、脾 |
+| 中段 | **肝**（中間隔著腹膜）；內側是**十二指腸降部** | **胰臟** |
+| 下段 | 外側是 **right colic flexure**；內側是小腸 | 外側是 **left colic flexure**、降結腸；內側是空腸 |
 
-## Kidneys
+- 後方（兩側相同）：上方是**橫膈**；下方由內到外是 **psoas major、quadratus lumborum、transversus abdominis**
 
-### Position and Orientation
+> **臨床重點**：右腎上極在**第 12 肋**前方，左腎上極在**第 11–12 肋**前方；**肋膜的 costodiaphragmatic recess** 會延伸到腎臟後方 → 從後方做腎臟手術或穿刺時可能造成氣胸。腎臟後方還走著 subcostal 血管神經、**iliohypogastric、ilio-inguinal nn.**
 
-The bean-shaped **kidneys** are **retroperitoneal** in the posterior abdominal region. They lie in the extraperitoneal connective tissue immediately lateral to the **vertebral column**.
+### 腎周脂肪與筋膜（由內到外）
 
-In the supine position, the kidneys extend from approximately **vertebra TXII** superiorly to **vertebra LIII** inferiorly, with the **right kidney** somewhat lower than the left because of its relationship with the **liver**.
+1. **Renal capsule**（纖維囊，正常時容易剝離）
+2. **Perinephric（perirenal）fat**：完整包住腎臟
+3. **Renal（Gerota's）fascia**：包住腎周脂肪和**腎上腺**（中間通常有薄隔）
+4. **Paranephric（pararenal）fat**：主要在腎臟後方與後外側
 
-Although similar in size and shape, the **left kidney** is longer and more slender than the right, and nearer to the midline.
+- Renal fascia 的連接：外側前後層融合（可接到 transversalis fascia）；上方融合後接橫膈的筋膜；內側前層越過肺門血管接到主動脈、IVC 周圍；後層接到 psoas 的筋膜；**下方前後層包住輸尿管**（下方開放 → 腎周積液可以往下流）
+- 所有腎臟手術都要切開 renal fascia
 
-### Relationships to Other Structures
+### 內部構造
 
-#### Right Kidney — Anterior Surface
+- **肺門**：內側的垂直裂口，腎血管、淋巴、神經進出；往內延續成 **renal sinus**（裡面也充滿脂肪）
+- 尿液流向：**renal papilla**（pyramid 的尖端）→ **minor calyx** → **major calyx**（2–3 個）→ **renal pelvis** → ureter
+- Cortex 包住 medulla；cortex 伸進 medulla 的部分是 **renal columns**，把 medulla 分成一個個 **renal pyramids**（底部朝外、尖端朝 sinus）
 
-- **Superior pole** — small part covered by the **right suprarenal gland**
-- Moving inferiorly — large part of the upper anterior surface is against the **liver**, separated by a layer of peritoneum
-- **Medially** — the **descending part of the duodenum** is retroperitoneal and contacts the kidney
-- **Inferior pole** — laterally associated with the **right colic flexure**; medially covered by a segment of the intraperitoneal **small intestine**
+### 腎臟血管與淋巴
 
-#### Left Kidney — Anterior Surface
+- **Renal a.**：從腹主動脈外側分出，約在 **L1–L2**、SMA 起點稍下方；**左側略高**；**右腎動脈較長，從 IVC 後方通過**；進入肺門前分成前、後支
+- **Accessory renal arteries** 很常見，可能經肺門進入，也可能從其他位置直接進入腎臟（extrahilar）
+- **Renal v.** 在腎動脈**前方**；**左腎靜脈較長**，從**主動脈前方、SMA 後方**跨過中線
 
-- **Superior pole** (medial side) — covered by the **left suprarenal gland**
-- **Rest of superior pole** — covered by the intraperitoneal **stomach** and **spleen**
-- Moving inferiorly — the **retroperitoneal pancreas** covers the middle part of the kidney
-- **Lateral side** — lower half covered by the **left colic flexure** and beginning of the **descending colon**
-- **Medial side** — covered by parts of the intraperitoneal **jejunum**
+> **臨床重點**：左腎靜脈被夾在 aorta 和 SMA 之間 → **Nutcracker syndrome**（血尿、左側精索靜脈曲張）；主動脈或 SMA 的動脈瘤也會壓迫它。
 
-#### Posterior Surface (Both Kidneys)
-
-- **Superiorly** — the **diaphragm**
-- Moving inferiorly (medial to lateral direction) — **psoas major**, **quadratus lumborum**, and **transversus abdominis muscles**
-
-> **臨床重點**：The **superior pole of the right kidney** is anterior to **rib XII**, while the same region of the **left kidney** is anterior to **ribs XI and XII**. The **pleural sacs** and specifically the **costodiaphragmatic recesses** extend posterior to the kidneys. Also passing posterior to the kidneys are the **subcostal vessels and nerves** and the **iliohypogastric** and **ilio-inguinal nerves**.
-
----
-
-## Renal Fat and Fascia
-
-The kidneys are enclosed in a unique arrangement of fascia and fat:
-
-- **Perinephric fat (perirenal fat)** — extraperitoneal fat immediately outside the **renal capsule**; completely surrounds the kidney
-- **Renal fascia** — membranous condensation of extraperitoneal fascia enclosing the perinephric fat; also encloses the **suprarenal glands** (usually separated by a thin septum)
-- **Paranephric fat (pararenal fat)** — accumulates posterior and posterolateral to each kidney; the final layer of fat associated with the kidney
-
-### Fascial Relationships
-
-- At **lateral margins** of each kidney — anterior and posterior layers of the **renal fascia** fuse; may connect with the **transversalis fascia** on the lateral abdominal wall
-- Above each **suprarenal gland** — anterior and posterior layers of the renal fascia fuse and blend with the fascia covering the **diaphragm**
-- **Medially** — the anterior layer of the renal fascia continues over the vessels in the **hilum** and fuses with the connective tissue associated with the **abdominal aorta** and **inferior vena cava**; may cross the midline to blend with its companion layer
-- **Posteriorly** — the posterior layer of the renal fascia passes medially between the kidney and the fascia covering the **quadratus lumborum muscle** to fuse with the fascia covering the **psoas major muscle**
-- **Inferiorly** — the anterior and posterior layers enclose the **ureters**
-
-> **臨床重點**：The **renal fascia** must be incised in any surgical approach to the kidney.
+- 淋巴 → 腎動脈起點附近的 **lateral aortic（lumbar）nodes**
 
 ---
 
-## Kidney Structure
+## 輸尿管（重點筆記）
 
-Each kidney has a smooth anterior and posterior surface covered by a **fibrous capsule**, which is easily removable except during disease.
+- 在 **ureteropelvic junction** 接續 renal pelvis → 沿著 **psoas major 內側**在後腹腔往下 → 在**骨盆緣**跨過 common iliac a. 末端（或 external iliac a. 起點）→ 進入骨盆到膀胱
 
-### Hilum
+> **臨床重點：三個生理狹窄處（結石卡住的位置）**
+> 1. **Ureteropelvic junction**
+> 2. 在骨盆緣**跨過 iliac vessels** 處
+> 3. **進入膀胱壁**處（ureterovesical junction，最窄）
 
-On the medial margin of each kidney is the **hilum of the kidney** — a deep vertical slit through which **renal vessels**, **lymphatics**, and **nerves** enter and leave the kidney substance. Internally, the hilum is continuous with the **renal sinus**. **Perinephric fat** continues into the hilum and sinus and surrounds all structures.
+| | 動脈 | 淋巴 |
+|---|---|---|
+| 上段 | Renal a. | Lateral aortic nodes |
+| 中段 | 腹主動脈、gonadal a.、common iliac a. 的小分支 | Common iliac nodes |
+| 骨盆段 | Internal iliac a. 的分支 | External／internal iliac nodes |
 
-### Internal Anatomy
+- 動脈到輸尿管後分成上下行支，沿著管壁縱向吻合 → 手術時剝離太多外膜會造成缺血
+- 神經：renal、aortic、superior／inferior hypogastric plexus（跟著血管走）；內臟感覺纖維回到 **T11–L2**
 
-- **Renal cortex** — outer, continuous band of pale tissue that completely surrounds the renal medulla
-- **Renal medulla** — inner region
-- **Renal columns** — extensions of the renal cortex that project into the inner aspect of the kidney, dividing the renal medulla into discontinuous aggregations of triangular-shaped tissue (**renal pyramids**)
-- **Renal pyramids** — bases directed outward toward the renal cortex; apex projects inward toward the renal sinus
-- **Renal papilla** — apical projection; surrounded by a **minor calyx**
-- **Minor calices** — receive urine; proximal parts of the tube that forms the **ureter**
-- **Major calyx** — several minor calices unite to form this in the renal sinus
-- **Renal pelvis** — two or three major calices unite to form this funnel-shaped superior end of the ureters
-
----
-
-## Renal Vasculature and Lymphatics
-
-### Arterial Supply
-
-- A single large **renal artery** — lateral branch of the **abdominal aorta** — supplies each kidney
-- Usually arise just inferior to the origin of the **superior mesenteric artery** between **vertebrae LI and LII**
-- **Left renal artery** usually arises a little higher than the right
-- **Right renal artery** is longer and passes posterior to the **inferior vena cava**
-- As each renal artery approaches the renal hilum, it divides into **anterior** and **posterior branches** to supply the renal parenchyma
-
-> **臨床重點**：**Accessory renal arteries** are common. They originate from the lateral aspect of the abdominal aorta, either above or below the primary renal arteries, and enter the hilum with the primary arteries or pass directly into the kidney at another level (commonly called **extrahilar arteries**).
-
-### Venous Drainage
-
-- Multiple **renal veins** contribute to the formation of the left and right **renal veins**, both anterior to the renal arteries
-- The **longer left renal vein** crosses the midline anterior to the **abdominal aorta** and posterior to the **superior mesenteric artery**; can be compressed by an **aneurysm** in either of these two vessels
-
-### Lymphatic Drainage
-
-Each kidney drains to the **lateral aortic (lumbar) nodes** around the origin of the **renal artery**.
+> **臨床重點**：輸尿管撐大引起的疼痛會轉移到 **T11–L2** 的皮節：肋骨下方到髂嵴之間的側腹與後腹壁、恥骨區、**陰囊／大陰唇**、大腿前上方 → 典型的「**loin to groin**」腎絞痛。
 
 ---
 
-## Ureters
+## 泌尿道結石
 
-The **ureters** are muscular tubes that transport urine from the kidneys to the bladder. They are continuous superiorly with the **renal pelvis**.
+- 男性較多，好發於 20–60 歲，和久坐的生活型態有關
+- 成分：鈣、磷酸鹽、草酸鹽、尿酸鹽等鹽類在有機基質中結晶；尿液飽和加上 pH 變化 → 析出
+- 症狀：從腰部（loin）放射到鼠蹊部、陰囊／大陰唇的疼痛；**血尿**；要排除感染（有些細菌和結石有關）
+- 併發症：感染、阻塞、腎衰竭；膀胱結石會造成刺激症狀
+- 診斷：腹部 X 光常常看得到；超音波看水腎；IVU（現在多用 **CT KUB**）定位阻塞位置
 
-### Course
+## 泌尿道腫瘤
 
-- The **renal pelvis** narrows inferiorly through the hilum and becomes continuous with the ureter at the **ureteropelvic junction**
-- Below this junction, the ureters descend **retroperitoneally** on the medial aspect of the **psoas major muscle**
-- At the **pelvic brim**, the ureters cross either the end of the **common iliac artery** or the beginning of the **external iliac artery**, enter the **pelvic cavity**, and continue to the bladder
+| | Renal cell carcinoma | Transitional cell carcinoma |
+|---|---|---|
+| 比例 | 腎臟腫瘤的**大多數** | 腎臟腫瘤約 **5%** |
+| 來源 | **近端腎小管上皮** | **Urothelium**（從腎盞到尿道） |
+| 表現 | 血尿、腰痛、腫塊（典型三聯徵） | 血尿 |
+| 特點 | 往外侵犯脂肪和筋膜；**長進 renal vein → IVC**，罕見時甚至到右心房、跨過三尖瓣到肺動脈（其他腫瘤很少這樣，看到要想到 RCC） | Urothelium 是一個整體 → **多發性**；膀胱癌病人要檢查**整條泌尿道** |
+| 治療 | 手術切除為主，**即使已經轉移**（部分病人的轉移灶會消退） | — |
 
-### Constrictions
+## Nephrostomy（經皮腎造廔）
 
-> **臨床重點**：At three points along their course, the ureters are **constricted** — **kidney stones can become lodged at these constrictions**:
+- 從側腹或後腹壁放一條管子經 renal cortex 到 **renal pelvis**，把尿液引流到體外
+- 腎臟在後腹壁，瘦的人離皮膚只有 **2–3 cm** → 在**超音波導引**和局部麻醉下就能穿刺，再用導線和導管放好引流管
+- 適應症：**遠端輸尿管阻塞**（背壓會造成腎衰竭甚至死亡），尤其合併感染（obstructed infected kidney 是急症）
 
-1. **Ureteropelvic junction**
-2. Where the ureters cross the **common iliac vessels** at the **pelvic brim**
-3. Where the ureters enter the wall of the **bladder**
+## 腎臟移植
 
----
+- 主要難題一直是**排斥**；現在是末期腎衰竭的常規治療
+- 捐贈者：活體（經過嚴格評估，有少量風險）或死亡捐贈者（取腎時帶一小圈主動脈和靜脈組織，以及輸尿管）
+- 位置：**左或右 iliac fossa**
+- 術式：沿著髂嵴到恥骨聯合的弧形切口 → 切開 external oblique、internal oblique、transversus abdominis、transversalis fascia → **不打開腹膜腔**，把腹膜往內推開 → 露出 external iliac a./v. 和膀胱
+- 吻合：
+  - 動脈：受者的 internal iliac a. 和捐贈者的 renal a. 端對端吻合；或者把帶著主動脈 cuff 的捐贈者動脈接到 **external iliac a.**（靜脈同理）
+  - 輸尿管：斜穿膀胱壁吻合（防止逆流）
 
-## Ureteric Vasculature and Lymphatics
-
-### Arterial Supply
-
-- **Upper end** — supplied by the **renal arteries**
-- **Middle part** — may receive branches from the **abdominal aorta**, **testicular** or **ovarian arteries**, and **common iliac arteries**
-- **Pelvic cavity** — supplied by one or more arteries from branches of the **internal iliac arteries**
-
-Arteries reaching the ureters divide into ascending and descending branches, forming **longitudinal anastomoses**.
-
-### Lymphatic Drainage
-
-- **Upper part** — drains to the **lateral aortic (lumbar) nodes**
-- **Middle part** — drains to lymph nodes associated with the **common iliac vessels**
-- **Inferior part** — drains to lymph nodes associated with the **external** and **internal iliac vessels**
-
----
-
-## Ureteric Innervation
-
-Ureteric innervation is from the **renal**, **aortic**, **superior hypogastric**, and **inferior hypogastric plexuses** through nerves that follow the blood vessels.
-
-- **Visceral efferent fibers** — from both sympathetic and parasympathetic sources
-- **Visceral afferent fibers** — return to **T11 to L2 spinal cord levels**
-
-> **臨床重點**：**Ureteric pain**, usually related to distention of the ureter, is referred to cutaneous areas supplied by **T11 to L2** spinal cord levels. These areas include the posterior and lateral abdominal wall below the ribs and above the iliac crest, the pubic region, the **scrotum** in males, the **labia majora** in females, and the proximal anterior aspect of the thigh.
+> **臨床重點**：放在 iliac fossa 的好處：可以創造新的空間、不壓迫其他器官；**靠近前腹壁** → 方便用超音波和都卜勒追蹤、容易切片；腹膜外術式恢復快。
 
 ---
-
-## Urinary Tract Stones
-
-> **臨床重點**：**Urinary tract stones (calculi)** occur more frequently in **men** than in women, are most common in people aged **20 to 60 years**, and are usually associated with **sedentary lifestyles**.
-
-### Pathophysiology
-
-The stones are polycrystalline aggregates of **calcium**, **phosphate**, **oxalate**, **urate**, and other soluble salts within an organic matrix. The urine becomes saturated with these salts, and small variations in pH cause the salts to precipitate.
-
-### Clinical Features
-
-- Pain radiating from the **infrascapular region (loin)** into the **groin**, and even into the **scrotum** or **labia majora**
-- **Blood in the urine (hematuria)** may also be noticed
-
-Infection must be excluded because certain species of bacteria are commonly associated with urinary tract stones.
-
-### Complications
-
-- **Infection**
-- **Urinary obstruction**
-- **Renal failure**
-- Stones may also develop within the bladder and produce marked irritation, causing pain and discomfort
-
-### Diagnosis
-
-Based on history and examination. Stones are often visible on **abdominal radiographs**. Special investigations include:
-
-- **Ultrasound scanning** — may demonstrate the dilated renal pelvis and calices when the urinary system is obstructed
-- **Intravenous urogram** — will demonstrate the obstruction, pinpoint the exact level, and enable the surgeon to plan a procedure to remove the stone if necessary
-
----
-
-## Urinary Tract Cancer
-
-### Renal Cell Carcinoma
-
-> **臨床重點**：Most tumors that arise in the kidney are **renal cell carcinomas**. These tumors develop from the **proximal tubular epithelium**. Approximately **5%** of tumors within the kidney are **transitional cell tumors**, which arise from the **urothelium** of the renal pelvis.
-
-Most patients typically have:
-
-- **Blood in the urine (hematuria)**
-- Pain in the **infrascapular region (loin)**
-- A **mass**
-
-### Unique Features of Renal Cell Tumors
-
-**Renal cell tumors** are unusual because:
-
-- They grow outward from the kidney, invading the **fat** and **fascia**
-- They spread into the **renal vein** — this venous extension is rare for any other type of tumor; when seen, **renal cell carcinoma** should be suspected
-- The tumor may spread along the **renal vein** and into the **inferior vena cava**
-- In rare cases, can grow into the **right atrium** across the **tricuspid valve** and into the **pulmonary artery**
-
-Treatment for most renal cancers is **surgical removal**, even when metastatic spread is present, because some patients show regression of metastases.
-
-### Transitional Cell Carcinoma
-
-**Transitional cell carcinoma** arises from the **urothelium**. The urothelium is present from the **calices** to the **urethra** and behaves as a "single unit." Therefore, when patients develop transitional carcinomas within the bladder, similar tumors may also be present within upper parts of the urinary tract.
-
-> **臨床重點**：In patients with bladder cancer, the whole of the urinary tract must always be investigated to exclude the possibility of other tumors.
-
----
-
-## Nephrostomy
-
-A **nephrostomy** is a procedure where a tube is placed through the lateral or posterior abdominal wall into the **renal cortex** to lie within the **renal pelvis**. The function of this tube is to allow drainage of urine from the renal pelvis externally.
-
-### Procedure
-
-- The kidneys are situated on the **posterior abdominal wall**; in thin healthy subjects, may be only **2 to 3 cm** from the skin
-- Access is relatively straightforward — the kidney can be easily visualized under **ultrasound guidance**
-- Using **local anesthetic**, a needle is placed through the skin into the renal cortex and into the renal pelvis
-- A series of wires and tubes can be passed through the needle to position the **drainage catheter**
-
-### Indications
-
-> **臨床重點**：In patients with **distal ureteric obstruction**, the back pressure of urine within the ureters and kidney significantly impairs kidney function, producing **renal failure** and ultimately death. A dilated obstructed system is also susceptible to **infection**. In many cases, there is not only obstruction producing renal failure but also **infected urine** within the system.
-
----
-
-## Kidney Transplant
-
-**Kidney transplantation** began in the United States in the 1950s. Since the first transplant, the major problem for kidney transplantation has been **tissue rejection**. Significant breakthroughs in transplant rejection medicine have been achieved. **Renal transplantation** is now a common procedure for patients with **end-stage renal failure**.
-
-### Donor Sources
-
-- **Living donors** — carefully assessed; harvesting a kidney from a normal healthy individual carries a small risk
-- **Deceased donors** — brain dead or have suffered cardiac death; donor kidney is harvested with a small cuff of **aortic** and **venous tissue**; the **ureter** is also harvested
-
-### Surgical Site
-
-An ideal location for the transplant kidney is the **left or right iliac fossa**.
-
-### Surgical Approach
-
-1. Curvilinear incision paralleling the **iliac crest** and **pubic symphysis**
-2. The **external oblique muscle**, **internal oblique muscle**, **transversus abdominis muscle**, and **transversalis fascia** are divided
-3. The surgeon identifies the **parietal peritoneum** but does not enter the **peritoneal cavity**
-4. The parietal peritoneum is medially retracted to reveal the **external iliac artery**, **external iliac vein**, and **bladder**
-
-### Vascular Anastomosis
-
-- In some instances, the **internal iliac artery** of the recipient is mobilized and anastomosed directly as an **end-to-end** procedure onto the **renal artery** of the donor kidney
-- Similarly, the **internal iliac vein** is anastomosed to the donor vein
-- In the presence of a small **aortic cuff** of tissue, the **donor artery** is anastomosed to the **recipient external iliac artery** and similarly for the venous anastomosis
-
-### Ureteric Anastomosis
-
-The **ureter** is easily tunneled obliquely through the **bladder wall** with a straightforward anastomosis.
-
-### Advantages of Iliac Fossa Position
-
-> **臨床重點**：The **left and right iliac fossae** are ideal locations for the transplant kidney because a new space can be created without compromise to other structures. The great advantage is the proximity to the **anterior abdominal wall**, which permits easy **ultrasound visualization** of the kidney and **Doppler vascular assessment**. Furthermore, in this position **biopsies** are easily obtained. The **extraperitoneal approach** enables patients to make a swift recovery.
-
 
 ## Posterior Abdominal Region — Kidneys, Ureters, Suprarenal Glands, Posterior Abdominal Wall
 
@@ -1533,7 +1365,7 @@ The **ureter** is easily tunneled obliquely through the **bladder wall** with a 
 腎上腺的**血液供應**豐富，來自三個主要來源（圖 4.150）：
 
 - **Superior suprarenal arteries（腎上腺上動脈）：** 雙側**inferior phrenic arteries（膈下動脈）**從腹主動脈上行至橫膈的途中，發出多條分支供應腎上腺。
-- **Middle suprarenal artery（腎上腺中動脈）：** 通常直接起源於**腹主動膌（Abdominal Aorta）**。
+- **Middle suprarenal artery（腎上腺中動脈）：** 通常直接起源於**腹主動脈（Abdominal Aorta）**。
 - **Inferior suprarenal arteries（腎上腺下動脈）：** 由**腎動脈（Renal Arteries）**發出，上行供應腎上腺。
 
 **靜脈引流**與豐富的動脈供應不同，通常各有一條**單一靜脈**從**hilus（門部）**離開：
@@ -1544,18 +1376,18 @@ The **ureter** is easily tunneled obliquely through the **bladder wall** with a 
 
 ## Vasculature（血管）
 
-### Abdominal Aorta（腹主動膌）
+### Abdominal Aorta（腹主動脈）
 
 **Abdominal Aorta** 起點為橫膈的**aortic hiatus**，位於**胸椎 TXII** 高度的中線結構（圖 4.151）。沿**腰椎 LI 至 LIV** 椎體前面下行，終點約在**腰椎 LIV** 高度偏左側中線。在此分為**右、左 common iliac arteries（總髂動脈）**。此分叉點大約在臍下 2.5 公分，或與髂骨嵴最高點連線同一高度。
 
-在腹主動膌下行過程中，其前方有**prevertebral plexus（椎前神經叢）**及神經節覆蓋。此外還有其他相關結構：
+在腹主動脈下行過程中，其前方有**prevertebral plexus（椎前神經叢）**及神經節覆蓋。此外還有其他相關結構：
 
 - 前方有**胰臟、脾靜脈、左側腎靜脈、十二指腸下部**
 - 後方有多條**腰靜脈（lumbar veins）**橫過，注入下腔靜脈
 - 右側為**cisterna chyli（乳糜池）、胸管、奇靜脈、右側橫膈腳（crus）、下腔靜脈**
 - 左側為**左側橫膈腳**
 
-### Branches of the Abdominal Aorta（腹主動膌的分支）
+### Branches of the Abdominal Aorta（腹主動脈的分支）
 
 | Artery（動脈） | Branch（分支方向） | Origin（起源） | Parts Supplied（供應區域） |
 |---|---|---|---|
@@ -1574,25 +1406,25 @@ The **ureter** is easily tunneled obliquely through the **bladder wall** with a 
 
 #### Inferior Phrenic Arteries（膈下動脈）
 
-> **臨床重點**：Inferior phrenic arteries 在主動脈裂孔正下方起源，可直接來自腹主動膌、腹主動膌的共同幹，或來自 **celiac trunk（腹腔幹）** 基部。無論起源為何，它們向上行進，為腎上腺提供部分血液供應，然後繼續至橫膈下表面。
+> **臨床重點**：Inferior phrenic arteries 在主動脈裂孔正下方起源，可直接來自腹主動脈、腹主動脈的共同幹，或來自 **celiac trunk（腹腔幹）** 基部。無論起源為何，它們向上行進，為腎上腺提供部分血液供應，然後繼續至橫膈下表面。
 
 #### Lumbar Arteries（腰動脈）
 
-通常有**四對腰動脈**起源於腹主動膌後表面（圖 4.151）。它們向外後行於腰椎椎體上，繼續向外經交感幹後方及相鄰腰椎橫突之間，最後到達腹壁。此後的分支模式與**後肋間動脈（posterior intercostal artery）**相似，包括供應**脊髓**的**節段分支（segmental branches）**。
+通常有**四對腰動脈**起源於腹主動脈後表面（圖 4.151）。它們向外後行於腰椎椎體上，繼續向外經交感幹後方及相鄰腰椎橫突之間，最後到達腹壁。此後的分支模式與**後肋間動脈（posterior intercostal artery）**相似，包括供應**脊髓**的**節段分支（segmental branches）**。
 
 #### Median Sacral Artery（骶正中動脈）
 
-最後一個後側分支是**median sacral artery**（圖 4.151）。此血管起源於腹主動膌分叉正上方的後表面，先下行越過下腰椎椎體前面，再越過薦骨及尾骨前面。
+最後一個後側分支是**median sacral artery**（圖 4.151）。此血管起源於腹主動脈分叉正上方的後表面，先下行越過下腰椎椎體前面，再越過薦骨及尾骨前面。
 
-### Abdominal Aortic Stent Graft（腹主動膌支架移植）
+### Abdominal Aortic Stent Graft（腹主動脈支架移植）
 
-> **臨床重點**：**腹主動膌瘤（Abdominal aortic aneurysm）**是主動膌的擴張，好發於**腎下區域（infrarenal region）**。隨著主動膌擴張，破裂風險增加；一般認為當瘤體達到 **5.5 公分** 以上時，手術可顯著惠及患者。
+> **臨床重點**：**腹主動脈瘤（Abdominal aortic aneurysm）**是主動脈的擴張，好發於**腎下區域（infrarenal region）**。隨著主動脈擴張，破裂風險增加；一般認為當瘤體達到 **5.5 公分** 以上時，手術可顯著惠及患者。
 >
-> 隨著人口老化，腹主動膌瘤的數量持續增加。影像檢查的廣泛使用也使許多無症狀患者被確診。
+> 隨著人口老化，腹主動脈瘤的數量持續增加。影像檢查的廣泛使用也使許多無症狀患者被確診。
 >
 > 傳統治療採用**開放式手術**，需從胸骨劍突至恥骨聯合大切口，切除瘤體並縫合管狀人工血管移植。患者術後恢復需數日至數週，多需入住加護病房。
 >
-> **血管內移植（Endovascular graft）**是新發展的手術方式。技術包括：在腹股溝韌帶下方切開**股動脈（femoral artery）**，將附有金屬支架的壓縮移植體經導管由股動脈送入腹主動膌。在 X 光導引下打開移植體，襯托主動膌內壁。分支延伸至總髂血管。這種**分叉型管狀裝置**可有效隔絕腹主動膌瘤。
+> **血管內移植（Endovascular graft）**是新發展的手術方式。技術包括：在腹股溝韌帶下方切開**股動脈（femoral artery）**，將附有金屬支架的壓縮移植體經導管由股動脈送入腹主動脈。在 X 光導引下打開移植體，襯托主動脈內壁。分支延伸至總髂血管。這種**分叉型管狀裝置**可有效隔絕腹主動脈瘤。
 >
 > 此裝置並非所有患者都適用。使用此裝置的患者無需進入加護病房，許多患者在 **24 至 48 小時內**即可出院，且可用於不適合開放手術的患者。
 
@@ -1600,7 +1432,7 @@ The **ureter** is easily tunneled obliquely through the **bladder wall** with a 
 
 ### Inferior Vena Cava（下腔靜脈）
 
-**Inferior Vena Cava（IVC）** 收集橫膈以下所有結構的血液，送回**心臟右心房（right atrium）**。由兩條**common iliac veins（總髂靜脈）**在**腰椎 LV** 高度、右側中線處會合而成（圖 4.153）。上行通過後腹壁，於椎柱前方、緊鄰腹主動膌右側（圖 4.153），繼續上行，穿透橫膈中心腱，於**胸椎 TVIII** 高度離開腹腔。
+**Inferior Vena Cava（IVC）** 收集橫膈以下所有結構的血液，送回**心臟右心房（right atrium）**。由兩條**common iliac veins（總髂靜脈）**在**腰椎 LV** 高度、右側中線處會合而成（圖 4.153）。上行通過後腹壁，於椎柱前方、緊鄰腹主動脈右側（圖 4.153），繼續上行，穿透橫膈中心腱，於**胸椎 TVIII** 高度離開腹腔。
 
 在其行進途中，前方橫過的結構包括：**右總髂動脈、腸繫膜根部、右睪丸/卵巢動脈、十二指腸下部、胰臟頭部、十二指腸上部、膽管、門靜脈、肝臟**（肝臟可重疊或完全包繞下腔靜脈）。
 
@@ -1648,18 +1480,18 @@ The **ureter** is easily tunneled obliquely through the **bladder wall** with a 
 
 後腹壁主要血管相關的**淋巴結**及**淋巴管**收集大 部分橫膈以下深層結構及區域的淋巴（圖 4.155）。淋巴主要注入**胸管（thoracic duct）**。
 
-### Pre-aortic and Lateral Aortic (Lumbar) Nodes（主動膌前淋巴結及主動膌側/腰淋巴結）
+### Pre-aortic and Lateral Aortic (Lumbar) Nodes（主動脈前淋巴結及主動脈側/腰淋巴結）
 
-接近主動膌分叉處，與兩條 common iliac 動靜脈相關的淋巴集合會合併，多組與腹主動膌及下腔靜脈相關的**淋巴管**及**淋巴結**向上延伸。可分為：
+接近主動脈分叉處，與兩條 common iliac 動靜脈相關的淋巴集合會合併，多組與腹主動脈及下腔靜脈相關的**淋巴管**及**淋巴結**向上延伸。可分為：
 
-- **Pre-aortic nodes（主動膌前淋巴結）：** 位於腹主動膌前方
-- **Lateral aortic/Lumbar nodes（主動膌側/腰淋巴結，para-aortic nodes）：** 位於腹主動膌兩側
+- **Pre-aortic nodes（主動脈前淋巴結）：** 位於腹主動脈前方
+- **Lateral aortic/Lumbar nodes（主動脈側/腰淋巴結，para-aortic nodes）：** 位於腹主動脈兩側
 
 **Lateral aortic/Lumbar lymph nodes（para-aortic nodes）**接收來自**體壁、腎臟、腎上腺、睪丸或卵巢**的淋巴。
 
-**Pre-aortic nodes** 圍繞腹主動膌的三個前方分支排列，分為**celiac nodes（腹腔淋巴結）、superior mesenteric nodes（腸系膜上淋巴結）、inferior mesenteric nodes（腸系膜下淋巴結）**，接收由同名動脈供應器官的淋巴。
+**Pre-aortic nodes** 圍繞腹主動脈的三個前方分支排列，分為**celiac nodes（腹腔淋巴結）、superior mesenteric nodes（腸系膜上淋巴結）、inferior mesenteric nodes（腸系膜下淋巴結）**，接收由同名動脈供應器官的淋巴。
 
-最後，**lateral aortic/lumbar nodes** 形成**右、左腰幹（lumbar trunks）**，而 **pre-aortic nodes** 形成**腸幹（intestinal trunk）**（圖 4.155）。這些淋巴幹會合形成**淋巴叢**，有時呈囊狀擴張（**cisterna chyli，乳糜池**）。此淋巴叢位於腹主動膌右側後方、L1 及 L2 椎體前方，為**胸管（thoracic duct）**的起點。
+最後，**lateral aortic/lumbar nodes** 形成**右、左腰幹（lumbar trunks）**，而 **pre-aortic nodes** 形成**腸幹（intestinal trunk）**（圖 4.155）。這些淋巴幹會合形成**淋巴叢**，有時呈囊狀擴張（**cisterna chyli，乳糜池**）。此淋巴叢位於腹主動脈右側後方、L1 及 L2 椎體前方，為**胸管（thoracic duct）**的起點。
 
 #### Lymphatic Drainage（淋巴引流）
 
@@ -1678,14 +1510,14 @@ The **ureter** is easily tunneled obliquely through the **bladder wall** with a 
 
 > **臨床重點**：從臨床角度來看，**後腹膜淋巴結**可分為兩組：
 >
-> - **Pre-aortic lymph node group（主動膌前淋巴結群）**：引流來自胚胎中線結構（如**肝臟、腸道、胰臟**）的淋巴
-> - **Para-aortic lymph node group（主動膌旁淋巴結群，lateral aortic/lumbar nodes）**：位於主動膌兩側，引流來自雙側結構（如**腎臟、腎上腺**）的淋巴。源自後腹壁的器官（如**卵巢及睪丸**）的淋巴也引流至這些淋巴結（值得注意的是，**睪丸的淋巴不引流至腹股溝區域**）
+> - **Pre-aortic lymph node group（主動脈前淋巴結群）**：引流來自胚胎中線結構（如**肝臟、腸道、胰臟**）的淋巴
+> - **Para-aortic lymph node group（主動脈旁淋巴結群，lateral aortic/lumbar nodes）**：位於主動脈兩側，引流來自雙側結構（如**腎臟、腎上腺**）的淋巴。源自後腹壁的器官（如**卵巢及睪丸**）的淋巴也引流至這些淋巴結（值得注意的是，**睪丸的淋巴不引流至腹股溝區域**）
 >
 > 一般而言，淋巴引流遵循可預測的路徑；然而在疾病存在時，會出現替代的引流路徑。
 >
 > **後腹膜淋巴結腫大**的原因包括：成人中，巨大的淋巴結腫大是**淋巴瘤（lymphoma）**的特徵；較小的淋巴結腫大見於感染及**惡性腫瘤轉移**（如大腸癌）。
 >
-> **後腹膜淋巴結切除術**的手術入路：沿鎖骨中線做側旁正中切口，切開腹壁三層（external oblique、internal oblique、transversus abdominis），切開 transversalis fascia。可見壁層腹膜（parietal peritoneum），但不入腹，而是將壁層腹膜輕推向中線，移動腹腔內容物，清楚顯露後腹膜結構。左側可輕易看到 para-aortic 淋巴結群、腹主動膌及腎臟。右側需牽開下腔靜脈才能看到右側 para-aortic 淋巴結鏈。
+> **後腹膜淋巴結切除術**的手術入路：沿鎖骨中線做側旁正中切口，切開腹壁三層（external oblique、internal oblique、transversus abdominis），切開 transversalis fascia。可見壁層腹膜（parietal peritoneum），但不入腹，而是將壁層腹膜輕推向中線，移動腹腔內容物，清楚顯露後腹膜結構。左側可輕易看到 para-aortic 淋巴結群、腹主動脈及腎臟。右側需牽開下腔靜脈才能看到右側 para-aortic 淋巴結鏈。
 >
 > 此手術患者耐受性良好，無進入腹膜腔的問題（如術後腸麻痺）。但鎖骨中線垂直切口的併發症是切斷**腹直肌**的節段神經支配，導致肌肉萎縮及前腹壁不對稱。
 
@@ -1693,17 +1525,17 @@ The **ureter** is easily tunneled obliquely through the **bladder wall** with a 
 
 ## Nervous System in the Posterior Abdominal Region（後腹壁的神經系統）
 
-後腹壁含有多個重要的神經系統組成，包括：**交感幹（Sympathetic trunks）**及相關的**內臟神經（splanchnic nerves）**、與腹主動膌相關的**神經叢及神經節**，以及**腰神經叢（lumbar plexus）**。
+後腹壁含有多個重要的神經系統組成，包括：**交感幹（Sympathetic trunks）**及相關的**內臟神經（splanchnic nerves）**、與腹主動脈相關的**神經叢及神經節**，以及**腰神經叢（lumbar plexus）**。
 
 ### Sympathetic Trunks and Splanchnic Nerves（交感幹與內臟神經）
 
 **交感幹**穿過後腹壁，沿腰椎椎體前外側前行，經**骶岬（sacral promontory）**進入骨盆腔（圖 4.156）。沿其行進途中，可見小的突起——這些是神經元細胞體的聚集，主要是**節後神經元細胞體**，位於中樞神經系統外部，為**交感椎旁神經節（sympathetic paravertebral ganglia）**。後腹壁的交感幹通常有**四個神經節**。
 
-後腹壁交感幹還有**腰內臟神經（lumbar splanchnic nerves）**相伴（圖 4.156）。這些神經從交感幹傳至腹主動膌相關的神經叢及神經節。通常有**2–4 條腰內臟神經**，攜帶**節前交感纖維**及**內臟感覺纖維**。
+後腹壁交感幹還有**腰內臟神經（lumbar splanchnic nerves）**相伴（圖 4.156）。這些神經從交感幹傳至腹主動脈相關的神經叢及神經節。通常有**2–4 條腰內臟神經**，攜帶**節前交感纖維**及**內臟感覺纖維**。
 
 > **Key Structures:**
 > - **Sympathetic trunks（交感幹）** — 沿腰椎椎體前外側
-> - **Lumbar splanchnic nerves（腰內臟神經）** — 2–4 條，傳至腹主動膌神經叢
+> - **Lumbar splanchnic nerves（腰內臟神經）** — 2–4 條，傳至腹主動脈神經叢
 > - **Celiac ganglion（腹腔神經節）** — 最大神經節
 > - **Superior mesenteric ganglion（腸系膜上神經節）**
 > - **Inferior mesenteric ganglion（腸系膜下神經節）**
@@ -1712,205 +1544,120 @@ The **ureter** is easily tunneled obliquely through the **bladder wall** with a 
 
 ---
 
-## H2: Abdominal Prevertebral Plexus and Ganglia
+## 腹部 prevertebral plexus 與神經節（重點筆記）
 
-### H3: Overview
+- 包在**腹主動脈**周圍的自主神經網，從 aortic hiatus 延伸到主動脈分叉，沿途分段命名：
 
-The **abdominal prevertebral plexus** is a network of nerve fibers surrounding the **abdominal aorta**. It extends from the **aortic hiatus of the diaphragm** to the **bifurcation of the aorta** into the right and left **common iliac arteries**. Along its route, it is subdivided into smaller, named plexuses:
+| 神經叢 | 位置 |
+|--------|------|
+| **Celiac plexus** | 橫膈下方，celiac trunk 和 SMA 根部 |
+| **Abdominal aortic plexus** | SMA 下方到主動脈分叉 |
+| **Superior hypogastric plexus** | 主動脈分叉以下（往下接到骨盆） |
 
-- **Celiac plexus** — the initial accumulation of nerve fibers at the diaphragm; includes nerve fibers associated with the roots of the **celiac trunk** and **superior mesenteric artery**.
-- **Abdominal aortic plexus** — continues inferiorly from just below the superior mesenteric artery to the aortic bifurcation.
-- **Superior hypogastric plexus** — at the aortic bifurcation, the abdominal prevertebral plexus continues inferiorly as this structure.
+- 內含纖維：
+  - 交感節前纖維＋內臟感覺纖維（來自 thoracic、lumbar splanchnic nn.）
+  - 副交感節前纖維＋內臟感覺纖維（來自 **vagus**）
+  - 副交感節前纖維（來自 **pelvic splanchnic nn.**，往上走）
+- **Prevertebral ganglia**（交感節後神經元的細胞體，以鄰近的主動脈分支命名）：**celiac**、**superior mesenteric**、**aorticorenal**、**inferior mesenteric** ganglion
 
-> **臨床重點**：The abdominal prevertebral plexus is a critical conduit for autonomic innervation to the abdominal viscera. It carries preganglionic sympathetic and visceral afferent fibers (from thoracic and lumbar splanchnic nerves), preganglionic parasympathetic and visceral afferent fibers (from vagus nerves [X]), and preganglionic parasympathetic fibers (from pelvic splanchnic nerves). Disruption or compression of this plexus can lead to significant dysautonomia and pain syndromes.
-
-### H3: Prevertebral Ganglia
-
-Associated with the abdominal prevertebral plexus are the **prevertebral ganglia** — collections of postganglionic sympathetic neuronal cell bodies in recognizable aggregations along the plexus. They are named after the nearest branch of the **abdominal aorta**:
-
-- **Celiac ganglion**
-- **Superior mesenteric ganglion**
-- **Aorticorenal ganglia**
-- **Inferior mesenteric ganglion**
-
-These structures, along with the **abdominal prevertebral plexus**, play a critical role in the innervation of the **abdominal viscera**.
+> **臨床重點**：胰臟癌等上腹部腫瘤造成的頑固疼痛，可以用 **celiac plexus block** 止痛。
 
 ---
 
-## H2: Lumbar Plexus
+## 腰神經叢（Lumbar Plexus）
 
-### H3: Overview
+- 由 **L1–L3 前枝**和大部分 **L4 前枝**組成，再加上 **T12（subcostal n.）** 的一部分
+- 在 **psoas major 肌肉內**形成；各分支從 psoas 的三個方向穿出：
+  - **內側**：obturator n.
+  - **外側**：iliohypogastric、ilio-inguinal、lateral cutaneous n. of thigh、femoral n.
+  - **前面**：genitofemoral n.
 
-The **lumbar plexus** is formed by the **anterior rami of nerves L1 to L3** and most of the anterior ramus of **L4**. It also receives a contribution from the **T12 (subcostal) nerve**.
+> **記憶口訣**："**I** **I** **G**et **L**unch **O**n **F**riday"：Iliohypogastric、Ilio-inguinal（L1）、Genitofemoral（L1–2）、Lateral cutaneous n. of thigh（L2–3）、Obturator、Femoral（L2–4）。
 
-The lumbar plexus forms in the substance of the **psoas major muscle** anterior to its attachment to the transverse processes of the lumbar vertebrae. Relative to the psoas major muscle, the various branches emerge in three positions:
+| 神經 | 脊髓節 | 路徑重點 | 運動 | 感覺 |
+|------|--------|---------|------|------|
+| **Iliohypogastric** | L1 | 走在 quadratus lumborum 前面、腎臟後方 → 在 transversus abdominis 和 internal oblique 之間往前；外側皮支在髂嵴上方、前皮支在 superficial inguinal ring 上方穿出 | Internal oblique、transversus abdominis | 臀部後外側、**恥骨上方**皮膚 |
+| **Ilio-inguinal** | L1 | 比 iliohypogastric 低、走得更斜，跨過 iliacus → 穿過肌層進入 **inguinal canal** → 和精索一起從 **superficial ring** 出來 | 同上 | 大腿內側上方、**陰莖根部與陰囊前面**／**mons pubis 與大陰唇** |
+| **Genitofemoral** | L1–2 | 從 **psoas 前面**穿出，在輸尿管後方往下，分成兩支 | Genital branch → **cremaster** | Genital branch：陰囊前上方／mons、大陰唇（女性伴隨 round ligament）；femoral branch：在 femoral a. 外側進入 femoral sheath → **大腿前上方**皮膚 |
+| **Lateral cutaneous n. of thigh** | L2–3 | 從 psoas 外側穿出，斜跨 iliacus，在 **ASIS 附近**從 inguinal ligament 下方進入大腿 | — | 大腿前外側到膝蓋 |
+| **Obturator** | L2–4 | 從 **psoas 內側**、骨盆緣附近穿出 → 在 common iliac vessels 後方 → 沿骨盆側壁 → **obturator canal**；分成前後兩支（中間隔著 obturator externus 和 adductor brevis） | **大腿內收肌群**（adductor longus／brevis／magnus 的內收部、gracilis、obturator externus；有時 pectineus） | 大腿內側；髖、膝關節 |
+| **Femoral**（最大支） | L2–4 | 從 psoas **外下緣**穿出 → 走在 psoas 和 iliacus 之間的溝、iliacus fascia 深層、**femoral a. 外側** → 從 inguinal ligament 下方進入大腿前區，馬上分支 | Iliacus、pectineus、sartorius、**quadriceps** | 大腿前面（medial／intermediate cutaneous nn.）、**小腿內側（saphenous n.）**；髖、膝關節 |
 
-- **Medial** — **obturator nerve**
-- **Lateral** — **iliohypogastric nerve**, **ilio-inguinal nerve**, **femoral nerve**, and **lateral cutaneous nerve of the thigh**
-- **Anterior** — **genitofemoral nerve**
-
-### H3: Branches of the Lumbar Plexus
-
-| Branch | Origin | Spinal Segments | Motor Function | Sensory Function |
-|--------|--------|----------------|-----------------|-------------------|
-| **Iliohypogastric nerve** | Anterior ramus L1 | L1 | Internal oblique and transversus abdominis | Posterolateral gluteal skin and skin in pubic region |
-| **Ilio-inguinal nerve** | Anterior ramus L1 | L1 | Internal oblique and transversus abdominis | Skin in upper medial thigh, root of penis/anterior scrotum (men) or mons pubis and labium majus (women) |
-| **Genitofemoral nerve** | Anterior rami L1 and L2 | L1, L2 | Genital branch: cremasteric muscle (male) | Genital branch: skin of anterior scrotum or mons pubis/labium majus; Femoral branch: skin of upper anterior thigh |
-| **Lateral cutaneous nerve of thigh** | Anterior rami L2 and L3 | L2, L3 | — | Skin on anterior and lateral thigh to the knee |
-| **Obturator nerve** | Anterior rami L2 to L4 | L2 to L4 | Obturator externus, pectineus, and muscles in medial compartment of thigh | Skin on medial aspect of the thigh |
-| **Femoral nerve** | Anterior rami L2 to L4 | L2 to L4 | Iliacus, pectineus, and muscles in anterior compartment of thigh | Skin on anterior thigh and medial surface of leg |
-
----
-
-## H2: Inguinal Region
-
-### H3: Iliohypogastric Nerve (L1)
-
-The **iliohypogastric nerve** passes across the anterior surface of the **quadratus lumborum muscle**, posterior to the kidney. It pierces the **transversus abdominis muscle** and continues anteriorly around the body between the **transversus abdominis** and **internal oblique muscles**.
-
-- **Lateral cutaneous branch** — above the iliac crest, pierces the internal and external oblique muscles to supply the **posterolateral gluteal skin**.
-- **Anterior cutaneous branch** — continues anteriorly, piercing the internal oblique just medial to the **anterior superior iliac spine**, then becomes cutaneous just above the **superficial inguinal ring** after piercing the aponeurosis of the external oblique, supplying the **skin in the pubic region**.
-
-Throughout its course, it also supplies branches to the **abdominal musculature**.
-
-### H3: Ilio-inguinal Nerve (L1)
-
-The **ilio-inguinal nerve** is smaller than, and inferior to, the **iliohypogastric nerve** as it crosses the **quadratus lumborum muscle**. Its course is more oblique than that of the iliohypogastric nerve, and it usually crosses part of the **iliacus muscle** on its way to the iliac crest.
-
-Near the anterior end of the iliac crest, it pierces the **transversus abdominis muscle**, then the **internal oblique muscle**, and enters the **inguinal canal**. The ilio-inguinal nerve emerges through the **superficial inguinal ring**, along with the **spermatic cord**, providing cutaneous innervation to:
-
-- **Upper medial thigh**
-- **Root of the penis** and **anterior surface of the scrotum** (men)
-- **Mons pubis** and **labium majus** (women)
-
-Throughout its course, it also supplies branches to the **abdominal musculature**.
-
-> **臨床重點**：The ilio-inguinal nerve travels through the inguinal canal alongside the spermatic cord in men, making it vulnerable to injury during inguinal hernia repair or appendectomy. Damage results in loss of sensation to the upper medial thigh and anterior scrotum/labium majus.
-
-### H3: Genitofemoral Nerve (L1 and L2)
-
-The **genitofemoral nerve** arises from the **anterior rami of nerves L1 and L2**. It passes downward in the substance of the **psoas major muscle** until it emerges on the anterior surface of the psoas major. It then descends on the surface of the muscle in a retroperitoneal position, passing posterior to the **ureter**, and eventually divides into **genital** and **femoral branches**.
-
-- **Genital branch** — continues downward and enters the inguinal canal through the **deep inguinal ring**:
- - In men: innervates the **cremasteric muscle** and terminates on the skin of the **upper anterior scrotum**.
- - In women: accompanies the **round ligament of the uterus** and terminates on the skin of the **mons pubis** and **labium majus**.
-
-- **Femoral branch** — descends on the lateral side of the **external iliac artery**, passes posterior to the **inguinal ligament**, enters the **femoral sheath** lateral to the **femoral artery**, pierces the anterior layer of the femoral sheath and the **fascia lata** to supply the **skin of the upper anterior thigh**.
-
-### H3: Lateral Cutaneous Nerve of Thigh (L2 and L3)
-
-The **lateral cutaneous nerve of the thigh** arises from the **anterior rami of nerves L2 and L3**. It emerges from the lateral border of the **psoas major muscle**, passing obliquely downward across the **iliacus muscle** toward the **anterior superior iliac spine**. It passes posterior to the **inguinal ligament** and enters the thigh, supplying the **skin on the anterior and lateral thigh to the level of the knee**.
-
-### H3: Obturator Nerve (L2 to L4)
-
-The **obturator nerve** arises from the **anterior rami of nerves L2 to L4**. It descends in the **psoas major muscle**, emerging from its medial side near the **pelvic brim**. It continues posterior to the **common iliac vessels**, passes across the lateral wall of the pelvic cavity, and enters the **obturator canal**, through which it gains access to the **medial compartment of the thigh**.
-
-In the area of the obturator canal, the obturator nerve divides into **anterior** and **posterior branches**. These two branches are separated by the **obturator externus** and **adductor brevis muscles**. Throughout their course through the medial compartment, these branches supply:
-
-- **Articular branches to the hip joint**
-- **Muscular branches** to the obturator externus, pectineus, adductor longus, gracilis, adductor brevis, and adductor magnus muscles
-- **Cutaneous branches to the medial aspect of the thigh**
-- **Cutaneous branches to the medial aspect of the upper part of the leg** and **articular branches to the knee joint** (in association with the **saphenous nerve**)
-
-### H3: Femoral Nerve (L2 to L4)
-
-The **femoral nerve** arises from the **anterior rami of nerves L2 to L4**. It descends through the substance of the **psoas major muscle**, emerging from the lower lateral border of the psoas major. The femoral nerve lies between the lateral border of the **psoas major** and the **anterior surface of the iliacus muscle**, deep to the **iliacus fascia** and lateral to the **femoral artery**, as it passes posterior to the **inguinal ligament** and enters the **anterior compartment of the thigh**. Upon entering the thigh, it immediately divides into multiple branches.
-
-**Cutaneous branches:**
-- **Medial** and **intermediate cutaneous nerves** — supplying the skin on the **anterior surface of the thigh**
-- **Saphenous nerve** — supplying the skin on the **medial surface of the leg**
-
-**Muscular branches** innervate the **iliacus**, **pectineus**, **sartorius**, **rectus femoris**, **vastus medialis**, **vastus intermedius**, and **vastus lateralis muscles**. **Articular branches** supply the **hip** and **knee joints**.
-
-> **臨床重點**：The femoral nerve is the largest branch of the lumbar plexus. It is vulnerable to injury in pelvic fractures, hip surgery, and during procedures involving the anterior thigh. Femoral nerve injury results in weakness of knee extension and loss of sensation over the anterior thigh and medial leg.
+> **臨床重點**
+> - **Ilio-inguinal n.** 在 inguinal canal 裡，**疝氣修補**或闌尾切除時容易受傷 → 大腿內上方和陰囊／大陰唇麻木
+> - **Lateral cutaneous n. of thigh** 在 ASIS 附近被壓迫 → **meralgia paresthetica**（大腿前外側麻、刺痛，常見於肥胖、緊身褲、懷孕）
+> - **Femoral n.** 受損（骨盆骨折、髖關節手術、腹膜後血腫）→ **伸膝無力**、膝反射減弱、大腿前面和小腿內側感覺喪失
+> - Cremasteric reflex（L1–2）：輕刮大腿內側 → 同側睪丸上提
 
 ---
 
-## H2: Clinical Cases — Referred Pain Pathways (Visceral Afferents)
+## 內臟轉移痛（Referred pain）
 
-Understanding referred pain patterns is clinically essential for localizing abdominal and thoracic pathology.
+| 器官 | 傳入路徑 | 脊髓節 | 轉移痛位置 |
+|------|---------|--------|-----------|
+| 心臟 | Thoracic splanchnic nn. | T1–T4 | 上胸、手臂內側 |
+| **前腸**（celiac trunk 供應） | **Greater splanchnic n.** | T5–T9（或 T10） | 下胸、**上腹部（epigastric）** |
+| **中腸**（SMA 供應） | **Lesser splanchnic n.** | T9–T10（或 T10–T11） | **肚臍周圍** |
+| 腎臟、上段輸尿管 | Least splanchnic n. | T11–T12 | 側腹（flank） |
+| **後腸**（IMA 供應）、下段輸尿管 | Lumbar splanchnic nn. | L1–L2 | 恥骨上、鼠蹊部、大腿前外側 |
 
-| Organ | Afferent Pathway | Spinal Cord Level | Referral Area |
-|-------|-----------------|-------------------|---------------|
-| **Heart** | Thoracic splanchnic nerves | T1 to T4 | Upper thorax and medial arm |
-| **Foregut** (organs supplied by celiac trunk) | Greater splanchnic nerve | T5 to T9 (or T10) | Lower thorax and epigastric region |
-| **Midgut** (organs supplied by superior mesenteric artery) | Lesser splanchnic nerve | T9, T10 (or T10, T11) | Umbilical region |
-| **Kidneys and upper ureter** | Least splanchnic nerve | T11, T12 | Flanks (lateral regions) |
-| **Hindgut** (organs supplied by inferior mesenteric artery) and lower ureter | Lumbar splanchnic nerves | L1, L2 | Pubic region, lateral and anterior thighs, and groin |
+- 機轉：內臟感覺纖維跟著**交感神經**回到脊髓，和同一節的體感覺纖維**匯聚**在同一群 dorsal horn 神經元 → 大腦把痛誤認成來自同一節的皮膚
 
-> **臨床重點**：Visceral afferent fibers travel with sympathetic nerves and enter the spinal cord at specific levels. Pain is referred to somatic structures sharing the same spinal cord levels because of central sensitization and convergence of visceral and somatic afferents onto the same dorsal horn neurons. For example, gallbladder pathology (foregut, T5-T9) often presents with referred pain to the right scapular region or epigastrium.
-
----
-
-## H2: Surface Anatomy — Abdomen
-
-### H3: Defining the Surface Projection of the Abdomen
-
-Visualization of the position of abdominal viscera is fundamental to a physical examination. Some viscera or their parts can be felt by palpating through the **abdominal wall**. Surface features can be used to establish the positions of deep structures.
-
-**Palpable landmarks that delineate the extent of the abdomen:**
-
-- **Costal margin** — above; readily palpable, separates the abdominal wall from the thoracic wall.
-- **Pubic tubercle, anterior superior iliac spine, and iliac crest** — below; these mark the boundaries between abdomen and pelvis/lower limb.
-
-A line between the **anterior superior iliac spine** and the **pubic tubercle** marks the position of the **inguinal ligament**, which separates the **anterior abdominal wall** above from the **thigh** below. The **iliac crest** separates the posterolateral abdominal wall from the **gluteal region** of the lower limb.
-
-> **臨床重點**：The upper part of the abdominal cavity projects above the costal margin to the diaphragm. Therefore, abdominal viscera in this region are protected by the thoracic wall. The level of the diaphragm varies during the breathing cycle — the dome of the diaphragm on the right can reach as high as the **fourth costal cartilage** during forced expiration.
-
-### H3: How to Find the Superficial Inguinal Ring
-
-The **superficial inguinal ring** is an elongate triangular defect in the aponeurosis of the **external oblique**. It lies in the lower medial aspect of the **anterior abdominal wall** and is the external opening of the **inguinal canal**. The inguinal canal and superficial ring are larger in men than in women:
-
-- In men, structures that pass between the abdomen and the testis pass through the inguinal canal and superficial inguinal ring.
-- In women, the **round ligament of the uterus** passes through the inguinal canal and superficial inguinal ring to merge with connective tissue of the **labium majus**.
-
-The superficial inguinal ring is **superior to the pubic crest and tubercle** and to the **medial end of the inguinal ligament**:
-
-- **In men** — the superficial inguinal ring can be easily located by following the **spermatic cord** superiorly to the lower abdominal wall; the external spermatic fascia of the spermatic cord is continuous with the margins of the superficial inguinal ring.
-- **In women** — the **pubic tubercle** can be palpated and the ring is superior and lateral to it.
-
-The **deep inguinal ring**, the internal opening to the inguinal canal, lies **superior to the inguinal ligament**, midway between the **anterior superior iliac spine** and **pubic symphysis**. The **pulse of the femoral artery** can be felt in the same position but **below the inguinal ligament**.
-
-> **臨床重點**：Because the superficial inguinal ring is the site where **inguinal hernias** appear, particularly in men, the ring and related parts of the inguinal canal are often evaluated during physical examination. Direct inguinal hernias protrude through Hesselbach's triangle (bounded by the inguinal ligament inferiorly, the inferior epigastric vessels laterally, and the lateral border of the rectus abdominis medially), while indirect inguinal hernias pass through the deep inguinal ring lateral to the inferior epigastric vessels.
-
-### H3: How to Determine Lumbar Vertebral Levels
-
-Lumbar vertebral levels are useful for visualizing the positions of viscera and major blood vessels. The approximate positions of the lumbar vertebrae can be established using palpable or visible landmarks:
-
-- **Transpyloric plane** — a horizontal plane passing through the **medial ends of the ninth costal cartilages** and the **body of the L1 vertebra**; this plane cuts through the body midway between the **suprasternal (jugular) notch** and the **pubic symphysis**.
-- **Umbilicus plane** — a horizontal plane passing through the **lower edge of the costal margin (tenth costal cartilage)** and the **body of the LIII vertebra**; the umbilicus is normally on a horizontal plane that passes through the **disc between LIII and LIV vertebrae**.
-- **Supracristal plane** — a horizontal plane through the **highest point on the iliac crest**; passes through the spine and body of the **LIV vertebra**.
-- **Sacral vertebral plane** — a plane through the **tubercles of the crest of the ilium**; passes through the body of the **LV vertebra**.
-
-### H3: Visualizing Structures at the L1 Vertebral Level
-
-The **L1 vertebral level** is marked by the **transpyloric plane**, which cuts transversely through the body midway between the **jugular notch** and **pubic symphysis**, and through the ends of the **ninth costal cartilages**. At this level are:
-
-- The **beginning** and **upper limit of the end of the duodenum**
-- The **hila of the kidneys**
-- The **neck of the pancreas**
-- The **origin of the superior mesenteric artery** from the aorta
-
-The **left** and **right colic flexures** are also close to this level.
-
-> **臨床重點**：The L1 vertebral level (transpyloric plane) is a critical anatomical landmark used in clinical practice to locate the duodenal-jejunal junction, hila of the kidneys, and the origin of the superior mesenteric artery. This plane also corresponds to the L1 dermatome, important for neurological examination.
-
-### H3: Visualizing the Position of Major Blood Vessels
-
-Each of the vertebral levels in the abdomen is related to the **origin of major blood vessels**:
-
-| Vertebral Level | Structure |
-|-----------------|-----------|
-| **Upper border of L1** | Origin of the **celiac trunk** from the aorta |
-| **Lower border of L1** | Origin of the **superior mesenteric artery** from the aorta |
-| **LII** | Approximate origin of the **renal arteries** |
-| **LIII** | Origin of the **inferior mesenteric artery** |
-| **LIV** | **Bifurcation of the aorta** into the right and left common iliac arteries |
-| **LV** | **Left and right common iliac veins** join to form the **inferior vena cava** |
-
-> **臨床重點**：Knowledge of vertebral levels for major vascular structures is essential for interpreting imaging studies (CT angiography, MRI) and for surgical planning. The bifurcation of the aorta at L4 is a key landmark for aortic aneurysm repair and inferior vena cava surgery. The renal arteries at LII are at risk during retroperitoneal surgery and aortic procedures.
+> **臨床重點**：**闌尾炎**一開始是肚臍周圍痛（中腸，T10），等發炎碰到壁層腹膜才轉成右下腹局部痛；膽囊（前腸）的痛常在上腹部，或者轉移到右肩胛下方。
 
 ---
 
-*Content derived from Gray's Anatomy for Students, 4th Edition, Abdomen — Posterior Abdominal Region and Surface Anatomy. Figures 4.157–4.167.*
+## 腹部表面解剖
 
+### 腹部的範圍
+- 上界：**costal margin**；下界：**pubic tubercle、ASIS、iliac crest**
+- **ASIS 到 pubic tubercle 的連線 = inguinal ligament**（分隔前腹壁和大腿）；iliac crest 分隔後外側腹壁和臀部
+- 腹腔上部**往上延伸到肋緣以上**（直到橫膈），受胸壁保護；用力吐氣時右側橫膈頂可以高到**第 4 肋軟骨**
+
+### 找 superficial／deep inguinal ring
+
+| | 位置 | 怎麼摸 |
+|---|---|---|
+| **Superficial ring** | External oblique 腱膜上的三角形缺口，在 **pubic crest／tubercle 上方**、inguinal ligament 內側端上方 | 男性：沿著**精索**往上摸；女性：先摸到 pubic tubercle，ring 在它的外上方 |
+| **Deep ring** | Inguinal ligament **上方**、**ASIS 和恥骨聯合連線的中點** | 同一點但在 inguinal ligament **下方**可以摸到 **femoral pulse** |
+
+- Inguinal canal：男性有精索通過，較大；女性有 **round ligament** 通過，到大陰唇
+
+> **臨床重點**
+> - **Direct inguinal hernia**：從 **Hesselbach's triangle** 直接頂出（下界 inguinal ligament、外界 inferior epigastric vessels、內界 rectus abdominis 外緣）→ 在 inferior epigastric vessels **內側**
+> - **Indirect inguinal hernia**：經 **deep ring** 進入 inguinal canal → 在 inferior epigastric vessels **外側**
+
+### 腹部重要平面
+
+| 平面 | 體表標誌 | 脊椎高度 |
+|------|---------|---------|
+| **Transpyloric plane** | 胸骨上切跡和恥骨聯合連線的中點；第 9 肋軟骨內側端 | **L1** |
+| Subcostal plane | 肋緣最低點（第 10 肋軟骨） | **L3** |
+| 肚臍 | — | **L3/L4 椎間盤** |
+| **Supracristal plane** | 髂嵴最高點 | **L4** |
+| Intertubercular plane | Iliac crest 上的 tubercles | **L5** |
+
+### Transpyloric plane（L1）通過的構造
+
+- **Pylorus**、十二指腸的起點，以及十二指腸末端的上界（duodenojejunal flexure）
+- **兩側腎門**
+- **胰臟頸部**
+- **SMA 起點**
+- 左右 colic flexures 也在這附近
+
+### 腹主動脈分支與脊椎高度
+
+| 高度 | 構造 |
+|------|------|
+| **T12／L1 上緣** | **Celiac trunk** |
+| **L1 下緣** | **SMA** |
+| **L2** | **Renal aa.** |
+| **L3** | **IMA** |
+| **L4** | **主動脈分叉**成 common iliac aa. |
+| **L5** | 左右 common iliac vv. 匯合成 **IVC** |
+
+> **臨床重點**：判讀 CTA／MRA 和規劃腹主動脈瘤修補時，這些高度是基本座標；腎動脈在 L2，腎下型 AAA 的近端頸部就在它下方。
+
+---
+
+*整理自 Gray's Anatomy for Students, Abdomen — Posterior Abdominal Region & Surface Anatomy*
