@@ -429,14 +429,14 @@ CT掃描顯示病灶位於**肝臟第V和第VI段**（圖4.178）。
 
 ### 骨盆 Pelvic Bone
 
-**Pelvic bone** 的形狀不規則，以骨骼內側表面的** oblique line** 區分為兩大部分：
+**Pelvic bone** 的形狀不規則，以骨髂內側表面的** oblique line** 區分為兩大部分：
 
 - **oblong line** 以上：構成** false pelvis**（屬於腹腔）的外側壁
 - **oblong line** 以下：構成包含** pelvic cavity** 的** true pelvis** 外側壁
 
 **Linea terminalis** 為此線的下 2/3，構成** pelvic inlet** 的邊緣。
 
-骨骼外側表面有大型關節窩 **acetabulum**，與** femur** 的股骨頭形成** hip joint**。
+骨髂外側表面有大型關節窩 **acetabulum**，與** femur** 的股骨頭形成** hip joint**。
 
 > **臨床重點**：**Acetabulum** 為髖關節的核心結構，其完整性對於步態和負重至關重要。
 
@@ -699,7 +699,7 @@ CT掃描顯示病灶位於**肝臟第V和第VI段**（圖4.178）。
 
 ##### Pelvic Bone
 
-**Pelvic bone** 形狀不規則，有兩個主要部分，由骨骼內側表面的一條** oblique line** 分開：
+**Pelvic bone** 形狀不規則，有兩個主要部分，由骨髂內側表面的一條** oblique line** 分開：
 
 - 此線上方的** pelvic bone** 代表** false pelvis** 的外側壁，屬於腹腔
 - 此線下方的** pelvic bone** 代表** true pelvis** 的外側壁，包含** pelvic cavity**
@@ -1568,99 +1568,68 @@ Mesovarium 的腹膜與卵巢表面緊密附著，成為卵巢的**表面上皮�
 > **臨床重點**：骨盆腔血管與神經解剖是多項臨床技術的基礎，包括神經阻斷（pudendal block）、根治性骨盆腔手術（前列腺/直腸/婦科腫瘤切除）以及血管內介入治療。術前了解 internal iliac artery 分支模式與 sacral plexus 分支走向，對減少術中併發症（尤其勃起功能障礙、感覺異常）至關重要。
 
 
-## Internal Iliac Artery
+## 骨盆動脈（重點筆記）
 
-The **internal iliac artery** originates from the **common iliac artery** on each side, approximately at the level of the intervertebral disc between **LV** and **SI**, and lies anteromedial to the **sacro-iliac joint** (Fig. 5.63). The vessel courses inferiorly over the pelvic inlet and then divides into **anterior** and **posterior trunks** at the level of the superior border of the greater sciatic foramen. Branches from the posterior trunk contribute to the supply of the lower posterior abdominal wall, the posterior pelvic wall, and the gluteal region. Branches from the anterior trunk supply the pelvic viscera, the perineum, the gluteal region, the adductor region of the thigh, and, in the fetus, the placenta.
+### Internal iliac artery
 
-> **臨床重點**：內骼動器的分支部於骨盆入口附近，在胎兒時期還負責將血液輸送至胎盤。出生後，臍動器會閉合並形成內臍韌帶（medial umbilical ligament）。
+- 在 **L5/S1 椎間盤**高度從 common iliac a. 分出，位於 SI joint 前內側
+- 越過骨盆入口往下，在 **greater sciatic foramen 上緣**分成前、後兩幹
 
----
+| 分幹 | 供應範圍 | 分支 |
+|------|---------|------|
+| **Posterior trunk** | 下後腹壁、骨盆後壁、臀部 | **I**liolumbar、**L**ateral sacral、**S**uperior gluteal（"**ILS**"） |
+| **Anterior trunk** | 骨盆內臟、會陰、臀部、大腿內收肌區；胎兒時還供應胎盤 | Umbilical（→ superior vesical）、inferior vesical／vaginal、middle rectal、uterine、obturator、internal pudendal、inferior gluteal |
 
-## Posterior Trunk
+### 後幹分支
 
-Branches of the posterior trunk of the **internal iliac artery** are the **iliolumbar artery**, the **lateral sacral artery**, and the **superior gluteal artery** (Fig. 5.63).
+| 動脈 | 路徑 | 供應 |
+|------|------|------|
+| **Iliolumbar** | 往外上走出骨盆入口，分成 lumbar 和 iliac 兩支 | Lumbar branch：後腹壁、psoas、quadratus lumborum，並經 L5/S1 椎間孔分出 spinal branch 到 cauda equina；iliac branch：iliac fossa 的肌肉和骨頭 |
+| **Lateral sacral**（通常 2 條） | 沿骨盆後壁往內下，分支進入 anterior sacral foramina | 薦骨、薦椎管內構造、薦骨後方的肌肉和皮膚 |
+| **Superior gluteal**（**internal iliac 最大的分支**，後幹的終末支） | 通常從 **lumbosacral trunk 和 S1 前枝之間**穿過 → 經 greater sciatic foramen 從 **piriformis 上方**出骨盆 | 臀部肌肉和皮膚、骨盆壁 |
 
-### Iliolumbar Artery
+### 前幹分支
 
-The **iliolumbar artery** ascends laterally back out of the pelvic inlet and divides into a lumbar branch and an iliac branch. The lumbar branch contributes to the supply of the posterior abdominal wall, **psoas** and **quadratus lumborum muscles**, and cauda equina, via a small spinal branch that passes through the intervertebral foramen between **LV** and **SI**. The iliac branch passes laterally into the iliac fossa to supply muscle and bone.
+| 動脈 | 重點 |
+|------|------|
+| **Umbilical** | 前幹的第一個分支；先分出 superior vesical a.，再沿骨盆入口下方往前、沿前腹壁內面往上到肚臍。胎兒時很粗，把血送到胎盤；出生後在 superior vesical a. 遠端閉鎖成纖維索 → **medial umbilical ligament**（在腹壁上撐起 **medial umbilical fold**） |
+| **Superior vesical** | 膀胱上部、輸尿管遠端；男性可能分出輸精管的動脈 |
+| **Inferior vesical**（男性） | 膀胱、輸尿管、精囊、**攝護腺** |
+| **Vaginal**（女性，相當於 inferior vesical） | 陰道，以及鄰近的膀胱和直腸 |
+| **Middle rectal** | 直腸；和 **superior rectal a.（IMA）**、**inferior rectal a.（internal pudendal）** 吻合 |
+| **Obturator** | 沿骨盆壁往前，經 **obturator canal** 到大腿內收肌區；排列由上到下是 **nerve、artery、vein** |
+| **Internal pudendal**（**會陰的主要動脈**） | 經 greater sciatic foramen 從 **piriformis 下方**出骨盆 → 和 pudendal n.（在內側）一起繞過 **ischial spine** 外側 → 經 lesser sciatic foramen 進入會陰；供應陰莖和陰蒂的勃起組織 |
+| **Inferior gluteal**（前幹的大終末支） | 從 S1–S2 或 S2–S3 前枝之間穿過 → **piriformis 下方**出骨盆 → 臀部，並參與髖關節周圍的血管吻合網 |
+| **Uterine**（女性） | 在 **broad ligament 底部**往內前走到子宮頸，途中**從上方跨過輸尿管**，經過陰道外側穹窿上方 → 沿子宮外緣往上到輸卵管，和 **ovarian a.** 吻合；是子宮的主要血管，**懷孕時明顯變粗**；也參與卵巢和陰道的血液供應 |
 
-### Lateral Sacral Arteries
+> **臨床重點**
+> - Uterine a. 和輸尿管的交叉點是子宮切除時最容易傷到輸尿管的地方
+> - 產後大出血可以做 **uterine artery embolization** 或結紮 internal iliac a. 前幹
 
-The **lateral sacral arteries**, usually two, originate from the posterior division of the internal iliac artery and course medially and inferiorly along the posterior pelvic wall. They give rise to branches that pass into the anterior sacral foramina to supply related bone and soft tissues, structures in the vertebral (sacral) canal, and skin and muscle posterior to the sacrum.
+### 其他骨盆動脈
 
-### Superior Gluteal Artery
+| 動脈 | 重點 |
+|------|------|
+| **Ovarian a.** | 直接從**腹主動脈**分出，往下跨過骨盆入口；走在 **suspensory（infundibulopelvic）ligament** 內 → 經 mesovarium 到卵巢，經 mesometrium 和 uterine a. 吻合；懷孕時也會變粗 |
+| **Median sacral a.** | 在 **L4** 主動脈分叉稍上方從主動脈**後面**分出 → 沿中線經過薦骨、尾骨前面；分出最後一對 lumbar aa.，並和 iliolumbar、lateral sacral aa. 吻合 |
 
-The **superior gluteal artery** is the largest branch of the internal iliac artery and is the terminal continuation of the posterior trunk. It courses posteriorly, usually passing between the **lumbosacral trunk** and **anterior ramus of S1**, to leave the pelvic cavity through the greater sciatic foramen above the **piriformis muscle** and enter the gluteal region of the lower limb. This vessel makes a substantial contribution to the blood supply of muscles and skin in the gluteal region and also supplies branches to adjacent muscles and bones of the pelvic walls.
+> **臨床重點**：卵巢切除時要在 infundibulopelvic ligament 結紮 ovarian vessels；這條韌帶靠近輸尿管跨過骨盆緣的位置，也是傷到輸尿管的高風險處。
 
----
+## 骨盆靜脈
 
-## Anterior Trunk
+- 伴隨 internal iliac a. 的所有分支，**除了 umbilical 和 iliolumbar** → 匯入 **internal iliac v.** → 在骨盆入口外上方和 external iliac v. 會合成 **common iliac v.**
+- 各內臟（膀胱、直腸、攝護腺、子宮、陰道）表面有互相連通的靜脈叢，合稱 **pelvic venous plexus**
 
-Branches of the anterior trunk of the **internal iliac artery** include the **superior vesical artery**, the **umbilical artery**, the **inferior vesical artery**, the **middle rectal artery**, the **uterine artery**, the **vaginal artery**, the **obturator artery**, the **internal pudendal artery**, and the **inferior gluteal artery** (Fig. 5.64).
+### Rectal venous plexus（門脈—體循環吻合）
 
-### Umbilical Artery
+| 回流路徑 | 進入系統 |
+|---------|---------|
+| **Superior rectal v.** → inferior mesenteric v. | **門脈系統** |
+| **Middle、inferior rectal vv.** | **腔靜脈系統** |
 
-The first branch of the anterior trunk is the **umbilical artery**, which gives origin to the **superior vesical artery** and then travels forward just inferior to the margin of the pelvic inlet. Anteriorly, the vessel leaves the pelvic cavity and ascends on the internal aspect of the anterior abdominal wall to reach the umbilicus. In the fetus, the umbilical artery is large and carries blood from the fetus to the placenta. After birth, the vessel closes distally to the origin of the superior vesical artery and eventually becomes a solid fibrous cord. On the anterior abdominal wall, the cord raises a fold of peritoneum termed the **medial umbilical fold**. The fibrous remnant of the umbilical artery itself is the **medial umbilical ligament**.
+- 肛管周圍的下段靜脈叢分成內、外兩部分：**internal rectal plexus** 位於內括約肌和肛管上皮之間，往上接到 anal columns 裡縱走的 superior rectal v. 分支
 
-### Superior Vesical Artery
-
-The **superior vesical artery** normally originates from the root of the umbilical artery and courses medially and inferiorly to supply the superior aspect of the bladder and distal parts of the ureter. In men, it also may give rise to an artery that supplies the ductus deferens.
-
-### Inferior Vesical Artery
-
-The **inferior vesical artery** occurs in men and supplies branches to the bladder, ureter, seminal vesicle, and prostate. The **vaginal artery** in women is the equivalent of the inferior vesical artery in men and, descending to the vagina, supplies branches to the vagina and to adjacent parts of the bladder and rectum.
-
-> **臨床重點**：男性的下膀胱動器供應攝護腺，女性的陰道動器則相當於下膀胱動器，供應陰道、膀胱及直腸的相關結構。
-
-### Middle Rectal Artery
-
-The **middle rectal artery** courses medially to supply the rectum. The vessel anastomoses with the **superior rectal artery**, which originates from the **inferior mesenteric artery** in the abdomen, and the **inferior rectal artery**, which originates from the **internal pudendal artery** in the perineum.
-
-### Obturator Artery
-
-The **obturator artery** courses anteriorly along the pelvic wall and leaves the pelvic cavity via the **obturator canal**. Together with the **obturator nerve**, above, and **obturator vein**, below, it enters and supplies the adductor region of the thigh.
-
-### Internal Pudendal Artery
-
-The **internal pudendal artery** courses inferiorly from its origin in the anterior trunk and leaves the pelvic cavity through the greater sciatic foramen inferior to the **piriformis muscle**. In association with the **pudendal nerve** on its medial side, the vessel passes laterally to the **ischial spine** and then through the lesser sciatic foramen to enter the perineum. The internal pudendal artery is the main artery of the perineum. Among the structures it supplies are the erectile tissues of the **clitoris** and the **penis**.
-
-### Inferior Gluteal Artery
-
-The **inferior gluteal artery** is a large terminal branch of the anterior trunk of the internal iliac artery. It passes between the anterior rami **S1** and **S2** or **S2** and **S3** of the **sacral plexus** and leaves the pelvic cavity through the greater sciatic foramen inferior to the **piriformis muscle**. It enters and contributes to the blood supply of the gluteal region and anastomoses with a network of vessels around the **hip joint**.
-
-### Uterine Artery
-
-The **uterine artery** in women courses medially and anteriorly in the base of the **broad ligament** to reach the cervix (Figs. 5.64B and 5.65). Along its course, the vessel crosses the **ureter** and passes superiorly to the lateral vaginal fornix. Once the vessel reaches the cervix, it ascends along the lateral margin of the uterus to reach the uterine tube, where it curves laterally and anastomoses with the **ovarian artery**. The uterine artery is the major blood supply to the uterus and enlarges significantly during pregnancy. Through anastomoses with other arteries, the vessel contributes to the blood supply of the ovary and vagina as well.
-
-> **臨床重點**：子宮動器在懷孕期間會顯著增大以增加子宮的血流供應。手術中若不慎傷及子宮動器，可能導致大量出血。
-
----
-
-## Ovarian Arteries
-
-In women, the gonadal (ovarian) vessels originate from the **abdominal aorta** and then descend to cross the pelvic inlet and supply the **ovaries**. They anastomose with terminal parts of the **uterine arteries** (Fig. 5.65). On each side, the vessels travel in the **suspensory ligament of the ovary** (the infundibulopelvic ligament) as they cross the pelvic inlet to the ovary. Branches pass through the mesovarium to reach the ovary and through the mesometrium of the broad ligament to anastomose with the uterine artery. The ovarian arteries enlarge significantly during pregnancy to augment the uterine blood supply.
-
----
-
-## Median Sacral Artery
-
-The **median sacral artery** (Figs. 5.64A and 5.65) originates from the posterior surface of the aorta just superior to the aortic bifurcation at vertebral level **LIV** in the abdomen. It descends in the midline, crosses the pelvic inlet, and then courses along the anterior surface of the **sacrum** and **coccyx**. It gives rise to the last pair of **lumbar arteries** and to branches that anastomose with the **iliolumbar** and **lateral sacral arteries**.
-
----
-
-## Pelvic Veins
-
-Pelvic veins follow the course of all branches of the **internal iliac artery** except for the **umbilical artery** and the **iliolumbar artery** (Fig. 5.66A). On each side, the veins drain into **internal iliac veins**, which leave the pelvic cavity to join **common iliac veins** situated just superior and lateral to the pelvic inlet.
-
-Within the pelvic cavity, extensive interconnected venous plexuses are associated with the surfaces of the viscera (bladder, rectum, prostate, uterus, and vagina). Together, these plexuses form the **pelvic plexus of veins**.
-
-### Rectal Venous Plexus
-
-The part of the venous plexus surrounding the rectum and anal canal drains via **superior rectal veins** (tributaries of **inferior mesenteric veins**) into the **hepatic portal system**, and via **middle** and **inferior rectal veins** into the **caval system**. This pelvic plexus is an important **portacaval shunt** when the hepatic portal system is blocked (Fig. 5.66B).
-
-> **臨床重點**：骨盆靜脈叢是肝門靜脈系統阻塞時的重要側支循環路徑（門腔靜脈分流）。臨床上，肝門靜脈高壓患者可見直腸靜脈曲張。
-
-The inferior part of the rectal plexus around the anal canal has two parts, an internal and an external. The internal rectal plexus is in connective tissue between the **internal anal sphincter** and the epithelium lining the canal. This plexus connects superiorly with longitudinally arranged branches of the **superior rectal vein** that lie one in each column of anal tissue.
+> **臨床重點**：門脈高壓時，rectal venous plexus 是重要的 **portacaval shunt** → 可能出現直腸靜脈曲張（和 internal hemorrhoids 是不同的病）。
 
 ---
 
@@ -1670,6 +1639,6 @@ The inferior part of the rectal plexus around the anal canal has two parts, an i
 |------|------------------|
 | **Posterior Trunk** | Iliolumbar artery, Lateral sacral arteries, Superior gluteal artery |
 | **Anterior Trunk** | Superior vesical, Umbilical, Inferior vesical, Middle rectal, Uterine, Vaginal, Obturator, Internal pudendal, Inferior gluteal arteries |
-| **Pelvic Veins** | 追隨內骼動器分支（除臍動器及髂腰動器），引流至內骼靜器 |
+| **Pelvic Veins** | 追隨內髂動脈分支（除臍動脈及髂腰動脈），引流至內髂靜器 |
 | **直腸靜脈叢** | 上直腸靜器→肝門系統；中/下直腸靜器→腔靜脈系統 |
 
