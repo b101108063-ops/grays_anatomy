@@ -3,15 +3,13 @@ title: "顏面部與頭皮（Face & Scalp）"
 weight: 3
 ---
 
-::: {.callout-tip appearance="note"}
-## 本章重點
-
-- 顏面部表情肌由 **面神經（VII）** 支配
-- 顏面部感覺由 **三叉神經（V）** 三大分支支配
-- 面部靜脈引流至 **海綿竇（cavernous sinus）**，與顱內相通
-- 頭皮五層（SCALP）：**Skin、Connective tissue、Aponeurosis、Loose areolar tissue、Pericranium**
-- 面部危險三角：膿瘡可能導致 **海綿竇血栓**
-:::
+> **本章重點**
+>
+> - 顏面部表情肌由 **面神經（VII）** 支配
+> - 顏面部感覺由 **三叉神經（V）** 三大分支支配
+> - 面部靜脈引流至 **海綿竇（cavernous sinus）**，與顱內相通
+> - 頭皮五層（SCALP）：**Skin、Connective tissue、Aponeurosis、Loose areolar tissue、Pericranium**
+> - 面部危險三角：膿瘡可能導致 **海綿竇血栓**
 
 ## 顏面部表情肌（Facial Expression Muscles）
 
@@ -59,15 +57,13 @@ weight: 3
 | **顳淺靜脈**（Superficial temporal vein） | 顳部 | 下頜後靜脈→頸內靜脈 |
 | **眶上靜脈**（Supraorbital vein） | 前額部 | 內眥靜脈→面前靜脈 |
 
-::: {.callout-warning appearance="default"}
-### 臨床應用：面部危險三角（Danger Triangle of Face）
-
-面部危險三角是指由**口角**至**鼻根**形成的三角形區域。此區域的靜脈瓣膜不發達，靜脈血流可雙向流動。
-
-**重要風險**：面部感染（如癤、癰）可能經由面前靜脈→眼靜脈→**海綿竇**，導致**海綿竇血栓**（Cavernous sinus thrombosis），是一種危及生命的顱內感染。
-
-**預防原則**：顏面部感染時嚴禁擠壓，應及早接受適當治療。
-:::
+> **臨床應用：面部危險三角（Danger Triangle of Face）**
+>
+> 面部危險三角是指由**口角**至**鼻根**形成的三角形區域。此區域的靜脈瓣膜不發達，靜脈血流可雙向流動。
+>
+> **重要風險**：面部感染（如癤、癰）可能經由面前靜脈→眼靜脈→**海綿竇**，導致**海綿竇血栓**（Cavernous sinus thrombosis），是一種危及生命的顱內感染。
+>
+> **預防原則**：顏面部感染時嚴禁擠壓，應及早接受適當治療。
 
 ## 口腔與鼻腔的靜脈引流
 
@@ -95,13 +91,11 @@ weight: 3
 | 4 | 疏鬆結締組織 | **L**oose areolar tissue | 潛在腔隙，易積液或積血 |
 | 5 | 骨膜 | **P**ericranium | 覆蓋顱骨外表面 |
 
-::: {.callout-note appearance="default"}
-### 臨床應用：頭皮血腫
-
-由於頭皮各層結構特點：
-- **帽狀腱膜下血腫**（Subgaleal hematoma）：位於第 3 層與第 4 層之間，由於此層疏鬆，血腫範圍可蔓延至整個顱頂
-- **骨膜下血腫**（Subperiosteal hematoma）：限於單一骨縫之內，不跨越顱縫
-:::
+> **臨床應用：頭皮血腫**
+>
+> 由於頭皮各層結構特點：
+> - **帽狀腱膜下血腫**（Subgaleal hematoma）：位於第 3 層與第 4 層之間，由於此層疏鬆，血腫範圍可蔓延至整個顱頂
+> - **骨膜下血腫**（Subperiosteal hematoma）：限於單一骨縫之內，不跨越顱縫
 
 ## 頭皮血管與神經
 
