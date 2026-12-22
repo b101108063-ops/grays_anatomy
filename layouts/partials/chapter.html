@@ -1,0 +1,31 @@
+{{- $m := .cur.m -}}{{- $flat := .cur.flat -}}{{- $i := .cur.i -}}{{- $b := partial "book-data.html" . -}}
+{{- $body := partialCached "body.html" .page $m.path -}}
+{{- $sub := $m.en -}}
+{{- if and (not $sub) $body.h1 -}}
+  {{- $h := partial "split-title.html" (dict "text" $body.h1 "mixed" $b.mixed) -}}
+  {{- if $h.en }}{{ $sub = $h.en }}{{ else if and (ne $h.title $m.title) (not (findRE `導讀|簡介` $h.title 1)) }}{{ $sub = $h.title }}{{ end -}}
+{{- end -}}
+{{- if $b.context }}{{ $sub = delimit (slice $m.group $sub | complement (slice "")) "：" }}{{ end -}}
+<div class="page">
+  <nav class="toc" id="toc" aria-label="本章目錄">
+    <ul>
+      {{ range $body.toc }}<li><a href="#{{ .id }}">{{ .t }}</a></li>
+      {{ end }}
+    </ul>
+  </nav>
+  <main id="main">
+    <h1>{{ with $m.num }}<span class="num">{{ . }}</span>{{ end }}<span>{{ $m.title }}{{ with $sub }}<small>{{ . }}</small>{{ end }}</span></h1>
+    <article class="prose">
+{{ $body.main | safeHTML }}
+{{- if $body.refs }}
+<details class="refs"><summary><h2 id="{{ $body.refsID }}">{{ $body.refsTitle }}</h2></summary>
+{{ $body.refs | safeHTML }}
+</details>
+{{- end }}
+    </article>
+    <nav class="turn" aria-label="前後章">
+      {{ if gt $i 0 }}{{ with index $flat (sub $i 1) }}{{ if eq .part $m.part }}<a class="prev" rel="prev" href="{{ .page.RelPermalink }}"><small>上一章</small>{{ with .num }}<span class="num">{{ . }}</span> {{ end }}{{ .title }}{{ if and $b.context (ne .group $m.group) }}（{{ .group }}）{{ end }}</a>{{ end }}{{ end }}{{ end }}
+      {{ if lt (add $i 1) (len $flat) }}{{ with index $flat (add $i 1) }}{{ if eq .part $m.part }}<a class="next" rel="next" href="{{ .page.RelPermalink }}"><small>下一章</small>{{ with .num }}<span class="num">{{ . }}</span> {{ end }}{{ .title }}{{ if and $b.context (ne .group $m.group) }}（{{ .group }}）{{ end }}</a>{{ end }}{{ end }}{{ end }}
+    </nav>
+  </main>
+</div>

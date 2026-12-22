@@ -1,0 +1,22 @@
+{{- /* 整理一章的 HTML：重複的大標、導讀、參考文獻、目錄。回傳 main、refs、refsTitle、toc、h1 */ -}}
+{{- $c := string .Content -}}{{- $h1 := "" -}}
+{{- with index (findRE `(?s)<h1[^>]*>.*?</h1>` $c 1) 0 -}}
+  {{- if not (in (index (split $c .) 0) "<h2") -}}
+    {{- $h1 = . | plainify | htmlUnescape -}}{{- $c = replace $c . "" 1 -}}
+  {{- end -}}
+{{- end -}}
+{{- $c = replaceRE `<(/?)h1` "<${1}h2" $c -}}
+{{- $c = replaceRE `^\s*(?:<hr\s*/?>\s*)*<h2[^>]*>\s*(?:章節導讀|導讀)\s*</h2>\s*(?:<hr\s*/?>\s*)*<p>` "<p class=\"lead\">" $c -}}
+{{- $refs := "" -}}{{- $refsTitle := "" -}}{{- $refsID := "" -}}
+{{- $hs := findRESubmatch `(?s)<h2[^>]*?id="([^"]*)"[^>]*>(.*?)</h2>` $c -}}
+{{- with $hs -}}
+  {{- $last := index . (sub (len .) 1) -}}{{- $t := index $last 2 | plainify | htmlUnescape | strings.TrimSpace -}}
+  {{- if findRE `^(?:[IVX0-9]+\.\s*)?(?i:參考文獻|references?\b|annotated references|further reading|延伸閱讀)` $t 1 -}}
+    {{- $parts := split $c (index $last 0) -}}
+    {{- $c = index $parts 0 -}}{{- $refs = index $parts 1 -}}{{- $refsTitle = $t -}}{{- $refsID = index $last 1 -}}
+  {{- end -}}
+{{- end -}}
+{{- $toc := slice -}}
+{{- range findRESubmatch `(?s)<h2[^>]*?id="([^"]*)"[^>]*>(.*?)</h2>` $c }}{{ $toc = $toc | append (dict "id" (index . 1) "t" (index . 2 | plainify | htmlUnescape)) }}{{ end -}}
+{{- if $refs }}{{ $toc = $toc | append (dict "id" $refsID "t" $refsTitle) }}{{ end -}}
+{{- return dict "main" $c "refs" $refs "refsTitle" $refsTitle "refsID" $refsID "toc" $toc "h1" $h1 -}}

@@ -1,0 +1,4 @@
+{{- /* 標題開頭的 emoji 與誤留的「H2 」「H3 」字樣不顯示 */ -}}
+{{- $t := replaceRE `^(?:[\p{So}\x{FE0F}\x{200D}]\s*)+` "" (string .Text) -}}
+{{- $t = replaceRE `^H[2-4]\s+` "" $t -}}
+<h{{ .Level }} id="{{ .Anchor }}">{{ $t | safeHTML }}</h{{ .Level }}>

@@ -1,0 +1,24 @@
+{{- /* 去掉「Chapter 5:」「CH05」「第5章：」等編號，並把中英文分開。回傳 title、en */ -}}
+{{- $t := .text | plainify | htmlUnescape | strings.TrimSpace -}}
+{{- $t = replaceRE `^[\p{So}\x{FE0F}\s]+` "" $t -}}
+{{- $t = replaceRE `^(?i:chapter|ch|section|oku 15 ch\.?)\s*[0-9]+(?:\s*[:：｜|]\s*|\s+|$)` "" $t -}}
+{{- $t = replaceRE `^第\s*[0-9一二三四五六七八九十]+\s*章\s*[:：｜|]?\s*` "" $t -}}
+{{- $t = replaceRE `^[0-9]{2,3}\s+` "" $t -}}
+{{- $t = replaceRE `\s+(?i:chapter)\s*[0-9]+:\s*` " " $t -}}
+{{- $t = replaceRE `\s+[0-9]+\.e[0-9]+$` "" $t -}}
+{{- $en := "" -}}
+{{- $han := `\p{Han}` -}}
+{{- with index (findRESubmatch `^(.*?)\s*[（(](.+)[)）]$` $t 1) 0 -}}
+  {{- $a := index . 1 -}}{{- $b := index . 2 -}}
+  {{- if and (findRE $han $a 1) (findRE `[A-Za-z]{3}` $b 1) (not (findRE $han $b 1)) -}}
+    {{- $t = $a -}}{{- $en = replaceRE `[)）]\s*[（(]` "; " $b -}}
+  {{- else if and (not (findRE $han $a 1)) (findRE $han $b 1) (not (findRE `OKU|章` $b 1)) -}}
+    {{- $t = $b -}}{{- $en = $a -}}
+  {{- end -}}
+{{- end -}}
+{{- if and .mixed (not $en) -}}
+  {{- with index (findRESubmatch `^(.*\p{Han})\s+([A-Z][A-Za-z ,&\-]+)$` $t 1) 0 -}}
+    {{- $t = index . 1 -}}{{- $en = index . 2 -}}
+  {{- end -}}
+{{- end -}}
+{{- return dict "title" $t "en" $en -}}

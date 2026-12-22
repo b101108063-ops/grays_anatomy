@@ -1,0 +1,26 @@
+<script>
+(function () {
+  var toc = document.getElementById('toc'), btn = document.getElementById('toc-btn');
+  if (!toc.querySelector('a')) { btn.hidden = true; return; }
+  function open(v) { toc.classList.toggle('open', v); btn.setAttribute('aria-expanded', v); btn.textContent = v ? '關閉' : '目錄'; }
+  btn.addEventListener('click', function () { open(!toc.classList.contains('open')); });
+  toc.addEventListener('click', function (e) { if (e.target.closest('a')) open(false); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && toc.classList.contains('open')) { open(false); btn.focus(); } });
+
+  var links = [].slice.call(toc.querySelectorAll('a'));
+  var heads = links.map(function (a) { return document.getElementById(decodeURIComponent(a.hash.slice(1))); });
+  var cur = -1, queued = false;
+  function spy() {
+    queued = false;
+    var n = 0;
+    heads.forEach(function (h, i) { if (h && h.getBoundingClientRect().top < 120) n = i; });
+    if (innerHeight + scrollY >= document.documentElement.scrollHeight - 4) n = links.length - 1;
+    if (n === cur || !links[n]) return;
+    if (links[cur]) links[cur].removeAttribute('aria-current');
+    links[n].setAttribute('aria-current', 'true');
+    cur = n;
+  }
+  addEventListener('scroll', function () { if (!queued) { queued = true; requestAnimationFrame(spy); } }, { passive: true });
+  spy();
+})();
+</script>

@@ -13,3 +13,6 @@ markup:
       autoHeadingIDType: github
 
 disableKinds: ["taxonomy", "term"]
+
+outputs:
+  home: [HTML, JSON]

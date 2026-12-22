@@ -1,0 +1,8 @@
+{{ define "title" }}找不到頁面 | {{ (partial "book-data.html" .).title }}{{ end }}
+{{ define "main" }}
+<main id="main" class="home">
+  <h1>找不到這個頁面</h1>
+  <p class="sub">網址可能改過。可以用搜尋，或從下面的目錄找。</p>
+  {{ partial "chapters.html" (dict "only" "") }}
+</main>
+{{ end }}
