@@ -1,0 +1,5 @@
+{{- $s := slice -}}{{- $b := partial "book-data.html" . -}}
+{{- range (partialCached "book.html" site "book").flat -}}
+{{- $s = $s | append (dict "num" .num "title" .title "en" .en "group" .group "context" ($b.context | default false) "content" ((partialCached "body.html" .page .path).main | plainify | htmlUnescape) "permalink" .page.RelPermalink) -}}
+{{- end -}}
+{{- $s | jsonify -}}

@@ -1,0 +1,35 @@
+{{- /* 全書章節，依 data/book.yaml 分組；沒分到組的頁面自動列在「其他」 */ -}}
+{{- $b := partial "book-data.html" . -}}
+{{- $src := site.RegularPages -}}
+{{- if in (slice "section" "all") $b.kinds }}{{ $src = where site.Pages "Kind" "in" (cond (eq $b.kinds "all") (slice "page" "section") (slice "section")) }}{{ end -}}
+{{- $src = where $src "File" "ne" nil -}}
+{{- $all := slice -}}
+{{- range cond (eq $b.order "weight") $src.ByWeight (sort $src "File.Path") -}}
+  {{- if and .File (ne .Layout "search") (not (in ($b.skip | default slice) .File.Path)) -}}
+    {{- $all = $all | append (partial "meta.html" (dict "page" . "book" $b)) -}}
+  {{- end -}}
+{{- end -}}
+{{- if eq $b.order "num" }}{{ $all = sort $all "n" }}{{ end -}}
+{{- $groups := slice -}}{{- $flat := slice -}}{{- $used := dict -}}
+{{- range $g := $b.groups -}}
+  {{- $items := slice -}}
+  {{- $pool := $all -}}
+  {{- with $g.nums }}{{ $pool = slice }}{{ range $n := . }}{{ range $all }}{{ if eq .n $n }}{{ $pool = $pool | append . }}{{ end }}{{ end }}{{ end }}{{ end -}}
+  {{- range $m := $pool -}}
+    {{- $ok := not (index $used $m.path) -}}
+    {{- with $g.paths }}{{ if not (in . $m.path) }}{{ $ok = false }}{{ end }}{{ end -}}
+    {{- if isset $g "key" }}{{ if ne $m.key $g.key }}{{ $ok = false }}{{ end }}{{ end -}}
+    {{- with $g.from }}{{ if or (lt $m.n .) (gt $m.n $g.to) }}{{ $ok = false }}{{ end }}{{ end -}}
+    {{- with $g.weight }}{{ if or (lt $m.page.Weight (index . 0)) (gt $m.page.Weight (index . 1)) }}{{ $ok = false }}{{ end }}{{ end -}}
+    {{- if $ok -}}
+      {{- $m = merge $m (dict "group" $g.name "part" ($g.part | default "")) -}}
+      {{- if and $b.region (eq $m.page.Kind "section") }}{{ $items = slice $m | append $items }}{{ else }}{{ $items = $items | append $m }}{{ end -}}
+      {{- $used = merge $used (dict $m.path true) -}}
+    {{- end -}}
+  {{- end -}}
+  {{- if $items }}{{ $groups = $groups | append (dict "name" $g.name "part" ($g.part | default "") "key" ($g.key | default "") "items" $items) }}{{ range $items }}{{ $flat = $flat | append . }}{{ end }}{{ end -}}
+{{- end -}}
+{{- $rest := slice -}}
+{{- range $all }}{{ if not (index $used .path) }}{{ $rest = $rest | append (merge . (dict "group" "其他" "part" "")) }}{{ end }}{{ end -}}
+{{- if $rest }}{{ $groups = $groups | append (dict "name" "其他" "part" "" "key" "" "items" $rest) }}{{ range $rest }}{{ $flat = $flat | append . }}{{ end }}{{ end -}}
+{{- return dict "groups" $groups "flat" $flat -}}

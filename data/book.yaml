@@ -1,0 +1,22 @@
+# 網站設定：書名、首頁分組（只供瀏覽）。新增的章節會自動列入；沒對到分組的會列在「其他」。
+title: Gray's 解剖學
+sub: Gray's Anatomy for Students 第 3 版中文筆記
+hint: 搜尋構造、神經或血管
+example: brachial plexus 損傷
+order: weight
+kinds: all
+region: true
+mixed: true
+skip:
+- _index.md
+- docs/_index.md
+groups:
+- {name: 全身概覽, key: docs/body}
+- {name: 背部, key: docs/back}
+- {name: 胸腔, key: docs/thorax}
+- {name: 腹部, key: docs/abdomen}
+- {name: 骨盆與會陰, key: docs/pelvis}
+- {name: 下肢, key: docs/lower-limb}
+- {name: 上肢, key: docs/upper-limb}
+- {name: 頭頸部, key: docs/head-neck}
+- {name: 附錄, key: docs/appendix}

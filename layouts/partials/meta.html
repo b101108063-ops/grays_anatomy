@@ -1,0 +1,30 @@
+{{- /* 一章的編號與標題。回傳 page、num（顯示）、n（排序與分組）、title、en、key */ -}}
+{{- $p := .page -}}{{- $b := .book -}}
+{{- $path := $p.File.Path -}}{{- $file := $p.File.TranslationBaseName -}}
+{{- if eq $p.Kind "section" }}{{ $file = path.Base (strings.TrimSuffix "/" $p.File.Dir) }}{{ end -}}
+{{- $raw := "" -}}
+{{- with $b.titles }}{{ $raw = index . $path | default "" }}{{ end -}}
+{{- if not $raw }}{{ $raw = $p.Params.zh_title | default $p.Params.title_tc | default $p.Title }}{{ end -}}
+{{- $s := partial "split-title.html" (dict "text" $raw "mixed" $b.mixed) -}}
+{{- $title := $s.title -}}{{- $en := $p.Params.title_en | default $s.en -}}
+{{- if $p.Params.zh_title }}{{ $en = (partial "split-title.html" (dict "text" $p.Title)).title }}{{ end -}}
+{{- if $b.file_title -}}{{- /* 檔名是中文章名、title 是英文 */ -}}
+  {{- $z := replaceRE `^[^_]*_` "" $file -}}
+  {{- if findRE `\p{Han}` $z 1 }}{{ $en = $title }}{{ $title = $z }}{{ end -}}
+{{- end -}}
+{{- $num := "" -}}
+{{- $c := printf "%v" ($p.Params.chapter | default "") -}}
+{{- if findRE `[0-9]` $c 1 -}}{{- $num = $c -}}
+{{- else -}}
+  {{- with index (findRESubmatch `^(?i:chapter|ch|section|oku 15 ch\.?|第)\s*([0-9]+)` $p.Title 1) 0 }}{{ $num = index . 1 }}{{ end -}}
+  {{- if not $num }}{{ with index (findRESubmatch `^(?i:chapter|ch|section)[_\- ]?([0-9]+)` $file 1) 0 }}{{ $num = index . 1 }}{{ end }}{{ end -}}
+{{- end -}}
+{{- $num = replaceRE `^(?i:ch)` "" $num -}}{{- $num = replaceRE `^(?:APP0*|附錄\s*)` "A" $num -}}
+{{- $num = replaceRE `(^|-)0+([0-9])` "$1$2" $num -}}{{- $num = replaceRE `-` "." $num -}}
+{{- $n := 0 -}}{{- with findRE `^[0-9]+` $num 1 }}{{ $n = int (index . 0) }}{{ end -}}
+{{- if $b.region -}}{{- /* 分區書：區＝章，頁＝節 */ -}}
+  {{- $n = $p.Weight -}}
+  {{- if eq $p.Kind "section" }}{{ $num = printf "%d" $p.Weight }}{{ else }}{{ $num = printf "%d.%d" $p.Parent.Weight $p.Weight }}{{ end -}}
+  {{- if ge (cond (eq $p.Kind "section") $p.Weight $p.Parent.Weight) 9 }}{{ $num = cond (eq $p.Kind "section") "" (printf "A%d" $p.Weight) }}{{ end -}}
+{{- end -}}
+{{- return dict "page" $p "num" $num "n" $n "title" $title "en" $en "key" (strings.TrimSuffix "/" $p.File.Dir) "path" $path -}}

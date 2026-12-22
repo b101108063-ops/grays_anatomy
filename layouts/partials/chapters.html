@@ -1,0 +1,12 @@
+{{- $only := .only -}}{{- $part := "" -}}{{- $open := false -}}
+{{ range (partialCached "book.html" site "book").groups }}{{ if or (not $only) (eq .key $only) }}
+{{ if or (not $open) (ne .part $part) }}{{ if $open }}</nav>{{ end }}{{ with .part }}<h2 class="part">{{ . }}</h2>{{ end }}
+<nav class="index" aria-label="{{ .part | default "章節" }}">{{ $open = true }}{{ $part = .part }}{{ end }}
+  <section{{ if gt (len .items) 24 }} class="long"{{ end }}>
+    <h2>{{ .name }}</h2>
+    <ul>
+      {{ range .items }}<li><a href="{{ .page.RelPermalink }}"{{ if not .num }} class="plain"{{ end }}>{{ with .num }}<span class="num">{{ . }}</span>{{ end }}<span>{{ .title }}</span></a></li>
+      {{ end }}
+    </ul>
+  </section>
+{{ end }}{{ end }}{{ if $open }}</nav>{{ end }}

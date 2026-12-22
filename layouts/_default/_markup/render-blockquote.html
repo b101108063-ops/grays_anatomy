@@ -1,0 +1,12 @@
+{{- $t := .Text | plainify | htmlUnescape | strings.TrimSpace -}}
+{{- $k := "" -}}{{- $label := "" -}}
+{{- if eq .Type "alert" -}}
+  {{- if in (slice "warning" "caution" "danger") .AlertType }}{{ $k = "warn" }}{{ $label = "注意" }}{{ else }}{{ $k = "note" }}{{ $label = "註" }}{{ end -}}
+  {{- with .AlertTitle }}{{ $label = . }}{{ end -}}
+{{- else if findRE `^(?:本頁|本章依|來源|出處)` $t 1 }}{{ $k = "source" -}}
+{{- else if findRE `^(?:⚠|🚨|❗|⛔|Danger|警告|臨床安全|危險)` $t 1 }}{{ $k = "warn" -}}
+{{- else if findRE `^(?:更新|現行|書中[^。]{0,60}現行)` $t 1 }}{{ $k = "update" -}}
+{{- else if findRE `^(?:💡|📌|🔑|臨床|临床|Pearl|Clinical|重要|重點|注意|記憶點|學習要點|本章重點|臺灣|台灣)` $t 1 }}{{ $k = "note" -}}
+{{- else if findRE `^[^，。；：、\n]{1,40}\s[=→]\s` $t 1 }}{{ $k = "formula" -}}
+{{- end -}}
+<blockquote{{ with $k }} class="{{ . }}"{{ end }}>{{ with $label }}<p><strong>{{ . }}</strong></p>{{ end }}{{ .Text }}</blockquote>

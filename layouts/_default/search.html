@@ -1,0 +1,80 @@
+{{ define "title" }}搜尋 | {{ (partial "book-data.html" .).title }}{{ end }}
+{{ define "main" }}
+<main id="main" class="search">
+  <h1>搜尋</h1>
+  <form class="find" role="search">
+    <input type="search" id="q" name="q" aria-label="搜尋全部章節" placeholder="{{ (partial "book-data.html" .).hint | default "搜尋藥名、疾病或數值" }}" autocomplete="off" autofocus>
+  </form>
+  <p id="status" class="sub" role="status"></p>
+  <ol id="hits" class="hits"></ol>
+</main>
+{{ end }}
+{{ define "scripts" }}
+<script>
+(function () {
+  var pages = null, failed = false;
+  var input = document.getElementById('q'), status = document.getElementById('status'), list = document.getElementById('hits');
+  input.value = new URLSearchParams(location.search).get('q') || '';
+
+  function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+  function count(s, t) { var n = 0, i = -1; while ((i = s.indexOf(t, i + 1)) > -1) n++; return n; }
+
+  // 取關鍵字前後文，並標出所有關鍵字
+  function snippet(p, terms) {
+    var at = -1;
+    terms.forEach(function (t) { var i = p.low.indexOf(t); if (i > -1 && (at < 0 || i < at)) at = i; });
+    if (at < 0) return null;
+    var from = Math.max(0, at - 28), text = p.text.slice(from, at + 90), low = text.toLowerCase(), box = el('p'), i = 0;
+    if (from) box.append('…');
+    while (i < text.length) {
+      var next = -1, len = 0;
+      terms.forEach(function (t) { var k = low.indexOf(t, i); if (k > -1 && (next < 0 || k < next)) { next = k; len = t.length; } });
+      if (next < 0) { box.append(text.slice(i)); break; }
+      box.append(text.slice(i, next), el('mark', '', text.slice(next, next + len)));
+      i = next + len;
+    }
+    box.append('…');
+    return box;
+  }
+
+  function run() {
+    var q = input.value.trim(), terms = q.toLowerCase().split(/\s+/).filter(Boolean);
+    list.textContent = '';
+    history.replaceState(null, '', q ? '?q=' + encodeURIComponent(q) : location.pathname);
+    if (!terms.length) { status.textContent = '可用空格隔開多個關鍵字，例如 ' + {{ (partial "book-data.html" .).example }}; return; }
+    if (failed) { status.textContent = '搜尋資料載入失敗，請檢查網路後重新整理'; return; }
+    if (!pages) { status.textContent = '正在載入…'; return; }
+    var hits = [];
+    pages.forEach(function (p) {
+      var title = (p.title + ' ' + p.en + ' ' + p.group).toLowerCase(), score = 0;
+      for (var i = 0; i < terms.length; i++) {
+        var n = count(p.low, terms[i]), inTitle = title.indexOf(terms[i]) > -1;
+        if (!n && !inTitle) return;
+        score += n + (inTitle ? 1000 : 0);
+      }
+      hits.push({ p: p, score: score });
+    });
+    hits.sort(function (a, b) { return b.score - a.score; });
+    status.textContent = hits.length ? hits.length + ' 章符合' : '沒有符合的章節，換個關鍵字或改用英文試試';
+    hits.forEach(function (h) {
+      var a = el('a'), li = el('li'), head = el('strong');
+      a.href = h.p.permalink;
+      if (h.p.low.indexOf(terms[0]) > -1) a.href += '#:~:text=' + encodeURIComponent(terms[0]).replace(/-/g, '%2D');
+      if (h.p.num) head.append(el('span', 'num', h.p.num));
+      head.append(h.p.context ? h.p.group + '：' + h.p.title : h.p.title);
+      a.append(head);
+      var s = snippet(h.p, terms); if (s) a.append(s);
+      li.append(a); list.append(li);
+    });
+  }
+
+  input.form.addEventListener('submit', function (e) { e.preventDefault(); input.blur(); });
+  input.addEventListener('input', run);
+  run();
+  fetch({{ "index.json" | relURL }}).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (d) {
+    d.forEach(function (p) { p.text = p.content.replace(/\s+/g, ' '); p.low = p.text.toLowerCase(); });
+    pages = d; run();
+  }).catch(function () { failed = true; run(); });
+})();
+</script>
+{{ end }}

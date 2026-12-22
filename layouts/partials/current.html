@@ -1,0 +1,4 @@
+{{- $r := false -}}{{- $path := .File.Path -}}
+{{- $flat := (partialCached "book.html" site "book").flat -}}
+{{- range $i, $m := $flat }}{{ if eq $m.path $path }}{{ $r = dict "m" $m "i" $i "flat" $flat }}{{ end }}{{ end -}}
+{{- return $r -}}
