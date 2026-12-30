@@ -907,7 +907,7 @@ weight: 4
 ### Thoracic Splanchnic Nerves（胸臟神經）
 Greater splanchnic nerve 起源於 **T5–T9** 或 **T6–T10** thoracic ganglia，穿過 **crura of the diaphragm** 進入 **celiac ganglion**。
 
-> **臨床重點**：Greater splanchnic nerve 携帶節前交感纖維至 celiac ganglion，控制大部分腹部臟器的交感神經支配。
+> **臨床重點**：Greater splanchnic nerve 攜帶節前交感纖維至 celiac ganglion，控制大部分腹部臟器的交感神經支配。
 
 **Lesser splanchnic nerve** 起源於第九、十對（或第十、十一對）胸神經節，分布至 **aorticorenal ganglion**。
 
@@ -919,7 +919,7 @@ Greater splanchnic nerve 起源於 **T5–T9** 或 **T6–T10** thoracic ganglia
 同樣地，**sacral splanchnic nerves** 從薦部發出，進入 **inferior hypogastric plexus**（prevertebral plexus 向骨盆腔的延伸）。
 
 ### Pelvic Splanchnic Nerves（盆腔臟神經）
-**Pelvic splanchnic nerves**（副交感根）為特有結構，為唯一携帶副交感纖維的臟神經。它們**非**起源於交感幹，而是直接起源於 **S2–S4** 的前支。
+**Pelvic splanchnic nerves**（副交感根）為特有結構，為唯一攜帶副交感纖維的臟神經。它們**非**起源於交感幹，而是直接起源於 **S2–S4** 的前支。
 
 節前副交感纖維自骶髓發出，經 S2–S4 脊神經至 **inferior hypogastric plexus**。部分纖維向上進入腹部 prevertebral plexus，隨動脈分布至 **hindgut**。
 
