@@ -490,7 +490,7 @@ The **occipitofrontalis** 是此類「顏面表情肌」的最後一塊肌肉，
 - **Inferior labial branch**：供應下唇。
 - **Superior labial branch**：供應上唇，並發出分支至鼻中隔。
 
-在中線附近，**superior and inferior labial branches** 與對側的伴行動脈吻合。這提供了面部两側 **facial arteries** 與 **external carotid arteries** 之間的重要連接。
+在中線附近，**superior and inferior labial branches** 與對側的伴行動脈吻合。這提供了面部兩側 **facial arteries** 與 **external carotid arteries** 之間的重要連接。
 
 ###### Lateral Nasal Branch（鼻外側支）
 

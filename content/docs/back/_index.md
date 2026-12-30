@@ -780,7 +780,7 @@ Erector spinae 肌肉的三個柱子：
 
 Cord 的遠端（**conus medullaris**）呈錐狀。細小的結締組織絲（**pial part of the filum terminale**）從 **conus medullaris** 的頂點持續向下延伸。
 
-**Spinal cord** 在長度上直徑並不均匀。它有兩個主要的膨大或擴張區，與支配上肢和下肢的 **spinal nerves** 起源相關：
+**Spinal cord** 在長度上直徑並不均勻。它有兩個主要的膨大或擴張區，與支配上肢和下肢的 **spinal nerves** 起源相關：
 
 - **Cervical enlargement**：發生在與 **spinal nerves C5 至 T1** 起源相關的區域，支配上肢。
 - **Lumbosacral enlargement**：發生在與 **spinal nerves L1 至 S3** 起源相關的區域，支配下肢。
