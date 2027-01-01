@@ -467,7 +467,7 @@ Palatopharyngeus 除了上提咽部外，亦參與封閉口咽峽——下壓軟
 ---
 
 ### Vessels（血管）
-#### arteries（ arteries）
+#### arteries（arteries）
 
 咽壁由多條血管供血（圖 8.202）。
 

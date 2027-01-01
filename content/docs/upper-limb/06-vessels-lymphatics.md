@@ -113,7 +113,7 @@ summary: "上肢動靜脈、淋巴系統"
 | 肱靜脈 | Brachial Vein | 伴行肱動脈（通常為雙支） |
 | 腋靜脈 | Axillary Vein | 伴行腋動脈 |
 
-> **臨床應用**：上肢深靜脈血栓（Deep Vein Thrombosis, DVT）可能導致**Paget-Schroetter症候群**（ effort thrombosis），常見於年輕人激烈運動後。若出現上肢腫脹、疼痛，需警惕此診斷。
+> **臨床應用**：上肢深靜脈血栓（Deep Vein Thrombosis, DVT）可能導致**Paget-Schroetter症候群**（effort thrombosis），常見於年輕人激烈運動後。若出現上肢腫脹、疼痛，需警惕此診斷。
 
 ---
 

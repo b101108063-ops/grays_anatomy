@@ -24,7 +24,7 @@ weight: 7
 | **鼻中隔軟骨**（Septal cartilage） | 軟骨 | 構成鼻中隔前部 |
 | **鼻中隔膜部**（Membranous septum） | 膜性 | 位於鼻中隔前下部 |
 
-### 鼻腔外側壁（ Lateral Wall of Nasal Cavity）
+### 鼻腔外側壁（Lateral Wall of Nasal Cavity）
 
 鼻腔外側壁上有三對骨質鼻甲：
 
@@ -151,11 +151,11 @@ weight: 7
 
 | 唾液腺 | 位置 | 分泌管道 | 神經支配 | 分泌類型 |
 |--------|------|----------|----------|----------|
-| **腮腺**（Parotid gland） | 耳垂前下方，嚼肌表面 | 腮腺管（Stensen's duct）→口腔前庭上頜第二磨牙對面 | IX 舌咽神經（副交感） | 漿液性（ watery） |
+| **腮腺**（Parotid gland） | 耳垂前下方，嚼肌表面 | 腮腺管（Stensen's duct）→口腔前庭上頜第二磨牙對面 | IX 舌咽神經（副交感） | 漿液性（watery） |
 | **下頜下腺**（Submandibular gland） | 下頜下三角內 | 下頜下管（Wharton's duct）→舌下阜 | VII 顏面神經（鼓索 → 下頜下神經節，副交感） | 混合性（漿-黏液） |
 | **舌下腺**（Sublingual gland） | 口腔底部，舌下 | 多條小管→舌下皺襞 | VII 顏面神經（鼓索 → 下頜下神經節，副交感） | 黏液性 |
 
-> **臨床應用：唾液腺結石（ salivary gland stones）**
+> **臨床應用：唾液腺結石（salivary gland stones）**
 >
 > 唾液腺結石最常見於**下頜下腺**（80%），因為：
 > 1. 下頜下腺分泌黏稠的黏液

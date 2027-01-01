@@ -44,7 +44,7 @@ weight: 4
 | **前囪（Anterior Fontanelle）** | 額骨與頂骨之間 | 嬰兒顱內壓評估；腦積水時飽滿或突出 |
 | **翼點（Pterion）** | 額骨、頂骨、顳骨、蝶骨交匯處 | 硬膜外血腫（**中腦膜動脈**破裂）；顱骨切開術 |
 | **星點（Asterion）** | 頂骨、顳骨、枕骨交匯處 | 乙狀竇定位 |
-| **乳突（ Mastoid Process）** | 耳後骨性突起 | 乳突炎壓痛；面神經離開莖乳孔位置 |
+| **乳突（Mastoid Process）** | 耳後骨性突起 | 乳突炎壓痛；面神經離開莖乳孔位置 |
 | **莖乳孔（Stylomastoid Foramen）** | 乳突前方 | <strong>面神經（CN VII）</strong>出口 |
 | **枕外粗隆（External Occipital Protuberance）** | 枕骨後方中線、髮際上方 | 項韌帶與斜方肌上端附著處；後頸部中線定位 |
 

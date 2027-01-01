@@ -102,7 +102,7 @@ weight: 3
 | 部位 | 動脈 | 靜脈 | 神經 |
 |------|------|------|------|
 | **顱頂前部** | 眶上動脈、滑車上動脈 | 眶上靜脈、滑車上靜脈 | 眶上神經（V1）、滑車上神經（V1） |
-| **顱頂後部** | 枕動脈 | 枕靜脈 | 枕大神經（ Cervical ramus C2） |
+| **顱頂後部** | 枕動脈 | 枕靜脈 | 枕大神經（Cervical ramus C2） |
 | **顳部** | 顳淺動脈 | 顳淺靜脈 | 耳顳神經（V3） |
 | **耳後部** | 耳後動脈 | 耳後靜脈 | 耳大神經（頸神經叢，C2–C3 前枝）、枕小神經 |
 
@@ -502,7 +502,7 @@ The **occipitofrontalis** 是此類「顏面表情肌」的最後一塊肌肉，
 
 **Transverse facial artery** 在腮腺實質內起於 **superficial temporal artery**，穿過腺體，橫向跨越面部。在 **masseter muscle** 淺面，位於顴弓與腮腺管之間。
 
-##### Branches of the Maxillary Artery（ Maxillary Artery 的分支）
+##### Branches of the Maxillary Artery（Maxillary Artery 的分支）
 
 **Maxillary artery**（**external carotid artery** 的兩個終支中較大者）發出若干小分支，供應面部：
 

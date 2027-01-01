@@ -33,7 +33,7 @@ weight: 4
 | **頂（Apex）** | Apex | 膀胱前上端，朝向前上方 |
 | **底（Fundus）** | Fundus | 膀胱後下底部 |
 | **體（Body）** | Body | 膀胱的主要部分 |
-| **脖（ Neck）** | Neck | 膀胱最下端，與攝護腺相連處，內有**內尿道括約肌（internal urethral sphincter）** |
+| **脖（Neck）** | Neck | 膀胱最下端，與攝護腺相連處，內有**內尿道括約肌（internal urethral sphincter）** |
 
 ### 逼尿肌（Detrusor Muscle）
 
@@ -167,7 +167,7 @@ weight: 4
 
 | 靜脈 | 回流途徑 | 臨床意義 |
 |------|----------|----------|
-| **蔓狀靜脈叢（ Pampiniform Plexus）** | → **睪丸靜脈（Testicular Vein）** | 左側 → 左腎靜脈；右側 → 下腔靜脈（IVC） |
+| **蔓狀靜脈叢（Pampiniform Plexus）** | → **睪丸靜脈（Testicular Vein）** | 左側 → 左腎靜脈；右側 → 下腔靜脈（IVC） |
 | **蔓狀靜脈叢** | 睪丸動脈周圍靜脈網 | **精子生成**需要低溫環境（約 35°C，低於體溫） |
 
 > **靜脈曲張**：**左側**睪丸靜脈曲張常因左腎靜脈高壓所致，可影響精子品質導致**男性不孕症**。

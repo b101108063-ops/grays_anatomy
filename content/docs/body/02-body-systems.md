@@ -51,7 +51,7 @@ weight: 2
 > - 診斷：雙能量X光吸收儀（DXA）測量骨密度
 > - 預防：補鈣、維生素D、適度運動
 >
-> **骨折（ Fracture）類型**：
+> **骨折（Fracture）類型**：
 > - 閉鎖性骨折（Closed fracture）：皮膚完整
 > - 開放性骨折（Open/Compound fracture）：皮膚破損
 > - 壓迫性骨折（Compression fracture）：常見於脊椎

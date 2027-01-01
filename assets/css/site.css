@@ -32,6 +32,8 @@ a { color: var(--scrub); }
 button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
 .num { color: var(--scrub); font-variant-numeric: tabular-nums; }
 .sub { color: var(--soft); margin: 0; }
+/* 中英、中數之間自動留白；不支援的瀏覽器維持原樣 */
+body { text-autospace: normal; }
 .skip { position: absolute; left: -99rem; }
 .skip:focus { left: 1rem; top: .75rem; z-index: 9; background: var(--paper); }
 
@@ -179,7 +181,15 @@ mark { background: var(--amber-tint); color: var(--amber); font-weight: 650; }
   .toc.open { display: block; }
   .toc a { padding: .625rem 0; }
 }
+/* 手機、平板：用系統字型，英數、符號與中文粗細一致 */
+@media (max-width: 60rem) {
+  body { font-family: -apple-system, system-ui, Roboto, "PingFang TC", "Noto Sans TC", "Noto Sans CJK TC", sans-serif; }
+}
 @media (max-width: 40rem) {
+  /* 三欄以上：欄寬隨內容，長文字最寬 11em，超出就左右滑 */
+  .table.wide table { width: max-content; min-width: 100%; }
+  .table.wide :is(th, td) { min-width: 3em; max-width: 11em; }
+  .table.key.wide td:first-child { width: auto; }
   .index { margin-top: 2.75rem; }
   .index a { padding: .5625rem 0; }
   .prose h2 { font-size: 1.375rem; margin-top: 2.75rem; }

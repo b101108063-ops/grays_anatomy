@@ -715,7 +715,7 @@ Erector spinae 肌肉的三個柱子：
 | **Longissimus cervicis** | 上四或五個胸椎橫突 | C2 至 C6 的橫突 |
 | **Longissimus capitis** | 上四或五個胸椎橫突和下三或四個頸椎關節突 | 乳突後緣 |
 | **Spinalis thoracis** | TX 或 TXI 至 LII 的棘突 | TI 至 TVIII 的棘突（變異大） |
-| **Spinalis cervicis** | 項韌帶下部和 CVII（ 有時 TI 至 TIII）的棘突 | C2（樞椎）的棘突 |
+| **Spinalis cervicis** | 項韌帶下部和 CVII（有時 TI 至 TIII）的棘突 | C2（樞椎）的棘突 |
 | **Spinalis capitis** | 通常與 Semispinalis capitis 交織 | 通常與 Semispinalis capitis 交織 |
 
 ---

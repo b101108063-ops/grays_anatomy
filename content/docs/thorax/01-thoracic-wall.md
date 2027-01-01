@@ -38,7 +38,7 @@ weight: 1
 每根肋骨都由以下部分組成：
 
 - **肋骨頭（Head of Rib）**：與胸椎椎體形成關節
-- **肋骨頸（ Neck of Rib）**：狹窄部分
+- **肋骨頸（Neck of Rib）**：狹窄部分
 - **肋骨結節（Tubercle of Rib）**：與橫突形成關節
 - **肋骨體（Shaft of Rib）**：主要部分，呈彎曲狀
 

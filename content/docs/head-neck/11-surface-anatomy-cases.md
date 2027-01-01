@@ -441,7 +441,7 @@ Kiesselbach's area 不僅有豐富靜脈叢，**動脈供血**亦相當可觀：
 ### 病灶定位
 
 - 任何<strong>視交叉（optic chiasm）</strong>中斷皆產生**雙顳側偏盲（bitemporal hemianopia）**。
-- 患者有<strong>泌乳素過多（ prolactinoma）</strong>且有視交叉功能障礙，最可能診斷為<strong>腦下垂體腫瘤（pituitary tumor）</strong>向外生長（exophytic）壓迫視交叉。
+- 患者有<strong>泌乳素過多（prolactinoma）</strong>且有視交叉功能障礙，最可能診斷為<strong>腦下垂體腫瘤（pituitary tumor）</strong>向外生長（exophytic）壓迫視交叉。
 
 ### 影像確診
 

@@ -857,8 +857,8 @@ Glasgow 昏迷量表於 1974 年提出，現已廣泛被全世界接受。總分
 | Ganglion | Cranial nerve origin of preganglionic fibers | Branch to ganglion | Function |
 |---|---|---|---|
 | **Ciliary（睫狀神經節）** | Oculomotor nerve [III] | Branch to ciliary ganglion | 支配瞳孔括約肌（pupillary constriction）及睫狀肌（水晶體調節） |
-| **Pterygopalatine（翼齶神經節）** | Facial nerve [VII] | Greater petrosal nerve（ Greater petrosal nerve） | 支配淚腺，以及鼻腔、上頜竇及顎的黏膜腺體 |
-| **Otic（耳神經節）** | Glossopharyngeal nerve [IX] | Lesser petrosal nerve（ Lesser petrosal nerve） | 支配腮腺 |
+| **Pterygopalatine（翼齶神經節）** | Facial nerve [VII] | Greater petrosal nerve（Greater petrosal nerve） | 支配淚腺，以及鼻腔、上頜竇及顎的黏膜腺體 |
+| **Otic（耳神經節）** | Glossopharyngeal nerve [IX] | Lesser petrosal nerve（Lesser petrosal nerve） | 支配腮腺 |
 | **Submandibular（頜下神經節）** | Facial nerve [VII] | Chorda tympani to lingual | 支配頜下腺及舌下腺 |
 
 > **臨床重點**：**Facial nerve [VII]** 病變導致：
