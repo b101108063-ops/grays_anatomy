@@ -77,7 +77,7 @@ weight: 5
 | 項目 | 說明 |
 |------|------|
 | **位置** | 介於<strong>泌尿生殖膈（下層）</strong>與<strong>會陰淺筋膜（Colles' fascia）</strong>之間 |
-| **底/下界** | **會陰淺筋膜（Colles' fascia）**（ Scarpa's fascia 的延續） |
+| **底/下界** | **會陰淺筋膜（Colles' fascia）**（Scarpa's fascia 的延續） |
 | **側壁** | 恥骨下支、坐骨支內面 |
 | **完整性** | 為一封閉空間（男性：兩側相連；女性：尿道/陰道通過其中） |
 
@@ -94,7 +94,7 @@ weight: 5
 #### 會陰淺筋膜（Colles' Fascia）
 
 - **上層（深層）**：**會陰膜（perineal membrane）** = **泌尿生殖膈下層**
-- **下層（淺層）**：**Colles' fascia**（ Scarpa's fascia 的延續）
+- **下層（淺層）**：**Colles' fascia**（Scarpa's fascia 的延續）
 
 ### 會陰深隙（Deep Perineal Pouch）
 
@@ -109,7 +109,7 @@ weight: 5
 | 結構 | 英文 | 說明 |
 |------|------|------|
 | **外尿道括約肌（尿道外括約肌）** | External Urethral Sphincter / Sphincter Urethrae | 環繞尿道（男性：膜部尿道；女性：尿道通過尿生殖膈處） |
-| **泌尿生殖膈（ urogenital diaphragm）** | Urogenital Diaphragm | 由**尿道外括約肌** + **上/下層筋膜**構成 |
+| **泌尿生殖膈（urogenital diaphragm）** | Urogenital Diaphragm | 由**尿道外括約肌** + **上/下層筋膜**構成 |
 | **尿道球腺（男性的）** | Bulbourethral Glands (Cowper's Glands) | 分泌鹼性液體，潤滑尿道 |
 
 > **泌尿生殖膈（Urogenital Diaphragm）**：過去稱為「**三角韌帶（triangular ligament）**」，由**尿道外括約肌**及覆蓋其上下兩層的筋膜構成，封閉骨盆下口前方。

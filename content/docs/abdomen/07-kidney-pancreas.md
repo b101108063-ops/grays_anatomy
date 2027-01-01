@@ -114,7 +114,7 @@ weight: 7
 |------|----------|----------|
 | **皮質** | Cortex | - |
 | └ 球狀帶 | Zona Glomerulosa | **醛固酮（Aldosterone）** |
-| └ 束狀帶 | Zona Fasciculata | **皮質醇（ Cortisol）** |
+| └ 束狀帶 | Zona Fasciculata | **皮質醇（Cortisol）** |
 | └ 網狀帶 | Zona Reticularis | **雄激素（Androgens）** |
 | **髓質** | Medulla | **兒茶酚胺（Catecholamines）**：腎上腺素、正腎上腺素 |
 

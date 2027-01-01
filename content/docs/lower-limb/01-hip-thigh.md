@@ -107,7 +107,7 @@ summary: "髖關節結構、股三角、大腿肌肉群"
 | **股神經**（femoral nerve） | 運動支配股四頭肌，感覺支配大腿前側 |
 | **股動脈**（femoral artery） | 髂外動脈的延續 |
 | **股靜脈**（femoral vein） | 股動脈內側，股管外側 |
-| **股管**（femoral canal） | 內含**淋巴結**（ Cloquet節），為股疝好發處 |
+| **股管**（femoral canal） | 內含**淋巴結**（Cloquet節），為股疝好發處 |
 
 ---
 

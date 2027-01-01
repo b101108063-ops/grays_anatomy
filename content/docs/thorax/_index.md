@@ -1019,7 +1019,7 @@ Intercostal muscles 由相關的 intercostal nerves 支配。作為一個整體�
 - 節後神經元位於：
  - **Superior cervical ganglion**
  - **Middle cervical ganglion**
- - **Stellate ganglion（ cervicothoracic ganglion）**
+ - **Stellate ganglion（cervicothoracic ganglion）**
 
 **交感神經刺激效果**：
 - ↑ **Heart rate（positive chronotropic effect）**
@@ -1388,7 +1388,7 @@ Intercostal muscles 由相關的 intercostal nerves 支配。作為一個整體�
  - **Anterior interventricular branch**——前室間支（亦稱 LAD, Left Anterior Descending Artery）
  - **Diagonal branch**——對角支
 
-### Left Dominant Coronary Artery（ 左優勢冠狀動脈 ）
+### Left Dominant Coronary Artery（左優勢冠狀動脈 ）
 
 在左優勢冠狀動脈的案例中，**Posterior interventricular branch**（後室間支）由擴大的**Circumflex branch**（迴旋支）發出，供應左心室大部分的後壁。
 
@@ -1407,15 +1407,15 @@ Intercostal muscles 由相關的 intercostal nerves 支配。作為一個整體�
 
 ---
 
-## In the Clinic — Heart Attack（ 心臟病發作 ）
+## In the Clinic — Heart Attack（心臟病發作 ）
 
-### Definition（ 定義 ）
+### Definition（定義 ）
 
 > **臨床重點**：心臟病發作（Heart Attack）
 >
 > 當心肌的灌流無法滿足組織的代謝需求，導致不可逆的組織損傷時，即為心臟病發作。最常見的原因是一條主要冠狀動脈的完全阻塞。
 
-### Coronary Artery Disease（ 冠狀動脈疾病 ）
+### Coronary Artery Disease（冠狀動脈疾病 ）
 
 > **臨床重點**：冠狀動脈疾病
 >
@@ -1426,7 +1426,7 @@ Intercostal muscles 由相關的 intercostal nerves 支配。作為一個整體�
 >
 > 根據嚴重程度，患者可能出現疼痛（**心絞痛〔Angina〕**）或**心肌梗塞（MI, Myocardial Infarction）**。
 
-### Percutaneous Coronary Intervention（ 經皮冠狀動脈介入治療 ）
+### Percutaneous Coronary Intervention（經皮冠狀動脈介入治療 ）
 
 > **臨床重點**：經皮冠狀動脈介入治療（PCI）
 >
@@ -1436,7 +1436,7 @@ Intercostal muscles 由相關的 intercostal nerves 支配。作為一個整體�
 >
 > 其他經皮介入治療包括：冠狀動脈血栓的抽吸取出，以及斑塊的旋轉消融術。
 
-### Coronary Artery Bypass Grafts（ 冠狀動脈繞道移植術 ）
+### Coronary Artery Bypass Grafts（冠狀動脈繞道移植術 ）
 
 > **臨床重點**：冠狀動脈繞道移植術（CABG）
 >
@@ -1446,7 +1446,7 @@ Intercostal muscles 由相關的 intercostal nerves 支配。作為一個整體�
 
 ---
 
-## In the Clinic — Classic Symptoms of Heart Attack（ 心臟病發作的典型症狀 ）
+## In the Clinic — Classic Symptoms of Heart Attack（心臟病發作的典型症狀 ）
 
 > **臨床重點**：心臟病發作的典型症狀
 >
@@ -1462,7 +1462,7 @@ Intercostal muscles 由相關的 intercostal nerves 支配。作為一個整體�
 
 ---
 
-## In the Clinic — Common Congenital Heart Defects（ 常見先天性心臟缺陷 ）
+## In the Clinic — Common Congenital Heart Defects（常見先天性心臟缺陷 ）
 
 ### Atrial Septal Defect（ASD, 房間隔缺損 ）
 
@@ -1491,7 +1491,7 @@ Intercostal muscles 由相關的 intercostal nerves 支配。作為一個整體�
 >
 > <strong>動脈導管（Ductus arteriosus）</strong>連接肺動脈左支與主動脈弓的下表面。若出生時未能關閉，高壓的**主動脈弓含氧血**會進入低壓的**肺動脈左支**，導致肺高血壓。這稱為**Patent（或Persistent）Ductus Arteriosus（PDA）**。
 
-### Shunt Patterns（ 分流模式 ）
+### Shunt Patterns（分流模式 ）
 
 > **臨床重點**：分流方向與臨床意義
 >

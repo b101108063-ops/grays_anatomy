@@ -84,7 +84,7 @@ weight: 4
 
 | 動脈 | 起源 |
 |------|------|
-| **胃十二指腸動脈（ gastroduodenal A.）** | 肝總動脈 |
+| **胃十二指腸動脈（gastroduodenal A.）** | 肝總動脈 |
 | **胰十二指腸上前動脈（Anterior Superior Pancreaticoduodenal A.）** | 胃十二指腸動脈 |
 | **胰十二指腸上後動脈（Posterior Superior Pancreaticoduodenal A.）** | 胃十二指腸動脈 |
 | **胰十二指腸下前動脈（Anterior Inferior Pancreaticoduodenal A.）** | 腸系膜上動脈 |
